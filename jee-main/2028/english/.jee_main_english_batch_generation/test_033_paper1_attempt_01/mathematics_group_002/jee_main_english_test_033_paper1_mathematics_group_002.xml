@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q01 - Definite integral involving tangent and inverse tangent</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[I = \int_{0}^{\pi/4} \frac{x \sec^2 x - \tan x}{x^2 + \tan^2 x}\,dx\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{0}^{\pi/4} \frac{x \sec^2 x - \tan x}{x^2 + \tan^2 x}\,dx\) over the interval \([0, \pi/4]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand has a removable singularity at \(x = 0\). Using standard limits, as \(x \to 0^+\), \(\frac{\tan x}{x} \to 1\), so the integrand remains bounded and continuous on \((0, \pi/4]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use the quotient rule for differentiation: \(\frac{d}{dx}\left(\frac{\tan x}{x}\right) = \frac{x \sec^2 x - \tan x}{x^2}\). Also recall \(\int \frac{dt}{1 + t^2} = \tan^{-1} t + C\) and \(\tan^{-1} a - \tan^{-1} b = \tan^{-1}\left(\frac{a - b}{1 + ab}\right)\) for \(ab &amp;gt; -1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide the numerator and denominator of the integrand by \(x^2\) (for \(x &amp;gt; 0\)):&lt;br/&gt;\[I = \int_{0}^{\pi/4} \frac{\frac{x \sec^2 x - \tan x}{x^2}}{1 + \left(\frac{\tan x}{x}\right)^2}\,dx\]&lt;br/&gt;Let \(t = \frac{\tan x}{x}\). Then \(dt = \frac{x \sec^2 x - \tan x}{x^2}\,dx\).&lt;br/&gt;For the limits of integration: as \(x \to 0^+\), \(t \to \lim_{x \to 0^+} \frac{\tan x}{x} = 1\); at \(x = \frac{\pi}{4}\), \(t = \frac{\tan(\pi/4)}{\pi/4} = \frac{4}{\pi}\).&lt;br/&gt;Substituting into the integral gives:&lt;br/&gt;\[I = \int_{1}^{4/\pi} \frac{dt}{1 + t^2} = \left[\tan^{-1} t\right]_{1}^{4/\pi} = \tan^{-1}\left(\frac{4}{\pi}\right) - \tan^{-1}(1)\]&lt;br/&gt;Since \(\frac{4}{\pi} \cdot 1 &amp;gt; -1\), we apply the difference formula:&lt;br/&gt;\[I = \tan^{-1}\left(\frac{\frac{4}{\pi} - 1}{1 + \frac{4}{\pi}}\right) = \tan^{-1}\left(\frac{4 - \pi}{4 + \pi}\right)\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\frac{4}{\pi} &amp;gt; 1\), \(\tan^{-1}(4/\pi) &amp;gt; \pi/4\), so \(I &amp;gt; 0\). Also \(4 - \pi &amp;gt; 0\), making \(\tan^{-1}\left(\frac{4 - \pi}{4 + \pi}\right) &amp;gt; 0\), which is consistent. The value of the integral is \(\tan^{-1}\left(\frac{4 - \pi}{4 + \pi}\right)\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\tan^{-1}\left(\frac{4 + \pi}{4 - \pi}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\tan^{-1}\left(\frac{4 - \pi}{4 + \pi}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\tan^{-1}\left(\frac{\pi}{4}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{2}\tan^{-1}\left(\frac{4 - \pi}{4 + \pi}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q02 - Antiderivative parity of a continuous odd function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a continuous function satisfying \(f(x) + f(-x) = 0\) for all \(x \in \mathbb{R}\). Define \(g(x) = \int_{0}^{x} f(t)\,dt\) for all \(x \in \mathbb{R}\). Which of the following statements is always true?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(f\) satisfying \(f(-x) = -f(x)\) for all \(x \in \mathbb{R}\) is an odd function. By the Fundamental Theorem of Calculus, the definite integral \(g(x) = \int_{0}^{x} f(t)\,dt\) of a continuous function \(f\) is differentiable everywhere on \(\mathbb{R}\), with derivative \(g'(x) = f(x)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;To test the parity of \(g(x)\), evaluate \(g(-x)\):&lt;br/&gt;\[g(-x) = \int_{0}^{-x} f(t)\,dt\]&lt;br/&gt;Substituting \(t = -u\) gives \(dt = -du\). When \(t = 0\), \(u = 0\); when \(t = -x\), \(u = x\). Thus:&lt;br/&gt;\[g(-x) = \int_{0}^{x} f(-u)(-du) = \int_{0}^{x} (-f(u))(-du) = \int_{0}^{x} f(u)\,du = g(x)\]&lt;br/&gt;Hence, \(g(x)\) is an even function.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since \(f(0) + f(-0) = 0\), we have \(2f(0) = 0\), which implies \(f(0) = 0\). By the Fundamental Theorem of Calculus, \(g'(x) = f(x)\), so \(g'(0) = f(0) = 0\). Note that \(g(x)\) need not be strictly increasing (for instance, \(f(x) = x\) gives \(g(x) = x^2/2\), which decreases on \((-\infty, 0)\)) and need not be periodic.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(g(x)\) is an even function and \(g'(0) = 0\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(g(x)\) is an odd function and \(g'(0) = 1\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(g(x)\) is strictly increasing on \(\mathbb{R}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(g(x)\) is an even function and \(g'(0) = 0\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(g(x)\) is periodic with period \(2\pi\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q03 - Area bounded by piecewise maximum curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A\) be the area (in square units) of the region bounded by the curve \(y = \max\{x^2, \, 4 - 3|x|\}\) and the line \(y = 4\). Find the value of \(3A\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the curve \(y = f(x) = \max\{x^2, \, 4 - 3|x|\}\) and the horizontal line \(y = 4\). We need to find \(3A\), where \(A\) is the area of the enclosed region.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both \(x^2\) and \(4 - 3|x|\) are even functions of \(x\), so \(f(x)\) is symmetric about the \(y\)-axis. For \(|x| &amp;gt; 2\), \(x^2 &amp;gt; 4\), so the curve lies above \(y = 4\) and does not enclose a bounded region with \(y = 4\) outside \([-2, 2]\). On \([-2, 2]\), both \(x^2 \le 4\) and \(4 - 3|x| \le 4\), so \(y = 4\) is the upper boundary.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By symmetry about the \(y\)-axis, the total area is:&lt;br/&gt;\[A = 2 \int_{0}^{2} \left(4 - \max\{x^2, \, 4 - 3x\}\right) dx\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x \ge 0\), find the intersection of \(y = x^2\) and \(y = 4 - 3x\):&lt;br/&gt;\[x^2 = 4 - 3x \implies x^2 + 3x - 4 = 0 \implies (x + 4)(x - 1) = 0\]&lt;br/&gt;Since \(x \ge 0\), the intersection occurs at \(x = 1\).&lt;br/&gt;- For \(0 \le x \le 1\): \(4 - 3x \ge x^2\), so \(f(x) = 4 - 3x\).&lt;br/&gt;- For \(1 \le x \le 2\): \(x^2 \ge 4 - 3x\), so \(f(x) = x^2\).&lt;br/&gt;Thus, the area \(A\) is:&lt;br/&gt;\[A = 2 \left[ \int_{0}^{1} \left(4 - (4 - 3x)\right) dx + \int_{1}^{2} (4 - x^2)\,dx \right]\]&lt;br/&gt;\[A = 2 \left[ \int_{0}^{1} 3x\,dx + \left[4x - \frac{x^3}{3}\right]_{1}^{2} \right]\]&lt;br/&gt;\[A = 2 \left[ \frac{3}{2}(1^2 - 0) + \left(8 - \frac{8}{3}\right) - \left(4 - \frac{1}{3}\right) \right]\]&lt;br/&gt;\[A = 2 \left[ \frac{3}{2} + \frac{16}{3} - \frac{11}{3} \right] = 2 \left[ \frac{3}{2} + \frac{5}{3} \right] = 3 + \frac{10}{3} = \frac{19}{3}\]&lt;br/&gt;Multiplying by \(3\) gives \(3A = 19\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The integrand \(4 - f(x)\) is non-negative on \([-2, 2]\), and the area is bounded above by the rectangle \(4 \times 4 = 16\). Since \(19/3 \approx 6.33 &amp;lt; 16\), the result is geometrically reasonable. The value of \(3A\) is \(19\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>19</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_Q04 - First-order linear differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation&lt;/p&gt;&lt;p&gt;\[(1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\]&lt;/p&gt;&lt;p&gt;satisfying the initial condition \(y(0) = 1\). What is the value of \(y(1)\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) with the initial condition \(y(0) = 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 &amp;gt; 0\) for all \(x \in \mathbb{R}\), we can divide the entire equation by \(1 + x^2\) without introducing any singularities.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has an integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing by \(1 + x^2\):&lt;br/&gt;\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{1}{(1 + x^2)^2}\]&lt;br/&gt;Here \(P(x) = \frac{2x}{1 + x^2}\) and \(Q(x) = \frac{1}{(1 + x^2)^2}\).&lt;br/&gt;Compute the integrating factor:&lt;br/&gt;\[\text{IF} = e^{\int \frac{2x}{1 + x^2}\,dx} = e^{\ln(1 + x^2)} = 1 + x^2\]&lt;br/&gt;Multiplying the standard form by \(1 + x^2\) gives:&lt;br/&gt;\[\frac{d}{dx}\left[y(1 + x^2)\right] = \frac{1}{1 + x^2}\]&lt;br/&gt;Integrating both sides with respect to \(x\):&lt;br/&gt;\[y(1 + x^2) = \int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\]&lt;br/&gt;Applying the initial condition \(y(0) = 1\):&lt;br/&gt;\[1 \cdot (1 + 0^2) = \tan^{-1}(0) + C \implies C = 1\]&lt;br/&gt;Thus, the particular solution is \(y(1 + x^2) = \tan^{-1} x + 1\).&lt;br/&gt;Evaluating at \(x = 1\):&lt;br/&gt;\[y(1) \cdot (1 + 1^2) = \tan^{-1}(1) + 1 = \frac{\pi}{4} + 1\]&lt;br/&gt;\[y(1) = \frac{\pi + 4}{8}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = \frac{\tan^{-1} x + 1}{1 + x^2}\) confirms \((1+x^2)y' + 2xy = \frac{1}{1+x^2}\), and \(y(0) = 1\). Therefore, \(y(1) = \frac{\pi + 4}{8}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi + 2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi - 4}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi + 4}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi + 4}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-9-differential-equations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q05 - Radius of circle through three non-collinear points</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A circle passes through the points \((0, 0)\), \((4, 0)\), and \((0, 6)\). What is the radius of this circle?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circle passes through three points: \(O(0, 0)\), \(A(4, 0)\), and \(B(0, 6)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard Cartesian plane. The points \(O\), \(A\), and \(B\) are non-collinear, so they uniquely determine a circle.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Thales's theorem, if a triangle is right-angled, its hypotenuse is a diameter of its circumcircle. The distance between two points \((x_1, y_1)\) and \((x_2, y_2)\) is \(d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The segment \(OA\) lies along the \(x\)-axis and \(OB\) lies along the \(y\)-axis, so \(\angle AOB = 90^\circ\).&lt;br/&gt;Therefore, the segment \(AB\) joining \((4, 0)\) and \((0, 6)\) is a diameter of the circle.&lt;br/&gt;The length of the diameter \(AB\) is:&lt;br/&gt;\[AB = \sqrt{(4 - 0)^2 + (0 - 6)^2} = \sqrt{16 + 36} = \sqrt{52} = 2\sqrt{13}\]&lt;br/&gt;The radius \(r\) is half the diameter:&lt;br/&gt;\[r = \frac{2\sqrt{13}}{2} = \sqrt{13}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The centre of the circle is the midpoint of \(AB\), which is \((2, 3)\). The equation is \((x - 2)^2 + (y - 3)^2 = 13\), which is satisfied by \((0,0)\), \((4,0)\), and \((0,6)\). Thus, the radius is \(\sqrt{13}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\sqrt{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{26}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q06 - Length of latus rectum of an ellipse</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) \((a &amp;gt; b &amp;gt; 0)\) passes through the point \((2, 1)\) and has eccentricity \(e = \frac{1}{\sqrt{2}}\). What is the length of its latus rectum?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The standard ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) has \(a &amp;gt; b &amp;gt; 0\), passes through \((2, 1)\), and has eccentricity \(e = \frac{1}{\sqrt{2}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a &amp;gt; b &amp;gt; 0\), the major axis lies along the \(x\)-axis and the minor axis lies along the \(y\)-axis.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an ellipse with \(a &amp;gt; b\):&lt;br/&gt;1. Eccentricity relation: \(e^2 = 1 - \frac{b^2}{a^2}\).&lt;br/&gt;2. Length of the latus rectum: \(L = \frac{2b^2}{a}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the eccentricity formula:&lt;br/&gt;\[\left(\frac{1}{\sqrt{2}}\right)^2 = 1 - \frac{b^2}{a^2} \implies \frac{1}{2} = 1 - \frac{b^2}{a^2} \implies \frac{b^2}{a^2} = \frac{1}{2} \implies a^2 = 2b^2\]&lt;br/&gt;Since the ellipse passes through \((2, 1)\), substitute \(x = 2, y = 1\) into the ellipse equation:&lt;br/&gt;\[\frac{2^2}{a^2} + \frac{1^2}{b^2} = 1 \implies \frac{4}{a^2} + \frac{1}{b^2} = 1\]&lt;br/&gt;Substitute \(a^2 = 2b^2\):&lt;br/&gt;\[\frac{4}{2b^2} + \frac{1}{b^2} = 1 \implies \frac{2}{b^2} + \frac{1}{b^2} = 1 \implies \frac{3}{b^2} = 1 \implies b^2 = 3\]&lt;br/&gt;Then \(a^2 = 2(3) = 6\), so \(a = \sqrt{6}\).&lt;br/&gt;The length of the latus rectum is:&lt;br/&gt;\[L = \frac{2b^2}{a} = \frac{2(3)}{\sqrt{6}} = \frac{6}{\sqrt{6}} = \sqrt{6}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the point \((2, 1)\) in \(\frac{x^2}{6} + \frac{y^2}{3} = 1\) gives \(\frac{4}{6} + \frac{1}{3} = 1\), and \(a = \sqrt{6} &amp;gt; b = \sqrt{3}\). Thus, the length of the latus rectum is \(\sqrt{6}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{6}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(3\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q07 - Circumradius of triangle given vertices and orthocentre</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Two vertices of a triangle \(ABC\) are \(A(1, 2)\) and \(B(5, 6)\), and its orthocentre is \(H(3, 2)\). What is the radius of the circumcircle of \(\triangle ABC\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In \(\triangle ABC\), we are given vertices \(A(1, 2)\), \(B(5, 6)\), and the orthocentre \(H(3, 2)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(H\) is the orthocentre, the altitude from any vertex to the opposite side passes through \(H\), meaning \(AH \perp BC\) and \(BH \perp AC\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If two non-vertical lines have slopes \(m_1\) and \(m_2\) and are perpendicular, then \(m_1 m_2 = -1\). A line perpendicular to a horizontal line is vertical. The circumcentre \(O(h, k)\) of \(\triangle ABC\) is equidistant from all three vertices: \(OA^2 = OB^2 = OC^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the coordinates of vertex \(C(x_C, y_C)\):&lt;br/&gt;The line \(AH\) passes through \(A(1, 2)\) and \(H(3, 2)\), which is a horizontal line (\(y = 2\)). Since \(BC \perp AH\), the line \(BC\) must be vertical. Passing through \(B(5, 6)\), its equation is \(x = 5\), so \(x_C = 5\).&lt;br/&gt;Next, find the slope of \(BH\):&lt;br/&gt;\[m_{BH} = \frac{6 - 2}{5 - 3} = \frac{4}{2} = 2\]&lt;br/&gt;Since \(AC \perp BH\), the slope of \(AC\) is \(m_{AC} = -\frac{1}{2}\).&lt;br/&gt;Using point-slope form from \(A(1, 2)\), the equation of \(AC\) is:&lt;br/&gt;\[y - 2 = -\frac{1}{2}(x - 1)\]&lt;br/&gt;Substituting \(x_C = 5\) gives:&lt;br/&gt;\[y_C - 2 = -\frac{1}{2}(5 - 1) = -2 \implies y_C = 0\]&lt;br/&gt;Thus, the third vertex is \(C(5, 0)\).&lt;br/&gt;Now find the circumcentre \(O(h, k)\) of \(\triangle ABC\) with vertices \(A(1, 2)\), \(B(5, 6)\), and \(C(5, 0)\):&lt;br/&gt;Since \(B(5, 6)\) and \(C(5, 0)\) lie on the vertical line \(x = 5\), the perpendicular bisector of \(BC\) is the horizontal line \(y = \frac{6 + 0}{2} = 3\). Hence \(k = 3\).&lt;br/&gt;Using \(OA^2 = OC^2\):&lt;br/&gt;\[(h - 1)^2 + (3 - 2)^2 = (h - 5)^2 + (3 - 0)^2\]&lt;br/&gt;\[h^2 - 2h + 1 + 1 = h^2 - 10h + 25 + 9\]&lt;br/&gt;\[8h = 32 \implies h = 4\]&lt;br/&gt;So the circumcentre is \(O(4, 3)\). The circumradius \(R\) is:&lt;br/&gt;\[R = OC = \sqrt{(4 - 5)^2 + (3 - 0)^2} = \sqrt{1 + 9} = \sqrt{10}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verify \(OA^2 = (4-1)^2 + (3-2)^2 = 10\) and \(OB^2 = (4-5)^2 + (3-6)^2 = 10\). All three distances equal \(\sqrt{10}\). Thus, the circumradius is \(\sqrt{10}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{10}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_Q08 - Shortest distance between two skew lines</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;What is the shortest distance between the two skew lines&lt;/p&gt;&lt;p&gt;\[L_1: \frac{x - 1}{1} = \frac{y + 1}{2} = \frac{z - 2}{-1} \quad \text{and} \quad L_2: \frac{x - 3}{2} = \frac{y - 1}{-1} = \frac{z}{3}?\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two lines in symmetric form:&lt;br/&gt;\(L_1\) passes through \(A_1(1, -1, 2)\) with direction vector \(\vec{b}_1 = \hat{i} + 2\hat{j} - \hat{k}\).&lt;br/&gt;\(L_2\) passes through \(A_2(3, 1, 0)\) with direction vector \(\vec{b}_2 = 2\hat{i} - \hat{j} + 3\hat{k}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The direction vectors \(\vec{b}_1\) and \(\vec{b}_2\) are not proportional, so the lines are not parallel.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_1 + \lambda\vec{b}_1\) and \(\vec{r} = \vec{a}_2 + \mu\vec{b}_2\) is given by:&lt;br/&gt;\[d = \frac{\left| (\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) \right|}{|\vec{b}_1 \times \vec{b}_2|}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{a}_2 - \vec{a}_1\):&lt;br/&gt;\[\vec{a}_2 - \vec{a}_1 = (3 - 1)\hat{i} + (1 - (-1))\hat{j} + (0 - 2)\hat{k} = 2\hat{i} + 2\hat{j} - 2\hat{k}\]&lt;br/&gt;Compute the cross product \(\vec{b}_1 \times \vec{b}_2\):&lt;br/&gt;\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 2 &amp;amp; -1 \\ 2 &amp;amp; -1 &amp;amp; 3 \end{vmatrix} = (6 - 1)\hat{i} - (3 + 2)\hat{j} + (-1 - 4)\hat{k} = 5\hat{i} - 5\hat{j} - 5\hat{k}\]&lt;br/&gt;Find the magnitude \(|\vec{b}_1 \times \vec{b}_2|\):&lt;br/&gt;\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{5^2 + (-5)^2 + (-5)^2} = 5\sqrt{1 + 1 + 1} = 5\sqrt{3}\]&lt;br/&gt;Compute the scalar triple product \((\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)\):&lt;br/&gt;\[(2)(5) + (2)(-5) + (-2)(-5) = 10 - 10 + 10 = 10\]&lt;br/&gt;Therefore, the shortest distance is:&lt;br/&gt;\[d = \frac{|10|}{5\sqrt{3}} = \frac{2}{\sqrt{3}}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check orthogonality of \(\vec{b}_1 \times \vec{b}_2\): \((1, 2, -1)\cdot(1, -1, -1) = 1 - 2 + 1 = 0\) and \((2, -1, 3)\cdot(1, -1, -1) = 2 + 1 - 3 = 0\). Since \(d &amp;gt; 0\), the lines are indeed skew and the shortest distance is \(\frac{2}{\sqrt{3}}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{4}{\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{2}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{2}{\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-11-three-dimensional-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_Q09 - Vector dot and cross product magnitudes</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors such that \(|\vec{a} + 2\vec{b}| = \sqrt{7}\). Find the value of \(4|\vec{a} \times \vec{b}|^2 + |3\vec{a} - 2\vec{b}|^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given that \(\vec{a}\) and \(\vec{b}\) are unit vectors, so \(|\vec{a}| = 1\) and \(|\vec{b}| = 1\). Also, \(|\vec{a} + 2\vec{b}| = \sqrt{7}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\theta \in [0, \pi]\) be the angle between \(\vec{a}\) and \(\vec{b}\), so \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta = \cos\theta\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any two vectors \(\vec{u}\) and \(\vec{v}\):&lt;br/&gt;1. \(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 + 2(\vec{u}\cdot\vec{v})\).&lt;br/&gt;2. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Square the given magnitude condition:&lt;br/&gt;\[|\vec{a} + 2\vec{b}|^2 = 7 \implies |\vec{a}|^2 + 4|\vec{b}|^2 + 4(\vec{a}\cdot\vec{b}) = 7\]&lt;br/&gt;Substitute \(|\vec{a}| = 1\) and \(|\vec{b}| = 1\):&lt;br/&gt;\[1 + 4 + 4(\vec{a}\cdot\vec{b}) = 7 \implies 4(\vec{a}\cdot\vec{b}) = 2 \implies \vec{a}\cdot\vec{b} = \frac{1}{2}\]&lt;br/&gt;Now compute \(4|\vec{a} \times \vec{b}|^2\) using Lagrange's identity:&lt;br/&gt;\[|\vec{a} \times \vec{b}|^2 = (1)^2(1)^2 - \left(\frac{1}{2}\right)^2 = 1 - \frac{1}{4} = \frac{3}{4}\]&lt;br/&gt;\[4|\vec{a} \times \vec{b}|^2 = 4 \cdot \frac{3}{4} = 3\]&lt;br/&gt;Next, compute \(|3\vec{a} - 2\vec{b}|^2\):&lt;br/&gt;\[|3\vec{a} - 2\vec{b}|^2 = 9|\vec{a}|^2 + 4|\vec{b}|^2 - 12(\vec{a}\cdot\vec{b}) = 9(1) + 4(1) - 12\left(\frac{1}{2}\right) = 13 - 6 = 7\]&lt;br/&gt;Adding the two terms together:&lt;br/&gt;\[4|\vec{a} \times \vec{b}|^2 + |3\vec{a} - 2\vec{b}|^2 = 3 + 7 = 10\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\cdot\vec{b} = \frac{1}{2} \in [-1, 1]\), the angle \(\theta = \frac{\pi}{3}\) is valid. Both terms are positive and their sum is \(10\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-vector-algebra</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q10 - Finding missing observations from mean and variance</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The mean and variance of \(5\) observations are \(4\) and \(5.2\), respectively. If three of the observations are \(1\), \(2\), and \(6\), what is the absolute difference between the remaining two observations?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have \(n = 5\) observations with mean \(\bar{x} = 4\) and variance \(\sigma^2 = 5.2\). Three observations are \(1, 2, 6\). Let the remaining two observations be \(x\) and \(y\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the population variance formula as standard in ungrouped data problems of this type, and we seek \(|x - y| \ge 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Mean: \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\).&lt;br/&gt;2. Variance: \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - (\bar{x})^2\).&lt;br/&gt;3. Algebraic identity: \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the mean formula:&lt;br/&gt;\[\frac{1 + 2 + 6 + x + y}{5} = 4 \implies 9 + x + y = 20 \implies x + y = 11\]&lt;br/&gt;From the variance formula:&lt;br/&gt;\[\frac{1^2 + 2^2 + 6^2 + x^2 + y^2}{5} - 4^2 = 5.2\]&lt;br/&gt;\[\frac{1 + 4 + 36 + x^2 + y^2}{5} = 5.2 + 16 = 21.2\]&lt;br/&gt;\[41 + x^2 + y^2 = 5 \times 21.2 = 106 \implies x^2 + y^2 = 65\]&lt;br/&gt;Now use the identity \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\):&lt;br/&gt;\[(x - y)^2 = 2(65) - (11)^2 = 130 - 121 = 9\]&lt;br/&gt;Taking the positive square root:&lt;br/&gt;\[|x - y| = 3\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 11\) and \(|x - y| = 3\) gives the remaining two observations as \(4\) and \(7\). Checking the mean of \(\{1, 2, 4, 6, 7\}\) gives \(20/5 = 4\), and the variance is \(\frac{1+4+16+36+49}{5} - 16 = \frac{106}{5} - 16 = 21.2 - 16 = 5.2\). Thus, the absolute difference is \(3\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-statistics-and-probability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q11 - Probability of distinct real roots for quadratic</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A fair six-sided die is rolled twice, yielding outcomes \(a\) and \(b\) in \(\{1, 2, 3, 4, 5, 6\}\). What is the probability that the quadratic equation \(x^2 + ax + b = 0\) has real and distinct roots?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A fair six-sided die is rolled twice, so each ordered pair \((a, b)\) with \(a, b \in \{1, 2, 3, 4, 5, 6\}\) is equally likely. The quadratic equation is \(x^2 + ax + b = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The two rolls are independent, giving \(6 \times 6 = 36\) equally likely outcomes in the sample space.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A quadratic equation \(Ax^2 + Bx + C = 0\) with real coefficients has real and distinct roots if and only if its discriminant is strictly positive: \(\Delta = B^2 - 4AC &amp;gt; 0\). The probability of an event \(E\) is \(P(E) = \frac{n(E)}{n(S)}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x^2 + ax + b = 0\), the condition for real and distinct roots is:&lt;br/&gt;\[a^2 - 4b &amp;gt; 0 \iff b &amp;lt; \frac{a^2}{4}\]&lt;br/&gt;Count the valid values of \(b \in \{1, 2, 3, 4, 5, 6\}\) for each \(a \in \{1, 2, 3, 4, 5, 6\}\):&lt;br/&gt;- For \(a = 1\): \(b &amp;lt; \frac{1}{4} = 0.25 \implies 0\) values.&lt;br/&gt;- For \(a = 2\): \(b &amp;lt; \frac{4}{4} = 1 \implies 0\) values (since \(b \ge 1\) and the inequality is strict).&lt;br/&gt;- For \(a = 3\): \(b &amp;lt; \frac{9}{4} = 2.25 \implies b \in \{1, 2\}\), giving \(2\) values.&lt;br/&gt;- For \(a = 4\): \(b &amp;lt; \frac{16}{4} = 4 \implies b \in \{1, 2, 3\}\), giving \(3\) values.&lt;br/&gt;- For \(a = 5\): \(b &amp;lt; \frac{25}{4} = 6.25 \implies b \in \{1, 2, 3, 4, 5, 6\}\), giving \(6\) values.&lt;br/&gt;- For \(a = 6\): \(b &amp;lt; \frac{36}{4} = 9 \implies b \in \{1, 2, 3, 4, 5, 6\}\), giving \(6\) values.&lt;br/&gt;Total number of favourable outcomes:&lt;br/&gt;\[n(E) = 0 + 0 + 2 + 3 + 6 + 6 = 17\]&lt;br/&gt;Therefore, the required probability is:&lt;br/&gt;\[P(E) = \frac{17}{36}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(a^2 - 4b = 0\) occurs at \((2, 1)\) and \((4, 4)\), which give equal roots and are properly excluded because distinct roots are required. Thus, the probability is \(\frac{17}{36}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{19}{36}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{17}{36}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{5}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-statistics-and-probability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_Q12 - Behaviour of inverse trigonometric composite function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the function \(f(x) = \sin^{-1}(\sin x) + \cos^{-1}(\cos x)\) defined on the interval \(x \in [\pi, 2\pi]\). Which of the following statements accurately describes \(f(x)\) on \([\pi, 2\pi]\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The principal value branch of \(\sin^{-1}(u)\) is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), and the principal value branch of \(\cos^{-1}(u)\) is \([0, \pi]\). Therefore, \(\sin^{-1}(\sin x) = \theta\) where \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\sin\theta = \sin x\); similarly, \(\cos^{-1}(\cos x) = \phi\) where \(\phi \in [0, \pi]\) and \(\cos\phi = \cos x\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For \(x \in [\pi, 2\pi]\):&lt;br/&gt;1. We have \(2\pi - x \in [0, \pi]\), and \(\cos(2\pi - x) = \cos x\). Hence, \(\cos^{-1}(\cos x) = 2\pi - x\) for all \(x \in [\pi, 2\pi]\).&lt;br/&gt;2. For \(\sin^{-1}(\sin x)\), split \([\pi, 2\pi]\) at \(\frac{3\pi}{2}\):&lt;br/&gt;- When \(x \in \left[\pi, \frac{3\pi}{2}\right]\), \(\pi - x \in \left[-\frac{\pi}{2}, 0\right]\) and \(\sin(\pi - x) = \sin x\), so \(\sin^{-1}(\sin x) = \pi - x\).&lt;br/&gt;- When \(x \in \left[\frac{3\pi}{2}, 2\pi\right]\), \(x - 2\pi \in \left[-\frac{\pi}{2}, 0\right]\) and \(\sin(x - 2\pi) = \sin x\), so \(\sin^{-1}(\sin x) = x - 2\pi\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Combining the two terms gives:&lt;br/&gt;- On \(\left[\pi, \frac{3\pi}{2}\right]\): \(f(x) = (\pi - x) + (2\pi - x) = 3\pi - 2x\), which has slope \(-2 &amp;lt; 0\) and is therefore strictly decreasing.&lt;br/&gt;- On \(\left[\frac{3\pi}{2}, 2\pi\right]\): \(f(x) = (x - 2\pi) + (2\pi - x) = 0\), which is constant.&lt;br/&gt;Because the left-hand derivative at \(x = \frac{3\pi}{2}\) is \(-2\) and the right-hand derivative is \(0\), \(f(x)\) is not differentiable at \(x = \frac{3\pi}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(f(x)\) is strictly decreasing on \(\left[\pi, \frac{3\pi}{2}\right]\) and constant on \(\left[\frac{3\pi}{2}, 2\pi\right]\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(f(x)\) is constant and equal to \(\pi\) on the entire interval \([\pi, 2\pi]\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(f(x)\) is strictly increasing on \(\left[\pi, \frac{3\pi}{2}\right]\) and strictly decreasing on \(\left[\frac{3\pi}{2}, 2\pi\right]\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(f(x)\) is differentiable on the entire open interval \((\pi, 2\pi)\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(f(x)\) is strictly decreasing on \(\left[\pi, \frac{3\pi}{2}\right]\) and constant on \(\left[\frac{3\pi}{2}, 2\pi\right]\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-trigonometry</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

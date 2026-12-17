@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q01 - Definite integral of trigonometric rational function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[I = \int_{0}^{\pi/2} \frac{\sin^{2} x}{\sin x + \cos x}\,dx\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{\sin^{2} x}{\sin x + \cos x}\,dx\) over the interval \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left[0, \frac{\pi}{2}\right]\), both \(\sin x \ge 0\) and \(\cos x \ge 0\), and \(\sin x + \cos x \ge 1 &gt; 0\), so the integrand is continuous and bounded throughout the interval.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the definite integral property \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\), along with \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\), \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\), and \(\int \sec u \, du = \ln\left|\sec u + \tan u\right| + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the reflection property with \(a = \frac{\pi}{2}\):
+      \[I = \int_{0}^{\pi/2} \frac{\sin^{2}\left(\frac{\pi}{2} - x\right)}{\sin\left(\frac{\pi}{2} - x\right) + \cos\left(\frac{\pi}{2} - x\right)}\,dx = \int_{0}^{\pi/2} \frac{\cos^{2} x}{\cos x + \sin x}\,dx\]
+      Adding the two expressions for \(I\):
+      \[2I = \int_{0}^{\pi/2} \frac{\sin^{2} x + \cos^{2} x}{\sin x + \cos x}\,dx = \int_{0}^{\pi/2} \frac{1}{\sin x + \cos x}\,dx\]
+      Rewrite the denominator as \(\sin x + \cos x = \sqrt{2}\cos\left(x - \frac{\pi}{4}\right)\):
+      \[2I = \frac{1}{\sqrt{2}} \int_{0}^{\pi/2} \sec\left(x - \frac{\pi}{4}\right)\,dx = \frac{1}{\sqrt{2}} \left[\ln\left|\sec\left(x - \frac{\pi}{4}\right) + \tan\left(x - \frac{\pi}{4}\right)\right|\right]_{0}^{\pi/2}\]
+      Evaluating at the limits:
+      \[2I = \frac{1}{\sqrt{2}} \left[\ln(\sqrt{2} + 1) - \ln(\sqrt{2} - 1)\right] = \frac{1}{\sqrt{2}} \ln\left(\frac{\sqrt{2} + 1}{\sqrt{2} - 1}\right)\]
+      Rationalizing the fraction inside the logarithm:
+      \[\frac{\sqrt{2} + 1}{\sqrt{2} - 1} = (\sqrt{2} + 1)^{2} \implies 2I = \frac{1}{\sqrt{2}} \ln\left((\sqrt{2} + 1)^{2}\right) = \sqrt{2}\ln(\sqrt{2} + 1)\]
+      Dividing by \(2\) gives:
+      \[I = \frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1)\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is positive on \(\left(0, \frac{\pi}{2}\right)\), \(I &gt; 0\). As \(\sqrt{2} + 1 &gt; 1\), \(\ln(\sqrt{2} + 1) &gt; 0\), confirming positivity. Thus, the value of the integral is \(\frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1)\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{2\sqrt{2}}\ln(\sqrt{2} + 1)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{2}\ln(\sqrt{2} + 1)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{\sqrt{2}}\ln(\sqrt{2} - 1)\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q02 - Definite integral using substitution and partial fractions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The value of the definite integral \(\int_{1}^{2} \frac{dx}{x(x^{4} + 1)}\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(I = \int_{1}^{2} \frac{dx}{x(x^{4} + 1)}\) over the interval \([1, 2]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x \in [1, 2]\), \(x &gt; 0\) and \(x^{4} + 1 &gt; 0\), so the integrand is continuous and strictly positive.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Substitution method combined with partial fraction decomposition: \(\frac{1}{u(u + 1)} = \frac{1}{u} - \frac{1}{u + 1}\), and \(\int \frac{du}{u} = \ln|u| + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Multiply the numerator and denominator by \(x^{3}\):
+      \[I = \int_{1}^{2} \frac{x^{3}}{x^{4}(x^{4} + 1)}\,dx\]
+      Let \(u = x^{4}\), so that \(du = 4x^{3}\,dx\), or \(x^{3}\,dx = \frac{du}{4}\).
+      When \(x = 1\), \(u = 1\); when \(x = 2\), \(u = 16\).
+      Substituting into the integral:
+      \[I = \frac{1}{4} \int_{1}^{16} \frac{du}{u(u + 1)} = \frac{1}{4} \int_{1}^{16} \left(\frac{1}{u} - \frac{1}{u + 1}\right) du\]
+      Integrating term by term:
+      \[I = \frac{1}{4} \left[\ln\left(\frac{u}{u + 1}\right)\right]_{1}^{16} = \frac{1}{4} \left[\ln\left(\frac{16}{17}\right) - \ln\left(\frac{1}{2}\right)\right]\]
+      Using logarithm rules:
+      \[I = \frac{1}{4} \ln\left(\frac{16}{17} \cdot \frac{2}{1}\right) = \frac{1}{4}\ln\left(\frac{32}{17}\right)\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\frac{32}{17} &gt; 1\), \(\frac{1}{4}\ln\left(\frac{32}{17}\right) &gt; 0\), which agrees with the positivity of the integrand on \([1, 2]\). Therefore, the value of the integral is \(\frac{1}{4}\ln\left(\frac{32}{17}\right)\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{4}\ln\left(\frac{16}{17}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{2}\ln\left(\frac{32}{17}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{4}\ln\left(\frac{17}{32}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{4}\ln\left(\frac{32}{17}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q04 - Solution of first-order linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation&lt;/p&gt;&lt;p&gt;\[(1 + x^{2})\frac{dy}{dx} + 2xy = \frac{1}{1 + x^{2}}\]&lt;/p&gt;&lt;p&gt;satisfying \(y(1) = 0\). Then the value of \(y(\sqrt{3})\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((1 + x^{2})\frac{dy}{dx} + 2xy = \frac{1}{1 + x^{2}}\) with the initial condition \(y(1) = 0\). We need to find \(y(\sqrt{3})\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^{2} &gt; 0\) for all \(x \in \mathbb{R}\), we can divide the entire equation by \(1 + x^{2}\) without losing any solutions or introducing singularities.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A linear differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing by \(1 + x^{2}\):
+      \[\frac{dy}{dx} + \frac{2x}{1 + x^{2}}y = \frac{1}{(1 + x^{2})^{2}}\]
+      Here, \(P(x) = \frac{2x}{1 + x^{2}}\) and \(Q(x) = \frac{1}{(1 + x^{2})^{2}}\).
+      Compute the integrating factor:
+      \[\text{IF} = e^{\int \frac{2x}{1 + x^{2}}\,dx} = e^{\ln(1 + x^{2})} = 1 + x^{2}\]
+      Multiplying and integrating gives:
+      \[y(1 + x^{2}) = \int \frac{1}{(1 + x^{2})^{2}} \cdot (1 + x^{2})\,dx = \int \frac{dx}{1 + x^{2}} = \tan^{-1} x + C\]
+      Using the initial condition \(y(1) = 0\):
+      \[0 \cdot (1 + 1^{2}) = \tan^{-1}(1) + C \implies 0 = \frac{\pi}{4} + C \implies C = -\frac{\pi}{4}\]
+      Thus, the particular solution is:
+      \[y(1 + x^{2}) = \tan^{-1} x - \frac{\pi}{4}\]
+      Substituting \(x = \sqrt{3}\):
+      \[y(\sqrt{3})(1 + 3) = \tan^{-1}(\sqrt{3}) - \frac{\pi}{4} = \frac{\pi}{3} - \frac{\pi}{4} = \frac{\pi}{12}\]
+      Dividing by \(4\):
+      \[y(\sqrt{3}) = \frac{\pi}{48}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(1 + x^{2}) = \tan^{-1} x - \frac{\pi}{4}\) with respect to \(x\) yields \((1 + x^{2})\frac{dy}{dx} + 2xy = \frac{1}{1 + x^{2}}\), and \(y(1) = 0\) holds. Thus, \(y(\sqrt{3}) = \frac{\pi}{48}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{48}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{36}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-9-differential-equations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q05 - Geometric meaning of radical axis of circles</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(S_{1} \equiv x^{2} + y^{2} + 2g_{1}x + 2f_{1}y + c_{1} = 0\) and \(S_{2} \equiv x^{2} + y^{2} + 2g_{2}x + 2f_{2}y + c_{2} = 0\) be two distinct circles that intersect at two distinct real points. Which of the following statements is always true regarding the equation \(S_{1} - S_{2} = 0\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For two circles \(S_{1} = 0\) and \(S_{2} = 0\) written in standard general form with unit coefficients for \(x^{2}\) and \(y^{2}\), the equation \(S_{1} - S_{2} = 0\) eliminates the quadratic terms \(x^{2}\) and \(y^{2}\), resulting in the linear equation \(2(g_{1} - g_{2})x + 2(f_{1} - f_{2})y + (c_{1} - c_{2}) = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Because the two circles are distinct, their centres \((-g_{1}, -f_{1})\) and \((-g_{2}, -f_{2})\) cannot coincide if they intersect at two distinct points; hence \(S_{1} - S_{2} = 0\) always represents a straight line (the radical axis). Any point \((x_{0}, y_{0})\) lying on both \(S_{1} = 0\) and \(S_{2} = 0\) satisfies \(S_{1}(x_{0}, y_{0}) = 0\) and \(S_{2}(x_{0}, y_{0}) = 0\), so it also satisfies \(S_{1}(x_{0}, y_{0}) - S_{2}(x_{0}, y_{0}) = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since the two points of intersection lie on the straight line \(S_{1} - S_{2} = 0\), this line must be the common chord of the two circles. Furthermore, the vector normal to \(S_{1} - S_{2} = 0\) is proportional to \((g_{1} - g_{2}, f_{1} - f_{2})\), which is parallel to the vector joining the centres \((-g_{1}, -f_{1})\) and \((-g_{2}, -f_{2})\). Therefore, the common chord is perpendicular to the line joining the centres.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The equation \(S_{1} - S_{2} = 0\) always represents the common chord of the two circles and is perpendicular to the line joining their centres.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;It represents a circle passing through the origin.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;It represents a line parallel to the line joining the centres of the two circles.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;It represents the common chord of the two circles and is perpendicular to the line joining their centres.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;It represents the pair of direct common tangents to the two circles.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q06 - Area of focal triangle in an ellipse</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(P\) be a point on the ellipse \(\frac{x^{2}}{25} + \frac{y^{2}}{9} = 1\) with foci \(S\) and \(S'\). If \(\angle SPS' = 90^{\circ}\), then the area of \(\triangle SPS'\) (in square units) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(\frac{x^{2}}{25} + \frac{y^{2}}{9} = 1\), with foci \(S\) and \(S'\), and a point \(P\) on the ellipse such that \(\angle SPS' = 90^{\circ}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Here \(a^{2} = 25\) and \(b^{2} = 9\), so \(a = 5\) and \(b = 3\). Let \(PS = r_{1}\) and \(PS' = r_{2}\), where \(r_{1}, r_{2} &gt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an ellipse \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) with \(a &gt; b\):
+      1. Focal distance property: \(PS + PS' = 2a\).
+      2. Distance between foci: \(SS' = 2c\), where \(c = \sqrt{a^{2} - b^{2}}\).
+      3. Pythagoras' theorem for right \(\triangle SPS'\): \(r_{1}^{2} + r_{2}^{2} = (SS')^{2}\), and area \(= \frac{1}{2}r_{1}r_{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate \(c\):
+      \[c = \sqrt{25 - 9} = \sqrt{16} = 4 \implies SS' = 2c = 8\]
+      From the focal property:
+      \[r_{1} + r_{2} = 2a = 10\]
+      From Pythagoras' theorem in \(\triangle SPS'\):
+      \[r_{1}^{2} + r_{2}^{2} = 8^{2} = 64\]
+      Using the identity \((r_{1} + r_{2})^{2} = r_{1}^{2} + r_{2}^{2} + 2r_{1}r_{2}\):
+      \[10^{2} = 64 + 2r_{1}r_{2} \implies 2r_{1}r_{2} = 100 - 64 = 36 \implies r_{1}r_{2} = 18\]
+      Therefore, the area of \(\triangle SPS'\) is:
+      \[\text{Area} = \frac{1}{2}r_{1}r_{2} = \frac{1}{2}(18) = 9\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The condition \(a^{2} &lt; 2c^{2}\) (\(25 &lt; 32\)) holds, confirming that such a point \(P\) exists on the ellipse. The area of \(\triangle SPS'\) is \(9\) square units.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(12\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(9\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(15\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(18\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q07 - Locus of midpoint of chord of circle</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The locus of the midpoint of a chord of the circle \(x^{2} + y^{2} = 16\) that subtends a right angle at the point \(P(2, 0)\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the circle \(x^{2} + y^{2} = 16\) with centre \(O(0, 0)\) and radius \(R = 4\), and a fixed point \(P(2, 0)\). A chord \(AB\) of the circle subtends a right angle at \(P\), i.e., \(\angle APB = 90^{\circ}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(M(h, k)\) be the midpoint of the chord \(AB\). Since \(O\) is the centre and \(M\) is the midpoint of \(AB\), \(OM \perp AB\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. In a right-angled triangle \(APB\) with \(\angle APB = 90^{\circ}\), the midpoint \(M\) of the hypotenuse \(AB\) is equidistant from all three vertices: \(PM = MA = MB\).
+      2. In the right-angled triangle \(OMA\), Pythagoras' theorem gives \(OA^{2} = OM^{2} + MA^{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(MA = PM\):
+      \[OA^{2} = OM^{2} + PM^{2}\]
+      Substitute \(OA = 4\), \(OM^{2} = h^{2} + k^{2}\), and \(PM^{2} = (h - 2)^{2} + (k - 0)^{2}\):
+      \[16 = (h^{2} + k^{2}) + (h - 2)^{2} + k^{2}\]
+      Expanding and simplifying:
+      \[16 = h^{2} + k^{2} + h^{2} - 4h + 4 + k^{2}\]
+      \[2h^{2} + 2k^{2} - 4h - 12 = 0\]
+      Dividing throughout by \(2\):
+      \[h^{2} + k^{2} - 2h - 6 = 0\]
+      Replacing \((h, k)\) with \((x, y)\) gives the equation of the locus:
+      \[x^{2} + y^{2} - 2x - 6 = 0\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing with a vertical chord \(x = h\): \(M = (h, 0)\) and \(MA^{2} = 16 - h^{2}\), while \(PM^{2} = (h - 2)^{2}\), giving \((h - 2)^{2} = 16 - h^{2} \implies h^{2} - 2h - 6 = 0\), which matches the locus at \(y = 0\). Thus, the locus is \(x^{2} + y^{2} - 2x - 6 = 0\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(x^{2} + y^{2} - 2x - 6 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(x^{2} + y^{2} - 4x - 12 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(x^{2} + y^{2} + 2x - 6 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(x^{2} + y^{2} - 2x - 10 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q08 - Shortest distance between two skew lines</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The shortest distance between the two lines&lt;/p&gt;&lt;p&gt;\[\frac{x + 1}{1} = \frac{y - 2}{-2} = \frac{z - 1}{2} \quad \text{and} \quad \frac{x - 3}{2} = \frac{y + 1}{1} = \frac{z - 2}{-1}\]&lt;/p&gt;&lt;p&gt;is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Two lines in 3D space are given in symmetric form:
+      \(L_{1}: \frac{x + 1}{1} = \frac{y - 2}{-2} = \frac{z - 1}{2}\) and \(L_{2}: \frac{x - 3}{2} = \frac{y + 1}{1} = \frac{z - 2}{-1}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write each line in vector form \(\vec{r} = \vec{a} + \lambda\vec{b}\):
+      \(\vec{a}_{1} = (-1, 2, 1)\), \(\vec{b}_{1} = (1, -2, 2)\) for \(L_{1}\), and
+      \(\vec{a}_{2} = (3, -1, 2)\), \(\vec{b}_{2} = (2, 1, -1)\) for \(L_{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_{1} + \lambda\vec{b}_{1}\) and \(\vec{r} = \vec{a}_{2} + \mu\vec{b}_{2}\) is:
+      \[d = \frac{\left|(\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2})\right|}{\left|\vec{b}_{1} \times \vec{b}_{2}\right|}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{a}_{2} - \vec{a}_{1}\):
+      \[\vec{a}_{2} - \vec{a}_{1} = (3 - (-1),\, -1 - 2,\, 2 - 1) = (4, -3, 1)\]
+      Compute the cross product \(\vec{b}_{1} \times \vec{b}_{2}\):
+      \[\vec{b}_{1} \times \vec{b}_{2} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; -2 &amp; 2 \\ 2 &amp; 1 &amp; -1 \end{vmatrix} = \hat{i}(2 - 2) - \hat{j}(-1 - 4) + \hat{k}(1 - (-4)) = (0, 5, 5)\]
+      Find its magnitude:
+      \[\left|\vec{b}_{1} \times \vec{b}_{2}\right| = \sqrt{0^{2} + 5^{2} + 5^{2}} = \sqrt{50} = 5\sqrt{2}\]
+      Compute the scalar triple product:
+      \[(\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2}) = 4(0) + (-3)(5) + 1(5) = -10\]
+      Therefore, the shortest distance is:
+      \[d = \frac{|-10|}{5\sqrt{2}} = \frac{2}{\sqrt{2}} = \sqrt{2}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}_{1} \times \vec{b}_{2} \neq \vec{0}\) and \((\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2}) \neq 0\), the lines are indeed skew and non-intersecting. The shortest distance between them is \(\sqrt{2}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-11-three-dimensional-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONA_Q10 - Effect of linear transformation on mean and standard deviation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If each observation in a dataset \(x_{1}, x_{2}, \dots, x_{n}\) (with mean \(\bar{x}\) and non-zero standard deviation \(\sigma\)) is transformed to \(y_{i} = kx_{i} + c\), where \(k \neq 0\) and \(c\) are real constants, then the new mean \(\bar{y}\) and the new standard deviation \(\sigma_{y}\) satisfy:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The mean is a measure of central tendency that depends on both the origin (additive shift) and the scale (multiplicative factor) of the data. In contrast, the standard deviation is a measure of dispersion that is independent of change of origin and depends only on the magnitude of the change of scale.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For the mean, \(\bar{y} = \frac{1}{n}\sum_{i=1}^{n}(kx_{i} + c) = k\left(\frac{1}{n}\sum_{i=1}^{n} x_{i}\right) + c = k\bar{x} + c\).
+      For the deviations from the mean, \(y_{i} - \bar{y} = (kx_{i} + c) - (k\bar{x} + c) = k(x_{i} - \bar{x})\), so the additive constant \(c\) cancels out completely.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;The new variance is \(\sigma_{y}^{2} = \frac{1}{n}\sum_{i=1}^{n}(y_{i} - \bar{y})^{2} = k^{2}\left(\frac{1}{n}\sum_{i=1}^{n}(x_{i} - \bar{x})^{2}\right) = k^{2}\sigma^{2}\). Taking the non-negative square root gives \(\sigma_{y} = |k|\sigma\), since standard deviation is always non-negative even when \(k &lt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Under the transformation \(y_{i} = kx_{i} + c\), the new mean is \(\bar{y} = k\bar{x} + c\) and the new standard deviation is \(\sigma_{y} = |k|\sigma\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\bar{y} = k\bar{x} + c\) and \(\sigma_{y} = k\sigma + c\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\bar{y} = k\bar{x} + c\) and \(\sigma_{y} = k\sigma\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\bar{y} = k\bar{x} + c\) and \(\sigma_{y} = |k|\sigma\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\bar{y} = |k|\bar{x} + c\) and \(\sigma_{y} = k^{2}\sigma\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-statistics-and-probability</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONA_Q11 - Probability that a random quadratic has real roots</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Two numbers \(a\) and \(b\) are chosen independently at random with replacement from the set \(\{1, 2, 3, 4, 5, 6\}\). What is the probability that the quadratic equation \(x^{2} + ax + b = 0\) has real roots?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Coefficients \(a\) and \(b\) are chosen independently with replacement from \(S = \{1, 2, 3, 4, 5, 6\}\). The quadratic equation is \(x^{2} + ax + b = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the choices are independent and uniform with replacement, all \(6 \times 6 = 36\) ordered pairs \((a, b) \in S \times S\) are equally likely.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A quadratic equation \(x^{2} + ax + b = 0\) with real coefficients has real roots if and only if its discriminant \(\Delta = a^{2} - 4b \ge 0\), i.e., \(b \le \frac{a^{2}}{4}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Count the number of valid values of \(b \in \{1, 2, 3, 4, 5, 6\}\) for each \(a \in \{1, 2, 3, 4, 5, 6\}\):
+      &lt;ul&gt;
+        &lt;li&gt;For \(a = 1\): \(b \le \frac{1}{4} = 0.25 \implies 0\) values.&lt;/li&gt;
+        &lt;li&gt;For \(a = 2\): \(b \le \frac{4}{4} = 1 \implies b = 1\) (\(1\) value).&lt;/li&gt;
+        &lt;li&gt;For \(a = 3\): \(b \le \frac{9}{4} = 2.25 \implies b \in \{1, 2\}\) (\(2\) values).&lt;/li&gt;
+        &lt;li&gt;For \(a = 4\): \(b \le \frac{16}{4} = 4 \implies b \in \{1, 2, 3, 4\}\) (\(4\) values).&lt;/li&gt;
+        &lt;li&gt;For \(a = 5\): \(b \le \frac{25}{4} = 6.25 \implies b \in \{1, 2, 3, 4, 5, 6\}\) (\(6\) values).&lt;/li&gt;
+        &lt;li&gt;For \(a = 6\): \(b \le \frac{36}{4} = 9 \implies b \in \{1, 2, 3, 4, 5, 6\}\) (\(6\) values).&lt;/li&gt;
+      &lt;/ul&gt;
+      Total number of favourable outcomes \(= 0 + 1 + 2 + 4 + 6 + 6 = 19\).
+      Thus, the required probability is:
+      \[P = \frac{19}{36}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 \le 19 \le 36\), the probability \(\frac{19}{36}\) lies in \([0, 1]\) and cannot be reduced further as \(19\) is prime. The required probability is \(\frac{19}{36}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{17}{36}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{19}{36}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{5}{9}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-statistics-and-probability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_SECTIONA_Q12 - Sum of inverse tangent functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The value of \(\tan^{-1}\left(\frac{1}{3}\right) + \tan^{-1}\left(\frac{1}{5}\right) + \tan^{-1}\left(\frac{1}{7}\right) + \tan^{-1}\left(\frac{1}{8}\right)\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the sum \(S = \tan^{-1}\left(\frac{1}{3}\right) + \tan^{-1}\left(\frac{1}{5}\right) + \tan^{-1}\left(\frac{1}{7}\right) + \tan^{-1}\left(\frac{1}{8}\right)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All arguments \(\frac{1}{3}, \frac{1}{5}, \frac{1}{7}, \frac{1}{8}\) are positive and less than \(1\), so each inverse tangent lies in \(\left(0, \frac{\pi}{4}\right)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(x &gt; 0, y &gt; 0\) with \(xy &lt; 1\):
+      \[\tan^{-1} x + \tan^{-1} y = \tan^{-1}\left(\frac{x + y}{1 - xy}\right)\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Combine the first two terms (since \(\frac{1}{3} \cdot \frac{1}{5} = \frac{1}{15} &lt; 1\)):
+      \[\tan^{-1}\left(\frac{1}{3}\right) + \tan^{-1}\left(\frac{1}{5}\right) = \tan^{-1}\left(\frac{\frac{1}{3} + \frac{1}{5}}{1 - \frac{1}{15}}\right) = \tan^{-1}\left(\frac{8/15}{14/15}\right) = \tan^{-1}\left(\frac{4}{7}\right)\]
+      Combine the last two terms (since \(\frac{1}{7} \cdot \frac{1}{8} = \frac{1}{56} &lt; 1\)):
+      \[\tan^{-1}\left(\frac{1}{7}\right) + \tan^{-1}\left(\frac{1}{8}\right) = \tan^{-1}\left(\frac{\frac{1}{7} + \frac{1}{8}}{1 - \frac{1}{56}}\right) = \tan^{-1}\left(\frac{15/56}{55/56}\right) = \tan^{-1}\left(\frac{3}{11}\right)\]
+      Now combine the two resulting terms (since \(\frac{4}{7} \cdot \frac{3}{11} = \frac{12}{77} &lt; 1\)):
+      \[S = \tan^{-1}\left(\frac{4}{7}\right) + \tan^{-1}\left(\frac{3}{11}\right) = \tan^{-1}\left(\frac{\frac{4}{7} + \frac{3}{11}}{1 - \frac{12}{77}}\right) = \tan^{-1}\left(\frac{65/77}{65/77}\right) = \tan^{-1}(1) = \frac{\pi}{4}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All pairwise products were strictly less than \(1\), so no \(\pi\) correction term was needed. Hence, the sum equals \(\frac{\pi}{4}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-a</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-trigonometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONB_Q03 - Definite integral using trigonometric substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(\int_{0}^{\pi/2} \frac{\sin x + \cos x}{9 + 16\sin 2x}\,dx = \frac{1}{k}\ln 3\), then the value of \(k\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\int_{0}^{\pi/2} \frac{\sin x + \cos x}{9 + 16\sin 2x}\,dx = \frac{1}{k}\ln 3\) and asked to find the numerical value of \(k\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On \(\left[0, \frac{\pi}{2}\right]\), \(\sin 2x \ge 0\), so \(9 + 16\sin 2x \ge 9 &gt; 0\) and the integrand is continuous and positive.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use the identity \((\sin x - \cos x)^{2} = 1 - \sin 2x\) and the standard integral \(\int \frac{dt}{a^{2} - t^{2}} = \frac{1}{2a}\ln\left|\frac{a + t}{a - t}\right| + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(t = \sin x - \cos x\). Differentiating gives \(dt = (\cos x + \sin x)\,dx\).
+      Also, \(t^{2} = 1 - \sin 2x \implies \sin 2x = 1 - t^{2}\).
+      Changing the limits: at \(x = 0\), \(t = -1\); at \(x = \frac{\pi}{2}\), \(t = 1\).
+      The denominator becomes:
+      \[9 + 16(1 - t^{2}) = 25 - 16t^{2}\]
+      Substituting into the integral:
+      \[I = \int_{-1}^{1} \frac{dt}{25 - 16t^{2}} = 2\int_{0}^{1} \frac{dt}{25 - 16t^{2}} = \frac{2}{16}\int_{0}^{1} \frac{dt}{\left(\frac{5}{4}\right)^{2} - t^{2}}\]
+      Evaluating with \(a = \frac{5}{4}\):
+      \[I = \frac{1}{8} \cdot \frac{1}{2\left(\frac{5}{4}\right)} \left[\ln\left(\frac{\frac{5}{4} + t}{\frac{5}{4} - t}\right)\right]_{0}^{1} = \frac{1}{20}\left[\ln\left(\frac{9/4}{1/4}\right) - \ln 1\right] = \frac{1}{20}\ln 9\]
+      Since \(\ln 9 = \ln(3^{2}) = 2\ln 3\):
+      \[I = \frac{2}{20}\ln 3 = \frac{1}{10}\ln 3\]
+      Comparing with \(\frac{1}{k}\ln 3\), we obtain \(k = 10\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(t \in [-1, 1]\), \(25 - 16t^{2} \ge 9 &gt; 0\), so no singularities occur in the transformed interval. Thus, \(k = 10\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-b</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_SECTIONB_Q09 - Squared magnitude of vector combination</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). If the projection of \(\vec{b}\) along \(\vec{a}\) is equal to the projection of \(\vec{c}\) along \(\vec{a}\), and \(\vec{b}\) is perpendicular to \(\vec{c}\), find the value of \(|\vec{a} - \vec{b} + \vec{c}|^{2}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), equal scalar projections of \(\vec{b}\) and \(\vec{c}\) along \(\vec{a}\), and \(\vec{b} \perp \vec{c}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The scalar projection of a vector \(\vec{u}\) along a non-zero vector \(\vec{a}\) is \(\frac{\vec{u} \cdot \vec{a}}{|\vec{a}|}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\text{Proj}_{\vec{a}}\vec{b} = \text{Proj}_{\vec{a}}\vec{c} \implies \frac{\vec{b} \cdot \vec{a}}{|\vec{a}|} = \frac{\vec{c} \cdot \vec{a}}{|\vec{a}|}\).
+      2. Perpendicularity: \(\vec{b} \cdot \vec{c} = 0\).
+      3. Expansion of squared norm: \(|\vec{a} - \vec{b} + \vec{c}|^{2} = (\vec{a} - \vec{b} + \vec{c}) \cdot (\vec{a} - \vec{b} + \vec{c})\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(|\vec{a}| = 1\), the equal projection condition gives:
+      \[\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c}\]
+      Expanding \(|\vec{a} - \vec{b} + \vec{c}|^{2}\):
+      \[|\vec{a} - \vec{b} + \vec{c}|^{2} = |\vec{a}|^{2} + |\vec{b}|^{2} + |\vec{c}|^{2} - 2(\vec{a} \cdot \vec{b}) + 2(\vec{a} \cdot \vec{c}) - 2(\vec{b} \cdot \vec{c})\]
+      Using \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c}\) and \(\vec{b} \cdot \vec{c} = 0\), the cross terms cancel:
+      \[-2(\vec{a} \cdot \vec{b}) + 2(\vec{a} \cdot \vec{c}) - 2(0) = 0\]
+      Substituting the magnitudes:
+      \[|\vec{a} - \vec{b} + \vec{c}|^{2} = 1^{2} + 2^{2} + 3^{2} = 1 + 4 + 9 = 14\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Choosing \(\vec{a} = \hat{i}\), \(\vec{b} = 2\hat{j}\), and \(\vec{c} = 3\hat{k}\) satisfies all given conditions, and \(|\hat{i} - 2\hat{j} + 3\hat{k}|^{2} = 1 + 4 + 9 = 14\). Thus, the answer is \(14\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>14</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:section-b</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-vector-algebra</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,324 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q01 - Composition of injective and surjective functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: A \to B\) and \(g: B \to C\) be two functions such that the composite function \(g \circ f: A \to C\) is onto (surjective) and \(g: B \to C\) is one-one (injective). Which of the following statements must always be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: X \to Y\) is onto (surjective) if for every element \(y \in Y\), there exists at least one \(x \in X\) such that \(h(x) = y\). A function \(g: B \to C\) is one-one (injective) if \(g(b_1) = g(b_2)\) implies \(b_1 = b_2\) for all \(b_1, b_2 \in B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Let \(b \in B\) be any arbitrary element in the codomain of \(f\). Consider its image \(c = g(b) \in C\). Since \(g \circ f: A \to C\) is onto, for this element \(c \in C\), there exists at least one \(a \in A\) such that \((g \circ f)(a) = c\), which means \(g(f(a)) = g(b)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Because \(g\) is one-one (injective), the equality \(g(f(a)) = g(b)\) forces \(f(a) = b\). Since \(b \in B\) was arbitrary, every element in \(B\) has a pre-image in \(A\) under \(f\). Therefore, \(f\) must be onto. Note that \(f\) need not be one-one (for example, if \(A = \{1, 2\}\), \(B = \{3\}\), \(C = \{4\}\) with \(f(1)=f(2)=3\) and \(g(3)=4\), then \(g \circ f\) is onto and \(g\) is one-one, yet \(f\) is not one-one).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The function \(f\) must always be onto.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) must be one-one&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) must be onto&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) must be both one-one and onto&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g\) need not be onto&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch001-unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q02 - Number of subsets of an integer set</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S = \{x \in \mathbb{Z} : |x^2 - 5x| \le 6\}\). What is the number of non-empty subsets of \(S\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the set \(S = \{x \in \mathbb{Z} : |x^2 - 5x| \le 6\}\), where \(\mathbb{Z}\) denotes the set of all integers. We need to find the number of non-empty subsets of \(S\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For any real number \(u\) and \(a \ge 0\), the inequality \(|u| \le a\) is equivalent to \(-a \le u \le a\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If a finite set \(S\) has \(n\) elements, the cardinality of its power set \(P(S)\) is \(2^n\), and the number of non-empty subsets of \(S\) is \(2^n - 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The inequality \(|x^2 - 5x| \le 6\) splits into two simultaneous inequalities:&lt;br/&gt;1) \(x^2 - 5x \ge -6 \implies x^2 - 5x + 6 \ge 0 \implies (x - 2)(x - 3) \ge 0 \implies x \le 2 \text{ or } x \ge 3\).&lt;br/&gt;2) \(x^2 - 5x \le 6 \implies x^2 - 5x - 6 \le 0 \implies (x - 6)(x + 1) \le 0 \implies -1 \le x \le 6\).&lt;br/&gt;Taking the intersection of both conditions for \(x \in \mathbb{Z}\), we get \(x \in [-1, 2] \cup [3, 6]\).&lt;br/&gt;Listing all integers in this union gives \(S = \{-1, 0, 1, 2, 3, 4, 5, 6\}\).&lt;br/&gt;Thus, the number of elements in \(S\) is \(n = 8\).&lt;br/&gt;The number of non-empty subsets is \(2^8 - 1 = 256 - 1 = 255\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking boundary integers: for \(x = -1\), \(|1 + 5| = 6 \le 6\); for \(x = 6\), \(|36 - 30| = 6 \le 6\); for \(x = 2\), \(|4 - 10| = 6 \le 6\); for \(x = 3\), \(|9 - 15| = 6 \le 6\). All \(8\) integers satisfy the inequality, and \(2^8 - 1 = 255\). The final answer is \(255\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(256\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(127\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(255\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(63\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch001-unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q03 - Modulus of a rational complex expression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(z = \dfrac{(3 + 4i)(1 - i\sqrt{3})}{(1 + i)(4 - 3i)}\), where \(i = \sqrt{-1}\), then the modulus \(|z|\) is equal to:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the complex number \(z = \dfrac{(3 + 4i)(1 - i\sqrt{3})}{(1 + i)(4 - 3i)}\) with \(i = \sqrt{-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For any complex number \(w = a + ib\) with \(a, b \in \mathbb{R}\), its modulus is non-negative and defined as \(|w| = \sqrt{a^2 + b^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the properties of the modulus of complex numbers, for any complex numbers \(z_1, z_2, z_3, z_4\) with \(z_3, z_4 \neq 0\):&lt;br/&gt;\[\left|\frac{z_1 z_2}{z_3 z_4}\right| = \frac{|z_1|\,|z_2|}{|z_3|\,|z_4|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the modulus of each factor individually:&lt;br/&gt;\(|3 + 4i| = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\).&lt;br/&gt;\(|1 - i\sqrt{3}| = \sqrt{1^2 + (-\sqrt{3})^2} = \sqrt{1 + 3} = \sqrt{4} = 2\).&lt;br/&gt;\(|1 + i| = \sqrt{1^2 + 1^2} = \sqrt{2}\).&lt;br/&gt;\(|4 - 3i| = \sqrt{4^2 + (-3)^2} = \sqrt{16 + 9} = \sqrt{25} = 5\).&lt;br/&gt;Substituting these values into the modulus expression:&lt;br/&gt;\[|z| = \frac{5 \times 2}{\sqrt{2} \times 5} = \frac{2}{\sqrt{2}} = \sqrt{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each individual modulus is positive and exact, and the factor \(5\) cancels cleanly from numerator and denominator. The final answer is \(\sqrt{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{1}{\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch002-unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q04 - Location of roots of quadratic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the sum of all integral values of \(k\) for which both roots of the quadratic equation \(x^2 - 2kx + k^2 + k - 5 = 0\) are real, distinct, and lie in the open interval \((0, 5)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the quadratic equation \(f(x) = x^2 - 2kx + k^2 + k - 5 = 0\), where \(k \in \mathbb{Z}\). Both roots must be real, distinct, and lie strictly inside \((0, 5)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the leading coefficient of \(f(x)\) is \(1 &amp;gt; 0\), the parabola \(y = f(x)\) opens upwards. Its vertex lies at \(x = -\dfrac{-2k}{2(1)} = k\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For both roots of an upward-opening quadratic \(f(x) = 0\) to be real, distinct, and lie in \((0, 5)\), four conditions must hold simultaneously:&lt;br/&gt;1) Discriminant \(D &amp;gt; 0\)&lt;br/&gt;2) Vertex lies in \((0, 5)\), i.e., \(0 &amp;lt; k &amp;lt; 5\)&lt;br/&gt;3) \(f(0) &amp;gt; 0\)&lt;br/&gt;4) \(f(5) &amp;gt; 0\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying each condition:&lt;br/&gt;1) \(D = (-2k)^2 - 4(1)(k^2 + k - 5) = 4k^2 - 4k^2 - 4k + 20 = 20 - 4k &amp;gt; 0 \implies k &amp;lt; 5\).&lt;br/&gt;2) Vertex condition: \(0 &amp;lt; k &amp;lt; 5\).&lt;br/&gt;3) \(f(0) = k^2 + k - 5 &amp;gt; 0\). The roots of \(k^2 + k - 5 = 0\) are \(\dfrac{-1 \pm \sqrt{21}}{2}\). Since \(\sqrt{21} \approx 4.58\), \(\dfrac{-1 + \sqrt{21}}{2} \approx 1.79\) and \(\dfrac{-1 - \sqrt{21}}{2} \approx -2.79\). For \(k &amp;gt; 0\), this requires \(k &amp;gt; \dfrac{\sqrt{21} - 1}{2} \approx 1.79\).&lt;br/&gt;4) \(f(5) = 25 - 10k + k^2 + k - 5 = k^2 - 9k + 20 = (k - 4)(k - 5) &amp;gt; 0 \implies k &amp;lt; 4 \text{ or } k &amp;gt; 5\).&lt;br/&gt;Taking the intersection of all four conditions gives \(1.79 &amp;lt; k &amp;lt; 4\).&lt;br/&gt;The integral values of \(k\) in this interval are \(k = 2\) and \(k = 3\).&lt;br/&gt;Their sum is \(2 + 3 = 5\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(k = 2\), \(x^2 - 4x + 1 = 0\) has roots \(2 \pm \sqrt{3} \in (0, 5)\). For \(k = 3\), \(x^2 - 6x + 7 = 0\) has roots \(3 \pm \sqrt{2} \in (0, 5)\). For \(k = 1\), \(f(0) = -3 &amp;lt; 0\); for \(k = 4\), \(f(5) = 0\). Thus, only \(k = 2, 3\) qualify, and their sum is \(5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(9\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch002-unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q05 - Properties of skew-symmetric and adjoint matrices</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) and \(B\) be square matrices of order \(n \ge 3\) with real entries. Which of the following statements is ALWAYS true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A square matrix \(A\) of order \(n\) is skew-symmetric if \(A^T = -A\), and it is singular if \(\det(A) = 0\). Fundamental determinant properties state that \(\det(A^T) = \det(A)\) and \(\det(cA) = c^n \det(A)\) for any scalar \(c\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Consider the case when \(A\) is a skew-symmetric matrix of odd order \(n\). Taking the determinant of \(A^T = -A\), we obtain:&lt;br/&gt;\[\det(A) = \det(A^T) = \det(-A) = (-1)^n \det(A)\]&lt;br/&gt;Since \(n\) is odd, \((-1)^n = -1\), so \(\det(A) = -\det(A)\), which implies \(2\det(A) = 0\), and hence \(\det(A) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Let us also verify why the other properties fail in general:&lt;br/&gt;- If \(AB = O\) and \(A \neq O\), \(B\) need not be \(O\) because non-zero singular matrices can multiply to give the zero matrix.&lt;br/&gt;- If \(A\) and \(B\) are symmetric, \((AB)^T = B^T A^T = BA\), which equals \(AB\) only when \(A\) and \(B\) commute.&lt;br/&gt;- If \(\operatorname{adj}(A) = O\) for \(n \ge 3\), \(A\) need not be the zero matrix; any non-zero matrix of rank at most \(n - 2\) has all \((n-1) \times (n-1)\) cofactors equal to zero, giving \(\operatorname{adj}(A) = O\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;If \(A\) is a skew-symmetric matrix of odd order, then \(A\) is always singular.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;If \(AB = O\) and \(A \neq O\), then \(B\) must be the zero matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;If \(A\) is a skew-symmetric matrix of odd order, then \(A\) is always singular.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;If \(A\) and \(B\) are symmetric matrices, then \(AB\) is always symmetric.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;If \(\operatorname{adj}(A) = O\), then \(A\) must be the zero matrix.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch003-unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q06 - Determinant of product with adjoint matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) matrix such that \(\det(A) = 2\). Then the value of \(\det\bigl(2 A^T \operatorname{adj}(A^2)\bigr)\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a square matrix of order \(n = 3\) with \(\det(A) = 2\). We need to evaluate \(\det\bigl(2 A^T \operatorname{adj}(A^2)\bigr)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All standard matrix determinant identities over \(\mathbb{R}\) apply for order \(n = 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) matrices \(P, Q\) and scalar \(c\):&lt;br/&gt;1) \(\det(cP) = c^n \det(P)\)&lt;br/&gt;2) \(\det(PQ) = \det(P)\det(Q)\)&lt;br/&gt;3) \(\det(P^T) = \det(P)\)&lt;br/&gt;4) \(\det(\operatorname{adj}(P)) = (\det(P))^{n - 1}\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the determinant properties with \(n = 3\):&lt;br/&gt;\[\det\bigl(2 A^T \operatorname{adj}(A^2)\bigr) = 2^3 \cdot \det(A^T) \cdot \det\bigl(\operatorname{adj}(A^2)\bigr)\]&lt;br/&gt;First, \(\det(A^T) = \det(A) = 2\).&lt;br/&gt;Next, \(\det(A^2) = (\det(A))^2 = 2^2 = 4\).&lt;br/&gt;Therefore,&lt;br/&gt;\[\det\bigl(\operatorname{adj}(A^2)\bigr) = \bigl(\det(A^2)\bigr)^{3 - 1} = 4^2 = 16\]&lt;br/&gt;Multiplying all factors together:&lt;br/&gt;\[\det\bigl(2 A^T \operatorname{adj}(A^2)\bigr) = 8 \times 2 \times 16 = 256\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(2^3 \cdot \det(A) \cdot (\det(A)^2)^2 = 8 \cdot (\det(A))^5 = 8 \cdot 2^5 = 8 \cdot 32 = 256\). The final answer is \(256\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(64\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(128\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(256\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(512\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch003-unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_Q07 - Five-digit numbers divisible by four</text></name>
+    <questiontext format="html"><text>&lt;p&gt;How many \(5\)-digit numbers greater than \(40000\) and divisible by \(4\) can be formed using the digits \(1, 2, 3, 4, 5, 6\) without repetition?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Available digits: \(\{1, 2, 3, 4, 5, 6\}\) (6 distinct non-zero digits). We need \(5\)-digit numbers greater than \(40000\) that are divisible by \(4\), with no digit repeated.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the \(5\)-digit number be represented as \(d_1 d_2 d_3 d_4 d_5\). Since the number is greater than \(40000\), the first digit \(d_1\) must belong to \(\{4, 5, 6\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1) Divisibility rule for \(4\): A number is divisible by \(4\) if and only if the \(2\)-digit number formed by its last two digits \(d_4 d_5\) is divisible by \(4\).&lt;br/&gt;2) Fundamental principle of counting and permutations: Once \(d_1, d_4, d_5\) are fixed, the remaining \(2\) middle positions \(d_2, d_3\) can be filled from the remaining \(6 - 3 = 3\) digits in \(P(3, 2) = 3 \times 2 = 6\) ways.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, list all valid \(2\)-digit endings \(d_4 d_5\) divisible by \(4\) using distinct digits from \(\{1, 2, 3, 4, 5, 6\}\):&lt;br/&gt;\(12, 16, 24, 32, 36, 52, 56, 64\) (a total of \(8\) endings).&lt;br/&gt;Now consider the choices for the first digit \(d_1 \in \{4, 5, 6\}\) based on which digits are used in \(d_4 d_5\):&lt;br/&gt;- Case 1: \(d_4 d_5 \in \{12, 16, 32, 36, 52, 56\}\)... let us group by how many of \(\{4, 5, 6\}\) appear in \(d_4 d_5\):&lt;br/&gt;  - \(d_4 d_5 \in \{12, 32\}\) (2 endings): neither \(4, 5,\) nor \(6\) is used. Thus \(d_1\) has \(3\) choices (\(4, 5,\) or \(6\)). Ways \(= 2 \times 3 \times 6 = 36\).&lt;br/&gt;  - \(d_4 d_5 \in \{16, 24, 36, 52\}\) (4 endings): exactly one of \(\{4, 5, 6\}\) is used. Thus \(d_1\) has \(2\) remaining choices. Ways \(= 4 \times 2 \times 6 = 48\).&lt;br/&gt;  - \(d_4 d_5 \in \{56, 64\}\) (2 endings): exactly two of \(\{4, 5, 6\}\) are used. Thus \(d_1\) has \(1\) remaining choice. Ways \(= 2 \times 1 \times 6 = 12\).&lt;br/&gt;Summing all cases: \(36 + 48 + 12 = 96\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Total valid \(2\)-digit endings \(= 2 + 4 + 2 = 8\). For each valid choice of \((d_1, d_4, d_5)\), there are always \(6\) ways to fill \((d_2, d_3)\). Total count \(= (6 + 8 + 2) \times 6 = 16 \times 6 = 96\). The final answer is \(96\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(96\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(108\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(84\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(144\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch004-unit-4-permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_Q08 - Coefficient of x to the fourth power</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The coefficient of \(x^4\) in the expansion of \((1 + x + 2x^2)^7\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the polynomial expression \((1 + x + 2x^2)^7\) and asked to find the coefficient of \(x^4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We treat \(x + 2x^2\) as a single term to apply the binomial theorem for a positive integral index \(n = 7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the binomial theorem:&lt;br/&gt;\[(1 + y)^n = \sum_{r=0}^{n} \binom{n}{r} y^r\]&lt;br/&gt;where \(\binom{n}{r} = \dfrac{n!}{r!(n-r)!}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(y = x + 2x^2 = x(1 + 2x)\). Then:&lt;br/&gt;\[(1 + x + 2x^2)^7 = \sum_{r=0}^{7} \binom{7}{r} x^r (1 + 2x)^r\]&lt;br/&gt;To obtain \(x^4\), we need \(r \le 4\) and the coefficient of \(x^{4-r}\) in \((1 + 2x)^r\), which is \(\binom{r}{4-r} 2^{4-r}\), provided \(4 - r \le r\) (i.e., \(r \ge 2\)).&lt;br/&gt;Thus, the contributing values of \(r\) are \(r = 2, 3, 4\):&lt;br/&gt;- For \(r = 2\): \(\binom{7}{2} \binom{2}{2} 2^2 = 21 \times 1 \times 4 = 84\).&lt;br/&gt;- For \(r = 3\): \(\binom{7}{3} \binom{3}{1} 2^1 = 35 \times 3 \times 2 = 210\).&lt;br/&gt;- For \(r = 4\): \(\binom{7}{4} \binom{4}{0} 2^0 = 35 \times 1 \times 1 = 35\).&lt;br/&gt;Adding these contributions gives \(84 + 210 + 35 = 329\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All three non-negative integer partitions \(a + b + c = 7\) with \(b + 2c = 4\) are \((a,b,c) = (5,0,2), (4,2,1), (3,4,0)\), corresponding to \(r = 2, 3, 4\). The sum is \(329\). The final answer is \(329\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(294\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(315\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(364\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(329\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch005-unit-5-binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q09 - Sum of first fifteen terms of AP</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In an arithmetic progression (A.P.), the \(5\text{th}\) term is \(19\) and the \(12\text{th}\) term is \(47\). What is the sum of the first \(15\) terms of this A.P.?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For an arithmetic progression, \(T_5 = 19\) and \(T_{12} = 47\). We need to find \(S_{15}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(a\) be the first term and \(d\) be the common difference of the A.P.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The \(n\text{th}\) term of an A.P. is \(T_n = a + (n - 1)d\), and the sum of the first \(n\) terms is \(S_n = \dfrac{n}{2}\bigl[2a + (n - 1)d\bigr]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given terms:&lt;br/&gt;\(T_5 = a + 4d = 19\)&lt;br/&gt;\(T_{12} = a + 11d = 47\)&lt;br/&gt;Subtracting the first equation from the second:&lt;br/&gt;\(7d = 47 - 19 = 28 \implies d = 4\).&lt;br/&gt;Substituting \(d = 4\) into \(a + 4d = 19\) gives \(a + 16 = 19 \implies a = 3\).&lt;br/&gt;Now, compute \(S_{15}\):&lt;br/&gt;\[S_{15} = \frac{15}{2}\bigl[2(3) + 14(4)\bigr] = \frac{15}{2}(6 + 56) = \frac{15}{2} \times 62 = 15 \times 31 = 465\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(S_{15} = 15 \cdot T_8\), and \(T_8 = a + 7d = 3 + 28 = 31\), so \(15 \times 31 = 465\). The final answer is \(465\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(435\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(465\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(495\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(450\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch006-unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q10 - Limit involving trigonometric and logarithmic functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the limit:&lt;br/&gt;\[\lim_{x \to 0} \frac{x \cos x - \ln(1 + x) - \dfrac{x^2}{2}}{x^3}\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \dfrac{x \cos x - \ln(1 + x) - \frac{x^2}{2}}{x^3}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both the numerator and denominator approach \(0\), giving an indeterminate form \(\frac{0}{0}\). Since the functions are infinitely differentiable near \(x = 0\), we may use Maclaurin series expansions (or repeated L'Hôpital's rule).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Near \(x = 0\):&lt;br/&gt;\(\cos x = 1 - \dfrac{x^2}{2!} + O(x^4)\)&lt;br/&gt;\(\ln(1 + x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + O(x^4)\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the expansions into the numerator:&lt;br/&gt;\[x \cos x = x\left(1 - \frac{x^2}{2} + O(x^4)\right) = x - \frac{x^3}{2} + O(x^5)\]&lt;br/&gt;Subtracting \(\ln(1 + x)\) and \(\dfrac{x^2}{2}\):&lt;br/&gt;\[x \cos x - \ln(1 + x) - \frac{x^2}{2} = \left(x - \frac{x^3}{2}\right) - \left(x - \frac{x^2}{2} + \frac{x^3}{3}\right) - \frac{x^2}{2} + O(x^4)\]&lt;br/&gt;Grouping like powers of \(x\):&lt;br/&gt;\[= (x - x) + \left(\frac{x^2}{2} - \frac{x^2}{2}\right) + \left(-\frac{1}{2} - \frac{1}{3}\right)x^3 + O(x^4) = -\frac{5}{6}x^3 + O(x^4)\]&lt;br/&gt;Dividing by \(x^3\) and taking \(x \to 0\):&lt;br/&gt;\[L = \lim_{x \to 0} \left(-\frac{5}{6} + O(x)\right) = -\frac{5}{6}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking via L'Hôpital's rule: the third derivative of the numerator at \(x = 0\) is \(\left.(-3\sin x - x\cos x - \frac{2}{(1+x)^3})\right|_{x=0} = -2\)? Let us check: \((x\cos x)' = \cos x - x\sin x\); \((x\cos x)'' = -2\sin x - x\cos x\); \((x\cos x)''' = -3\cos x + x\sin x\), which at \(0\) is \(-3\). For \(-\ln(1+x)\), the third derivative at \(0\) is \(-\frac{2}{(1+0)^3} = -2\). So numerator'''(0) \(= -3 - 2 = -5\), and denominator'''(0) \(= 6\), giving \(-\frac{5}{6}\). The final answer is \(-\dfrac{5}{6}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-\dfrac{1}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(-\dfrac{5}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-\dfrac{1}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a</text></tag>
+      <tag><text>chapter:ch007-unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q11 - Telescoping sum of reciprocal square roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(a_1, a_2, \dots, a_{17}\) be an arithmetic progression with \(a_1 = 1\) and common difference \(d = 3\). Find the value of&lt;br/&gt;\[\sum_{k=1}^{16} \frac{1}{\sqrt{a_k} + \sqrt{a_{k+1}}}\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given an A.P. \(a_1, a_2, \dots, a_{17}\) with \(a_1 = 1\) and \(d = 3\). We need to compute \(\sum_{k=1}^{16} \dfrac{1}{\sqrt{a_k} + \sqrt{a_{k+1}}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a_1 = 1 &amp;gt; 0\) and \(d = 3 &amp;gt; 0\), all terms \(a_k\) are positive, so \(\sqrt{a_k}\) is real and positive, and \(a_{k+1} - a_k = d = 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Rationalizing the denominator of each term:&lt;br/&gt;\[\frac{1}{\sqrt{a_k} + \sqrt{a_{k+1}}} = \frac{\sqrt{a_{k+1}} - \sqrt{a_k}}{(\sqrt{a_{k+1}} + \sqrt{a_k})(\sqrt{a_{k+1}} - \sqrt{a_k})} = \frac{\sqrt{a_{k+1}} - \sqrt{a_k}}{a_{k+1} - a_k} = \frac{\sqrt{a_{k+1}} - \sqrt{a_k}}{d}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(d = 3\) into the sum gives a telescoping series:&lt;br/&gt;\[\sum_{k=1}^{16} \frac{1}{\sqrt{a_k} + \sqrt{a_{k+1}}} = \frac{1}{3} \sum_{k=1}^{16} \left(\sqrt{a_{k+1}} - \sqrt{a_k}\right) = \frac{\sqrt{a_{17}} - \sqrt{a_1}}{3}\]&lt;br/&gt;Now, calculate \(a_{17}\):&lt;br/&gt;\[a_{17} = a_1 + (17 - 1)d = 1 + 16 \times 3 = 1 + 48 = 49\]&lt;br/&gt;Therefore, the sum is:&lt;br/&gt;\[\frac{\sqrt{49} - \sqrt{1}}{3} = \frac{7 - 1}{3} = \frac{6}{3} = 2\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All intermediate terms cancel pairwise in the telescoping sum, leaving only \(\frac{\sqrt{49} - \sqrt{1}}{3} = 2\). The final answer is \(2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b</text></tag>
+      <tag><text>chapter:ch006-unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q12 - Continuity of a piecewise function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let the function \(f: \mathbb{R} \to \mathbb{R}\) be defined by&lt;br/&gt;\[f(x) = \begin{cases} \dfrac{1 - \cos(4x)}{x^2}, &amp;amp; x &amp;lt; 0 \\ a, &amp;amp; x = 0 \\ \dfrac{\sqrt{x}}{\sqrt{16 + \sqrt{x}} - 4}, &amp;amp; x &amp;gt; 0 \end{cases}\]&lt;br/&gt;If \(f(x)\) is continuous at \(x = 0\), find the value of \(a\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The piecewise function \(f(x)\) is continuous at \(x = 0\), and \(f(0) = a\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x &amp;gt; 0\), \(\sqrt{x} &amp;gt; 0\), so \(\sqrt{16 + \sqrt{x}} + 4 \neq 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(f\) is continuous at \(x = 0\) if and only if:&lt;br/&gt;\[\lim_{x \to 0^-} f(x) = \lim_{x \to 0^+} f(x) = f(0)\]&lt;br/&gt;Also, \(1 - \cos(2\theta) = 2\sin^2\theta\) and \(\lim_{\theta \to 0} \dfrac{\sin\theta}{\theta} = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Evaluate the left-hand limit:&lt;br/&gt;\[\lim_{x \to 0^-} \frac{1 - \cos(4x)}{x^2} = \lim_{x \to 0^-} \frac{2\sin^2(2x)}{x^2} = 2 \lim_{x \to 0^-} 4 \left(\frac{\sin(2x)}{2x}\right)^2 = 8 \times 1^2 = 8\]&lt;br/&gt;Evaluate the right-hand limit by rationalizing the denominator:&lt;br/&gt;\[\lim_{x \to 0^+} \frac{\sqrt{x}}{\sqrt{16 + \sqrt{x}} - 4} = \lim_{x \to 0^+} \frac{\sqrt{x}\left(\sqrt{16 + \sqrt{x}} + 4\right)}{(16 + \sqrt{x}) - 16} = \lim_{x \to 0^+} \left(\sqrt{16 + \sqrt{x}} + 4\right) = \sqrt{16} + 4 = 8\]&lt;br/&gt;Since both one-sided limits equal \(8\), continuity at \(x = 0\) requires \(a = f(0) = 8\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(\lim_{x \to 0^-} f(x) = 8\) and \(\lim_{x \to 0^+} f(x) = 8\) agree. The final answer is \(8\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b</text></tag>
+      <tag><text>chapter:ch007-unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q13 - Maximum area of inscribed rectangle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A rectangle is inscribed in the region bounded by the curve \(y = 12 - x^2\) and the \(x\)-axis, such that one side of the rectangle lies along the \(x\)-axis and the other two vertices lie on the curve \(y = 12 - x^2\) above the \(x\)-axis. Find the maximum possible area of the rectangle.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The bounding curve is \(y = 12 - x^2\), which intersects the \(x\)-axis at \(x = \pm \sqrt{12} = \pm 2\sqrt{3}\). One side of the rectangle lies along the \(x\)-axis and the opposite two vertices lie on the curve with \(y &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By symmetry of \(y = 12 - x^2\) about the \(y\)-axis, let the vertices on the \(x\)-axis be \((-x, 0)\) and \((x, 0)\) with \(0 &amp;lt; x &amp;lt; 2\sqrt{3}\). Then the other two vertices are \((-x, 12 - x^2)\) and \((x, 12 - x^2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The width of the rectangle is \(2x\) and its height is \(y = 12 - x^2\), so its area as a function of \(x\) is \(A(x) = 2x(12 - x^2)\). At a local maximum, \(A'(x) = 0\) and \(A''(x) &amp;lt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expand the area function:&lt;br/&gt;\[A(x) = 24x - 2x^3, \quad x \in (0, 2\sqrt{3})\]&lt;br/&gt;Differentiate with respect to \(x\):&lt;br/&gt;\[A'(x) = 24 - 6x^2\]&lt;br/&gt;Setting \(A'(x) = 0\) gives \(6x^2 = 24 \implies x^2 = 4 \implies x = 2\) (since \(x &amp;gt; 0\)).&lt;br/&gt;Check the second derivative:&lt;br/&gt;\[A''(x) = -12x \implies A''(2) = -24 &amp;lt; 0\]&lt;br/&gt;Hence, \(x = 2\) gives the global maximum on \((0, 2\sqrt{3})\).&lt;br/&gt;Compute the maximum area:&lt;br/&gt;\[A(2) = 2(2)(12 - 2^2) = 4 \times 8 = 32\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At the endpoints \(x \to 0^+\) and \(x \to (2\sqrt{3})^-\), \(A(x) \to 0\), so the unique critical point \(x = 2\) indeed yields the maximum area of \(32\). The final answer is \(32\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>32</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b</text></tag>
+      <tag><text>chapter:ch007-unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

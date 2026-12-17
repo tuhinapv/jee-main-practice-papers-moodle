@@ -1,0 +1,1002 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_CURRENT_ELECTRICITY_Q01 - Terminal potential difference of cell connected to bridge circuit</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;In the steady-state DC circuit shown below, an ideal \(18\text{ V}\) cell with internal resistance \(r = 1\ \Omega\) is connected in series with a \(2\ \Omega\) resistor and a bridge network of five resistors. Find the terminal potential difference across the cell.&lt;/p&gt;
+        &lt;div style="text-align:center; margin:12px 0;"&gt;
+          &lt;svg viewBox="0 0 520 260" width="520" height="260" xmlns="http://www.w3.org/2000/svg"&gt;
+            &lt;style&gt;
+              .wire { stroke:#222222; stroke-width:2; fill:none; }
+              .res { stroke:#1a4e8a; stroke-width:2; fill:#eef4fb; }
+              .lbl { font-family:Arial, sans-serif; font-size:13px; fill:#111111; }
+              .node { fill:#222222; }
+            &lt;/style&gt;
+            &lt;!-- Outer loop --&gt;
+            &lt;polyline points="60,130 60,220 460,220 460,130" class="wire"/&gt;
+            &lt;line x1="60" y1="130" x2="120" y2="130" class="wire"/&gt;
+            &lt;line x1="400" y1="130" x2="460" y2="130" class="wire"/&gt;
+
+            &lt;!-- Bridge diamond P(120,130), X(260,50), Q(400,130), Y(260,210) --&gt;
+            &lt;line x1="120" y1="130" x2="260" y2="50" class="wire"/&gt;
+            &lt;line x1="260" y1="50" x2="400" y2="130" class="wire"/&gt;
+            &lt;line x1="120" y1="130" x2="260" y2="190" class="wire"/&gt;
+            &lt;line x1="260" y1="190" x2="400" y2="130" class="wire"/&gt;
+            &lt;line x1="260" y1="50" x2="260" y2="190" class="wire"/&gt;
+
+            &lt;!-- Nodes --&gt;
+            &lt;circle cx="120" cy="130" r="3.5" class="node"/&gt;
+            &lt;circle cx="400" cy="130" r="3.5" class="node"/&gt;
+            &lt;circle cx="260" cy="50" r="3.5" class="node"/&gt;
+            &lt;circle cx="260" cy="190" r="3.5" class="node"/&gt;
+            &lt;text x="106" y="122" class="lbl"&gt;P&lt;/text&gt;
+            &lt;text x="408" y="122" class="lbl"&gt;Q&lt;/text&gt;
+            &lt;text x="256" y="38" class="lbl"&gt;X&lt;/text&gt;
+            &lt;text x="256" y="206" class="lbl"&gt;Y&lt;/text&gt;
+
+            &lt;!-- Resistors on bridge arms --&gt;
+            &lt;g transform="translate(190,90) rotate(-30)"&gt;
+              &lt;rect x="-24" y="-9" width="48" height="18" class="res"/&gt;
+            &lt;/g&gt;
+            &lt;text x="158" y="74" class="lbl"&gt;3 &amp;#937;&lt;/text&gt;
+
+            &lt;g transform="translate(330,90) rotate(30)"&gt;
+              &lt;rect x="-24" y="-9" width="48" height="18" class="res"/&gt;
+            &lt;/g&gt;
+            &lt;text x="336" y="74" class="lbl"&gt;6 &amp;#937;&lt;/text&gt;
+
+            &lt;g transform="translate(190,160) rotate(23)"&gt;
+              &lt;rect x="-24" y="-9" width="48" height="18" class="res"/&gt;
+            &lt;/g&gt;
+            &lt;text x="156" y="180" class="lbl"&gt;6 &amp;#937;&lt;/text&gt;
+
+            &lt;g transform="translate(330,160) rotate(-23)"&gt;
+              &lt;rect x="-24" y="-9" width="48" height="18" class="res"/&gt;
+            &lt;/g&gt;
+            &lt;text x="334" y="180" class="lbl"&gt;12 &amp;#937;&lt;/text&gt;
+
+            &lt;!-- Cross resistor 15 ohm --&gt;
+            &lt;rect x="251" y="96" width="18" height="48" class="res"/&gt;
+            &lt;text x="275" y="125" class="lbl"&gt;15 &amp;#937;&lt;/text&gt;
+
+            &lt;!-- Series resistor 2 ohm on bottom wire --&gt;
+            &lt;rect x="330" y="211" width="52" height="18" class="res"/&gt;
+            &lt;text x="344" y="244" class="lbl"&gt;2 &amp;#937;&lt;/text&gt;
+
+            &lt;!-- Cell 18 V, 1 ohm on bottom wire --&gt;
+            &lt;rect x="135" y="204" width="90" height="32" fill="none" stroke="#888888" stroke-dasharray="4,3"/&gt;
+            &lt;line x1="168" y1="208" x2="168" y2="232" stroke="#222222" stroke-width="3"/&gt;
+            &lt;line x1="178" y1="213" x2="178" y2="227" stroke="#222222" stroke-width="2"/&gt;
+            &lt;rect x="190" y="212" width="28" height="16" class="res"/&gt;
+            &lt;text x="148" y="252" class="lbl"&gt;18 V, r = 1 &amp;#937;&lt;/text&gt;
+          &lt;/svg&gt;
+        &lt;/div&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        From the circuit diagram, the bridge network between nodes \(P\) and \(Q\) has arms \(R_{PX} = 3\ \Omega\), \(R_{XQ} = 6\ \Omega\), \(R_{PY} = 6\ \Omega\), \(R_{YQ} = 12\ \Omega\), and a cross resistor \(R_{XY} = 15\ \Omega\). Outside the bridge, a \(2\ \Omega\) resistor is connected in series with a cell of emf \(\mathcal{E} = 18\text{ V}\) and internal resistance \(r = 1\ \Omega\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        Steady-state DC conditions apply, and the connecting wires have negligible resistance. Current flows from the positive terminal of the cell through the external circuit and returns to the negative terminal.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        1. Balanced Wheatstone bridge condition: \(\frac{R_{PX}}{R_{XQ}} = \frac{R_{PY}}{R_{YQ}}\). When satisfied, \(V_X = V_Y\) and no current flows through \(R_{XY}\).&lt;br/&gt;
+        2. Series and parallel resistor combinations: \(R_{\text{series}} = R_a + R_b\) and \(\frac{1}{R_{\text{parallel}}} = \frac{1}{R_a} + \frac{1}{R_b}\).&lt;br/&gt;
+        3. Ohm's law for a complete circuit: \(I = \frac{\mathcal{E}}{R_{\text{ext}} + r}\), and terminal potential difference \(V = \mathcal{E} - I r\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        Check the bridge balance condition:
+        \[\frac{R_{PX}}{R_{XQ}} = \frac{3}{6} = \frac{1}{2}, \qquad \frac{R_{PY}}{R_{YQ}} = \frac{6}{12} = \frac{1}{2}\]
+        Since the ratios are equal, the bridge is balanced and the \(15\ \Omega\) resistor carries zero current. It can be removed for equivalent resistance calculation.&lt;br/&gt;
+        The upper branch resistance is \(R_{\text{upper}} = 3\ \Omega + 6\ \Omega = 9\ \Omega\).&lt;br/&gt;
+        The lower branch resistance is \(R_{\text{lower}} = 6\ \Omega + 12\ \Omega = 18\ \Omega\).&lt;br/&gt;
+        The equivalent resistance of the bridge between \(P\) and \(Q\) is:
+        \[R_{\text{bridge}} = \frac{9 \times 18}{9 + 18} = \frac{162}{27} = 6\ \Omega\]
+        Adding the series \(2\ \Omega\) resistor gives the total external resistance:
+        \[R_{\text{ext}} = 6\ \Omega + 2\ \Omega = 8\ \Omega\]
+        The current drawn from the cell is:
+        \[I = \frac{\mathcal{E}}{R_{\text{ext}} + r} = \frac{18\text{ V}}{8\ \Omega + 1\ \Omega} = \frac{18}{9} = 2\text{ A}\]
+        The terminal potential difference across the cell is:
+        \[V = \mathcal{E} - I r = 18\text{ V} - (2\text{ A})(1\ \Omega) = 16\text{ V}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        Checking the potential drop across the external circuit: \(I R_{\text{ext}} = (2\text{ A})(8\ \Omega) = 16\text{ V}\), which matches \(\mathcal{E} - I r\). Thus, the terminal potential difference across the cell is \(16\text{ V}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(18\text{ V}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(16\text{ V}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(14\text{ V}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(12\text{ V}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-current-electricity</text>
+      </tag>
+      <tag>
+        <text>typology:diagram-image</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:circuit</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_CURRENT_ELECTRICITY_Q02 - Drift velocity of free electrons in a copper wire</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A uniform copper wire of cross-sectional area \(1.0\text{ mm}^{2}\) carries a steady electric current of \(3.2\text{ A}\). If the number density of free electrons in copper is \(8.0 \times 10^{28}\text{ m}^{-3}\) and the magnitude of electronic charge is \(1.6 \times 10^{-19}\text{ C}\), what is the drift velocity of the free electrons in the wire?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        Cross-sectional area \(A = 1.0\text{ mm}^{2} = 1.0 \times 10^{-6}\text{ m}^{2}\), steady current \(I = 3.2\text{ A}\), free electron number density \(n = 8.0 \times 10^{28}\text{ m}^{-3}\), and magnitude of electron charge \(e = 1.6 \times 10^{-19}\text{ C}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        The current is uniformly distributed across the wire's cross-section, and the drift velocity magnitude \(v_d\) is constant along the uniform wire.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        The relation between electric current and drift velocity is:
+        \[I = n e A v_d \implies v_d = \frac{I}{n e A}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        Substitute the given values into the formula:
+        \[v_d = \frac{3.2}{(8.0 \times 10^{28})(1.6 \times 10^{-19})(1.0 \times 10^{-6})}\]
+        Compute the denominator:
+        \[(8.0 \times 1.6) \times 10^{28 - 19 - 6} = 12.8 \times 10^{3}\text{ C m}^{-1}\]
+        Now divide:
+        \[v_d = \frac{3.2}{12.8 \times 10^{3}} = 0.25 \times 10^{-3}\text{ m s}^{-1} = 2.5 \times 10^{-4}\text{ m s}^{-1}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        Checking units: \(\frac{\text{C s}^{-1}}{\text{m}^{-3} \cdot \text{C} \cdot \text{m}^{2}} = \text{m s}^{-1}\). The magnitude \(2.5 \times 10^{-4}\text{ m s}^{-1}\) is physically typical for metallic conduction. Therefore, the drift velocity of the free electrons is \(2.5 \times 10^{-4}\text{ m s}^{-1}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2.5 \times 10^{-3}\text{ m s}^{-1}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4.0 \times 10^{-4}\text{ m s}^{-1}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(2.5 \times 10^{-4}\text{ m s}^{-1}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(1.25 \times 10^{-4}\text{ m s}^{-1}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-current-electricity</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_MAGNETISM_Q03 - Net magnetic force on a rectangular current loop near a straight wire</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;An infinitely long straight wire carries a steady current \(I_1 = 10\text{ A}\) upwards. A rectangular wire loop of width \(b = 5\text{ cm}\) and length \(l = 20\text{ cm}\) lies in the same plane as the straight wire, with its nearer vertical side at a distance \(d = 5\text{ cm}\) from the wire, as shown in the figure. If the loop carries a clockwise current \(I_2 = 5\text{ A}\), what is the net magnetic force acting on the loop? (Take \(\frac{\mu_0}{2\pi} = 2 \times 10^{-7}\text{ T m A}^{-1}\))&lt;/p&gt;
+        &lt;div style="text-align:center; margin:12px 0;"&gt;
+          &lt;svg viewBox="0 0 420 260" width="420" height="260" xmlns="http://www.w3.org/2000/svg"&gt;
+            &lt;style&gt;
+              .wire { stroke:#1a4e8a; stroke-width:3; fill:none; }
+              .loop { stroke:#b22222; stroke-width:2.5; fill:none; }
+              .dim { stroke:#555555; stroke-width:1.2; stroke-dasharray:4,3; }
+              .lbl { font-family:Arial, sans-serif; font-size:13px; fill:#111111; }
+            &lt;/style&gt;
+            &lt;!-- Long straight wire --&gt;
+            &lt;line x1="90" y1="20" x2="90" y2="240" class="wire"/&gt;
+            &lt;polygon points="90,55 84,68 96,68" fill="#1a4e8a"/&gt;
+            &lt;text x="40" y="65" class="lbl"&gt;I&amp;#8321; = 10 A&lt;/text&gt;
+
+            &lt;!-- Rectangular loop: near side x=170, far side x=250, top y=50, bottom y=210 --&gt;
+            &lt;rect x="170" y="50" width="80" height="160" class="loop"/&gt;
+            &lt;!-- Clockwise current arrows --&gt;
+            &lt;polygon points="170,120 165,132 175,132" fill="#b22222"/&gt;
+            &lt;polygon points="250,140 245,128 255,128" fill="#b22222"/&gt;
+            &lt;polygon points="218,50 206,45 206,55" fill="#b22222"/&gt;
+            &lt;polygon points="202,210 214,205 214,215" fill="#b22222"/&gt;
+            &lt;text x="262" y="135" class="lbl"&gt;I&amp;#8322; = 5 A&lt;/text&gt;
+
+            &lt;!-- Dimension lines --&gt;
+            &lt;line x1="90" y1="225" x2="170" y2="225" stroke="#333333" stroke-width="1.2"/&gt;
+            &lt;line x1="170" y1="210" x2="170" y2="232" class="dim"/&gt;
+            &lt;text x="112" y="244" class="lbl"&gt;d = 5 cm&lt;/text&gt;
+
+            &lt;line x1="170" y1="225" x2="250" y2="225" stroke="#333333" stroke-width="1.2"/&gt;
+            &lt;line x1="250" y1="210" x2="250" y2="232" class="dim"/&gt;
+            &lt;text x="192" y="244" class="lbl"&gt;b = 5 cm&lt;/text&gt;
+
+            &lt;line x1="330" y1="50" x2="330" y2="210" stroke="#333333" stroke-width="1.2"/&gt;
+            &lt;line x1="250" y1="50" x2="338" y2="50" class="dim"/&gt;
+            &lt;line x1="250" y1="210" x2="338" y2="210" class="dim"/&gt;
+            &lt;text x="338" y="135" class="lbl"&gt;l = 20 cm&lt;/text&gt;
+          &lt;/svg&gt;
+        &lt;/div&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        Long wire current \(I_1 = 10\text{ A}\) (upwards), rectangular loop current \(I_2 = 5\text{ A}\) (clockwise), loop length \(l = 20\text{ cm} = 0.20\text{ m}\), loop width \(b = 5\text{ cm} = 0.05\text{ m}\), distance of near side \(d = 5\text{ cm} = 0.05\text{ m}\), distance of far side \(d + b = 10\text{ cm} = 0.10\text{ m}\), and \(\frac{\mu_0}{2\pi} = 2 \times 10^{-7}\text{ T m A}^{-1}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        The straight wire is infinitely long and coplanar with the loop. Parallel currents attract each other, while antiparallel currents repel each other.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        The magnetic field due to the long wire at distance \(r\) is \(B(r) = \frac{\mu_0 I_1}{2\pi r}\), directed into the page at the loop. The force on a parallel segment of length \(l\) carrying current \(I_2\) is:
+        \[F = I_2 l B(r) = \frac{\mu_0 I_1 I_2 l}{2\pi r}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        By symmetry and opposite current directions, the forces on the top and bottom horizontal segments are equal in magnitude and opposite in direction, so they cancel out.&lt;br/&gt;
+        For the near vertical side (at \(r = d = 0.05\text{ m}\)), the current flows upwards (parallel to \(I_1\)), so the force \(F_1\) is attractive (towards the straight wire):
+        \[F_1 = \frac{\mu_0 I_1 I_2 l}{2\pi d} = \frac{(2 \times 10^{-7})(10)(5)(0.20)}{0.05} = \frac{2 \times 10^{-6}}{0.05} = 4.0 \times 10^{-5}\text{ N}\]
+        For the far vertical side (at \(r = d + b = 0.10\text{ m}\)), the current flows downwards (antiparallel to \(I_1\)), so the force \(F_2\) is repulsive (away from the straight wire):
+        \[F_2 = \frac{\mu_0 I_1 I_2 l}{2\pi (d + b)} = \frac{(2 \times 10^{-7})(10)(5)(0.20)}{0.10} = \frac{2 \times 10^{-6}}{0.10} = 2.0 \times 10^{-5}\text{ N}\]
+        Since \(F_1 &gt; F_2\) and they act in opposite directions, the net force is directed towards the straight wire:
+        \[F_{\text{net}} = F_1 - F_2 = 4.0 \times 10^{-5}\text{ N} - 2.0 \times 10^{-5}\text{ N} = 2.0 \times 10^{-5}\text{ N}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        The nearer side experiences a stronger field (\(B \propto 1/r\)), so the attractive force dominates over the repulsive force on the farther side. Thus, the net magnetic force on the loop is \(2.0 \times 10^{-5}\text{ N}\) towards the straight wire.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(2.0 \times 10^{-5}\text{ N}\) towards the straight wire&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2.0 \times 10^{-5}\text{ N}\) away from the straight wire&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(6.0 \times 10^{-5}\text{ N}\) towards the straight wire&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4.0 \times 10^{-5}\text{ N}\) towards the straight wire&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text>
+      </tag>
+      <tag>
+        <text>typology:diagram-image</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:diagram</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_EMI_AC_Q04 - Statements on Lenz law and ideal step-up transformers</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Given below are two statements regarding electromagnetic induction and alternating current:&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; Lenz's law is a direct consequence of the law of conservation of energy, as the induced current always opposes the change in magnetic flux that produces it.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In an ideal step-up transformer, the frequency of the alternating voltage across the secondary coil is greater than the frequency of the alternating voltage applied to the primary coil.&lt;/p&gt;
+        &lt;p&gt;In the light of the above statements, choose the correct answer from the options given below:&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+        Lenz's law governs the polarity of induced emf in electromagnetic induction, while a transformer transfers electrical power between two coils via mutual induction.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Claim&lt;/strong&gt;&lt;br/&gt;
+        According to Lenz's law, the induced current produces a magnetic field that opposes the change in magnetic flux causing it. Therefore, an external agent must do mechanical work against this opposing force to maintain the flux change, and this mechanical work is converted into electrical energy. Had the induced current aided the flux change, energy would be created without work, violating conservation of energy. Hence, the claim about Lenz's law is correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Claim&lt;/strong&gt;&lt;br/&gt;
+        In a transformer, the alternating current in the primary coil produces an alternating magnetic flux in the core at the exact same frequency. By Faraday's law, the emf induced in the secondary coil varies at this identical frequency. A step-up transformer increases the voltage amplitude (and decreases the current amplitude proportionally) according to the turns ratio, without altering the frequency. Hence, the claim that the secondary frequency increases is incorrect.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+        The first claim regarding Lenz's law and energy conservation is correct, whereas the second claim regarding a change in frequency in a step-up transformer is incorrect.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text>
+      </tag>
+      <tag>
+        <text>typology:statement-based-2</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_EM_WAVES_Q05 - Direction and phase of magnetic field in a plane EM wave</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A plane electromagnetic wave propagates along the positive \(z\)-direction in vacuum. At a particular instant and point in space, the electric field vector \(\vec{E}\) has magnitude \(E\) and points along the positive \(x\)-direction. Which of the following correctly describes the magnetic field vector \(\vec{B}\) at that same instant and point?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+        A plane electromagnetic wave in vacuum is transverse in nature: the electric field \(\vec{E}\), magnetic field \(\vec{B}\), and direction of wave propagation \(\hat{k}\) are mutually perpendicular, with \(\vec{E}\) and \(\vec{B}\) oscillating in phase.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Direction&lt;/strong&gt;&lt;br/&gt;
+        The direction of propagation is given by the cross product \(\vec{E} \times \vec{B}\). Here, \(\vec{E}\) is along \(+\hat{i}\) and propagation is along \(+\hat{k}\). Since \(\hat{i} \times \hat{j} = +\hat{k}\), the magnetic field vector \(\vec{B}\) must point along \(+\hat{j}\), which is the positive \(y\)-direction.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Application to Magnitude and Phase&lt;/strong&gt;&lt;br/&gt;
+        In vacuum, the instantaneous magnitudes of the fields are related by \(E = c B\), so \(B = E/c\). Furthermore, Maxwell's equations require \(\vec{E}\) and \(\vec{B}\) in a plane travelling wave to reach their maxima and zeros simultaneously, meaning they oscillate in phase.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+        At that instant and point, the magnetic field \(\vec{B}\) points along the positive \(y\)-direction, has magnitude \(E/c\), and oscillates in phase with \(\vec{E}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{B}\) points along the negative \(y\)-direction, has magnitude \(E/c\), and oscillates in phase with \(\vec{E}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{B}\) points along the positive \(y\)-direction, has magnitude \(cE\), and lags behind \(\vec{E}\) by a phase angle of \(\pi/2\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{B}\) points along the positive \(z\)-direction, has magnitude \(E/c\), and oscillates in phase with \(\vec{E}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{B}\) points along the positive \(y\)-direction, has magnitude \(E/c\), and oscillates in phase with \(\vec{E}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-15-electromagnetic-waves</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_OPTICS_Q06 - Radius of curvature of equiconvex lens against plane mirror</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;A thin equiconvex lens made of glass of refractive index \(\mu = 1.6\) is placed in contact with a vertical plane mirror, as shown in the figure. A point object \(O\) placed on the principal axis at a distance of \(25\text{ cm}\) from the lens forms its final image at the exact same position as \(O\). What is the radius of curvature of each curved face of the lens?&lt;/p&gt;
+        &lt;div style="text-align:center; margin:12px 0;"&gt;
+          &lt;svg viewBox="0 0 440 200" width="440" height="200" xmlns="http://www.w3.org/2000/svg"&gt;
+            &lt;style&gt;
+              .axis { stroke:#666666; stroke-width:1.2; stroke-dasharray:5,4; }
+              .ray { stroke:#c0392b; stroke-width:1.8; fill:none; }
+              .lbl { font-family:Arial, sans-serif; font-size:13px; fill:#111111; }
+            &lt;/style&gt;
+            &lt;!-- Principal axis --&gt;
+            &lt;line x1="20" y1="100" x2="400" y2="100" class="axis"/&gt;
+
+            &lt;!-- Equiconvex lens centered at x=320 --&gt;
+            &lt;path d="M 320,30 Q 344,100 320,170 Q 296,100 320,30 Z" fill="#d6eaf8" stroke="#1a4e8a" stroke-width="2"/&gt;
+
+            &lt;!-- Plane mirror at x=340 --&gt;
+            &lt;line x1="342" y1="25" x2="342" y2="175" stroke="#222222" stroke-width="3"/&gt;
+            &lt;line x1="342" y1="35" x2="352" y2="25" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="55" x2="352" y2="45" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="75" x2="352" y2="65" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="95" x2="352" y2="85" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="115" x2="352" y2="105" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="135" x2="352" y2="125" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="155" x2="352" y2="145" stroke="#444444" stroke-width="1.2"/&gt;
+            &lt;line x1="342" y1="175" x2="352" y2="165" stroke="#444444" stroke-width="1.2"/&gt;
+
+            &lt;!-- Point object O at x=90 --&gt;
+            &lt;circle cx="90" cy="100" r="4" fill="#111111"/&gt;
+            &lt;text x="84" y="120" class="lbl"&gt;O&lt;/text&gt;
+
+            &lt;!-- Light rays --&gt;
+            &lt;polyline points="90,100 320,55 342,55" class="ray"/&gt;
+            &lt;polyline points="90,100 320,145 342,145" class="ray"/&gt;
+            &lt;polygon points="210,77 198,75 201,83" fill="#c0392b"/&gt;
+            &lt;polygon points="210,123 201,117 198,125" fill="#c0392b"/&gt;
+
+            &lt;!-- Dimension 25 cm --&gt;
+            &lt;line x1="90" y1="175" x2="320" y2="175" stroke="#333333" stroke-width="1.2"/&gt;
+            &lt;line x1="90" y1="106" x2="90" y2="182" stroke="#888888" stroke-width="1" stroke-dasharray="3,3"/&gt;
+            &lt;line x1="320" y1="170" x2="320" y2="182" stroke="#888888" stroke-width="1" stroke-dasharray="3,3"/&gt;
+            &lt;text x="185" y="193" class="lbl"&gt;25 cm&lt;/text&gt;
+          &lt;/svg&gt;
+        &lt;/div&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        Refractive index of the lens \(\mu = 1.6\), object distance from the lens \(u = -25\text{ cm}\), and the final image coincides with the object \(O\). The lens is equiconvex and placed in contact with a plane mirror.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        Using the Cartesian sign convention with light travelling from left to right, the radii of curvature of the equiconvex lens are \(R_1 = +R\) and \(R_2 = -R\). The lens is thin and surrounded by air (\(\mu_{\text{air}} = 1\)).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        1. For the final image to form at the object's position after reflection from a plane mirror, the rays emerging from the lens must strike the mirror normally (i.e., be parallel to the principal axis), meaning the object lies at the focal point of the lens: \(f = 25\text{ cm}\).&lt;br/&gt;
+        2. Lens Maker's formula: \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        Since rays from \(O\) become parallel after passing through the lens, the focal length of the lens is:
+        \[f = 25\text{ cm}\]
+        Substitute \(f = 25\text{ cm}\), \(\mu = 1.6\), \(R_1 = +R\), and \(R_2 = -R\) into the Lens Maker's formula:
+        \[\frac{1}{25} = (1.6 - 1)\left(\frac{1}{R} - \frac{1}{-R}\right)\]
+        \[\frac{1}{25} = 0.6 \left(\frac{2}{R}\right) = \frac{1.2}{R}\]
+        Solving for \(R\):
+        \[R = 1.2 \times 25\text{ cm} = 30\text{ cm}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        Substituting \(R = 30\text{ cm}\) back gives \(\frac{1}{f} = \frac{0.6 \times 2}{30} = \frac{1.2}{30} = \frac{1}{25}\text{ cm}^{-1}\), confirming \(f = 25\text{ cm}\). Thus, the radius of curvature of each face of the lens is \(30\text{ cm}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(15\text{ cm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(30\text{ cm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(25\text{ cm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(40\text{ cm}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-16-optics</text>
+      </tag>
+      <tag>
+        <text>typology:diagram-image</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:diagram</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_OPTICS_Q07 - Coinciding bright fringes in Young double-slit experiment</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A Young's double-slit experiment is performed simultaneously with two monochromatic wavelengths \(\lambda_1 = 600\text{ nm}\) and \(\lambda_2 = 450\text{ nm}\). The separation between the slits is \(d = 1.5\text{ mm}\), and the screen is placed at a distance \(D = 1.5\text{ m}\) from the slits. What is the minimum non-zero distance from the central maximum on the screen at which the bright fringes due to both wavelengths coincide?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        Wavelengths \(\lambda_1 = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}\) and \(\lambda_2 = 450\text{ nm} = 4.5 \times 10^{-7}\text{ m}\), slit separation \(d = 1.5\text{ mm} = 1.5 \times 10^{-3}\text{ m}\), and screen distance \(D = 1.5\text{ m}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        The standard small-angle approximation (\(D \gg d\)) holds, and distances \(y\) on the screen are measured from the central bright maximum (\(y = 0\)).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        The position of the \(n\)-th bright fringe from the central maximum for wavelength \(\lambda\) is:
+        \[y_n = \frac{n \lambda D}{d}\]
+        For bright fringes of orders \(n_1\) and \(n_2\) to coincide at the same position \(y\):
+        \[n_1 \lambda_1 = n_2 \lambda_2\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        Equating the positions of the \(n_1\)-th bright fringe of \(\lambda_1\) and the \(n_2\)-th bright fringe of \(\lambda_2\):
+        \[\frac{n_1}{n_2} = \frac{\lambda_2}{\lambda_1} = \frac{450\text{ nm}}{600\text{ nm}} = \frac{3}{4}\]
+        The smallest positive integers satisfying this ratio are \(n_1 = 3\) and \(n_2 = 4\).&lt;br/&gt;
+        Substitute \(n_1 = 3\) into the fringe position formula:
+        \[y_{\min} = \frac{n_1 \lambda_1 D}{d} = \frac{3 \times (6.0 \times 10^{-7}\text{ m}) \times 1.5\text{ m}}{1.5 \times 10^{-3}\text{ m}}\]
+        \[y_{\min} = 3 \times 6.0 \times 10^{-4}\text{ m} = 1.8 \times 10^{-3}\text{ m} = 1.8\text{ mm}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        Checking with \(n_2 = 4\): \(y_{\min} = \frac{4 \times 4.5 \times 10^{-7} \times 1.5}{1.5 \times 10^{-3}} = 1.8 \times 10^{-3}\text{ m} = 1.8\text{ mm}\). Both give the exact same value. Therefore, the minimum non-zero distance is \(1.8\text{ mm}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(0.9\text{ mm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(1.2\text{ mm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(1.8\text{ mm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2.4\text{ mm}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-16-optics</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_DUAL_NATURE_Q08 - Statements on photoelectric emission and de Broglie wavelength</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Consider the following three statements regarding the photoelectric effect and matter waves:&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; For a given photosensitive metal, the maximum kinetic energy of emitted photoelectrons increases linearly with the frequency of the incident radiation above the threshold frequency.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; The stopping potential for a photosensitive surface depends on the intensity of the incident monochromatic radiation.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; If a proton and an electron are accelerated from rest through the same potential difference \(V\), the de Broglie wavelength of the electron is greater than that of the proton.&lt;/p&gt;
+        &lt;p&gt;Which of the statements given above are correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+        Photoelectric emission is governed by Einstein's photoelectric equation \(K_{\max} = h\nu - \phi_0 = e V_0\), while the de Broglie wavelength of a charged particle accelerated through a potential difference \(V\) is \(\lambda = \frac{h}{\sqrt{2 m q V}}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Maximum Kinetic Energy and Frequency&lt;/strong&gt;&lt;br/&gt;
+        Above the threshold frequency \(\nu_0\), Einstein's equation gives \(K_{\max} = h(\nu - \nu_0)\), which is a linear function of frequency \(\nu\) with slope \(h\). Thus, the claim that maximum kinetic energy increases linearly with frequency is correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Stopping Potential and de Broglie Wavelength&lt;/strong&gt;&lt;br/&gt;
+        Since \(e V_0 = h\nu - \phi_0\), the stopping potential \(V_0\) depends only on the frequency of light and the work function of the metal, not on the intensity of incident radiation (which only affects the photocurrent). Thus, the claim that stopping potential depends on intensity is incorrect.&lt;br/&gt;
+        For a proton and an electron accelerated from rest through the same potential difference \(V\), both have the same magnitude of charge \(e\), so they acquire the same kinetic energy \(K = eV\). Since \(\lambda = \frac{h}{\sqrt{2 m e V}}\) and the mass of an electron is much smaller than the mass of a proton (\(m_e \ll m_p\)), the electron has a larger de Broglie wavelength. Thus, the claim comparing their de Broglie wavelengths is correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+        Only the claims regarding the linear dependence of maximum kinetic energy on frequency and the larger de Broglie wavelength of the accelerated electron are correct.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Only Statement I and Statement II are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Only Statement I and Statement III are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Only Statement II and Statement III are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;All three statements I, II, and III are correct.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-17-dual-nature-of-matter-and-radiation</text>
+      </tag>
+      <tag>
+        <text>typology:statement-based-3</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_ATOMS_NUCLEI_Q09 - Dependence of Bohr model quantities on n and Z</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Match the physical quantities of an electron in the \(n\)-th Bohr orbit of a hydrogen-like atom (atomic number \(Z\)) in List-I with their correct proportionality in List-II:&lt;/p&gt;
+        &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin:10px 0;"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;List-I (Physical Quantity)&lt;/th&gt;
+              &lt;th&gt;List-II (Proportionality)&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;(P) Radius of the orbit \(r_n\)&lt;/td&gt;
+              &lt;td&gt;(1) \(\propto \dfrac{Z^2}{n^2}\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;(Q) Speed of the electron \(v_n\)&lt;/td&gt;
+              &lt;td&gt;(2) \(\propto \dfrac{n^2}{Z}\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;(R) Magnitude of total energy \(|E_n|\)&lt;/td&gt;
+              &lt;td&gt;(3) \(\propto n\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;(S) Orbital angular momentum \(L_n\)&lt;/td&gt;
+              &lt;td&gt;(4) \(\propto \dfrac{Z}{n}\)&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+        &lt;p&gt;Choose the correct option from the following:&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+        In the Bohr model for a hydrogen-like atom of atomic number \(Z\), the electron moves in circular orbits under the Coulomb attraction of the nucleus, with quantized orbital angular momentum \(L_n = \frac{n h}{2\pi}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Physical Quantity&lt;/strong&gt;&lt;br/&gt;
+        1. Equating centripetal force to Coulomb force gives \(\frac{m v_n^2}{r_n} = \frac{1}{4\pi\varepsilon_0} \frac{Z e^2}{r_n^2}\). Combining this with \(m v_n r_n = \frac{n h}{2\pi}\) yields the orbit radius \(r_n = \frac{\varepsilon_0 h^2 n^2}{\pi m e^2 Z}\), so \(r_n \propto \frac{n^2}{Z}\).&lt;br/&gt;
+        2. Substituting \(r_n\) back into the angular momentum quantization gives the orbital speed \(v_n = \frac{e^2 Z}{2 \varepsilon_0 h n}\), so \(v_n \propto \frac{Z}{n}\).&lt;br/&gt;
+        3. The total energy is \(E_n = -\frac{m e^4 Z^2}{8 \varepsilon_0^2 h^2 n^2}\), so its magnitude satisfies \(|E_n| \propto \frac{Z^2}{n^2}\).&lt;br/&gt;
+        4. By Bohr's quantization postulate, \(L_n = \frac{n h}{2\pi}\), which depends only on \(n\) and is independent of \(Z\), so \(L_n \propto n\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Application and Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+        Thus, the radius matches \(\frac{n^2}{Z}\), the speed matches \(\frac{Z}{n}\), the magnitude of total energy matches \(\frac{Z^2}{n^2}\), and the orbital angular momentum matches \(n\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;P-2, Q-1, R-4, S-3&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;P-1, Q-4, R-2, S-3&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;P-4, Q-2, R-1, S-3&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;P-2, Q-4, R-1, S-3&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-18-atoms-and-nuclei</text>
+      </tag>
+      <tag>
+        <text>typology:match-list-multichoice</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:table</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_EMI_AC_Q10 - Power dissipated by a rotating conducting rod in a magnetic field</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A uniform conducting rod of length \(L = 1.0\text{ m}\) rotates at a constant angular speed \(\omega = 20\text{ rad s}^{-1}\) about one of its ends in a plane perpendicular to a uniform magnetic field \(B = 0.4\text{ T}\). The two ends of the rod are connected via frictionless sliding contacts to form a closed circuit of total resistance \(R = 2\ \Omega\). Calculate the steady thermal power (in \(\text{W}\)) dissipated in the circuit.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        Length of the rod \(L = 1.0\text{ m}\), angular speed \(\omega = 20\text{ rad s}^{-1}\), uniform magnetic field \(B = 0.4\text{ T}\) perpendicular to the plane of rotation, and total circuit resistance \(R = 2\ \Omega\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        The magnetic field is uniform and steady in time, the rod rotates at constant angular velocity, and the sliding contacts introduce no additional resistance or emf.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        1. The motional emf induced across a rod of length \(L\) rotating about one end with angular speed \(\omega\) perpendicular to a uniform magnetic field \(B\) is:
+        \[\mathcal{E} = \int_0^L B (\omega r)\, dr = \frac{1}{2} B \omega L^2\]
+        2. The steady thermal power dissipated in a closed circuit of resistance \(R\) is:
+        \[P = \frac{\mathcal{E}^2}{R}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        First, calculate the induced motional emf:
+        \[\mathcal{E} = \frac{1}{2} (0.4\text{ T})(20\text{ rad s}^{-1})(1.0\text{ m})^2 = 0.2 \times 20 \times 1.0 = 4.0\text{ V}\]
+        Next, calculate the thermal power dissipated in the circuit:
+        \[P = \frac{(4.0\text{ V})^2}{2\ \Omega} = \frac{16}{2} = 8\text{ W}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        Checking units: \(\text{T}\cdot\text{s}^{-1}\cdot\text{m}^2 = \text{Wb s}^{-1} = \text{V}\), and \(\text{V}^2/\Omega = \text{W}\). The steady thermal power dissipated in the circuit is \(8\text{ W}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.1</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_EXPERIMENTAL_SKILLS_Q11 - Screw gauge diameter measurement with positive zero error</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A screw gauge has a pitch of \(0.5\text{ mm}\) and \(50\) divisions on its circular scale. When the two jaws are brought into contact without any object between them, the zero of the circular scale lies \(4\) divisions below the reference line. When a thin metal wire is placed between the jaws, the main scale reads \(2.5\text{ mm}\) and the \(32\text{nd}\) division of the circular scale coincides with the reference line. Calculate the true diameter of the wire in \(\text{mm}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        Pitch \(p = 0.5\text{ mm}\), number of circular scale divisions \(N = 50\), zero of the circular scale lies \(4\) divisions below the reference line when jaws touch, main scale reading \(\text{MSR} = 2.5\text{ mm}\), and circular scale reading \(\text{CSR} = 32\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        When the zero of the circular scale lies below the reference line upon closing the jaws, the screw gauge has a positive zero error, which must be subtracted from the observed reading to obtain the true diameter.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        1. Least count: \(\text{LC} = \frac{\text{Pitch}}{N}\).&lt;br/&gt;
+        2. Zero error: \(e = +(\text{number of divisions below reference line}) \times \text{LC}\).&lt;br/&gt;
+        3. Observed reading: \(d_{\text{obs}} = \text{MSR} + (\text{CSR} \times \text{LC})\).&lt;br/&gt;
+        4. True diameter: \(d_{\text{true}} = d_{\text{obs}} - e\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        Calculate the least count:
+        \[\text{LC} = \frac{0.5\text{ mm}}{50} = 0.01\text{ mm}\]
+        Calculate the positive zero error:
+        \[e = +4 \times 0.01\text{ mm} = +0.04\text{ mm}\]
+        Calculate the observed diameter of the wire:
+        \[d_{\text{obs}} = 2.5\text{ mm} + (32 \times 0.01\text{ mm}) = 2.5\text{ mm} + 0.32\text{ mm} = 2.82\text{ mm}\]
+        Subtract the zero error to get the true diameter:
+        \[d_{\text{true}} = 2.82\text{ mm} - 0.04\text{ mm} = 2.78\text{ mm}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        The main scale reading is \(2.5\text{ mm}\) and \(32 - 4 = 28\) net circular divisions contribute \(0.28\text{ mm}\), giving \(2.5 + 0.28 = 2.78\text{ mm}\). Thus, the true diameter of the wire is \(2.78\text{ mm}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.78</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-20-experimental-skills</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

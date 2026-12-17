@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q01 - Current through resistor in multi-cell circuit</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;In the direct-current circuit shown below, two cells of electromotive forces \(\mathcal{E}_1 = 12\,\text{V}\) (internal resistance \(r_1 = 3\,\Omega\)) and \(\mathcal{E}_2 = 6\,\text{V}\) (internal resistance \(r_2 = 6\,\Omega\)) are connected with an external resistor \(R = 2\,\Omega\) between nodes \(A\) and \(B\). Determine the magnitude of the steady electric current flowing through the \(2\,\Omega\) resistor.&lt;/p&gt;
+      &lt;div style="text-align:center;margin:12px 0;"&gt;
+        &lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="440" height="240" style="max-width:100%;height:auto;font-family:Arial,sans-serif;"&gt;
+          &lt;!-- Outer loop wires --&gt;
+          &lt;polyline points="80,50 185,50" fill="none" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;polyline points="215,50 280,50" fill="none" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;polyline points="340,50 380,50 380,200 80,200 80,50" fill="none" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;!-- Middle branch --&gt;
+          &lt;line x1="80" y1="125" x2="185" y2="125" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;line x1="215" y1="125" x2="280" y2="125" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;line x1="340" y1="125" x2="380" y2="125" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;!-- Node dots A and B --&gt;
+          &lt;circle cx="80" cy="125" r="4.5" fill="#111827"/&gt;
+          &lt;circle cx="380" cy="125" r="4.5" fill="#111827"/&gt;
+          &lt;text x="60" y="130" font-size="15" font-weight="bold" fill="#111827"&gt;A&lt;/text&gt;
+          &lt;text x="392" y="130" font-size="15" font-weight="bold" fill="#111827"&gt;B&lt;/text&gt;
+          &lt;!-- Top Cell E1 (+ on left, - on right) --&gt;
+          &lt;line x1="185" y1="32" x2="185" y2="68" stroke="#111827" stroke-width="2.5"/&gt;
+          &lt;line x1="215" y1="40" x2="215" y2="60" stroke="#111827" stroke-width="4.5"/&gt;
+          &lt;text x="170" y="34" font-size="13" fill="#dc2626"&gt;+&lt;/text&gt;
+          &lt;text x="220" y="34" font-size="13" fill="#2563eb"&gt;&amp;minus;&lt;/text&gt;
+          &lt;text x="175" y="22" font-size="13" fill="#111827"&gt;&amp;#x2130;&amp;#x2081; = 12 V&lt;/text&gt;
+          &lt;!-- Top internal resistor r1 --&gt;
+          &lt;polyline points="280,50 285,42 295,58 305,42 315,58 325,42 335,58 340,50" fill="none" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;text x="292" y="32" font-size="13" fill="#111827"&gt;r&amp;#x2081; = 3 &amp;#x03A9;&lt;/text&gt;
+          &lt;!-- Middle Cell E2 (- on left, + on right) --&gt;
+          &lt;line x1="185" y1="115" x2="185" y2="135" stroke="#111827" stroke-width="4.5"/&gt;
+          &lt;line x1="215" y1="107" x2="215" y2="143" stroke="#111827" stroke-width="2.5"/&gt;
+          &lt;text x="170" y="109" font-size="13" fill="#2563eb"&gt;&amp;minus;&lt;/text&gt;
+          &lt;text x="220" y="109" font-size="13" fill="#dc2626"&gt;+&lt;/text&gt;
+          &lt;text x="175" y="97" font-size="13" fill="#111827"&gt;&amp;#x2130;&amp;#x2082; = 6 V&lt;/text&gt;
+          &lt;!-- Middle internal resistor r2 --&gt;
+          &lt;polyline points="280,125 285,117 295,133 305,117 315,133 325,117 335,133 340,125" fill="none" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;text x="292" y="107" font-size="13" fill="#111827"&gt;r&amp;#x2082; = 6 &amp;#x03A9;&lt;/text&gt;
+          &lt;!-- Bottom resistor R = 2 ohm (replace line segment 200 to 260) --&gt;
+          &lt;rect x="195" y="190" width="70" height="20" fill="#ffffff" stroke="none"/&gt;
+          &lt;polyline points="195,200 201,192 211,208 221,192 231,208 241,192 251,208 261,200" fill="none" stroke="#1f2937" stroke-width="2"/&gt;
+          &lt;text x="206" y="228" font-size="13" fill="#111827"&gt;R = 2 &amp;#x03A9;&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the circuit diagram, three parallel branches connect nodes \(A\) and \(B\). The top branch contains a cell of emf \(\mathcal{E}_1 = 12\,\text{V}\) with its positive terminal connected toward node \(A\) and internal resistance \(r_1 = 3\,\Omega\). The middle branch contains a cell of emf \(\mathcal{E}_2 = 6\,\text{V}\) with its negative terminal connected toward node \(A\) (positive terminal toward node \(B\)) and internal resistance \(r_2 = 6\,\Omega\). The bottom branch contains a resistor \(R = 2\,\Omega\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Choose node \(B\) as the reference node with potential \(V_B = 0\,\text{V}\), and let the potential at node \(A\) be \(V_A\). Currents leaving node \(A\) are taken as positive in Kirchhoff's Current Law (KCL).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law at node \(A\), the sum of currents leaving node \(A\) through the three branches is zero:
+      \[\frac{V_A - \mathcal{E}_1}{r_1} + \frac{V_A + \mathcal{E}_2}{r_2} + \frac{V_A}{R} = 0\]
+      The current through the external resistor \(R\) is \(I_R = \frac{|V_A - V_B|}{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the given values into the nodal equation:
+      \[\frac{V_A - 12}{3} + \frac{V_A + 6}{6} + \frac{V_A}{2} = 0\]
+      Multiply throughout by \(6\,\Omega\):
+      \[2(V_A - 12) + (V_A + 6) + 3V_A = 0\]
+      \[2V_A - 24 + V_A + 6 + 3V_A = 0\]
+      \[6V_A - 18 = 0 \implies V_A = 3\,\text{V}\]
+      Therefore, the potential difference across the \(2\,\Omega\) resistor is \(V_A - V_B = 3\,\text{V}\), and the current through it is:
+      \[I_R = \frac{3\,\text{V}}{2\,\Omega} = 1.5\,\text{A}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the branch currents: the top cell supplies \(I_1 = \frac{12 - 3}{3} = 3.0\,\text{A}\) into node \(A\), while \(I_2 = \frac{3 - (-6)}{6} = 1.5\,\text{A}\) flows from \(A\) to \(B\) through the middle branch and \(1.5\,\text{A}\) flows through \(R\), satisfying \(3.0\,\text{A} = 1.5\,\text{A} + 1.5\,\text{A}\). Thus, the steady electric current through the \(2\,\Omega\) resistor is \(1.5\,\text{A}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(3.0\,\text{A}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(1.5\,\text{A}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4.5\,\text{A}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2.0\,\text{A}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-current-electricity</text>
+      </tag>
+      <tag>
+        <text>typology:diagram-image</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:circuit</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECB_Q02 - Maximum power from mixed grouping of cells</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A battery is constructed using \(36\) identical cells, each having an electromotive force of \(2\,\text{V}\) and an internal resistance of \(0.5\,\Omega\). The cells are arranged in \(m\) identical parallel rows, each containing \(n\) cells connected in series (\(mn = 36\)). This battery is connected across an external load resistor \(R = 2\,\Omega\). Calculate the maximum possible power (in \(\text{W}\)) that can be dissipated in the external resistor \(R\) by choosing \(m\) and \(n\) appropriately.&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total number of cells \(N = mn = 36\), emf of each cell \(\mathcal{E} = 2\,\text{V}\), internal resistance of each cell \(r = 0.5\,\Omega\), and external resistance \(R = 2\,\Omega\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All cells in each series row are oriented with the same polarity, and all \(m\) rows are connected in parallel with identical polarity across the external resistor \(R\). Both \(m\) and \(n\) must be positive integers.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a mixed grouping of \(m\) parallel rows of \(n\) series cells, the equivalent emf is \(\mathcal{E}_{\text{eq}} = n\mathcal{E}\) and the equivalent internal resistance is \(r_{\text{eq}} = \frac{nr}{m}\). The current through the external resistor is:
+      \[I = \frac{n\mathcal{E}}{R + \frac{nr}{m}}\]
+      The power dissipated in \(R\) is \(P = I^2 R\). Since \(R\) is fixed, \(P\) is maximum when \(I\) is maximum, which occurs when the external resistance equals the equivalent internal resistance:
+      \[R = \frac{nr}{m}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the maximum power transfer condition \(R = \frac{nr}{m}\):
+      \[2 = \frac{n(0.5)}{m} \implies n = 4m\]
+      Substitute \(n = 4m\) into \(mn = 36\):
+      \[m(4m) = 36 \implies m^2 = 9 \implies m = 3\]
+      Then \(n = 4(3) = 12\). Both \(m = 3\) and \(n = 12\) are positive integers.
+      Now compute the equivalent emf and equivalent internal resistance:
+      \[\mathcal{E}_{\text{eq}} = 12 \times 2\,\text{V} = 24\,\text{V}\]
+      \[r_{\text{eq}} = \frac{12 \times 0.5\,\Omega}{3} = 2\,\Omega\]
+      The maximum current through \(R\) is:
+      \[I_{\text{max}} = \frac{24\,\text{V}}{2\,\Omega + 2\,\Omega} = 6\,\text{A}\]
+      The maximum power dissipated in the external resistor \(R\) is:
+      \[P_{\text{max}} = I_{\text{max}}^2 R = (6\,\text{A})^2 \times 2\,\Omega = 72\,\text{W}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check units: \(\text{A}^2 \cdot \Omega = \text{W}\). Also, \(P_{\text{max}} = \frac{\mathcal{E}_{\text{eq}}^2}{4R} = \frac{24^2}{4 \times 2} = \frac{576}{8} = 72\,\text{W}\). The maximum power dissipated is \(72\,\text{W}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>72</text>
+      <tolerance>0.1</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-current-electricity</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECA_Q03 - Conversion of galvanometer into ammeter and voltmeter</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A moving coil galvanometer has a coil resistance \(G = 99\,\Omega\) and shows full-scale deflection for a current \(I_g = 10\,\text{mA}\). What shunt resistance \(S\) is required to convert this galvanometer into an ammeter of range \(0\text{--}1\,\text{A}\), and what series resistance \(R_s\) is required to convert the original galvanometer into a voltmeter of range \(0\text{--}10\,\text{V}\)?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Galvanometer resistance \(G = 99\,\Omega\), full-scale deflection current \(I_g = 10\,\text{mA} = 0.01\,\text{A}\), desired ammeter range \(I = 1\,\text{A}\), and desired voltmeter range \(V = 10\,\text{V}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For conversion to an ammeter, the shunt resistor \(S\) is connected in parallel with the galvanometer coil. For conversion to a voltmeter, the high resistance \(R_s\) is connected in series with the galvanometer coil.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For the ammeter, the potential difference across the galvanometer equals that across the shunt:
+      \[I_g G = (I - I_g) S \implies S = \frac{I_g G}{I - I_g}\]
+      For the voltmeter, by Ohm's law:
+      \[V = I_g (G + R_s) \implies R_s = \frac{V}{I_g} - G\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the shunt resistance \(S\):
+      \[S = \frac{0.01\,\text{A} \times 99\,\Omega}{1\,\text{A} - 0.01\,\text{A}} = \frac{0.99}{0.99}\,\Omega = 1\,\Omega\]
+      Calculate the series resistance \(R_s\):
+      \[R_s = \frac{10\,\text{V}}{0.01\,\text{A}} - 99\,\Omega = 1000\,\Omega - 99\,\Omega = 901\,\Omega\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(S = 1\,\Omega\) and \(R_s = 901\,\Omega\) are dimensionally consistent and physically reasonable (\(S \ll G\) for an ammeter and \(R_s \gg G\) for a voltmeter). Thus, the required resistances are \(S = 1\,\Omega\) and \(R_s = 901\,\Omega\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(S = 0.99\,\Omega\) and \(R_s = 1000\,\Omega\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(S = 1\,\Omega\) and \(R_s = 1099\,\Omega\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(S = 1\,\Omega\) and \(R_s = 901\,\Omega\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(S = 0.99\,\Omega\) and \(R_s = 901\,\Omega\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECA_Q04 - Heat dissipated in loop from B-t graph</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A rigid square conducting loop of side \(a = 10\,\text{cm}\) and total electrical resistance \(R = 2\,\Omega\) is placed in a spatially uniform magnetic field directed perpendicular to the plane of the loop. The magnetic field \(B(t)\) varies with time \(t\) as shown in the graph below. Calculate the total thermal energy (Joule heat) dissipated in the loop during the time interval from \(t = 0\) to \(t = 6\,\text{s}\).&lt;/p&gt;
+      &lt;div style="text-align:center;margin:12px 0;"&gt;
+        &lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="420" height="230" style="max-width:100%;height:auto;font-family:Arial,sans-serif;"&gt;
+          &lt;!-- Grid lines --&gt;
+          &lt;line x1="70" y1="45" x2="390" y2="45" stroke="#e5e7eb" stroke-width="1"/&gt;
+          &lt;line x1="70" y1="185" x2="390" y2="185" stroke="#e5e7eb" stroke-width="1"/&gt;
+          &lt;line x1="170" y1="25" x2="170" y2="205" stroke="#e5e7eb" stroke-width="1"/&gt;
+          &lt;line x1="270" y1="25" x2="270" y2="205" stroke="#e5e7eb" stroke-width="1"/&gt;
+          &lt;line x1="370" y1="25" x2="370" y2="205" stroke="#e5e7eb" stroke-width="1"/&gt;
+          &lt;!-- Axes --&gt;
+          &lt;line x1="70" y1="115" x2="405" y2="115" stroke="#111827" stroke-width="2"/&gt;
+          &lt;polygon points="405,115 397,111 397,119" fill="#111827"/&gt;
+          &lt;line x1="70" y1="210" x2="70" y2="20" stroke="#111827" stroke-width="2"/&gt;
+          &lt;polygon points="70,20 66,28 74,28" fill="#111827"/&gt;
+          &lt;!-- Axis Labels --&gt;
+          &lt;text x="412" y="120" font-size="13" font-weight="bold" fill="#111827"&gt;t (s)&lt;/text&gt;
+          &lt;text x="30" y="22" font-size="13" font-weight="bold" fill="#111827"&gt;B (T)&lt;/text&gt;
+          &lt;!-- Y ticks --&gt;
+          &lt;line x1="65" y1="45" x2="75" y2="45" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="36" y="50" font-size="12" fill="#111827"&gt;0.4&lt;/text&gt;
+          &lt;text x="54" y="129" font-size="12" fill="#111827"&gt;0&lt;/text&gt;
+          &lt;line x1="65" y1="185" x2="75" y2="185" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="28" y="190" font-size="12" fill="#111827"&gt;&amp;minus;0.4&lt;/text&gt;
+          &lt;!-- X ticks --&gt;
+          &lt;line x1="170" y1="110" x2="170" y2="120" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="166" y="134" font-size="12" fill="#111827"&gt;2&lt;/text&gt;
+          &lt;line x1="270" y1="110" x2="270" y2="120" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="266" y="134" font-size="12" fill="#111827"&gt;4&lt;/text&gt;
+          &lt;line x1="370" y1="110" x2="370" y2="120" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="366" y="134" font-size="12" fill="#111827"&gt;6&lt;/text&gt;
+          &lt;!-- Graph curve --&gt;
+          &lt;polyline points="70,115 170,45 270,45 370,185" fill="none" stroke="#2563eb" stroke-width="3"/&gt;
+          &lt;circle cx="70" cy="115" r="3.5" fill="#2563eb"/&gt;
+          &lt;circle cx="170" cy="45" r="3.5" fill="#2563eb"/&gt;
+          &lt;circle cx="270" cy="45" r="3.5" fill="#2563eb"/&gt;
+          &lt;circle cx="370" cy="185" r="3.5" fill="#2563eb"/&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Side of the square loop \(a = 10\,\text{cm} = 0.1\,\text{m}\), resistance \(R = 2\,\Omega\). From the \(B\)-\(t\) graph: \(B(t)\) increases linearly from \(0\) to \(0.4\,\text{T}\) during \(0 \le t \le 2\,\text{s}\), remains constant at \(0.4\,\text{T}\) during \(2\,\text{s} \le t \le 4\,\text{s}\), and decreases linearly from \(+0.4\,\text{T}\) to \(-0.4\,\text{T}\) during \(4\,\text{s} \le t \le 6\,\text{s}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The magnetic field is uniform over the loop area \(A = a^2\) and perpendicular to the plane of the loop, so the magnetic flux is \(\Phi_B(t) = B(t) A\). Since Joule heating depends on \(I^2\), it is always non-negative regardless of the direction of induced current.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Faraday's law, the magnitude of the induced emf is \(|\mathcal{E}| = \left|\frac{d\Phi_B}{dt}\right| = A\left|\frac{dB}{dt}\right|\). The induced current magnitude is \(I = \frac{|\mathcal{E}|}{R}\), and the heat dissipated over an interval \(\Delta t\) of constant current is \(H = I^2 R \Delta t\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The area of the loop is \(A = (0.1\,\text{m})^2 = 10^{-2}\,\text{m}^2\).&lt;br/&gt;
+      For \(0 \le t \le 2\,\text{s}\):
+      \[\left|\frac{dB}{dt}\right|_1 = \frac{0.4 - 0}{2} = 0.2\,\text{T/s}\]
+      \[|\mathcal{E}_1| = 10^{-2} \times 0.2 = 2 \times 10^{-3}\,\text{V}, \quad I_1 = \frac{2 \times 10^{-3}}{2} = 10^{-3}\,\text{A}\]
+      \[H_1 = I_1^2 R \Delta t_1 = (10^{-3})^2 \times 2 \times 2 = 4 \times 10^{-6}\,\text{J} = 4\,\mu\text{J}\]
+      For \(2\,\text{s} \le t \le 4\,\text{s}\): \(\frac{dB}{dt} = 0\), so \(I_2 = 0\) and \(H_2 = 0\).&lt;br/&gt;
+      For \(4\,\text{s} \le t \le 6\,\text{s}\):
+      \[\left|\frac{dB}{dt}\right|_3 = \frac{|-0.4 - 0.4|}{2} = 0.4\,\text{T/s}\]
+      \[|\mathcal{E}_3| = 10^{-2} \times 0.4 = 4 \times 10^{-3}\,\text{V}, \quad I_3 = \frac{4 \times 10^{-3}}{2} = 2 \times 10^{-3}\,\text{A}\]
+      \[H_3 = I_3^2 R \Delta t_3 = (2 \times 10^{-3})^2 \times 2 \times 2 = 16 \times 10^{-6}\,\text{J} = 16\,\mu\text{J}\]
+      Total heat dissipated:
+      \[H_{\text{total}} = H_1 + H_2 + H_3 = 4\,\mu\text{J} + 0 + 16\,\mu\text{J} = 20\,\mu\text{J}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking units: \(\text{A}^2 \cdot \Omega \cdot \text{s} = \text{J}\). Note that doubling the slope doubles the current and quadruples the heating rate for the same duration (\(16\,\mu\text{J} = 4 \times 4\,\mu\text{J}\)). Thus, the total thermal energy dissipated is \(20\,\mu\text{J}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(8\,\mu\text{J}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(12\,\mu\text{J}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(0\,\mu\text{J}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(20\,\mu\text{J}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text>
+      </tag>
+      <tag>
+        <text>typology:diagram-image</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:graph</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECB_Q05 - Average power in a series LCR circuit</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A series \(LCR\) circuit consists of a resistor \(R = 80\,\Omega\), an inductor \(L = 0.2\,\text{H}\), and a capacitor \(C = 50\,\mu\text{F}\). The circuit is connected across an alternating voltage source of RMS voltage \(V_{\text{rms}} = 200\,\text{V}\) and angular frequency \(\omega = 500\,\text{rad/s}\). Calculate the average power (in \(\text{W}\)) dissipated in the circuit.&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Resistance \(R = 80\,\Omega\), inductance \(L = 0.2\,\text{H}\), capacitance \(C = 50\,\mu\text{F} = 50 \times 10^{-6}\,\text{F}\), RMS supply voltage \(V_{\text{rms}} = 200\,\text{V}\), and angular frequency \(\omega = 500\,\text{rad/s}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The inductor and capacitor are ideal (purely reactive), so all average power dissipation occurs in the resistor \(R\) during steady-state sinusoidal operation.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The inductive and capacitive reactances are:
+      \[X_L = \omega L, \qquad X_C = \frac{1}{\omega C}\]
+      The impedance of the series \(LCR\) circuit is:
+      \[Z = \sqrt{R^2 + (X_L - X_C)^2}\]
+      The RMS current is \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\), and the average power dissipated is \(P = I_{\text{rms}}^2 R\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the reactances:
+      \[X_L = 500\,\text{rad/s} \times 0.2\,\text{H} = 100\,\Omega\]
+      \[X_C = \frac{1}{500\,\text{rad/s} \times 50 \times 10^{-6}\,\text{F}} = \frac{1}{2.5 \times 10^{-2}}\,\Omega = 40\,\Omega\]
+      Compute the impedance:
+      \[Z = \sqrt{80^2 + (100 - 40)^2} = \sqrt{80^2 + 60^2} = \sqrt{6400 + 3600} = 100\,\Omega\]
+      Compute the RMS current and average power:
+      \[I_{\text{rms}} = \frac{200\,\text{V}}{100\,\Omega} = 2\,\text{A}\]
+      \[P = I_{\text{rms}}^2 R = (2\,\text{A})^2 \times 80\,\Omega = 320\,\text{W}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using \(P = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 2 \times \frac{80}{100} = 320\,\text{W}\) gives the same result. The average power dissipated in the circuit is \(320\,\text{W}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>320</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECA_Q06 - Displacement current and electromagnetic spectrum</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Given below are two statements regarding electromagnetic waves and Maxwell's displacement current:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; During the charging of a parallel-plate capacitor by a steady conduction current \(I\) in the connecting wires, the displacement current across the space between the capacitor plates is equal to \(I\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In vacuum, ultraviolet rays have a longer wavelength than infrared rays.&lt;/p&gt;
+      &lt;p&gt;In the light of the above statements, choose the correct answer from the options given below.&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Maxwell's displacement current is given by \(i_d = \varepsilon_0 \frac{d\Phi_E}{dt}\), which ensures continuity of total current in a circuit containing a charging capacitor. The electromagnetic spectrum orders radiations by wavelength and frequency according to \(c = \nu\lambda\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Statement&lt;/strong&gt;&lt;br/&gt;Between the plates of a charging parallel-plate capacitor of area \(A\), the electric field is \(E = \frac{q}{\varepsilon_0 A}\), so the electric flux is \(\Phi_E = EA = \frac{q}{\varepsilon_0}\). Differentiating with respect to time gives \(i_d = \varepsilon_0 \frac{d\Phi_E}{dt} = \frac{dq}{dt} = I\). Hence, the statement regarding displacement current equaling the conduction current is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Statement&lt;/strong&gt;&lt;br/&gt;In the electromagnetic spectrum, ultraviolet rays have higher frequency and shorter wavelength (approximately \(10^{-8}\,\text{m}\) to \(4 \times 10^{-7}\,\text{m}\)) than visible light, whereas infrared rays have lower frequency and longer wavelength (approximately \(7 \times 10^{-7}\,\text{m}\) to \(10^{-3}\,\text{m}\)) than visible light. Therefore, the statement claiming ultraviolet rays have a longer wavelength than infrared rays is incorrect.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first statement (on displacement current) is correct, while the second statement (on ultraviolet versus infrared wavelengths) is incorrect.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-15-electromagnetic-waves</text>
+      </tag>
+      <tag>
+        <text>typology:statement-based-2</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q07 - Thin transparent sheet in Young's double-slit experiment</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;In a Young's double-slit experiment performed in air using monochromatic light of wavelength \(\lambda = 500\,\text{nm}\), the slit separation is \(d = 1.0\,\text{mm}\) and the screen is placed at a distance \(D = 1.0\,\text{m}\) from the slits. The maximum intensity on the screen is \(I_0\). A thin transparent sheet of thickness \(t = 2.25\,\mu\text{m}\) and refractive index \(\mu = 1.5\) is now placed in front of one of the slits. What is the resulting intensity at the geometrical centre of the screen, and by what distance does the central bright fringe shift?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Wavelength \(\lambda = 500\,\text{nm} = 5.0 \times 10^{-7}\,\text{m}\), slit separation \(d = 1.0\,\text{mm} = 1.0 \times 10^{-3}\,\text{m}\), screen distance \(D = 1.0\,\text{m}\), maximum intensity \(I_0\), sheet thickness \(t = 2.25\,\mu\text{m} = 2.25 \times 10^{-6}\,\text{m}\), and refractive index \(\mu = 1.5\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The two slits are illuminated coherently with equal amplitude, and \(D \gg d\) so the standard small-angle paraxial interference formulas apply.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Introducing a sheet of thickness \(t\) and refractive index \(\mu\) in front of one slit introduces an extra optical path difference \(\Delta x = (\mu - 1)t\). The fringe width is \(\beta = \frac{\lambda D}{d}\), and the shift of the central maximum is:
+      \[\Delta y = \frac{D}{d}(\mu - 1)t = \frac{\Delta x}{\lambda}\beta\]
+      The phase difference at the geometrical centre is \(\phi = \frac{2\pi}{\lambda}\Delta x\), and the intensity there is:
+      \[I = I_0 \cos^2\left(\frac{\phi}{2}\right)\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the optical path difference introduced by the sheet:
+      \[\Delta x = (1.5 - 1) \times 2.25 \times 10^{-6}\,\text{m} = 1.125 \times 10^{-6}\,\text{m} = 1125\,\text{nm}\]
+      Express \(\Delta x\) in terms of \(\lambda\):
+      \[\frac{\Delta x}{\lambda} = \frac{1125\,\text{nm}}{500\,\text{nm}} = 2.25\]
+      Calculate the fringe width:
+      \[\beta = \frac{5.0 \times 10^{-7}\,\text{m} \times 1.0\,\text{m}}{1.0 \times 10^{-3}\,\text{m}} = 5.0 \times 10^{-4}\,\text{m} = 0.50\,\text{mm}\]
+      Therefore, the shift of the central bright fringe is:
+      \[\Delta y = 2.25 \times 0.50\,\text{mm} = 1.125\,\text{mm}\]
+      Calculate the phase difference and intensity at the geometrical centre:
+      \[\phi = 2\pi(2.25) = 4.5\pi\]
+      \[I = I_0 \cos^2\left(\frac{4.5\pi}{2}\right) = I_0 \cos^2\left(2\pi + \frac{\pi}{4}\right) = I_0 \left(\frac{1}{\sqrt{2}}\right)^2 = \frac{I_0}{2}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(2.25\) fringe widths correspond to an odd quarter-integer shift, the intensity at the centre is halfway between \(0\) and \(I_0\), i.e., \(\frac{I_0}{2}\), and the central maximum shifts by \(1.125\,\text{mm}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Intensity \(= \frac{I_0}{2}\), shift \(= 1.125\,\text{mm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Intensity \(= 0\), shift \(= 1.125\,\text{mm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Intensity \(= \frac{I_0}{2}\), shift \(= 2.25\,\text{mm}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Intensity \(= \frac{I_0}{4}\), shift \(= 1.50\,\text{mm}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-16-optics</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q08 - Polarization of light at Brewster's angle</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Unpolarized light travelling in air is incident on a smooth, flat glass surface at the polarizing angle (Brewster's angle). Which of the following statements accurately describes the reflected and refracted light?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Brewster's law, when unpolarized light is incident on a dielectric interface at the polarizing angle \(i_B\) such that \(\tan i_B = \mu\), the reflected ray and the refracted ray are mutually perpendicular.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Field Oscillations&lt;/strong&gt;&lt;br/&gt;At Brewster's angle, the electric field oscillations of the refracted wave that lie in the plane of incidence are directed along the direction of the reflected ray. Since electromagnetic waves are transverse, oscillating dipoles cannot radiate energy along their axis of oscillation, so the component with electric field parallel to the plane of incidence is absent in the reflected beam.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application to Reflected and Refracted Rays&lt;/strong&gt;&lt;br/&gt;Consequently, the reflected light is completely plane-polarized with its electric field vector perpendicular to the plane of incidence, while the refracted light remains partially polarized (containing both components, enriched in the parallel component). The angle between the reflected and refracted rays is \(90^\circ\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The reflected ray is completely plane-polarized perpendicular to the plane of incidence, and the reflected and refracted rays are perpendicular to each other.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Both the reflected and refracted rays are completely plane-polarized, and they are parallel to each other.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;The reflected ray is completely plane-polarized with its electric field perpendicular to the plane of incidence, and the angle between the reflected and refracted rays is \(90^\circ\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;The refracted ray is completely plane-polarized with its electric field parallel to the plane of incidence, while the reflected ray is unpolarized.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;The reflected ray is completely plane-polarized with its electric field parallel to the plane of incidence, and the angle between the reflected and refracted rays is \(45^\circ\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-16-optics</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECA_Q09 - Stopping potential versus frequency graph</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;The graph below shows the variation of stopping potential \(V_0\) with the frequency \(\nu\) of incident radiation for two photosensitive metals, Metal A and Metal B. Using Planck's constant \(h = 6.6 \times 10^{-34}\,\text{J}\cdot\text{s}\) and elementary charge \(e = 1.6 \times 10^{-19}\,\text{C}\), determine the difference in their work functions, \(\phi_B - \phi_A\) (in \(\text{eV}\)).&lt;/p&gt;
+      &lt;div style="text-align:center;margin:12px 0;"&gt;
+        &lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230" width="410" height="220" style="max-width:100%;height:auto;font-family:Arial,sans-serif;"&gt;
+          &lt;!-- Axes --&gt;
+          &lt;line x1="65" y1="185" x2="395" y2="185" stroke="#111827" stroke-width="2"/&gt;
+          &lt;polygon points="395,185 387,181 387,189" fill="#111827"/&gt;
+          &lt;line x1="65" y1="190" x2="65" y2="25" stroke="#111827" stroke-width="2"/&gt;
+          &lt;polygon points="65,25 61,33 69,33" fill="#111827"/&gt;
+          &lt;!-- Axis labels --&gt;
+          &lt;text x="275" y="216" font-size="13" font-weight="bold" fill="#111827"&gt;&amp;#x03BD; (&amp;times; 10&amp;#x00B9;&amp;#x2074; Hz)&lt;/text&gt;
+          &lt;text x="14" y="34" font-size="13" font-weight="bold" fill="#111827"&gt;V&amp;#x2080; (V)&lt;/text&gt;
+          &lt;!-- Ticks on x-axis: 0 at 65, scale 25px per 1e14 Hz --&gt;
+          &lt;text x="50" y="198" font-size="12" fill="#111827"&gt;0&lt;/text&gt;
+          &lt;line x1="165" y1="180" x2="165" y2="190" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="161" y="204" font-size="12" fill="#111827"&gt;4&lt;/text&gt;
+          &lt;line x1="265" y1="180" x2="265" y2="190" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="261" y="204" font-size="12" fill="#111827"&gt;8&lt;/text&gt;
+          &lt;line x1="365" y1="180" x2="365" y2="190" stroke="#111827" stroke-width="1.5"/&gt;
+          &lt;text x="357" y="204" font-size="12" fill="#111827"&gt;12&lt;/text&gt;
+          &lt;!-- Parallel lines for Metal A (starts at 4 -&gt; x=165, y=185 to x=365, y=45) and Metal B (starts at 8 -&gt; x=265, y=185 to x=365, y=115) --&gt;
+          &lt;line x1="165" y1="185" x2="365" y2="45" stroke="#2563eb" stroke-width="3"/&gt;
+          &lt;line x1="265" y1="185" x2="365" y2="115" stroke="#dc2626" stroke-width="3"/&gt;
+          &lt;circle cx="165" cy="185" r="3.5" fill="#2563eb"/&gt;
+          &lt;circle cx="265" cy="185" r="3.5" fill="#dc2626"/&gt;
+          &lt;!-- Labels for lines --&gt;
+          &lt;text x="242" y="96" font-size="13" font-weight="bold" fill="#2563eb"&gt;Metal A&lt;/text&gt;
+          &lt;text x="330" y="156" font-size="13" font-weight="bold" fill="#dc2626"&gt;Metal B&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the \(V_0\)-\(\nu\) graph, the threshold frequencies (horizontal intercepts where \(V_0 = 0\)) are \(\nu_{0A} = 4 \times 10^{14}\,\text{Hz}\) for Metal A and \(\nu_{0B} = 8 \times 10^{14}\,\text{Hz}\) for Metal B. We are given \(h = 6.6 \times 10^{-34}\,\text{J}\cdot\text{s}\) and \(e = 1.6 \times 10^{-19}\,\text{C}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Einstein's photoelectric equation holds linearly above the threshold frequency for both metals, with identical slope \(\frac{h}{e}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;According to Einstein's photoelectric equation:
+      \[eV_0 = h\nu - \phi\]
+      At the threshold frequency \(\nu_0\), \(V_0 = 0\), so the work function is \(\phi = h\nu_0\). In electron-volts (\(\text{eV}\)), the difference in work functions is:
+      \[\phi_B - \phi_A = \frac{h(\nu_{0B} - \nu_{0A})}{e}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the values from the graph:
+      \[\nu_{0B} - \nu_{0A} = (8 - 4) \times 10^{14}\,\text{Hz} = 4 \times 10^{14}\,\text{Hz}\]
+      \[\phi_B - \phi_A = \frac{6.6 \times 10^{-34}\,\text{J}\cdot\text{s} \times 4 \times 10^{14}\,\text{s}^{-1}}{1.6 \times 10^{-19}\,\text{C}}\]
+      \[\phi_B - \phi_A = \frac{26.4 \times 10^{-20}}{1.6 \times 10^{-19}}\,\text{eV} = \frac{2.64}{1.6}\,\text{eV} = 1.65\,\text{eV}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking orders of magnitude: \(h/e \approx 4.125 \times 10^{-15}\,\text{V}\cdot\text{s}\), and multiplying by \(4 \times 10^{14}\,\text{Hz}\) gives \(1.65\,\text{eV}\). Thus, \(\phi_B - \phi_A = 1.65\,\text{eV}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(3.30\,\text{eV}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(0.83\,\text{eV}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2.48\,\text{eV}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(1.65\,\text{eV}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-17-dual-nature-of-matter-and-radiation</text>
+      </tag>
+      <tag>
+        <text>typology:diagram-image</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:graph</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECA_Q10 - Hydrogen spectrum and nuclear physics statements</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Consider the following three statements regarding atomic spectra and nuclear structure:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In the hydrogen atom spectrum, the shortest wavelength of the Lyman series is equal to one-fourth of the shortest wavelength of the Balmer series.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; The radius \(R\) of an atomic nucleus of mass number \(A\) is proportional to \(A^{1/3}\), which implies that nuclear matter density is approximately independent of \(A\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; When a heavy nucleus such as \({}^{235}_{92}\text{U}\) undergoes nuclear fission into two medium-mass fragments, the binding energy per nucleon of the fragments is smaller than that of the parent nucleus.&lt;/p&gt;
+      &lt;p&gt;Which of the statements given above is/are correct?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Hydrogen spectral series wavelengths follow the Rydberg formula \(\frac{1}{\lambda} = R_H \left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)\). Nuclear radii follow \(R = R_0 A^{1/3}\), and nuclear reactions release energy when products have higher binding energy per nucleon than reactants.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Statement&lt;/strong&gt;&lt;br/&gt;The shortest wavelength in any series corresponds to the series limit (\(n_2 \to \infty\)). For the Lyman series (\(n_1 = 1\)), \(\frac{1}{\lambda_{\text{min, L}}} = R_H\left(1 - 0\right) = R_H\), so \(\lambda_{\text{min, L}} = \frac{1}{R_H}\). For the Balmer series (\(n_1 = 2\)), \(\frac{1}{\lambda_{\text{min, B}}} = R_H\left(\frac{1}{4} - 0\right) = \frac{R_H}{4}\), so \(\lambda_{\text{min, B}} = \frac{4}{R_H}\). Thus \(\lambda_{\text{min, L}} = \frac{1}{4}\lambda_{\text{min, B}}\), making the hydrogen spectrum statement correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Statement&lt;/strong&gt;&lt;br/&gt;Since nuclear volume \(V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A\) is directly proportional to the mass number \(A\), and the nuclear mass is approximately \(A m_p\), the nuclear density \(\rho \approx \frac{A m_p}{\frac{4}{3}\pi R_0^3 A} = \frac{3 m_p}{4\pi R_0^3}\) is independent of \(A\). Hence, the nuclear density statement is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Evaluation of the Third Statement&lt;/strong&gt;&lt;br/&gt;On the binding energy per nucleon curve, medium-mass nuclei (\(A \approx 50\text{--}140\)) lie near the peak of the curve (around \(8.5\,\text{MeV}\)), whereas heavy nuclei like \({}^{235}_{92}\text{U}\) have a lower binding energy per nucleon (around \(7.6\,\text{MeV}\)). Therefore, the fission fragments are more tightly bound and have a &lt;em&gt;greater&lt;/em&gt; binding energy per nucleon than the parent nucleus, which accounts for the energy released. Thus, the fission binding energy statement is incorrect.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the statements on the hydrogen spectrum series limits and nuclear density are correct, while the statement on fission binding energy is incorrect.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Only Statements I and II are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Only Statements II and III are correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Only Statement I is correct.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;All three statements I, II, and III are correct.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-18-atoms-and-nuclei</text>
+      </tag>
+      <tag>
+        <text>typology:statement-based-3</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECA_Q11 - Matching laboratory experiments with measurements</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Match each experimental apparatus or method in the left column with its corresponding measurement or application in the right column:&lt;/p&gt;
+      &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;max-width:720px;margin:8px 0;"&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;
+            &lt;th style="text-align:left;"&gt;Apparatus / Method&lt;/th&gt;
+            &lt;th style="text-align:left;"&gt;Measurement / Application&lt;/th&gt;
+          &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(P) Vernier calipers&lt;/td&gt;
+            &lt;td&gt;(1) Speed of sound in air at room temperature&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(Q) Resonance tube&lt;/td&gt;
+            &lt;td&gt;(2) Reverse breakdown voltage&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(R) Half-deflection method&lt;/td&gt;
+            &lt;td&gt;(3) Internal diameter and depth of a cylindrical vessel&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(S) Zener diode characteristics&lt;/td&gt;
+            &lt;td&gt;(4) Resistance and figure of merit of a galvanometer&lt;/td&gt;
+          &lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+      &lt;p&gt;Choose the correct matching from the options below.&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each standard physics laboratory apparatus or method is designed around a specific physical principle and target measurement.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Pair&lt;/strong&gt;&lt;br/&gt;Vernier calipers are equipped with internal jaws and a depth probe in addition to external jaws, enabling precise measurement of the internal diameter and depth of a cylindrical vessel.&lt;br/&gt;
+      A resonance tube uses a vibrating tuning fork over an adjustable air column to locate consecutive resonance lengths, allowing determination of the wavelength and hence the speed of sound in air at room temperature.&lt;br/&gt;
+      The half-deflection method uses a high series resistance and a variable parallel shunt resistance with a galvanometer to determine both the galvanometer coil resistance and its figure of merit.&lt;br/&gt;
+      Plotting the reverse-bias \(I\)-\(V\) characteristic curve of a Zener diode identifies the sharp rise in reverse current at the reverse breakdown voltage.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, Vernier calipers match internal diameter and depth measurement; the resonance tube matches speed of sound in air; the half-deflection method matches galvanometer resistance and figure of merit; and Zener diode characteristics match reverse breakdown voltage.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;P-3, Q-4, R-1, S-2&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;P-1, Q-3, R-4, S-2&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;P-3, Q-1, R-4, S-2&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;P-4, Q-1, R-2, S-3&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:physics</text>
+      </tag>
+      <tag>
+        <text>section:physics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-20-experimental-skills</text>
+      </tag>
+      <tag>
+        <text>typology:match-list-multichoice</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:table</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

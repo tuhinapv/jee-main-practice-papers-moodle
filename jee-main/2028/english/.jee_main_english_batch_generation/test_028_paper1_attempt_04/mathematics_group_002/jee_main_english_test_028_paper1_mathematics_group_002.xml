@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_CH008_Q01 - Definite integral of x sin x over cosine</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral \(I = \displaystyle\int_{0}^{\pi} \frac{x \sin x}{1 + 3\cos^2 x}\,dx\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \displaystyle\int_{0}^{\pi} \frac{x \sin x}{1 + 3\cos^2 x}\,dx\) over the interval \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand \(\frac{x \sin x}{1 + 3\cos^2 x}\) is continuous and non-negative on \([0, \pi]\), so \(I &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. King's property of definite integrals: \(\displaystyle\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\).&lt;br/&gt;2. Even function property: \(\displaystyle\int_{-a}^{a} g(t)\,dt = 2\int_{0}^{a} g(t)\,dt\) if \(g(-t) = g(t)\).&lt;br/&gt;3. Standard integral: \(\displaystyle\int \frac{dt}{a^2 + t^2} = \frac{1}{a}\tan^{-1}\left(\frac{t}{a}\right) + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying \(\displaystyle\int_{0}^{\pi} f(x)\,dx = \int_{0}^{\pi} f(\pi - x)\,dx\) to \(I\):
+\[I = \int_{0}^{\pi} \frac{(\pi - x)\sin(\pi - x)}{1 + 3\cos^2(\pi - x)}\,dx = \int_{0}^{\pi} \frac{(\pi - x)\sin x}{1 + 3\cos^2 x}\,dx\]
+Adding the original expression for \(I\) to this transformed expression:
+\[2I = \int_{0}^{\pi} \frac{\pi \sin x}{1 + 3\cos^2 x}\,dx\]
+\[I = \frac{\pi}{2} \int_{0}^{\pi} \frac{\sin x}{1 + 3\cos^2 x}\,dx\]
+Let \(t = \cos x\), so \(dt = -\sin x\,dx\). When \(x = 0\), \(t = 1\); when \(x = \pi\), \(t = -1\). Substituting:
+\[I = \frac{\pi}{2} \int_{1}^{-1} \frac{-dt}{1 + 3t^2} = \frac{\pi}{2} \int_{-1}^{1} \frac{dt}{1 + 3t^2}\]
+Since \(\frac{1}{1 + 3t^2}\) is an even function of \(t\):
+\[I = \pi \int_{0}^{1} \frac{dt}{1 + (\sqrt{3}t)^2} = \pi \left[ \frac{1}{\sqrt{3}}\tan^{-1}(\sqrt{3}t) \right]_{0}^{1}\]
+\[I = \frac{\pi}{\sqrt{3}}\left(\tan^{-1}(\sqrt{3}) - \tan^{-1}(0)\right) = \frac{\pi}{\sqrt{3}} \cdot \frac{\pi}{3} = \frac{\pi^2}{3\sqrt{3}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is strictly positive on \((0, \pi)\), the result \(\frac{\pi^2}{3\sqrt{3}}\) is positive and dimensionally consistent. Thus, the value of the definite integral is \(\frac{\pi^2}{3\sqrt{3}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{6\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{3\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{2\pi^2}{3\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_CH008_Q02 - Symmetry property of definite integrals over symmetric interval</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: [-a, a] \to \mathbb{R}\) (where \(a &amp;gt; 0\)) be a continuous function satisfying \(f(-x) = f(x)\) for all \(x \in [-a, a]\), and let \(g: [-a, a] \to \mathbb{R}\) be a continuous function satisfying \(g(-x) + g(x) = 2\) for all \(x \in [-a, a]\). Which of the following is always equal to \(I = \displaystyle\int_{-a}^{a} f(x)g(x)\,dx\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For a continuous function \(h\) on a symmetric interval \([-a, a]\), the definite integral satisfies \(\displaystyle\int_{-a}^{a} h(x)\,dx = \int_{-a}^{a} h(-x)\,dx\). Moreover, if \(h\) is an odd function (\(h(-x) = -h(x)\)), its integral over \([-a, a]\) vanishes; if \(h\) is an even function (\(h(-x) = h(x)\)), \(\displaystyle\int_{-a}^{a} h(x)\,dx = 2\int_{0}^{a} h(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;We are given that \(f\) is an even function because \(f(-x) = f(x)\), and \(g\) satisfies \(g(-x) + g(x) = 2\). Rewriting the condition on \(g\) gives:
+\[g(-x) - 1 = -(g(x) - 1)\]
+This shows that the shifted function \(\phi(x) = g(x) - 1\) is an odd function on \([-a, a]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Expressing \(I\) using \(g(x) = 1 + \phi(x)\):
+\[I = \int_{-a}^{a} f(x)\bigl(1 + \phi(x)\bigr)\,dx = \int_{-a}^{a} f(x)\,dx + \int_{-a}^{a} f(x)\phi(x)\,dx\]
+Since \(f(x)\) is even and \(\phi(x)\) is odd, their product \(f(x)\phi(x)\) is an odd function on \([-a, a]\), so \(\displaystyle\int_{-a}^{a} f(x)\phi(x)\,dx = 0\). Because \(f(x)\) is even, \(\displaystyle\int_{-a}^{a} f(x)\,dx = 2\int_{0}^{a} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(I = 2\displaystyle\int_{0}^{a} f(x)\,dx\) always holds for every such pair of functions \(f\) and \(g\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(2\displaystyle\int_{0}^{a} f(x)\,dx\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\displaystyle\int_{0}^{a} f(x)g(x)\,dx\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\displaystyle\int_{-a}^{a} g(x)\,dx\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_CH008_Q03 - Definite integral of function defined by integral equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: (0, \infty) \to \mathbb{R}\) be a differentiable function satisfying \(\displaystyle\int_{1}^{x} f(t)\,dt = x^2 f(x) + \frac{1}{x} - 1\) for all \(x &amp;gt; 0\). Then the value of \(\displaystyle\int_{1}^{2} f(x)\,dx\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A differentiable function \(f: (0, \infty) \to \mathbb{R}\) satisfies:
+\[\int_{1}^{x} f(t)\,dt = x^2 f(x) + \frac{1}{x} - 1 \quad \forall\, x &amp;gt; 0\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), \(x^2 \neq 0\) and \(\frac{1}{x}\) is smooth and differentiable on \((0, \infty)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Newton–Leibniz differentiation formula: \(\frac{d}{dx}\displaystyle\int_{a}^{x} f(t)\,dt = f(x)\).&lt;br/&gt;2. Integrating factor method for first-order linear differential equations \(\frac{dy}{dx} + P(x)y = Q(x)\): \(\text{IF} = e^{\int P(x)\,dx}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Setting \(x = 1\) in the given relation yields:
+\[0 = 1^2 f(1) + 1 - 1 \implies f(1) = 0\]
+Differentiating both sides of the given equation with respect to \(x\):
+\[f(x) = x^2 f'(x) + 2x f(x) - \frac{1}{x^2}\]
+Rearranging into standard linear form:
+\[x^2 f'(x) + (2x - 1)f(x) = \frac{1}{x^2}\]
+\[f'(x) + \left(\frac{2}{x} - \frac{1}{x^2}\right)f(x) = \frac{1}{x^4}\]
+The integrating factor is:
+\[\text{IF} = \exp\left(\int \left(\frac{2}{x} - \frac{1}{x^2}\right)dx\right) = \exp\left(2\ln x + \frac{1}{x}\right) = x^2 e^{1/x}\]
+Multiplying the linear differential equation by \(x^2 e^{1/x}\):
+\[\frac{d}{dx}\left(x^2 e^{1/x} f(x)\right) = \frac{1}{x^2} e^{1/x}\]
+Integrating both sides with respect to \(x\) (using \(u = \frac{1}{x}\), \(du = -\frac{dx}{x^2}\)):
+\[x^2 e^{1/x} f(x) = -e^{1/x} + C\]
+Using \(f(1) = 0\):
+\[0 = -e + C \implies C = e\]
+Hence:
+\[f(x) = \frac{e^{1 - 1/x} - 1}{x^2}\]
+Now, from the original integral equation at \(x = 2\):
+\[\int_{1}^{2} f(x)\,dx = 4f(2) + \frac{1}{2} - 1 = 4\left(\frac{e^{1 - 1/2} - 1}{4}\right) - \frac{1}{2} = \sqrt{e} - 1 - \frac{1}{2} = \sqrt{e} - \frac{3}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Direct integration of \(f(x) = \frac{e^{1 - 1/x} - 1}{x^2}\) from \(1\) to \(2\) gives \(\left[e^{1 - 1/x} + \frac{1}{x}\right]_{1}^{2} = \left(\sqrt{e} + \frac{1}{2}\right) - (1 + 1) = \sqrt{e} - \frac{3}{2}\). Thus, \(\displaystyle\int_{1}^{2} f(x)\,dx = \sqrt{e} - \frac{3}{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{e} - \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(e - \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{e} - \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{e} - 1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-8-integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_SECTIONA_CH009_Q04 - First-order linear differential equation with initial condition</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \(\cos x \dfrac{dy}{dx} + y \sin x = \cos^2 x\), where \(x \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)\) and \(y(0) = 1\). Find the value of \(y\left(\dfrac{\pi}{3}\right)\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have the first-order differential equation \(\cos x \frac{dy}{dx} + y \sin x = \cos^2 x\) on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), with initial condition \(y(0) = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the open interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\cos x &amp;gt; 0\), so dividing by \(\cos x\) is valid and \(\sec x &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the solution is given by \(y \cdot (\text{IF}) = \displaystyle\int Q(x) \cdot (\text{IF})\,dx + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides by \(\cos x\):
+\[\frac{dy}{dx} + (\tan x)y = \cos x\]
+Here, \(P(x) = \tan x\) and \(Q(x) = \cos x\). The integrating factor is:
+\[\text{IF} = e^{\int \tan x\,dx} = e^{\ln(\sec x)} = \sec x\]
+Multiplying the equation by \(\sec x\):
+\[\frac{d}{dx}(y \sec x) = \cos x \cdot \sec x = 1\]
+Integrating both sides with respect to \(x\):
+\[y \sec x = x + C\]
+Applying the initial condition \(y(0) = 1\):
+\[1 \cdot \sec 0 = 0 + C \implies C = 1\]
+Thus, the particular solution is:
+\[y(x) = (x + 1)\cos x\]
+Evaluating at \(x = \frac{\pi}{3}\):
+\[y\left(\frac{\pi}{3}\right) = \left(\frac{\pi}{3} + 1\right)\cos\frac{\pi}{3} = \left(\frac{\pi + 3}{3}\right)\cdot\frac{1}{2} = \frac{\pi + 3}{6}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = (x + 1)\cos x\) gives \(y'(x) = \cos x - (x + 1)\sin x\), so \(\cos x\,y'(x) + y(x)\sin x = \cos^2 x\) and \(y(0) = 1\). Therefore, \(y\left(\frac{\pi}{3}\right) = \frac{\pi + 3}{6}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi - 3}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi + 3}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi + 6}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi + 3}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-9-differential-equations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_CH010_Q05 - Chord length intercepted by a line on a circle</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The circle \(S: x^2 + y^2 - 6x - 8y + c = 0\) intersects the straight line \(3x + 4y - 15 = 0\) at two distinct points \(A\) and \(B\). If the length of the chord \(AB\) is \(6\), find the value of \(c\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Circle equation: \(x^2 + y^2 - 6x - 8y + c = 0\).&lt;br/&gt;Line equation: \(3x + 4y - 15 = 0\).&lt;br/&gt;Chord length: \(AB = 6\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the circle to be real and intersect the line at two distinct points, we require \(r^2 &amp;gt; d^2 &amp;gt; 0\) (or \(r &amp;gt; d \ge 0\)), where \(r\) is the radius and \(d\) is the perpendicular distance from the centre to the line.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For \(x^2 + y^2 + 2gx + 2fy + c = 0\), centre is \((-g, -f)\) and radius is \(r = \sqrt{g^2 + f^2 - c}\).&lt;br/&gt;2. Distance from \((x_0, y_0)\) to \(ax + by + k = 0\) is \(d = \frac{|ax_0 + by_0 + k|}{\sqrt{a^2 + b^2}}\).&lt;br/&gt;3. Chord length \(AB = 2\sqrt{r^2 - d^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Comparing with the general circle equation, \(2g = -6 \implies g = -3\) and \(2f = -8 \implies f = -4\). Thus, the centre of \(S\) is \(O(3, 4)\), and:
+\[r^2 = (-3)^2 + (-4)^2 - c = 25 - c\]
+The perpendicular distance from \(O(3, 4)\) to the line \(3x + 4y - 15 = 0\) is:
+\[d = \frac{|3(3) + 4(4) - 15|}{\sqrt{3^2 + 4^2}} = \frac{|9 + 16 - 15|}{5} = \frac{10}{5} = 2\]
+Using the chord length formula:
+\[6 = 2\sqrt{r^2 - d^2} \implies \sqrt{r^2 - 4} = 3 \implies r^2 - 4 = 9 \implies r^2 = 13\]
+Equating the two expressions for \(r^2\):
+\[25 - c = 13 \implies c = 12\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(c = 12\), \(r = \sqrt{13} &amp;gt; 2 = d\), confirming two distinct intersection points and chord length \(2\sqrt{13 - 4} = 6\). Thus, \(c = 12\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(12\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(16\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(8\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(21\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_CH010_Q06 - Coincidence of orthocentre and circumcentre of a triangle</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a triangle \(ABC\), if the orthocentre \(H\) and the circumcentre \(O\) coincide at the same point, which of the following statements is necessarily true?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In any triangle \(ABC\), the orthocentre \(H\), centroid \(G\), and circumcentre \(O\) are collinear (forming the Euler line), and the centroid \(G\) divides the line segment \(HO\) internally in the ratio \(2 : 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;If the orthocentre \(H\) and the circumcentre \(O\) coincide (\(H = O\)), then the point dividing \(HO\) in the ratio \(2 : 1\) must also coincide with them, meaning \(H = G = O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Because \(H = G\), each altitude of \(\triangle ABC\) coincides with the corresponding median. Since the altitude from any vertex is perpendicular to the opposite side and the median bisects the opposite side, every altitude is the perpendicular bisector of the opposite side. By congruence of the resulting right triangles (SAS), the two adjacent sides to each vertex are equal: \(AB = AC\), \(BA = BC\), and \(CA = CB\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Hence, all three sides of \(\triangle ABC\) are equal, so triangle \(ABC\) is necessarily an equilateral triangle.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Triangle \(ABC\) is a right-angled triangle, but not isosceles.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Triangle \(ABC\) is an obtuse-angled isosceles triangle.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Triangle \(ABC\) is an equilateral triangle.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Triangle \(ABC\) is a scalene acute-angled triangle.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_CH010_Q07 - Confocal ellipse and hyperbola parameters</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(E: \dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1\) (\(a &amp;gt; b &amp;gt; 0\)) be an ellipse with eccentricity \(e_1 = \dfrac{1}{2}\), and let \(H: \dfrac{x^2}{A^2} - \dfrac{y^2}{B^2} = 1\) be a hyperbola having the same foci as \(E\). If the hyperbola \(H\) passes through the point \((2, \sqrt{3})\) and has eccentricity \(e_2 = 2\), find the value of \(a^2 + b^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Ellipse \(E: \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &amp;gt; b &amp;gt; 0\)) with eccentricity \(e_1 = \frac{1}{2}\).&lt;br/&gt;Hyperbola \(H: \frac{x^2}{A^2} - \frac{y^2}{B^2} = 1\) with eccentricity \(e_2 = 2\), passing through \((2, \sqrt{3})\).&lt;br/&gt;\(E\) and \(H\) are confocal (share the same foci).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both conics are in standard form centred at the origin with their transverse/major axes along the \(x\)-axis, so their foci lie at \((\pm c, 0)\) with \(c &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For a hyperbola: \(B^2 = A^2(e_2^2 - 1)\) and \(c^2 = A^2 + B^2 = A^2 e_2^2\).&lt;br/&gt;2. For an ellipse: \(b^2 = a^2(1 - e_1^2)\) and \(c^2 = a^2 - b^2 = a^2 e_1^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the hyperbola \(H\), since \(e_2 = 2\):
+\[B^2 = A^2(2^2 - 1) = 3A^2\]
+Since \(H\) passes through \((2, \sqrt{3})\):
+\[\frac{2^2}{A^2} - \frac{(\sqrt{3})^2}{B^2} = 1 \implies \frac{4}{A^2} - \frac{3}{3A^2} = 1 \implies \frac{3}{A^2} = 1 \implies A^2 = 3\]
+Thus, \(B^2 = 3(3) = 9\). The squared focal distance is:
+\[c^2 = A^2 + B^2 = 3 + 9 = 12\]
+Since \(E\) has the same foci, for the ellipse \(E\) with \(e_1 = \frac{1}{2}\):
+\[c^2 = a^2 e_1^2 \implies 12 = a^2 \left(\frac{1}{2}\right)^2 = \frac{a^2}{4} \implies a^2 = 48\]
+Then:
+\[b^2 = a^2(1 - e_1^2) = 48\left(1 - \frac{1}{4}\right) = 48 \cdot \frac{3}{4} = 36\]
+Therefore:
+\[a^2 + b^2 = 48 + 36 = 84\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(a^2 - b^2 = 48 - 36 = 12 = c^2\) and \(a &amp;gt; b &amp;gt; 0\) confirms all conditions are satisfied. Thus, \(a^2 + b^2 = 84\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(60\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(84\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(72\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(96\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-10-coordinate-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_SECTIONA_CH011_Q08 - Shortest distance between two skew lines with parameter</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If the shortest distance between the two lines \(L_1: \dfrac{x - 1}{2} = \dfrac{y + 1}{-1} = \dfrac{z - 2}{1}\) and \(L_2: \dfrac{x - \lambda}{1} = \dfrac{y - 1}{2} = \dfrac{z + 1}{-1}\) is \(\dfrac{6}{\sqrt{35}}\), then the sum of all possible values of \(\lambda\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\): passes through \(\vec{a}_1 = (1, -1, 2)\) with direction vector \(\vec{b}_1 = (2, -1, 1)\).&lt;br/&gt;Line \(L_2\): passes through \(\vec{a}_2 = (\lambda, 1, -1)\) with direction vector \(\vec{b}_2 = (1, 2, -1)\).&lt;br/&gt;Shortest distance between \(L_1\) and \(L_2\) is \(d = \frac{6}{\sqrt{35}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}_1\) and \(\vec{b}_2\) are not proportional, the lines are non-parallel (skew or intersecting), and the shortest distance is non-negative.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance between two skew lines \(\vec{r} = \vec{a}_1 + t\vec{b}_1\) and \(\vec{r} = \vec{a}_2 + s\vec{b}_2\) is:
+\[d = \frac{\left|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)\right|}{|\vec{b}_1 \times \vec{b}_2|}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{a}_2 - \vec{a}_1\):
+\[\vec{a}_2 - \vec{a}_1 = (\lambda - 1, 1 - (-1), -1 - 2) = (\lambda - 1, 2, -3)\]
+Next, compute \(\vec{b}_1 \times \vec{b}_2\):
+\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; -1 &amp;amp; 1 \\ 1 &amp;amp; 2 &amp;amp; -1 \end{vmatrix} = (1 - 2)\hat{i} - (-2 - 1)\hat{j} + (4 - (-1))\hat{k} = -\hat{i} + 3\hat{j} + 5\hat{k}\]
+The magnitude of \(\vec{b}_1 \times \vec{b}_2\) is:
+\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-1)^2 + 3^2 + 5^2} = \sqrt{1 + 9 + 25} = \sqrt{35}\]
+Compute the scalar triple product:
+\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = (\lambda - 1)(-1) + 2(3) + (-3)(5) = -\lambda + 1 + 6 - 15 = -\lambda - 8\]
+Using the shortest distance formula:
+\[\frac{|-\lambda - 8|}{\sqrt{35}} = \frac{6}{\sqrt{35}} \implies |\lambda + 8| = 6\]
+This gives two cases:
+\[\lambda + 8 = 6 \implies \lambda = -2\]
+\[\lambda + 8 = -6 \implies \lambda = -14\]
+The sum of all possible values of \(\lambda\) is \((-2) + (-14) = -16\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(\lambda = -2\) gives \(|-(-2) - 8| = 6\), and \(\lambda = -14\) gives \(|-(-14) - 8| = 6\), both yielding \(d = \frac{6}{\sqrt{35}}\). Thus, the sum of all possible values of \(\lambda\) is \(-16\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(-2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(16\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(-12\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(-16\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-11-three-dimensional-geometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONA_CH013_Q09 - Conditional probability using Bayes theorem with transferred balls</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Bag \(A\) contains \(3\) red and \(5\) black balls, while bag \(B\) contains \(4\) red and \(4\) black balls. Two balls are transferred at random from bag \(A\) to bag \(B\) without noting their colours, and then one ball is drawn at random from bag \(B\). If the ball drawn from bag \(B\) is found to be red, what is the probability that both balls transferred from bag \(A\) to bag \(B\) were red?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Bag \(A\): \(3\) red, \(5\) black (total \(8\) balls).&lt;br/&gt;Bag \(B\): \(4\) red, \(4\) black (total \(8\) balls).&lt;br/&gt;Two balls are transferred from \(A\) to \(B\), making \(10\) balls in \(B\). One ball is then drawn from \(B\) and observed to be red.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All draws are equally likely and without replacement within each bag.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Bayes' Theorem: for mutually exclusive and exhaustive events \(E_1, E_2, E_3\) and an observed event \(R\):
+\[P(E_1 \mid R) = \frac{P(E_1)P(R \mid E_1)}{P(E_1)P(R \mid E_1) + P(E_2)P(R \mid E_2) + P(E_3)P(R \mid E_3)}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Define the transfer events from bag \(A\):&lt;br/&gt;- \(E_1\): both transferred balls are red.&lt;br/&gt;- \(E_2\): one red and one black ball are transferred.&lt;br/&gt;- \(E_3\): both transferred balls are black.&lt;br/&gt;Their probabilities are:
+\[P(E_1) = \frac{\binom{3}{2}}{\binom{8}{2}} = \frac{3}{28}, \quad P(E_2) = \frac{\binom{3}{1}\binom{5}{1}}{\binom{8}{2}} = \frac{15}{28}, \quad P(E_3) = \frac{\binom{5}{2}}{\binom{8}{2}} = \frac{10}{28}\]
+Let \(R\) be the event that the ball drawn from bag \(B\) is red. The conditional probabilities are:
+\[P(R \mid E_1) = \frac{4 + 2}{10} = \frac{6}{10}, \quad P(R \mid E_2) = \frac{4 + 1}{10} = \frac{5}{10}, \quad P(R \mid E_3) = \frac{4 + 0}{10} = \frac{4}{10}\]
+Applying Bayes' Theorem:
+\[P(E_1 \mid R) = \frac{\frac{3}{28} \cdot \frac{6}{10}}{\frac{3}{28} \cdot \frac{6}{10} + \frac{15}{28} \cdot \frac{5}{10} + \frac{10}{28} \cdot \frac{4}{10}} = \frac{18}{18 + 75 + 40} = \frac{18}{133}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check that \(P(E_1) + P(E_2) + P(E_3) = \frac{3 + 15 + 10}{28} = 1\), and \(\frac{18}{133}\) is in lowest terms since \(18 = 2 \times 3^2\) and \(133 = 7 \times 19\). Thus, the required probability is \(\frac{18}{133}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{75}{133}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{18}{133}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{40}{133}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{3}{28}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-statistics-and-probability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_SECTIONA_CH014_Q10 - Solving inverse trigonometric equation with sine</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the real value of \(x\) satisfying the equation \(\sin^{-1}(2x) + \sin^{-1}(x) = \dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\sin^{-1}(2x) + \sin^{-1}(x) = \frac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(\sin^{-1}(2x)\) and \(\sin^{-1}(x)\) to be defined, \(|2x| \le 1 \implies x \in \left[-\frac{1}{2}, \frac{1}{2}\right]\). Moreover, if \(x &amp;lt; 0\), both \(\sin^{-1}(2x) &amp;lt; 0\) and \(\sin^{-1}(x) &amp;lt; 0\), so their sum cannot equal \(\frac{\pi}{3} &amp;gt; 0\). Thus, \(x &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\sin(A - B) = \sin A \cos B - \cos A \sin B\).&lt;br/&gt;2. \(\cos(\sin^{-1} x) = \sqrt{1 - x^2}\) for \(x \in [-1, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the equation as:
+\[\sin^{-1}(2x) = \frac{\pi}{3} - \sin^{-1}(x)\]
+Taking the sine of both sides:
+\[2x = \sin\left(\frac{\pi}{3} - \sin^{-1}(x)\right) = \sin\frac{\pi}{3}\cos(\sin^{-1} x) - \cos\frac{\pi}{3}\sin(\sin^{-1} x)\]
+\[2x = \frac{\sqrt{3}}{2}\sqrt{1 - x^2} - \frac{1}{2}x\]
+Adding \(\frac{1}{2}x\) to both sides and multiplying by \(2\):
+\[5x = \sqrt{3}\sqrt{1 - x^2}\]
+Since \(x &amp;gt; 0\), both sides are positive. Squaring both sides:
+\[25x^2 = 3(1 - x^2) \implies 28x^2 = 3 \implies x = \frac{\sqrt{3}}{2\sqrt{7}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(x = \frac{\sqrt{3}}{2\sqrt{7}} \approx 0.327 \in \left(0, \frac{1}{2}\right]\), both \(2x \approx 0.655 \in (0, 1)\) and \(\sin^{-1}(2x) + \sin^{-1}(x) = \frac{\pi}{3}\) hold. Thus, \(x = \frac{\sqrt{3}}{2\sqrt{7}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{3}}{2\sqrt{7}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{3}}{\sqrt{7}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{3}{2\sqrt{7}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-14-trigonometry</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_SECTIONB_CH012_Q11 - Magnitude of linear combination using cross product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{a} \times \vec{b}| = 3\sqrt{3}\). If the angle between \(\vec{a}\) and \(\vec{b}\) is acute, find the value of \(|2\vec{a} + \vec{b}|^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{a} \times \vec{b}| = 3\sqrt{3}\), and the angle \(\theta\) between \(\vec{a}\) and \(\vec{b}\) is acute.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\theta\) is acute, \(0 &amp;lt; \theta &amp;lt; \frac{\pi}{2}\), which implies \(\sin\theta &amp;gt; 0\) and \(\cos\theta &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).&lt;br/&gt;2. \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;3. \(|2\vec{a} + \vec{b}|^2 = 4|\vec{a}|^2 + |\vec{b}|^2 + 4(\vec{a} \cdot \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the cross-product magnitude:
+\[|\vec{a}||\vec{b}|\sin\theta = 3\sqrt{3} \implies (2)(3)\sin\theta = 3\sqrt{3} \implies \sin\theta = \frac{\sqrt{3}}{2}\]
+Since \(\theta\) is acute, \(\cos\theta = \sqrt{1 - \sin^2\theta} = \sqrt{1 - \frac{3}{4}} = \frac{1}{2}\).
+Therefore, the dot product is:
+\[\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta = (2)(3)\left(\frac{1}{2}\right) = 3\]
+Now compute \(|2\vec{a} + \vec{b}|^2\):
+\[|2\vec{a} + \vec{b}|^2 = 4|\vec{a}|^2 + |\vec{b}|^2 + 4(\vec{a} \cdot \vec{b}) = 4(2^2) + 3^2 + 4(3) = 16 + 9 + 12 = 37\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using Lagrange's identity \(|\vec{a} \cdot \vec{b}|^2 + |\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2\): \(3^2 + (3\sqrt{3})^2 = 9 + 27 = 36 = 2^2 \cdot 3^2\), which checks out. The final answer is \(37\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>37</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-12-vector-algebra</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONB_CH013_Q12 - Finding missing observations from mean and variance</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The mean and variance of \(8\) observations are \(10\) and \(16.25\), respectively. If six of the observations are \(4, 6, 8, 12, 14, 16\), and the remaining two observations are \(x\) and \(y\) (with \(x &amp;gt; y\)), find the value of \(x^2 - y^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of observations \(n = 8\).&lt;br/&gt;Mean \(\bar{x} = 10\) and variance \(\sigma^2 = 16.25\).&lt;br/&gt;Six observations: \(4, 6, 8, 12, 14, 16\).&lt;br/&gt;Remaining two observations: \(x, y\) with \(x &amp;gt; y\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; y\), we have \(x - y &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Mean: \(\bar{x} = \frac{1}{n}\displaystyle\sum_{i=1}^{n} x_i\).&lt;br/&gt;2. Variance: \(\sigma^2 = \frac{1}{n}\displaystyle\sum_{i=1}^{n} x_i^2 - \bar{x}^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the mean formula:
+\[\sum_{i=1}^{8} x_i = 8 \times 10 = 80\]
+Sum of the six given observations:
+\[4 + 6 + 8 + 12 + 14 + 16 = 60\]
+Hence:
+\[x + y = 80 - 60 = 20\]
+From the variance formula:
+\[\frac{1}{8}\sum_{i=1}^{8} x_i^2 - 10^2 = 16.25 \implies \frac{1}{8}\sum_{i=1}^{8} x_i^2 = 116.25 \implies \sum_{i=1}^{8} x_i^2 = 930\]
+Sum of the squares of the six given observations:
+\[4^2 + 6^2 + 8^2 + 12^2 + 14^2 + 16^2 = 16 + 36 + 64 + 144 + 196 + 256 = 712\]
+Hence:
+\[x^2 + y^2 = 930 - 712 = 218\]
+Using \((x + y)^2 = x^2 + y^2 + 2xy\):
+\[20^2 = 218 + 2xy \implies 2xy = 400 - 218 = 182\]
+Now compute \((x - y)^2\):
+\[(x - y)^2 = x^2 + y^2 - 2xy = 218 - 182 = 36\]
+Since \(x &amp;gt; y\), \(x - y = 6\). Therefore:
+\[x^2 - y^2 = (x + y)(x - y) = 20 \times 6 = 120\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 20\) and \(x - y = 6\) gives \(x = 13\) and \(y = 7\), so \(x^2 - y^2 = 169 - 49 = 120\). The final answer is \(120\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>120</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-13-statistics-and-probability</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

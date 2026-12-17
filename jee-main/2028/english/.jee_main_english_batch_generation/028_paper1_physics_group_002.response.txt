@@ -1,0 +1,546 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q01 - Current through bridge resistor in unbalanced network</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the electrical network shown in the figure, an ideal battery of emf \(18\text{ V}\) is connected across the terminals \(P\) and \(Q\). Find the magnitude of the electric current flowing through the \(4\,\Omega\) resistor connected between nodes \(A\) and \(B\).&lt;/p&gt;
+&lt;div style="text-align:center;margin:10px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" style="max-width:100%;height:auto;font-family:sans-serif;font-size:13px;"&gt;
+  &lt;!-- Outer rails and battery --&gt;
+  &lt;line x1="60" y1="120" x2="110" y2="120" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="330" y1="120" x2="380" y2="120" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Bottom battery loop --&gt;
+  &lt;line x1="60" y1="120" x2="60" y2="200" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="380" y1="120" x2="380" y2="200" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="60" y1="200" x2="210" y2="200" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="230" y1="200" x2="380" y2="200" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Battery symbol (long line at x=210 for + connected to P, short thick line at x=230 for -) --&gt;
+  &lt;line x1="210" y1="184" x2="210" y2="216" stroke="#111" stroke-width="2.5"/&gt;
+  &lt;line x1="230" y1="191" x2="230" y2="209" stroke="#111" stroke-width="4"/&gt;
+  &lt;text x="195" y="182" fill="#111" font-weight="bold"&gt;+&lt;/text&gt;
+  &lt;text x="236" y="182" fill="#111" font-weight="bold"&gt;-&lt;/text&gt;
+  &lt;text x="220" y="232" text-anchor="middle" fill="#111" font-weight="bold"&gt;18 V&lt;/text&gt;
+
+  &lt;!-- Diamond bridge wires --&gt;
+  &lt;line x1="110" y1="120" x2="220" y2="45" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="220" y1="45" x2="330" y2="120" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="110" y1="120" x2="220" y2="165" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="220" y1="165" x2="330" y2="120" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Central vertical branch A-B --&gt;
+  &lt;line x1="220" y1="45" x2="220" y2="165" stroke="#111" stroke-width="2"/&gt;
+
+  &lt;!-- Resistor boxes along branches --&gt;
+  &lt;!-- P to A (3 ohm) --&gt;
+  &lt;rect x="148" y="72" width="34" height="16" rx="2" fill="#fff" stroke="#111" stroke-width="2" transform="rotate(-34 165 80)"/&gt;
+  &lt;text x="145" y="64" fill="#111" font-weight="bold"&gt;3 Ω&lt;/text&gt;
+  &lt;!-- A to Q (6 ohm) --&gt;
+  &lt;rect x="258" y="72" width="34" height="16" rx="2" fill="#fff" stroke="#111" stroke-width="2" transform="rotate(34 275 80)"/&gt;
+  &lt;text x="280" y="64" fill="#111" font-weight="bold"&gt;6 Ω&lt;/text&gt;
+  &lt;!-- P to B (6 ohm) --&gt;
+  &lt;rect x="148" y="135" width="34" height="16" rx="2" fill="#fff" stroke="#111" stroke-width="2" transform="rotate(22 165 143)"/&gt;
+  &lt;text x="142" y="166" fill="#111" font-weight="bold"&gt;6 Ω&lt;/text&gt;
+  &lt;!-- B to Q (3 ohm) --&gt;
+  &lt;rect x="258" y="135" width="34" height="16" rx="2" fill="#fff" stroke="#111" stroke-width="2" transform="rotate(-22 275 143)"/&gt;
+  &lt;text x="280" y="166" fill="#111" font-weight="bold"&gt;3 Ω&lt;/text&gt;
+  &lt;!-- A to B (4 ohm) --&gt;
+  &lt;rect x="212" y="88" width="16" height="34" rx="2" fill="#fff" stroke="#111" stroke-width="2"/&gt;
+  &lt;text x="236" y="110" fill="#111" font-weight="bold"&gt;4 Ω&lt;/text&gt;
+
+  &lt;!-- Nodes --&gt;
+  &lt;circle cx="110" cy="120" r="4" fill="#111"/&gt;
+  &lt;text x="98" y="110" fill="#111" font-weight="bold"&gt;P&lt;/text&gt;
+  &lt;circle cx="330" cy="120" r="4" fill="#111"/&gt;
+  &lt;text x="338" y="110" fill="#111" font-weight="bold"&gt;Q&lt;/text&gt;
+  &lt;circle cx="220" cy="45" r="4" fill="#111"/&gt;
+  &lt;text x="220" y="34" text-anchor="middle" fill="#111" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;circle cx="220" cy="165" r="4" fill="#111"/&gt;
+  &lt;text x="220" y="182" text-anchor="middle" fill="#111" font-weight="bold"&gt;B&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An ideal battery of emf \(V = 18\text{ V}\) is connected between terminals \(P\) and \(Q\). The resistances in the bridge arms are \(R_{PA} = 3\,\Omega\), \(R_{AQ} = 6\,\Omega\), \(R_{PB} = 6\,\Omega\), \(R_{BQ} = 3\,\Omega\), and the central bridge resistor is \(R_{AB} = 4\,\Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take the negative terminal of the battery at node \(Q\) as the reference potential, \(V_Q = 0\text{ V}\). Since the battery is ideal, the potential at node \(P\) is \(V_P = 18\text{ V}\). Let \(V_A\) and \(V_B\) be the electric potentials at nodes \(A\) and \(B\), respectively.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law (KCL), the algebraic sum of currents leaving any node is zero: \(\sum \frac{V_{\text{node}} - V_{\text{neighbour}}}{R} = 0\). By structural symmetry of the bridge (\(R_{PA} = R_{BQ} = 3\,\Omega\) and \(R_{AQ} = R_{PB} = 6\,\Omega\)), the potential drop from \(P\) to \(A\) equals the potential drop from \(B\) to \(Q\), giving \(V_P - V_A = V_B - V_Q\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the symmetry relation with \(V_P = 18\text{ V}\) and \(V_Q = 0\text{ V}\):
+\[18 - V_A = V_B - 0 \implies V_B = 18 - V_A\]
+Applying KCL at node \(A\):
+\[\frac{V_A - 18}{3} + \frac{V_A - 0}{6} + \frac{V_A - V_B}{4} = 0\]
+Substitute \(V_B = 18 - V_A\) into the equation:
+\[\frac{V_A - 18}{3} + \frac{V_A}{6} + \frac{2V_A - 18}{4} = 0\]
+Multiply the entire equation by \(12\):
+\[4(V_A - 18) + 2V_A + 3(2V_A - 18) = 0\]
+\[4V_A - 72 + 2V_A + 6V_A - 54 = 0\]
+\[12V_A = 126 \implies V_A = 10.5\text{ V}\]
+Then \(V_B = 18 - 10.5 = 7.5\text{ V}\). The potential difference across the \(4\,\Omega\) resistor is \(V_A - V_B = 10.5 - 7.5 = 3.0\text{ V}\). Thus, the current through the \(4\,\Omega\) resistor is:
+\[I_{AB} = \frac{V_A - V_B}{R_{AB}} = \frac{3.0}{4} = 0.75\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying KCL at node \(B\): \(\frac{7.5 - 18}{6} + \frac{7.5}{3} + \frac{7.5 - 10.5}{4} = -1.75 + 2.50 - 0.75 = 0\text{ A}\), which confirms the potentials. Therefore, the magnitude of the current through the \(4\,\Omega\) resistor is \(0.75\text{ A}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.50\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(0.75\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.25\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.50\text{ A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch012-unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECA_Q02 - Magnetic field at origin due to 3D bent wire</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A long thin conducting wire carrying a steady current \(I\) consists of two semi-infinite straight segments lying in the \(xy\)-plane and a semicircular arc of radius \(R\) lying in the \(yz\)-plane (\(z \ge 0\)) centred at the origin \(O(0,0,0)\), as shown in the figure. The first straight segment runs along \(y = -R\) from \(x = -\infty\) to \((0, -R, 0)\), the semicircular arc connects \((0, -R, 0)\) to \((0, +R, 0)\) through \((0, 0, R)\), and the second straight segment runs along \(y = +R\) from \((0, +R, 0)\) to \(x = -\infty\). What is the magnitude of the net magnetic field at the origin \(O\)?&lt;/p&gt;
+&lt;div style="text-align:center;margin:10px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" style="max-width:100%;height:auto;font-family:sans-serif;font-size:13px;"&gt;
+  &lt;defs&gt;
+    &lt;marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"&gt;
+      &lt;path d="M0,0 L0,6 L7,3 z" fill="#111"/&gt;
+    &lt;/marker&gt;
+    &lt;marker id="arrBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"&gt;
+      &lt;path d="M0,0 L0,6 L7,3 z" fill="#0b5394"/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+  &lt;!-- Coordinate axes at Origin O(260, 155) --&gt;
+  &lt;!-- z-axis (up) --&gt;
+  &lt;line x1="260" y1="155" x2="260" y2="30" stroke="#777" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/&gt;
+  &lt;text x="266" y="34" fill="#555" font-weight="bold"&gt;z&lt;/text&gt;
+  &lt;!-- y-axis (up-right and down-left) --&gt;
+  &lt;line x1="185" y1="205" x2="345" y2="98" stroke="#777" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/&gt;
+  &lt;text x="350" y="96" fill="#555" font-weight="bold"&gt;y&lt;/text&gt;
+  &lt;!-- x-axis (left-up for -x, right-down for +x) --&gt;
+  &lt;line x1="260" y1="155" x2="365" y2="185" stroke="#777" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/&gt;
+  &lt;text x="370" y="190" fill="#555" font-weight="bold"&gt;x&lt;/text&gt;
+  &lt;line x1="260" y1="155" x2="60" y2="98" stroke="#777" stroke-width="1.2" stroke-dasharray="3,3"/&gt;
+
+  &lt;!-- Origin --&gt;
+  &lt;circle cx="260" cy="155" r="3.5" fill="#111"/&gt;
+  &lt;text x="267" y="168" fill="#111" font-weight="bold"&gt;O&lt;/text&gt;
+
+  &lt;!-- Wire Segment 1: along y = -R, from -x to (0,-R,0) at (205, 192) --&gt;
+  &lt;line x1="45" y1="146" x2="205" y2="192" stroke="#0b5394" stroke-width="2.8"/&gt;
+  &lt;line x1="95" y1="160" x2="145" y2="175" stroke="#0b5394" stroke-width="2.8" marker-end="url(#arrBlue)"/&gt;
+  &lt;text x="115" y="188" fill="#0b5394" font-weight="bold"&gt;I&lt;/text&gt;
+  &lt;circle cx="205" cy="192" r="3" fill="#0b5394"/&gt;
+  &lt;text x="180" y="212" fill="#111" font-size="11"&gt;(0, -R, 0)&lt;/text&gt;
+
+  &lt;!-- Wire Segment 3: along y = +R, from (0,+R,0) at (315, 118) to -x --&gt;
+  &lt;line x1="315" y1="118" x2="135" y2="67" stroke="#0b5394" stroke-width="2.8"/&gt;
+  &lt;line x1="255" y1="101" x2="200" y2="85" stroke="#0b5394" stroke-width="2.8" marker-end="url(#arrBlue)"/&gt;
+  &lt;text x="220" y="79" fill="#0b5394" font-weight="bold"&gt;I&lt;/text&gt;
+  &lt;circle cx="315" cy="118" r="3" fill="#0b5394"/&gt;
+  &lt;text x="322" y="128" fill="#111" font-size="11"&gt;(0, R, 0)&lt;/text&gt;
+
+  &lt;!-- Semicircular arc in yz-plane from (205,192) through (260,80) to (315,118) --&gt;
+  &lt;path d="M 205 192 C 205 120, 232 80, 260 80 C 288 80, 315 95, 315 118" fill="none" stroke="#0b5394" stroke-width="2.8"/&gt;
+  &lt;path d="M 248 82 L 260 80" fill="none" stroke="#0b5394" stroke-width="2.8" marker-end="url(#arrBlue)"/&gt;
+  &lt;text x="270" y="75" fill="#111" font-size="11"&gt;(0, 0, R)&lt;/text&gt;
+  &lt;text x="226" y="128" fill="#111" font-weight="bold"&gt;R&lt;/text&gt;
+  &lt;line x1="260" y1="155" x2="225" y2="115" stroke="#444" stroke-width="1" stroke-dasharray="2,2"/&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A steady current \(I\) flows through three connected segments: a semi-infinite straight wire along \(y = -R, z = 0\) from \(x = -\infty\) to \((0, -R, 0)\); a semicircular arc of radius \(R\) in the \(yz\)-plane (\(x = 0, z \ge 0\)) centred at \(O(0,0,0)\) from \((0,-R,0)\) to \((0,+R,0)\); and a semi-infinite straight wire along \(y = +R, z = 0\) from \((0,+R,0)\) to \(x = -\infty\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Use a standard right-handed Cartesian coordinate system \((\hat{i}, \hat{j}, \hat{k})\). For each segment, apply the Biot-Savart law, \(\vec{B} = \frac{\mu_0 I}{4\pi}\int \frac{d\vec{l} \times \vec{r}}{r^3}\), where \(\vec{r}\) points from the current element \(d\vec{l}\) to the origin \(O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Magnetic field at a perpendicular distance \(R\) from the end of a semi-infinite straight wire: \(B_{\text{semi}} = \frac{\mu_0 I}{4\pi R}\).&lt;br/&gt;2. Magnetic field at the centre of a semicircular arc of radius \(R\): \(B_{\text{arc}} = \frac{\mu_0 I}{4R}\).&lt;br/&gt;3. Net magnetic field by superposition: \(\vec{B}_{\text{net}} = \vec{B}_1 + \vec{B}_2 + \vec{B}_3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the first straight segment (along \(y = -R\), current in the \(+\hat{i}\) direction): the origin \(O\) lies at perpendicular distance \(R\) directly above the endpoint \((0, -R, 0)\). By the right-hand rule (\(d\vec{l}\) along \(+\hat{i}\), \(\vec{r}\) along \(+\hat{j}\) at the endpoint, so \(\hat{i} \times \hat{j} = +\hat{k}\)):
+\[\vec{B}_1 = \frac{\mu_0 I}{4\pi R}\hat{k}\]
+For the semicircular arc in the \(yz\)-plane (radius \(R\), current going from \((0,-R,0)\) through \((0,0,R)\) to \((0,+R,0)\)): at the top point \((0,0,R)\), \(d\vec{l}\) is along \(+\hat{j}\) and \(\vec{r}\) toward \(O\) is along \(-\hat{k}\), so \(\hat{j} \times (-\hat{k}) = -\hat{i}\). Thus:
+\[\vec{B}_2 = -\frac{\mu_0 I}{4R}\hat{i}\]
+For the second straight segment (along \(y = +R\), current in the \(-\hat{i}\) direction): at the endpoint \((0,+R,0)\), \(d\vec{l}\) is along \(-\hat{i}\) and \(\vec{r}\) toward \(O\) is along \(-\hat{j}\), so \((-\hat{i}) \times (-\hat{j}) = +\hat{k}\). Thus:
+\[\vec{B}_3 = \frac{\mu_0 I}{4\pi R}\hat{k}\]
+Adding the three vector contributions:
+\[\vec{B}_{\text{net}} = -\frac{\mu_0 I}{4R}\hat{i} + \left(\frac{\mu_0 I}{4\pi R} + \frac{\mu_0 I}{4\pi R}\right)\hat{k} = -\frac{\mu_0 I}{4R}\hat{i} + \frac{\mu_0 I}{2\pi R}\hat{k}\]
+The magnitude of the net magnetic field is:
+\[B_{\text{net}} = \sqrt{\left(\frac{\mu_0 I}{4R}\right)^2 + \left(\frac{\mu_0 I}{2\pi R}\right)^2} = \frac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 4}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(\frac{\mu_0 I}{4R}\) and \(\frac{\mu_0 I}{2\pi R}\) have dimensions of magnetic field and are mutually perpendicular (\(-\hat{i}\) and \(+\hat{k}\)). Thus, the magnitude of the net magnetic field at the origin \(O\) is \(\frac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 4}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{4\pi R}(\pi + 2)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{2\pi R}\sqrt{\pi^2 + 4}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch013-unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECA_Q03 - Average power dissipated in series LCR circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An alternating voltage source of RMS value \(200\text{ V}\) and frequency \(\frac{50}{\pi}\text{ Hz}\) is connected across a series combination of a resistor \(R = 30\,\Omega\), an ideal inductor \(L = 0.8\text{ H}\), and an ideal capacitor \(C = 250\,\mu\text{F}\). What is the average power dissipated in the circuit?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;RMS voltage \(V_{\text{rms}} = 200\text{ V}\), frequency \(f = \frac{50}{\pi}\text{ Hz}\), resistance \(R = 30\,\Omega\), inductance \(L = 0.8\text{ H}\), and capacitance \(C = 250\,\mu\text{F} = 250 \times 10^{-6}\text{ F}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Assume steady-state sinusoidal AC operation with ideal reactive components (zero internal resistance in the inductor and zero leakage in the capacitor), so all real power is dissipated exclusively in the resistor \(R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Angular frequency: \(\omega = 2\pi f\).&lt;br/&gt;Inductive reactance: \(X_L = \omega L\); Capacitive reactance: \(X_C = \frac{1}{\omega C}\).&lt;br/&gt;Impedance of series LCR circuit: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\).&lt;br/&gt;RMS current: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\).&lt;br/&gt;Average power dissipated: \(P = I_{\text{rms}}^2 R = V_{\text{rms}} I_{\text{rms}} \cos\phi\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the angular frequency:
+\[\omega = 2\pi \left(\frac{50}{\pi}\right) = 100\text{ rad s}^{-1}\]
+Calculate the inductive and capacitive reactances:
+\[X_L = 100 \times 0.8 = 80\,\Omega\]
+\[X_C = \frac{1}{100 \times 250 \times 10^{-6}} = \frac{1}{0.025} = 40\,\Omega\]
+Find the total impedance \(Z\):
+\[Z = \sqrt{30^2 + (80 - 40)^2} = \sqrt{30^2 + 40^2} = \sqrt{900 + 1600} = 50\,\Omega\]
+Calculate the RMS current:
+\[I_{\text{rms}} = \frac{200}{50} = 4\text{ A}\]
+Calculate the average power dissipated:
+\[P = I_{\text{rms}}^2 R = (4)^2 \times 30 = 16 \times 30 = 480\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, using the power factor \(\cos\phi = \frac{R}{Z} = \frac{30}{50} = 0.6\), we get \(P = 200 \times 4 \times 0.6 = 480\text{ W}\), which is less than the apparent power \(V_{\text{rms}}I_{\text{rms}} = 800\text{ VA}\) as expected. The average power dissipated is \(480\text{ W}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(480\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(800\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(640\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(960\text{ W}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch014-unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECA_Q04 - Displacement current and electromagnetic wave energy density</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Given below are two statements:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; During the charging of a parallel-plate capacitor by a steady conduction current, the displacement current in the space between the plates is equal in magnitude to the conduction current in the connecting wires.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In a plane electromagnetic wave propagating in vacuum, the average energy density associated with the electric field is greater than the average energy density associated with the magnetic field.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the most appropriate answer from the options given below:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Displacement current is defined by Maxwell as \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\). For a plane electromagnetic wave in vacuum, the electric and magnetic field amplitudes are related by \(E_0 = c B_0\), where \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Claim&lt;/strong&gt;&lt;br/&gt;Consider a parallel-plate capacitor of plate area \(A\) being charged by a conduction current \(I_c\). The electric field between the plates is \(E = \frac{Q}{\varepsilon_0 A}\), so the electric flux is \(\Phi_E = EA = \frac{Q}{\varepsilon_0}\). Differentiating with respect to time gives \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt} = \frac{dQ}{dt} = I_c\). Thus, the claim that the displacement current between the plates equals the conduction current in the connecting wires is true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Claim&lt;/strong&gt;&lt;br/&gt;In a plane electromagnetic wave in vacuum, the average electric energy density is \(u_E = \frac{1}{4}\varepsilon_0 E_0^2\), and the average magnetic energy density is \(u_B = \frac{B_0^2}{4\mu_0}\). Using \(B_0 = \frac{E_0}{c}\) and \(c^2 = \frac{1}{\mu_0 \varepsilon_0}\), we obtain \(u_B = \frac{E_0^2}{4\mu_0 c^2} = \frac{1}{4}\varepsilon_0 E_0^2 = u_E\). Hence, the average energy density is shared equally between the electric and magnetic fields, making the claim that the electric energy density is greater false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first statement regarding displacement current is true, whereas the second statement regarding energy densities in vacuum is false.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are true.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are false.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is true but Statement II is false.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is false but Statement II is true.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch015-unit-15-electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q05 - Equiconvex lens with liquid layer on plane mirror</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A thin equiconvex glass lens (\(\mu_g = 1.5\)) of focal length \(20\text{ cm}\) in air is placed horizontally on a plane mirror. The space between the lower surface of the lens and the plane mirror is filled with a transparent liquid of refractive index \(\mu_l = 1.2\), as shown in the figure. A point object \(O\) is placed on the vertical principal axis at a distance \(d\) above the lens such that its final image coincides with \(O\) itself. Find the value of \(d\).&lt;/p&gt;
+&lt;div style="text-align:center;margin:10px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250" style="max-width:100%;height:auto;font-family:sans-serif;font-size:13px;"&gt;
+  &lt;!-- Principal axis --&gt;
+  &lt;line x1="180" y1="20" x2="180" y2="235" stroke="#666" stroke-width="1.2" stroke-dasharray="5,4"/&gt;
+  &lt;!-- Plane mirror --&gt;
+  &lt;line x1="70" y1="210" x2="290" y2="210" stroke="#111" stroke-width="3"/&gt;
+  &lt;g stroke="#555" stroke-width="1.2"&gt;
+    &lt;line x1="80" y1="210" x2="72" y2="220"/&gt;
+    &lt;line x1="100" y1="210" x2="92" y2="220"/&gt;
+    &lt;line x1="120" y1="210" x2="112" y2="220"/&gt;
+    &lt;line x1="140" y1="210" x2="132" y2="220"/&gt;
+    &lt;line x1="160" y1="210" x2="152" y2="220"/&gt;
+    &lt;line x1="180" y1="210" x2="172" y2="220"/&gt;
+    &lt;line x1="200" y1="210" x2="192" y2="220"/&gt;
+    &lt;line x1="220" y1="210" x2="212" y2="220"/&gt;
+    &lt;line x1="240" y1="210" x2="232" y2="220"/&gt;
+    &lt;line x1="260" y1="210" x2="252" y2="220"/&gt;
+    &lt;line x1="280" y1="210" x2="272" y2="220"/&gt;
+  &lt;/g&gt;
+  &lt;!-- Liquid region between lens bottom and mirror --&gt;
+  &lt;path d="M 100 185 Q 180 232 260 185 L 260 210 L 100 210 Z" fill="#b3e5fc" opacity="0.65"/&gt;
+  &lt;!-- Equiconvex lens --&gt;
+  &lt;path d="M 100 185 Q 180 140 260 185 Q 180 230 100 185 Z" fill="#e1f5fe" stroke="#0277bd" stroke-width="2"/&gt;
+  &lt;text x="180" y="189" text-anchor="middle" fill="#01579b" font-weight="bold"&gt;μg = 1.5&lt;/text&gt;
+  &lt;text x="275" y="203" fill="#0277bd" font-weight="bold"&gt;μl = 1.2&lt;/text&gt;
+  &lt;!-- Object O --&gt;
+  &lt;circle cx="180" cy="45" r="4.5" fill="#c62828"/&gt;
+  &lt;text x="192" y="49" fill="#c62828" font-weight="bold"&gt;O&lt;/text&gt;
+  &lt;!-- Distance d marker --&gt;
+  &lt;line x1="120" y1="45" x2="120" y2="185" stroke="#333" stroke-width="1.2"/&gt;
+  &lt;line x1="115" y1="45" x2="125" y2="45" stroke="#333" stroke-width="1.2"/&gt;
+  &lt;line x1="115" y1="185" x2="125" y2="185" stroke="#333" stroke-width="1.2"/&gt;
+  &lt;text x="106" y="118" fill="#111" font-weight="bold"&gt;d&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Equiconvex glass lens: refractive index \(\mu_g = 1.5\), focal length in air \(f_g = 20\text{ cm}\). Liquid layer between the lower surface of the lens and the plane mirror: refractive index \(\mu_l = 1.2\). The final image coincides with the point object \(O\) at distance \(d\) above the lens.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Treat the glass lens and the liquid layer (a plano-concave lens) as thin lenses in contact, and use standard Cartesian sign conventions along the vertical optical axis. For the image to coincide with the object after reflection from the plane mirror, rays emerging from the lens combination must strike the plane mirror normally.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Lens Maker's formula: \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\).&lt;br/&gt;Thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l}\).&lt;br/&gt;Condition for autocollimation with a plane mirror: the object must lie at the focal point of the combined lens system, so \(d = F\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the equiconvex glass lens in air, let \(R_1 = +R\) and \(R_2 = -R\):
+\[\frac{1}{f_g} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = (1.5 - 1)\frac{2}{R} = \frac{1}{R}\]
+Since \(f_g = 20\text{ cm}\), we obtain \(R = 20\text{ cm}\).&lt;br/&gt;The liquid layer forms a plano-concave lens with upper surface radius \(R_1' = -R = -20\text{ cm}\) and lower flat surface radius \(R_2' = \infty\):
+\[\frac{1}{f_l} = (\mu_l - 1)\left(\frac{1}{-20} - \frac{1}{\infty}\right) = (1.2 - 1)\left(-\frac{1}{20}\right) = -\frac{0.2}{20} = -\frac{1}{100}\text{ cm}^{-1}\]
+The focal length \(F\) of the combined glass-and-liquid lens system is:
+\[\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l} = \frac{1}{20} - \frac{1}{100} = \frac{5 - 1}{100} = \frac{4}{100} = \frac{1}{25}\text{ cm}^{-1}\]
+Thus, \(F = 25\text{ cm}\). For rays to strike the plane mirror normally and retrace their path to form the image at \(O\), the object distance must equal \(F\):
+\[d = 25\text{ cm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Adding a diverging liquid lens (\(\mu_l &amp;gt; 1\)) reduces the net converging power, so the focal length increases from \(20\text{ cm}\) to \(25\text{ cm}\), which is physically consistent. Hence, \(d = 25\text{ cm}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(20\text{ cm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(16.7\text{ cm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(50\text{ cm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(25\text{ cm}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch016-unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q06 - Coincidence of bright and dark fringes in two-wavelength YDSE</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a Young's double-slit experiment, the slit separation is \(d = 0.5\text{ mm}\) and the screen is placed at a distance \(D = 1.5\text{ m}\) from the slits. Light containing two wavelengths \(\lambda_1 = 600\text{ nm}\) and \(\lambda_2 = 480\text{ nm}\) is incident normally on the slits. What is the minimum distance from the central maximum on the screen where a bright fringe of \(\lambda_1\) coincides with a dark fringe of \(\lambda_2\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Slit separation \(d = 0.5\text{ mm} = 0.5 \times 10^{-3}\text{ m}\), screen distance \(D = 1.5\text{ m}\), \(\lambda_1 = 600\text{ nm} = 600 \times 10^{-9}\text{ m}\), and \(\lambda_2 = 480\text{ nm} = 480 \times 10^{-9}\text{ m}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(y\) be the transverse distance from the central maximum on the screen. Assume the standard paraxial approximation \(d \ll D\) and \(\lambda \ll d\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Position of the \(n_1\)-th bright fringe of \(\lambda_1\): \(y = n_1 \frac{\lambda_1 D}{d}\), where \(n_1 \in \{1, 2, 3, \dots\}\).&lt;br/&gt;Position of the \(n_2\)-th dark fringe of \(\lambda_2\): \(y = \left(n_2 - \frac{1}{2}\right) \frac{\lambda_2 D}{d}\), where \(n_2 \in \{1, 2, 3, \dots\}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Equating the positions of the bright fringe of \(\lambda_1\) and the dark fringe of \(\lambda_2\):
+\[n_1 \frac{\lambda_1 D}{d} = \left(n_2 - \frac{1}{2}\right)\frac{\lambda_2 D}{d}\]
+\[n_1 \lambda_1 = \left(n_2 - \frac{1}{2}\right)\lambda_2\]
+Substituting \(\lambda_1 = 600\text{ nm}\) and \(\lambda_2 = 480\text{ nm}\):
+\[600 n_1 = 480\left(n_2 - \frac{1}{2}\right) \implies 5 n_1 = 4\left(n_2 - \frac{1}{2}\right) = 4 n_2 - 2\]
+Test the smallest positive integer values of \(n_1\):
+- For \(n_1 = 1\): \(4 n_2 = 7\), which does not give an integer \(n_2\).
+- For \(n_1 = 2\): \(5(2) = 4 n_2 - 2 \implies 4 n_2 = 12 \implies n_2 = 3\), which is a valid positive integer.
+Thus, the minimum distance corresponds to the \(2\text{nd}\) bright fringe of \(\lambda_1\) coinciding with the \(3\text{rd}\) dark fringe of \(\lambda_2\):
+\[y_{\min} = \frac{2 \times 600 \times 10^{-9} \times 1.5}{0.5 \times 10^{-3}} = 2 \times 600 \times 3 \times 10^{-6}\text{ m} = 3.6 \times 10^{-3}\text{ m} = 3.6\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the \(3\text{rd}\) dark fringe of \(\lambda_2\): \(y = (3 - 0.5) \times \frac{480 \times 10^{-9} \times 1.5}{0.5 \times 10^{-3}} = 2.5 \times 1.44\text{ mm} = 3.6\text{ mm}\), confirming exact coincidence. The minimum distance is \(3.6\text{ mm}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.8\text{ mm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3.6\text{ mm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5.4\text{ mm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7.2\text{ mm}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch016-unit-16-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECA_Q07 - Effect of intensity on photocurrent and stopping potential</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Monochromatic light of frequency greater than the threshold frequency is incident on a photosensitive metal plate in a photoelectric cell, producing a photoelectric current. If the intensity of the incident light is doubled while keeping its frequency constant, how do the saturation photocurrent and the stopping potential change?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Einstein's photon picture of light and photoelectric equation, each photon carries energy \(E = h\nu\), and the maximum kinetic energy of an emitted photoelectron is \(K_{\max} = e V_0 = h\nu - \phi_0\), where \(\phi_0\) is the work function of the metal and \(V_0\) is the stopping potential.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Stopping Potential&lt;/strong&gt;&lt;br/&gt;Because the frequency \(\nu\) of the incident monochromatic light is kept constant and the work function \(\phi_0\) is a material property of the metal plate, the maximum kinetic energy \(K_{\max} = h\nu - \phi_0\) remains unchanged. Consequently, the stopping potential \(V_0 = \frac{h\nu - \phi_0}{e}\) remains unchanged.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to Saturation Photocurrent&lt;/strong&gt;&lt;br/&gt;At constant frequency, doubling the intensity of the light doubles the number of photons incident per unit area per unit time on the metal plate. Since the photoelectric emission rate is directly proportional to the photon flux (above threshold frequency), twice as many photoelectrons are emitted per second, causing the saturation photocurrent to double.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Doubling the intensity at constant frequency doubles the saturation photocurrent while leaving the stopping potential unchanged.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Saturation photocurrent doubles, while stopping potential remains unchanged.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both saturation photocurrent and stopping potential double.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Saturation photocurrent remains unchanged, while stopping potential doubles.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both saturation photocurrent and stopping potential remain unchanged.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch017-unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECA_Q08 - Properties of nuclear size, density, and binding energy</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following three statements regarding atomic nuclei and nuclear reactions:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The radius \(R\) of a nucleus of mass number \(A\) is proportional to \(A^{1/3}\), which implies that nuclear matter density is nearly independent of \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In nuclear fission of a heavy nucleus such as \({}^{235}_{92}\text{U}\) into two medium-mass nuclei, the binding energy per nucleon of the daughter nuclei is greater than that of the parent nucleus, resulting in energy release.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; The binding energy per nucleon is maximum for the lightest nuclei such as \({}^{2}_{1}\text{H}\) and decreases monotonically as the mass number \(A\) increases.&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Nuclear radius follows the empirical relation \(R = R_0 A^{1/3}\) (with \(R_0 \approx 1.2\text{ fm}\)), and nuclear stability is governed by the binding energy per nucleon curve as a function of mass number \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Nuclear Radius and Density&lt;/strong&gt;&lt;br/&gt;Since \(R = R_0 A^{1/3}\), the nuclear volume is \(V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A\), which is directly proportional to the mass number \(A\). Because the mass of a nucleus is also approximately proportional to \(A\), the nuclear density \(\rho = \frac{M}{V}\) is nearly constant and independent of \(A\). Thus, the claim regarding nuclear radius and density is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Nuclear Fission and Binding Energy Curve&lt;/strong&gt;&lt;br/&gt;For heavy nuclei around \(A = 235\), the binding energy per nucleon is about \(7.6\text{ MeV}\), whereas for medium-mass daughter nuclei (\(A \approx 100\text{--}140\)) it is around \(8.5\text{ MeV}\). Because the products are more tightly bound per nucleon, total binding energy increases and the mass defect is released as energy. Thus, the fission claim is correct.&lt;br/&gt;However, the binding energy per nucleon is very small for the lightest nuclei (for \({}^{2}_{1}\text{H}\) it is about \(1.1\text{ MeV}\)), rises rapidly to a broad maximum of about \(8.75\text{ MeV}\) near \(A = 56\) (\({}^{56}_{26}\text{Fe}\)), and then decreases gradually for heavier nuclei. Therefore, the claim that binding energy per nucleon is maximum for the lightest nuclei and decreases monotonically is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the first two claims (regarding nuclear density independence and energy release in fission) are correct, while the third claim regarding the binding energy curve is incorrect.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement I is correct.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement II and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements I, II, and III are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch018-unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECA_Q09 - Matching experimental apparatus with measured physical quantity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the experimental apparatus or method in &lt;strong&gt;List-I&lt;/strong&gt; with its corresponding measured quantity or characteristic observation in &lt;strong&gt;List-II&lt;/strong&gt;:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I (Apparatus / Method)&lt;/th&gt;
+      &lt;th&gt;List-II (Measured Quantity / Observation)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) Zener diode in reverse bias&lt;/td&gt;
+      &lt;td&gt;(1) Speed of sound in air at room temperature&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) Capillary rise method&lt;/td&gt;
+      &lt;td&gt;(2) Refractive index via apparent shift&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) Resonance tube&lt;/td&gt;
+      &lt;td&gt;(3) Breakdown voltage under sharp current increase&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) Travelling microscope with a glass slab&lt;/td&gt;
+      &lt;td&gt;(4) Surface tension of a liquid&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct option from the following:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each standard laboratory experiment relies on a specific physical phenomenon to determine a target property or characteristic curve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Pair&lt;/strong&gt;&lt;br/&gt;1. A Zener diode operated in reverse bias exhibits a sharp increase in reverse current at a nearly constant voltage, allowing determination of its reverse breakdown voltage.&lt;br/&gt;2. In the capillary rise method, the equilibrium height of a liquid column in a narrow tube balances the upward surface tension force against gravity, determining the surface tension of the liquid.&lt;br/&gt;3. A resonance tube uses standing sound waves in an adjustable air column to locate successive resonance lengths, from which the wavelength and speed of sound in air at room temperature are calculated.&lt;br/&gt;4. A travelling microscope focused sequentially on a mark without a glass slab, with the glass slab placed over it, and on the top surface of the slab measures the real and apparent depths to find the refractive index of the glass slab.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correct associations are: Zener diode in reverse bias with breakdown voltage under sharp current increase; capillary rise method with surface tension of a liquid; resonance tube with speed of sound in air at room temperature; and travelling microscope with a glass slab with refractive index via apparent shift.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-2, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-3, R-1, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-1, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-1, R-4, S-3&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch020-unit-20-experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECB_Q10 - Steady temperature of Nichrome heating element</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A heating element using Nichrome connected to a \(230\text{ V}\) supply draws an initial current of \(4.6\text{ A}\) at room temperature \(27^\circ\text{C}\), which settles after a few seconds to a steady value of \(4.0\text{ A}\). If the temperature coefficient of resistance of Nichrome averaged over the temperature range involved is \(1.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}\), what is the steady-state temperature (in \(^\circ\text{C}\)) of the heating element?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Supply voltage \(V = 230\text{ V}\), initial current \(I_1 = 4.6\text{ A}\) at room temperature \(T_1 = 27^\circ\text{C}\), steady-state current \(I_2 = 4.0\text{ A}\), and average temperature coefficient of resistance \(\alpha = 1.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Assume the supply voltage remains constant at \(230\text{ V}\) and the resistance varies linearly with temperature over the operating range according to the average coefficient \(\alpha\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Ohm's law: \(R = \frac{V}{I}\).&lt;br/&gt;Temperature dependence of resistance: \(R_2 = R_1\left[1 + \alpha(T_2 - T_1)\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the initial resistance \(R_1\) at \(T_1 = 27^\circ\text{C}\):
+\[R_1 = \frac{230}{4.6} = 50\,\Omega\]
+Calculate the steady-state resistance \(R_2\) at temperature \(T_2\):
+\[R_2 = \frac{230}{4.0} = 57.5\,\Omega\]
+Substitute into the resistance-temperature relation:
+\[57.5 = 50\left[1 + 1.5 \times 10^{-4}(T_2 - 27)\right]\]
+\[\frac{57.5 - 50}{50} = 1.5 \times 10^{-4}(T_2 - 27)\]
+\[0.15 = 1.5 \times 10^{-4}(T_2 - 27)\]
+\[T_2 - 27 = \frac{0.15}{1.5 \times 10^{-4}} = 1000^\circ\text{C}\]
+\[T_2 = 1000 + 27 = 1027^\circ\text{C}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the current decreases from \(4.6\text{ A}\) to \(4.0\text{ A}\), the resistance increases as expected for a metallic alloy like Nichrome, and \(1027^\circ\text{C}\) is a physically realistic operating temperature for a heating element. The steady-state temperature is \(1027\text{ }^\circ\text{C}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1027</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:ch012-unit-12-current-electricity</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECB_Q11 - Terminal speed of rod sliding on inclined rails</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A conducting rod of mass \(m = 0.3\text{ kg}\) and length \(l = 0.5\text{ m}\) slides without friction down two parallel, smooth conducting rails inclined at an angle \(\theta = 30^\circ\) to the horizontal. The upper ends of the rails are connected by a resistor \(R = 0.5\,\Omega\), and the rails have negligible resistance. A uniform vertical magnetic field \(B = 1.0\text{ T}\) is directed upwards. Find the terminal speed (in \(\text{m s}^{-1}\)) attained by the rod. (Take \(g = 10\text{ m s}^{-2}\))&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of rod \(m = 0.3\text{ kg}\), length \(l = 0.5\text{ m}\), inclination \(\theta = 30^\circ\), resistance \(R = 0.5\,\Omega\), vertical upward magnetic field \(B = 1.0\text{ T}\), and acceleration due to gravity \(g = 10\text{ m s}^{-2}\). Rails are smooth and have negligible resistance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The rod remains horizontal and perpendicular to the rails throughout its motion. At terminal speed \(v_t\), acceleration along the incline becomes zero, so the component of gravitational force down the incline balances the component of the magnetic braking force up the incline.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Component of \(\vec{B}\) perpendicular to the plane of the rails: \(B_\perp = B\cos\theta\).&lt;br/&gt;Motional EMF induced in the rod: \(\varepsilon = B_\perp l v = B l v \cos\theta\).&lt;br/&gt;Induced current: \(I = \frac{\varepsilon}{R}\).&lt;br/&gt;Magnetic force on the horizontal rod in the vertical field: \(F_m = I l B\), directed horizontally opposite to the horizontal component of motion. Its component up the incline is \(F_m \cos\theta\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Express the magnetic force component opposing motion along the incline:
+\[F_{\text{brake}} = I l B \cos\theta = \left(\frac{B l v_t \cos\theta}{R}\right) l B \cos\theta = \frac{B^2 l^2 v_t \cos^2\theta}{R}\]
+At terminal speed \(v_t\), equate \(F_{\text{brake}}\) to the gravitational component along the incline:
+\[m g \sin\theta = \frac{B^2 l^2 v_t \cos^2\theta}{R}\]
+Solve for \(v_t\):
+\[v_t = \frac{m g R \sin\theta}{B^2 l^2 \cos^2\theta}\]
+Substitute the given values (\(\sin 30^\circ = 0.5\), \(\cos 30^\circ = \frac{\sqrt{3}}{2}\), so \(\cos^2 30^\circ = \frac{3}{4}\)):
+\[v_t = \frac{0.3 \times 10 \times 0.5 \times 0.5}{(1.0)^2 \times (0.5)^2 \times \frac{3}{4}} = \frac{0.75}{0.25 \times 0.75} = \frac{1}{0.25} = 4\text{ m s}^{-1}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking energy conservation at terminal speed: the rate of gravitational potential energy loss is \(m g v_t \sin 30^\circ = 0.3 \times 10 \times 4 \times 0.5 = 6\text{ W}\). The induced EMF is \(\varepsilon = 1.0 \times 0.5 \times 4 \times \frac{\sqrt{3}}{2} = \sqrt{3}\text{ V}\), so Joule heating power is \(\frac{\varepsilon^2}{R} = \frac{3}{0.5} = 6\text{ W}\), confirming the result. The terminal speed is \(4\text{ m s}^{-1}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:ch014-unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

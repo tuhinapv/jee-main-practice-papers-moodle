@@ -1,0 +1,516 @@
+<quiz>
+  
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q01 - Current through central bridge resistor</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In the direct-current bridge circuit shown below, an ideal \(18\,\text{V}\) battery is connected across terminals \(A\) and \(C\). Find the magnitude of the steady electric current flowing through the central \(4\,\Omega\) resistor connected between nodes \(B\) and \(D\).&lt;/p&gt;
+&lt;div style="text-align:center; margin:12px 0;"&gt;
+&lt;svg width="440" height="270" viewBox="0 0 440 270" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="13"&gt;
+  &lt;!-- Outer wires to battery --&gt;
+  &lt;polyline points="70,115 35,115 35,230 195,230" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;polyline points="370,115 405,115 405,230 225,230" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;!-- Battery at bottom --&gt;
+  &lt;line x1="195" y1="214" x2="195" y2="246" stroke="#222" stroke-width="2.5"/&gt;
+  &lt;line x1="205" y1="222" x2="205" y2="238" stroke="#222" stroke-width="4"/&gt;
+  &lt;line x1="215" y1="214" x2="215" y2="246" stroke="#222" stroke-width="2.5"/&gt;
+  &lt;line x1="225" y1="222" x2="225" y2="238" stroke="#222" stroke-width="4"/&gt;
+  &lt;text x="210" y="262" text-anchor="middle" font-weight="bold"&gt;18 V&lt;/text&gt;
+  &lt;text x="184" y="218" text-anchor="middle" font-size="12"&gt;+&lt;/text&gt;
+  &lt;!-- Bridge Diamond: A(70,115), B(220,35), C(370,115), D(220,195) --&gt;
+  &lt;!-- A to B --&gt;
+  &lt;line x1="70" y1="115" x2="115" y2="91" stroke="#222" stroke-width="2"/&gt;
+  &lt;polygon points="115,91 122,81 132,89 138,73 148,81 154,65 164,73 175,59" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;line x1="175" y1="59" x2="220" y2="35" stroke="#222" stroke-width="2"/&gt;
+  &lt;text x="130" y="60" text-anchor="middle" font-weight="bold"&gt;3 Ω&lt;/text&gt;
+  &lt;!-- B to C --&gt;
+  &lt;line x1="220" y1="35" x2="265" y2="59" stroke="#222" stroke-width="2"/&gt;
+  &lt;polygon points="265,59 276,73 286,65 292,81 302,73 308,89 318,81 325,91" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;line x1="325" y1="91" x2="370" y2="115" stroke="#222" stroke-width="2"/&gt;
+  &lt;text x="310" y="60" text-anchor="middle" font-weight="bold"&gt;6 Ω&lt;/text&gt;
+  &lt;!-- A to D --&gt;
+  &lt;line x1="70" y1="115" x2="115" y2="139" stroke="#222" stroke-width="2"/&gt;
+  &lt;polygon points="115,139 122,149 132,141 138,157 148,149 154,165 164,157 175,171" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;line x1="175" y1="171" x2="220" y2="195" stroke="#222" stroke-width="2"/&gt;
+  &lt;text x="130" y="182" text-anchor="middle" font-weight="bold"&gt;6 Ω&lt;/text&gt;
+  &lt;!-- D to C --&gt;
+  &lt;line x1="220" y1="195" x2="265" y2="171" stroke="#222" stroke-width="2"/&gt;
+  &lt;polygon points="265,171 276,157 286,165 292,149 302,157 308,141 318,149 325,139" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;line x1="325" y1="139" x2="370" y2="115" stroke="#222" stroke-width="2"/&gt;
+  &lt;text x="310" y="182" text-anchor="middle" font-weight="bold"&gt;3 Ω&lt;/text&gt;
+  &lt;!-- Central B to D --&gt;
+  &lt;line x1="220" y1="35" x2="220" y2="85" stroke="#222" stroke-width="2"/&gt;
+  &lt;polyline points="220,85 212,90 228,98 212,106 228,114 212,122 228,130 220,135" fill="none" stroke="#222" stroke-width="2"/&gt;
+  &lt;line x1="220" y1="135" x2="220" y2="195" stroke="#222" stroke-width="2"/&gt;
+  &lt;text x="248" y="118" text-anchor="middle" font-weight="bold"&gt;4 Ω&lt;/text&gt;
+  &lt;!-- Nodes and Labels --&gt;
+  &lt;circle cx="70" cy="115" r="4" fill="#222"/&gt;
+  &lt;text x="56" y="106" text-anchor="middle" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;circle cx="220" cy="35" r="4" fill="#222"/&gt;
+  &lt;text x="220" y="22" text-anchor="middle" font-weight="bold"&gt;B&lt;/text&gt;
+  &lt;circle cx="370" cy="115" r="4" fill="#222"/&gt;
+  &lt;text x="384" y="106" text-anchor="middle" font-weight="bold"&gt;C&lt;/text&gt;
+  &lt;circle cx="220" cy="195" r="4" fill="#222"/&gt;
+  &lt;text x="220" y="210" text-anchor="middle" font-weight="bold"&gt;D&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An ideal battery of emf \(E = 18\,\text{V}\) is connected across nodes \(A\) and \(C\) of a resistor bridge. The branch resistances are \(R_{AB} = 3\,\Omega\), \(R_{BC} = 6\,\Omega\), \(R_{AD} = 6\,\Omega\), \(R_{DC} = 3\,\Omega\), and the central branch resistance is \(R_{BD} = 4\,\Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Choose node \(C\) as the reference potential \(V_C = 0\,\text{V}\), so that the positive terminal at node \(A\) is at potential \(V_A = 18\,\text{V}\). Let the potentials at nodes \(B\) and \(D\) be \(V_B\) and \(V_D\), respectively.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law (KCL), the algebraic sum of currents leaving any node is zero: \(\sum \frac{V_{\text{node}} - V_{\text{neighbor}}}{R} = 0\). By Ohm's law, the current through the central resistor is \(I_{BD} = \frac{|V_B - V_D|}{R_{BD}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Notice the cross-symmetry of the bridge: swapping \(A\) with \(C\) and \(B\) with \(D\) leaves the resistor network identical. Consequently, \(V_A - V_B = V_D - V_C\), which gives \(18 - V_B = V_D\), or \(V_D = 18 - V_B\).&lt;br/&gt;Applying KCL at node \(B\):&lt;br/&gt;\[\frac{V_B - 18}{3} + \frac{V_B - 0}{6} + \frac{V_B - V_D}{4} = 0\]&lt;br/&gt;Multiplying through by \(12\):&lt;br/&gt;\[4(V_B - 18) + 2V_B + 3(V_B - V_D) = 0\]&lt;br/&gt;Substituting \(V_D = 18 - V_B\):&lt;br/&gt;\[4V_B - 72 + 2V_B + 3(2V_B - 18) = 0\]&lt;br/&gt;\[12V_B - 126 = 0 \implies V_B = 10.5\,\text{V}\]&lt;br/&gt;Then \(V_D = 18 - 10.5 = 7.5\,\text{V}\).&lt;br/&gt;The potential difference across the \(4\,\Omega\) resistor is \(V_B - V_D = 10.5 - 7.5 = 3.0\,\text{V}\). Therefore, the current through the central \(4\,\Omega\) resistor is:&lt;br/&gt;\[I_{BD} = \frac{3.0\,\text{V}}{4\,\Omega} = 0.75\,\text{A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking KCL at node \(D\): \(\frac{7.5 - 18}{6} + \frac{7.5 - 0}{3} + \frac{7.5 - 10.5}{4} = -1.75 + 2.50 - 0.75 = 0\,\text{A}\), which is consistent. The magnitude of the current through the central \(4\,\Omega\) resistor is \(0.75\,\text{A}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.50\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(0.75\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.25\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.00\,\text{A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q02 - Drift speed of conduction electrons</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A uniform copper wire of cross-sectional area \(A = 2.0 \times 10^{-6}\,\text{m}^2\) carries a steady current of \(I = 3.2\,\text{A}\). If the number density of free electrons in copper is \(n = 8.0 \times 10^{28}\,\text{m}^{-3}\) and the magnitude of the charge on an electron is \(e = 1.6 \times 10^{-19}\,\text{C}\), what is the drift speed of the free electrons in the wire?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Cross-sectional area \(A = 2.0 \times 10^{-6}\,\text{m}^2\), steady current \(I = 3.2\,\text{A}\), free-electron number density \(n = 8.0 \times 10^{28}\,\text{m}^{-3}\), and elementary charge \(e = 1.6 \times 10^{-19}\,\text{C}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The current is uniformly distributed across the cross-section of the cylindrical conductor, and only the magnitude (drift speed \(v_d\)) is required.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The relation between electric current and drift speed is:&lt;br/&gt;\[I = n e A v_d \implies v_d = \frac{I}{n e A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the given values into the expression for \(v_d\):&lt;br/&gt;\[v_d = \frac{3.2}{(8.0 \times 10^{28})(1.6 \times 10^{-19})(2.0 \times 10^{-6})}\]&lt;br/&gt;Compute the denominator:&lt;br/&gt;\[n e A = 8.0 \times 1.6 \times 2.0 \times 10^{28 - 19 - 6} = 25.6 \times 10^{3} = 2.56 \times 10^{4}\,\text{C m}^{-1}\]&lt;br/&gt;Now divide:&lt;br/&gt;\[v_d = \frac{3.2}{2.56 \times 10^{4}} = 1.25 \times 10^{-4}\,\text{m s}^{-1}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units simplify to \(\text{A} / (\text{C m}^{-1}) = \text{m s}^{-1}\), and a drift speed on the order of \(10^{-4}\,\text{m s}^{-1}\) is physically typical for metallic conductors carrying a few amperes. The drift speed of the free electrons is \(1.25 \times 10^{-4}\,\text{m s}^{-1}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.25 \times 10^{-4}\,\text{m s}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.50 \times 10^{-4}\,\text{m s}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5.00 \times 10^{-4}\,\text{m s}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.25 \times 10^{-3}\,\text{m s}^{-1}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECA_Q03 - Charged particle transit time in magnetic field</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A uniform magnetic field \(\vec{B} = -B_0\hat{k}\) (directed perpendicularly into the plane of the page) exists in the region \(0 \le x \le d\), as shown in the figure. A particle of mass \(m\) and positive charge \(q\) enters this region at the origin \((0,0)\) with velocity \(v_0\) directed at an angle of \(30^\circ\) above the positive \(x\)-axis. If the width of the magnetic field region is \(d = \dfrac{(\sqrt{3} - 1)\,m v_0}{2 q B_0}\), how much time does the particle spend inside the magnetic field region?&lt;/p&gt;
+&lt;div style="text-align:center; margin:12px 0;"&gt;
+&lt;svg width="420" height="250" viewBox="0 0 420 250" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="13"&gt;
+  &lt;!-- Shaded B-field region 0 &lt;= x &lt;= d --&gt;
+  &lt;rect x="120" y="25" width="160" height="190" fill="#eef4fb" stroke="none"/&gt;
+  &lt;!-- Axes --&gt;
+  &lt;line x1="30" y1="185" x2="380" y2="185" stroke="#333" stroke-width="1.5"/&gt;
+  &lt;polygon points="380,185 372,181 372,189" fill="#333"/&gt;
+  &lt;text x="392" y="189" font-style="italic"&gt;x&lt;/text&gt;
+  &lt;line x1="120" y1="225" x2="120" y2="15" stroke="#333" stroke-width="1.5"/&gt;
+  &lt;polygon points="120,15 116,23 124,23" fill="#333"/&gt;
+  &lt;text x="120" y="11" text-anchor="middle" font-style="italic"&gt;y&lt;/text&gt;
+  &lt;!-- Boundary x = d --&gt;
+  &lt;line x1="280" y1="225" x2="280" y2="25" stroke="#555" stroke-width="1.5" stroke-dasharray="5,4"/&gt;
+  &lt;text x="280" y="240" text-anchor="middle" font-style="italic"&gt;x = d&lt;/text&gt;
+  &lt;text x="112" y="200" text-anchor="end"&gt;O&lt;/text&gt;
+  &lt;!-- Crosses for B into page --&gt;
+  &lt;g stroke="#2b5b84" stroke-width="1.5"&gt;
+    &lt;line x1="150" y1="50" x2="160" y2="60"/&gt;&lt;line x1="160" y1="50" x2="150" y2="60"/&gt;
+    &lt;line x1="200" y1="50" x2="210" y2="60"/&gt;&lt;line x1="210" y1="50" x2="200" y2="60"/&gt;
+    &lt;line x1="250" y1="50" x2="260" y2="60"/&gt;&lt;line x1="260" y1="50" x2="250" y2="60"/&gt;
+    &lt;line x1="150" y1="100" x2="160" y2="110"/&gt;&lt;line x1="160" y1="100" x2="150" y2="110"/&gt;
+    &lt;line x1="200" y1="100" x2="210" y2="110"/&gt;&lt;line x1="210" y1="100" x2="200" y2="110"/&gt;
+    &lt;line x1="250" y1="100" x2="260" y2="110"/&gt;&lt;line x1="260" y1="100" x2="250" y2="110"/&gt;
+    &lt;line x1="150" y1="150" x2="160" y2="160"/&gt;&lt;line x1="160" y1="150" x2="150" y2="160"/&gt;
+    &lt;line x1="200" y1="150" x2="210" y2="160"/&gt;&lt;line x1="210" y1="150" x2="200" y2="160"/&gt;
+    &lt;line x1="250" y1="150" x2="260" y2="160"/&gt;&lt;line x1="260" y1="150" x2="250" y2="160"/&gt;
+  &lt;/g&gt;
+  &lt;text x="310" y="55" fill="#2b5b84" font-weight="bold"&gt;B (into page)&lt;/text&gt;
+  &lt;!-- Velocity vector at (120, 185) at 30 deg above +x --&gt;
+  &lt;line x1="75" y1="211" x2="120" y2="185" stroke="#c0392b" stroke-width="2" stroke-dasharray="4,3"/&gt;
+  &lt;line x1="120" y1="185" x2="178" y2="151.5" stroke="#c0392b" stroke-width="2.5"/&gt;
+  &lt;polygon points="178,151.5 168,152.5 173,160" fill="#c0392b"/&gt;
+  &lt;text x="184" y="150" fill="#c0392b" font-weight="bold" font-style="italic"&gt;v₀&lt;/text&gt;
+  &lt;!-- 30 deg arc --&gt;
+  &lt;path d="M 155,185 A 35,35 0 0,0 150,167.5" fill="none" stroke="#c0392b" stroke-width="1.5"/&gt;
+  &lt;text x="167" y="178" fill="#c0392b" font-size="12"&gt;30°&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A positive charge \(q\) of mass \(m\) enters a uniform magnetic field \(\vec{B} = -B_0\hat{k}\) confined to \(0 \le x \le d\) at \((0, 0)\) with speed \(v_0\) at an initial angle \(\phi_1 = 30^\circ\) above the \(+x\)-axis. The region width is \(d = \frac{(\sqrt{3} - 1) m v_0}{2 q B_0}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Gravity and other forces are neglected. With \(\vec{v}\) in the \(xy\)-plane and \(\vec{B} = -B_0\hat{k}\), the Lorentz force \(\vec{F} = q(\vec{v} \times \vec{B})\) acts perpendicularly to \(\vec{v}\) in the \(xy\)-plane, curving the trajectory counter-clockwise (upward toward \(+y\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The particle undergoes uniform circular motion of radius \(R = \frac{m v_0}{q B_0}\) and angular speed \(\omega = \frac{q B_0}{m}\). If the velocity vector turns counter-clockwise from angle \(\phi_1\) to \(\phi_2\) relative to the \(+x\)-axis, the horizontal displacement is:&lt;br/&gt;\[d = R(\sin\phi_2 - \sin\phi_1)\]&lt;br/&gt;and the transit time is \(t = \frac{\phi_2 - \phi_1}{\omega}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Express the width \(d\) in terms of the cyclotron radius \(R = \frac{m v_0}{q B_0}\):&lt;br/&gt;\[d = \frac{\sqrt{3} - 1}{2} R\]&lt;br/&gt;Using the horizontal displacement relation with \(\phi_1 = 30^\circ\) (\(\sin 30^\circ = \frac{1}{2}\)):&lt;br/&gt;\[\sin\phi_2 - \sin 30^\circ = \frac{d}{R} = \frac{\sqrt{3} - 1}{2}\]&lt;br/&gt;\[\sin\phi_2 = \frac{1}{2} + \frac{\sqrt{3} - 1}{2} = \frac{\sqrt{3}}{2}\]&lt;br/&gt;Since the particle curves upward and exits at \(x = d\), \(\phi_2 = 60^\circ\).&lt;br/&gt;The angular deflection inside the field is:&lt;br/&gt;\[\Delta\phi = \phi_2 - \phi_1 = 60^\circ - 30^\circ = 30^\circ = \frac{\pi}{6}\,\text{rad}\]&lt;br/&gt;Therefore, the time spent inside the magnetic field region is:&lt;br/&gt;\[t = \frac{\Delta\phi}{\omega} = \frac{\pi / 6}{q B_0 / m} = \frac{\pi m}{6 q B_0}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units \(\frac{m}{q B_0}\) have dimensions of time (inverse cyclotron frequency), and the exit angle \(60^\circ &lt; 90^\circ\) confirms the particle exits at \(x = d\) without turning back. The time spent by the particle inside the magnetic field region is \(\dfrac{\pi m}{6 q B_0}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi m}{3 q B_0}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi m}{4 q B_0}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi m}{6 q B_0}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi m}{12 q B_0}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECA_Q04 - Peak induced emf in concentric coils</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Two concentric, coplanar circular coils have radii \(r_1 = 2.0\,\text{cm}\) and \(r_2 = 1.0\,\text{m}\), and carry \(N_1 = 50\) turns and \(N_2 = 200\) turns, respectively. If the current in the outer coil varies with time as \(I_2(t) = 5.0 \sin(200 t)\,\text{A}\), what is the peak induced emf in the inner coil? (Take \(\mu_0 = 4\pi \times 10^{-7}\,\text{T m A}^{-1}\) and \(\pi^2 \approx 10\).)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Inner coil radius \(r_1 = 2.0\,\text{cm} = 2.0 \times 10^{-2}\,\text{m}\), turns \(N_1 = 50\). Outer coil radius \(r_2 = 1.0\,\text{m}\), turns \(N_2 = 200\). Outer coil current \(I_2(t) = 5.0 \sin(200 t)\,\text{A}\). Constants: \(\mu_0 = 4\pi \times 10^{-7}\,\text{T m A}^{-1}\) and \(\pi^2 \approx 10\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(r_1 \ll r_2\), the magnetic field produced by the outer coil across the entire area of the inner coil is approximately uniform and equal to its value at the common centre. Only the peak magnitude of the induced emf is required.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The magnetic field at the centre of the outer circular coil is \(B_2 = \frac{\mu_0 N_2 I_2}{2 r_2}\). The magnetic flux linked with the inner coil is \(\Phi_1 = N_1 B_2 (\pi r_1^2) = M I_2\), giving the mutual inductance:&lt;br/&gt;\[M = \frac{\mu_0 N_1 N_2 \pi r_1^2}{2 r_2}\]&lt;br/&gt;By Faraday's law, the induced emf is \(\varepsilon_1(t) = -M \frac{dI_2}{dt}\), so the peak induced emf is \(\varepsilon_{\text{max}} = M I_0 \omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the mutual inductance \(M\):&lt;br/&gt;\[M = \frac{(4\pi \times 10^{-7})(50)(200)\pi (2.0 \times 10^{-2})^2}{2(1.0)}\]&lt;br/&gt;\[M = \frac{4\pi^2 \times 10^{-7} \times 10^{4} \times 4.0 \times 10^{-4}}{2} = 8\pi^2 \times 10^{-7}\,\text{H}\]&lt;br/&gt;Using \(\pi^2 \approx 10\):&lt;br/&gt;\[M = 8 \times 10 \times 10^{-7} = 8.0 \times 10^{-6}\,\text{H}\]&lt;br/&gt;From \(I_2(t) = 5.0 \sin(200 t)\,\text{A}\), we have \(I_0 = 5.0\,\text{A}\) and \(\omega = 200\,\text{rad s}^{-1}\). Thus:&lt;br/&gt;\[\varepsilon_{\text{max}} = (8.0 \times 10^{-6}\,\text{H})(5.0\,\text{A})(200\,\text{s}^{-1}) = 8.0 \times 10^{-3}\,\text{V} = 8.0\,\text{mV}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units \(\text{H}\cdot\text{A}\cdot\text{s}^{-1} = \text{V}\) are consistent. The peak induced emf in the inner coil is \(8.0\,\text{mV}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.0\,\text{mV}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4.0\,\text{mV}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6.4\,\text{mV}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(8.0\,\text{mV}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECA_Q05 - Properties of electromagnetic waves in vacuum</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Given below are two statements regarding electromagnetic waves:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In a plane electromagnetic wave propagating in vacuum, the oscillating electric and magnetic field vectors are mutually perpendicular to each other and to the direction of wave propagation, and their amplitudes are related by \(E_0 = c B_0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Electromagnetic waves carry energy as they propagate through vacuum, but because they have zero rest mass, they cannot transfer linear momentum to an absorbing surface.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct option:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Maxwell's equations, a plane electromagnetic wave in vacuum is a transverse wave in which the electric field \(\vec{E}\), magnetic field \(\vec{B}\), and propagation vector \(\vec{k}\) form a mutually orthogonal right-handed triad, with field amplitudes satisfying \(E_0 = c B_0\), where \(c\) is the speed of light in vacuum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Field Geometry and Amplitude Relation&lt;/strong&gt;&lt;br/&gt;Because \(\vec{E} \perp \vec{B}\) and both are perpendicular to the direction of propagation, the claim describing the transverse orthogonal nature and the amplitude relation \(E_0 = c B_0\) is physically correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Energy and Momentum Transport&lt;/strong&gt;&lt;br/&gt;An electromagnetic wave carries both energy \(U\) and linear momentum \(p = \frac{U}{c}\) in vacuum. When absorbed by a surface, it transfers this momentum, exerting radiation pressure on the surface. Having zero rest mass does not prevent electromagnetic waves from carrying momentum. Thus, the claim that electromagnetic waves cannot transfer linear momentum is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first statement describing the transverse nature and \(E_0 = c B_0\) relation is correct, whereas the second statement claiming zero momentum transfer is incorrect.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-15-electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q06 - Equiconvex lens on liquid and plane mirror</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An equiconvex glass lens (\(\mu_g = 1.5\)) of focal length \(20\,\text{cm}\) in air is placed horizontally on a plane mirror, and the space between the lower surface of the lens and the mirror is filled with a transparent liquid of refractive index \(\mu_l\), as shown in the figure. A point object \(O\) on the vertical principal axis coincides with its own final image when placed at a distance of \(30\,\text{cm}\) above the lens. What is the refractive index \(\mu_l\) of the liquid?&lt;/p&gt;
+&lt;div style="text-align:center; margin:12px 0;"&gt;
+&lt;svg width="360" height="250" viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="13"&gt;
+  &lt;!-- Principal axis --&gt;
+  &lt;line x1="180" y1="15" x2="180" y2="235" stroke="#555" stroke-width="1.2" stroke-dasharray="5,4"/&gt;
+  &lt;!-- Point Object O --&gt;
+  &lt;circle cx="180" cy="40" r="4" fill="#c0392b"/&gt;
+  &lt;text x="195" y="44" fill="#c0392b" font-weight="bold"&gt;O&lt;/text&gt;
+  &lt;!-- Distance 30 cm --&gt;
+  &lt;line x1="85" y1="40" x2="85" y2="185" stroke="#333" stroke-width="1.2"/&gt;
+  &lt;line x1="80" y1="40" x2="90" y2="40" stroke="#333" stroke-width="1.2"/&gt;
+  &lt;line x1="80" y1="185" x2="90" y2="185" stroke="#333" stroke-width="1.2"/&gt;
+  &lt;text x="54" y="116" text-anchor="middle"&gt;30 cm&lt;/text&gt;
+  &lt;!-- Liquid region between lens bottom and mirror --&gt;
+  &lt;path d="M 110,185 Q 180,213 250,185 L 250,200 L 110,200 Z" fill="#d4effc" stroke="none"/&gt;
+  &lt;!-- Equiconvex Glass Lens --&gt;
+  &lt;path d="M 110,185 Q 180,157 250,185 Q 180,213 110,185 Z" fill="#b8d8f8" stroke="#1f4e78" stroke-width="2"/&gt;
+  &lt;text x="275" y="176" fill="#1f4e78" font-weight="bold"&gt;Glass (μ_g = 1.5)&lt;/text&gt;
+  &lt;!-- Plane Mirror --&gt;
+  &lt;line x1="90" y1="200" x2="270" y2="200" stroke="#222" stroke-width="3"/&gt;
+  &lt;g stroke="#555" stroke-width="1.2"&gt;
+    &lt;line x1="100" y1="200" x2="92" y2="210"/&gt;
+    &lt;line x1="120" y1="200" x2="112" y2="210"/&gt;
+    &lt;line x1="140" y1="200" x2="132" y2="210"/&gt;
+    &lt;line x1="160" y1="200" x2="152" y2="210"/&gt;
+    &lt;line x1="180" y1="200" x2="172" y2="210"/&gt;
+    &lt;line x1="200" y1="200" x2="192" y2="210"/&gt;
+    &lt;line x1="220" y1="200" x2="212" y2="210"/&gt;
+    &lt;line x1="240" y1="200" x2="232" y2="210"/&gt;
+    &lt;line x1="260" y1="200" x2="252" y2="210"/&gt;
+  &lt;/g&gt;
+  &lt;text x="275" y="198" fill="#1a6a9c" font-weight="bold"&gt;Liquid (μ_l)&lt;/text&gt;
+  &lt;text x="275" y="218" font-weight="bold"&gt;Plane Mirror&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Focal length of the equiconvex glass lens in air \(f_g = +20\,\text{cm}\), refractive index of glass \(\mu_g = 1.5\). Distance of the point object above the lens combination when it coincides with its own image is \(F = 30\,\text{cm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both the glass lens and the liquid layer behave as thin lenses in contact. For the object to coincide with its own image after reflection from the horizontal plane mirror, rays emerging from the lens combination must strike the plane mirror normally (i.e., emerge parallel to the principal axis). Hence, the object is located at the effective focal point of the lens combination.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Lens Maker's formula for the equiconvex lens (radii \(+R\) and \(-R\)):&lt;br/&gt;\[\frac{1}{f_g} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = \frac{2(\mu_g - 1)}{R}\]&lt;br/&gt;The liquid forms a plano-concave lens with radii \(-R\) and \(\infty\):&lt;br/&gt;\[\frac{1}{f_l} = (\mu_l - 1)\left(-\frac{1}{R} - \frac{1}{\infty}\right) = -\frac{\mu_l - 1}{R}\]&lt;br/&gt;For thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the radius of curvature \(R\) of the glass lens:&lt;br/&gt;\[\frac{1}{20} = \frac{2(1.5 - 1)}{R} = \frac{1}{R} \implies R = 20\,\text{cm}\]&lt;br/&gt;Now apply the combined focal length formula with \(F = 30\,\text{cm}\) and \(f_g = 20\,\text{cm}\):&lt;br/&gt;\[\frac{1}{30} = \frac{1}{20} + \frac{1}{f_l} \implies \frac{1}{f_l} = \frac{1}{30} - \frac{1}{20} = -\frac{1}{60}\,\text{cm}^{-1}\]&lt;br/&gt;Equating this to the Lens Maker's expression for the liquid lens:&lt;br/&gt;\[-\frac{\mu_l - 1}{20} = -\frac{1}{60} \implies \mu_l - 1 = \frac{1}{3} \implies \mu_l = \frac{4}{3}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the liquid lens is diverging (\(f_l &lt; 0\)), it increases the effective focal length from \(20\,\text{cm}\) to \(30\,\text{cm}\), and \(\mu_l = \frac{4}{3} &gt; 1\) is physically valid. The refractive index of the liquid is \(\dfrac{4}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{4}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{3}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECA_Q07 - de Broglie wavelength of accelerated particles</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An electron, a proton, and an alpha particle are accelerated from rest through the same electrostatic potential difference \(V\). Which of the following statements is correct regarding their resulting kinetic energies and de Broglie wavelengths?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;When a particle of charge \(q\) and mass \(m\) is accelerated from rest through a potential difference \(V\), its acquired kinetic energy is \(K = qV\). Its momentum is \(p = \sqrt{2mK} = \sqrt{2mqV}\), so its de Broglie wavelength is \(\lambda = \frac{h}{p} = \frac{h}{\sqrt{2mqV}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Kinetic Energies&lt;/strong&gt;&lt;br/&gt;The magnitudes of charge for the electron and proton are both \(e\), whereas the alpha particle has charge \(2e\). Thus, \(K_e = K_p = eV\) and \(K_\alpha = 2eV\), so the alpha particle acquires the greatest kinetic energy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to de Broglie Wavelengths&lt;/strong&gt;&lt;br/&gt;Because \(\lambda \propto \frac{1}{\sqrt{mq}}\) for a fixed potential difference \(V\), and the masses satisfy \(m_e \ll m_p &lt; m_\alpha\) while \(q_e = q_p &lt; q_\alpha\), the product \(mq\) is smallest for the electron and largest for the alpha particle. Hence, the de Broglie wavelengths satisfy \(\lambda_e &gt; \lambda_p &gt; \lambda_\alpha\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The electron has the longest de Broglie wavelength, while the alpha particle acquires the greatest kinetic energy.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The electron has the longest de Broglie wavelength, while the alpha particle acquires the greatest kinetic energy.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three particles acquire the same kinetic energy, and the electron has the shortest de Broglie wavelength.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The alpha particle has the longest de Broglie wavelength because it acquires the greatest momentum.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The proton and the electron have the same de Broglie wavelength because they carry the same magnitude of charge.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECA_Q08 - Bohr model scaling and nuclear properties</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the following three statements regarding atomic and nuclear physics:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In the Bohr model of a hydrogen-like ion of atomic number \(Z\), the orbital speed of the electron in the \(n\)-th stationary state is directly proportional to \(\dfrac{Z}{n}\), whereas the magnitude of its total energy is directly proportional to \(\dfrac{Z^2}{n^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; The nuclear mass density of a stable nucleus is approximately independent of its mass number \(A\) because the nuclear radius scales as \(R = R_0 A^{1/3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; In a nuclear fission reaction in which a heavy nucleus splits into two medium-mass nuclei, the binding energy per nucleon of the product nuclei is lower than that of the parent heavy nucleus, which accounts for the release of energy.&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In the Bohr model, quantization of angular momentum \(mvr = \frac{nh}{2\pi}\) combined with the Coulomb centripetal force \(\frac{mv^2}{r} = \frac{1}{4\pi\varepsilon_0}\frac{Ze^2}{r^2}\) gives \(v_n = \frac{Ze^2}{2\varepsilon_0 h n} \propto \frac{Z}{n}\) and total energy \(E_n = -\frac{m e^4 Z^2}{8\varepsilon_0^2 h^2 n^2}\), so \(|E_n| \propto \frac{Z^2}{n^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Nuclear Density&lt;/strong&gt;&lt;br/&gt;Since the nuclear volume is \(V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A\) and nuclear mass is approximately \(A m_p\), the nuclear mass density \(\rho = \frac{A m_p}{\frac{4}{3}\pi R_0^3 A} = \frac{3 m_p}{4\pi R_0^3}\) is approximately independent of \(A\). Thus, the claim regarding nuclear mass density is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Nuclear Fission Energetics&lt;/strong&gt;&lt;br/&gt;On the binding energy per nucleon curve, binding energy per nucleon peaks near \(A \approx 56\) and decreases for very heavy nuclei (\(A &gt; 170\)). When a heavy nucleus splits into two medium-mass nuclei, the products have a &lt;em&gt;higher&lt;/em&gt; binding energy per nucleon than the parent nucleus. This increase in total binding energy corresponds to a decrease in total rest mass, releasing energy. Therefore, the claim that the products have a lower binding energy per nucleon is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the first two statements (regarding Bohr-model scaling and the \(A\)-independence of nuclear density) are correct, while the third statement about fission binding energy per nucleon is incorrect.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement II and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECA_Q09 - Laboratory experiments and key observations</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Match each laboratory apparatus or experiment in &lt;strong&gt;List I&lt;/strong&gt; with its characteristic principle or observation in &lt;strong&gt;List II&lt;/strong&gt;:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List I (Apparatus / Experiment)&lt;/th&gt;
+      &lt;th&gt;List II (Principle / Observation)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) Screw gauge&lt;/td&gt;
+      &lt;td&gt;(1) Refractive index equals ratio of real thickness to apparent thickness&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) Capillary rise method&lt;/td&gt;
+      &lt;td&gt;(2) Sharp rise in reverse current at nearly constant breakdown voltage&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) Travelling microscope (glass slab)&lt;/td&gt;
+      &lt;td&gt;(3) Least count equals pitch divided by number of circular scale divisions&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) Zener diode in reverse bias&lt;/td&gt;
+      &lt;td&gt;(4) Reduction in liquid rise height upon adding detergent&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct match from the options given below:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each laboratory experiment relies on a specific instrument calibration rule or physical law to measure a target quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Apparatus and Observation&lt;/strong&gt;&lt;br/&gt;For a &lt;strong&gt;screw gauge&lt;/strong&gt;, the least count is defined as the linear distance moved per full rotation (pitch) divided by the total number of divisions on the circular scale.&lt;br/&gt;In the &lt;strong&gt;capillary rise method&lt;/strong&gt;, adding a detergent lowers the surface tension of water, which directly reduces the equilibrium height \(h = \frac{2T\cos\theta}{\rho g r}\) of the liquid column.&lt;br/&gt;Using a &lt;strong&gt;travelling microscope&lt;/strong&gt; with a glass slab, the refractive index of the glass is determined from the normal shift as the ratio of the real thickness of the slab to its apparent thickness.&lt;br/&gt;For a &lt;strong&gt;Zener diode in reverse bias&lt;/strong&gt;, once the reverse voltage reaches the Zener breakdown voltage, the reverse current increases sharply while the voltage across the diode remains nearly constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Thus, the screw gauge matches the pitch-based least count relation; the capillary rise method matches the detergent-induced reduction in rise height; the travelling microscope matches the real-to-apparent thickness ratio; and the Zener diode matches the sharp reverse-current rise at breakdown voltage (P–3, Q–4, R–1, S–2).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–1, R–4, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–1, Q–4, R–3, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–3, Q–4, R–1, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–4, Q–3, R–2, S–1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-20-experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECB_Q10 - Average power in series RL circuit</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An alternating voltage \(V(t) = 200\sqrt{2}\sin(100\pi t)\,\text{V}\) is applied across a series \(RL\) circuit consisting of a resistor \(R = 30\,\Omega\) and an inductor of inductive reactance \(X_L = 40\,\Omega\). Calculate the average power (in \(\text{W}\)) dissipated in the circuit.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Applied AC voltage \(V(t) = 200\sqrt{2}\sin(100\pi t)\,\text{V}\), so peak voltage \(V_0 = 200\sqrt{2}\,\text{V}\). Series resistance \(R = 30\,\Omega\) and inductive reactance \(X_L = 40\,\Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The circuit operates in steady-state sinusoidal AC conditions, and the inductor is ideal (zero internal resistance).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The RMS voltage is \(V_{\text{rms}} = \frac{V_0}{\sqrt{2}}\). The impedance of a series \(RL\) circuit is \(Z = \sqrt{R^2 + X_L^2}\), and the RMS current is \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\). The average power dissipated is \(P_{\text{avg}} = I_{\text{rms}}^2 R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the RMS voltage:&lt;br/&gt;\[V_{\text{rms}} = \frac{200\sqrt{2}}{\sqrt{2}} = 200\,\text{V}\]&lt;br/&gt;Find the circuit impedance:&lt;br/&gt;\[Z = \sqrt{30^2 + 40^2} = \sqrt{900 + 1600} = 50\,\Omega\]&lt;br/&gt;Find the RMS current:&lt;br/&gt;\[I_{\text{rms}} = \frac{200\,\text{V}}{50\,\Omega} = 4\,\text{A}\]&lt;br/&gt;Calculate the average power dissipated in the resistor:&lt;br/&gt;\[P_{\text{avg}} = I_{\text{rms}}^2 R = (4\,\text{A})^2 \times 30\,\Omega = 16 \times 30 = 480\,\text{W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using \(P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 4 \times \frac{30}{50} = 480\,\text{W}\) gives the same result. The average power dissipated in the circuit is \(480\,\text{W}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>480</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECB_Q11 - Image distance from solid glass sphere</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A point object is placed in air at a distance of \(30\,\text{cm}\) from the nearest surface of a solid glass sphere of radius \(R = 10\,\text{cm}\) and refractive index \(\mu = 1.5\). Find the distance (in \(\text{cm}\)) of the final image from the centre of the sphere after refraction through both spherical surfaces.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Object distance from the first pole \(P_1\) is \(u_1 = -30\,\text{cm}\). Radius of the solid glass sphere \(R = 10\,\text{cm}\) (diameter \(2R = 20\,\text{cm}\)). Refractive index of glass \(\mu = 1.5\), surrounded by air (\(\mu_{\text{air}} = 1.0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Paraxial rays are assumed, and the standard Cartesian sign convention is used: distances measured along the direction of incident light are positive, and those opposite to it are negative, measured from the respective refracting pole.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Refraction at a spherical surface from medium \(\mu_1\) to medium \(\mu_2\) is governed by:&lt;br/&gt;\[\frac{\mu_2}{v} - \frac{\mu_1}{u} = \frac{\mu_2 - \mu_1}{R_{\text{surf}}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;&lt;em&gt;First refraction (air to glass):&lt;/em&gt; Here \(\mu_1 = 1.0\), \(\mu_2 = 1.5\), \(u_1 = -30\,\text{cm}\), and \(R_1 = +10\,\text{cm}\).&lt;br/&gt;\[\frac{1.5}{v_1} - \frac{1.0}{-30} = \frac{1.5 - 1.0}{+10} = \frac{1}{20}\]&lt;br/&gt;\[\frac{1.5}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +90\,\text{cm}\]&lt;br/&gt;The intermediate image \(I_1\) lies \(90\,\text{cm}\) to the right of \(P_1\). Since the second pole \(P_2\) is \(2R = 20\,\text{cm}\) to the right of \(P_1\), \(I_1\) acts as a virtual object for the second surface at:&lt;br/&gt;\[u_2 = +90 - 20 = +70\,\text{cm}\]&lt;br/&gt;&lt;em&gt;Second refraction (glass to air):&lt;/em&gt; Here \(\mu_1 = 1.5\), \(\mu_2 = 1.0\), \(u_2 = +70\,\text{cm}\), and \(R_2 = -10\,\text{cm}\).&lt;br/&gt;\[\frac{1.0}{v_2} - \frac{1.5}{+70} = \frac{1.0 - 1.5}{-10} = \frac{1}{20}\]&lt;br/&gt;\[\frac{1}{v_2} = \frac{1}{20} + \frac{3}{140} = \frac{7 + 3}{140} = \frac{10}{140} = \frac{1}{14} \implies v_2 = +14\,\text{cm}\]&lt;br/&gt;Thus, the final real image forms \(14\,\text{cm}\) beyond the second surface \(P_2\). Its distance from the centre \(C\) of the sphere is:&lt;br/&gt;\[d = R + v_2 = 10\,\text{cm} + 14\,\text{cm} = 24\,\text{cm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For a glass sphere of \(\mu = 1.5\), the effective focal length measured from the centre is \(f = \frac{\mu R}{2(\mu - 1)} = \frac{1.5 \times 10}{2 \times 0.5} = 15\,\text{cm}\). Treating the sphere as a thick lens with principal planes at the centre \(C\), the object is at \(u = -(30 + 10) = -40\,\text{cm}\) from \(C\); then \(\frac{1}{v} = \frac{1}{15} - \frac{1}{40} = \frac{5}{120} = \frac{1}{24} \implies v = +24\,\text{cm}\), confirming the result. The distance of the final image from the centre of the sphere is \(24\,\text{cm}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>24</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

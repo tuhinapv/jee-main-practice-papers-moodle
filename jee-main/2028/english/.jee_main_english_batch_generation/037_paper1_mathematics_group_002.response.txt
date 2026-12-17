@@ -1,0 +1,370 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q01 - Definite integral of exponential logarithmic function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[I = \int_{1}^{e} e^{x} \left(\ln x + \frac{1}{x}\right) dx\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{1}^{e} e^{x} \left(\ln x + \frac{1}{x}\right) dx\) over the closed interval \([1, e]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x \in [1, e]\), the natural logarithm \(\ln x\) is continuous and differentiable, and both \(e^{x}\) and \(\frac{1}{x}\) are continuous and positive.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Recall the standard integration identity derived from the product rule of differentiation: \(\int e^{x} \left[f(x) + f'(x)\right] dx = e^{x} f(x) + C\). By the Fundamental Theorem of Calculus, \(\int_{a}^{b} g'(x)\,dx = g(b) - g(a)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(f(x) = \ln x\). Differentiating with respect to \(x\) gives \(f'(x) = \frac{1}{x}\).&lt;br/&gt;Therefore, an antiderivative of \(e^{x}\left(\ln x + \frac{1}{x}\right)\) is \(e^{x} \ln x\).&lt;br/&gt;Applying the limits from \(x = 1\) to \(x = e\):&lt;br/&gt;\[I = \left[ e^{x} \ln x \right]_{1}^{e} = e^{e} \ln(e) - e^{1} \ln(1)\]&lt;br/&gt;Since \(\ln(e) = 1\) and \(\ln(1) = 0\), we obtain:&lt;br/&gt;\[I = e^{e}(1) - e(0) = e^{e}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is positive on \([1, e]\), the integral must be positive, and \(e^{e} &gt; 0\) is consistent. The value of the integral is \(e^{e}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(e^{e} - e\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(e^{e}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(e^{e} + e\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(e^{e - 1}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q02 - Area bounded by parabola and line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What is the area (in square units) of the region bounded by the parabola \(y = x^{2} - 4x + 5\) and the straight line \(y = x + 1\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves: the upward-opening parabola \(y = x^{2} - 4x + 5\) and the straight line \(y = x + 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area between two curves \(y = f(x)\) and \(y = g(x)\) over \([a, b]\) where \(f(x) \ge g(x)\) is taken as positive: \(A = \int_{a}^{b} \left[f(x) - g(x)\right] dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;First find the points of intersection by equating the \(y\)-expressions, then integrate the vertical difference between the upper curve and the lower curve over the interval between the intersection abscissae.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Equating the two equations to find the \(x\)-coordinates of intersection:&lt;br/&gt;\[x^{2} - 4x + 5 = x + 1 \implies x^{2} - 5x + 4 = 0\]&lt;br/&gt;Factoring gives \((x - 1)(x - 4) = 0\), so \(x = 1\) and \(x = 4\).&lt;br/&gt;On the interval \([1, 4]\), testing \(x = 2\) gives \(y_{\text{line}} = 3\) and \(y_{\text{parabola}} = 1\), so the line lies above the parabola.&lt;br/&gt;The bounded area is:&lt;br/&gt;\[A = \int_{1}^{4} \left[(x + 1) - (x^{2} - 4x + 5)\right] dx = \int_{1}^{4} \left(-x^{2} + 5x - 4\right) dx\]&lt;br/&gt;Evaluating the antiderivative:&lt;br/&gt;\[A = \left[ -\frac{x^{3}}{3} + \frac{5x^{2}}{2} - 4x \right]_{1}^{4}\]&lt;br/&gt;At \(x = 4\): \(-\frac{64}{3} + \frac{80}{2} - 16 = -\frac{64}{3} + 24 = \frac{8}{3}\).&lt;br/&gt;At \(x = 1\): \(-\frac{1}{3} + \frac{5}{2} - 4 = -\frac{1}{3} - \frac{3}{2} = -\frac{11}{6}\).&lt;br/&gt;Subtracting the lower limit value from the upper limit value:&lt;br/&gt;\[A = \frac{8}{3} - \left(-\frac{11}{6}\right) = \frac{16 + 11}{6} = \frac{27}{6} = \frac{9}{2}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the shortcut formula \(\frac{|\Delta|^{3/2}}{6a^{2}} = \frac{(4 - 1)^{3}}{6} = \frac{27}{6} = \frac{9}{2}\), the result is confirmed. The bounded area is \(\frac{9}{2}\) square units.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{9}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{11}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q03 - Symmetric definite integral with trigonometric denominator</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[I = \int_{-\pi/4}^{\pi/4} \frac{x + \frac{\pi}{4}}{2 - \cos 2x} \, dx\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(I = \int_{-\pi/4}^{\pi/4} \frac{x + \frac{\pi}{4}}{2 - \cos 2x} \, dx\) over the symmetric interval \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The denominator \(2 - \cos 2x \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\), so the integrand is continuous everywhere on the interval of integration.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Symmetry property: For an odd continuous function \(g(x)\) on \([-a, a]\), \(\int_{-a}^{a} g(x)\,dx = 0\); for an even continuous function \(h(x)\), \(\int_{-a}^{a} h(x)\,dx = 2\int_{0}^{a} h(x)\,dx\).&lt;br/&gt;2. Trigonometric identity: \(\cos 2x = \frac{1 - \tan^{2} x}{1 + \tan^{2} x}\) and \(1 + \tan^{2} x = \sec^{2} x\).&lt;br/&gt;3. Standard integral: \(\int \frac{du}{1 + k^{2}u^{2}} = \frac{1}{k}\tan^{-1}(ku) + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Split the integral into two parts:&lt;br/&gt;\[I = \int_{-\pi/4}^{\pi/4} \frac{x}{2 - \cos 2x} \, dx + \frac{\pi}{4} \int_{-\pi/4}^{\pi/4} \frac{1}{2 - \cos 2x} \, dx\]&lt;br/&gt;In the first integral, let \(g(x) = \frac{x}{2 - \cos 2x}\). Since \(g(-x) = \frac{-x}{2 - \cos(-2x)} = -g(x)\), \(g(x)\) is an odd function, so the first integral equals \(0\).&lt;br/&gt;In the second integral, \(h(x) = \frac{1}{2 - \cos 2x}\) is an even function, so:&lt;br/&gt;\[I = \frac{\pi}{4} \cdot 2 \int_{0}^{\pi/4} \frac{dx}{2 - \cos 2x} = \frac{\pi}{2} \int_{0}^{\pi/4} \frac{dx}{2 - \frac{1 - \tan^{2} x}{1 + \tan^{2} x}}\]&lt;br/&gt;Simplifying the integrand by multiplying numerator and denominator by \(1 + \tan^{2} x = \sec^{2} x\):&lt;br/&gt;\[I = \frac{\pi}{2} \int_{0}^{\pi/4} \frac{\sec^{2} x \, dx}{2(1 + \tan^{2} x) - (1 - \tan^{2} x)} = \frac{\pi}{2} \int_{0}^{\pi/4} \frac{\sec^{2} x \, dx}{1 + 3\tan^{2} x}\]&lt;br/&gt;Substitute \(u = \tan x\), so \(du = \sec^{2} x \, dx\). When \(x = 0\), \(u = 0\); when \(x = \frac{\pi}{4}\), \(u = 1\):&lt;br/&gt;\[I = \frac{\pi}{2} \int_{0}^{1} \frac{du}{1 + (\sqrt{3}u)^{2}} = \frac{\pi}{2} \cdot \frac{1}{\sqrt{3}} \left[ \tan^{-1}(\sqrt{3}u) \right]_{0}^{1}\]&lt;br/&gt;Since \(\tan^{-1}(\sqrt{3}) = \frac{\pi}{3}\) and \(\tan^{-1}(0) = 0\):&lt;br/&gt;\[I = \frac{\pi}{2\sqrt{3}} \cdot \frac{\pi}{3} = \frac{\pi^{2}}{6\sqrt{3}}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Estimating numerically, the integrand averages roughly \(1.2\) over an interval of length \(\pi/2 \approx 1.57\), giving a value near \(0.95\), which matches \(\frac{\pi^{2}}{6\sqrt{3}} \approx 0.9497\). The exact value of the integral is \(\frac{\pi^{2}}{6\sqrt{3}}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^{2}}{6\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^{2}}{3\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^{2}}{12\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^{2}}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_Q04 - First order linear differential equation solution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \((x \ln x) \frac{dy}{dx} + y = 2x \ln x\) for \(x &gt; 1\), satisfying the initial condition \(y(e) = 2e\). What is the value of \(y(e^{2})\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((x \ln x)\frac{dy}{dx} + y = 2x \ln x\) for \(x &gt; 1\), with the initial condition \(y(e) = 2e\). We need to find \(y(e^{2})\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 1\), we have \(x \ln x &gt; 0\), so dividing the entire equation by \(x \ln x\) is valid and introduces no singularities.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form is \(\frac{dy}{dx} + P(x)y = Q(x)\), which has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\) and general solution \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide both sides by \(x \ln x\):&lt;br/&gt;\[\frac{dy}{dx} + \frac{1}{x \ln x} y = 2\]&lt;br/&gt;Here \(P(x) = \frac{1}{x \ln x}\) and \(Q(x) = 2\).&lt;br/&gt;Compute the integrating factor:&lt;br/&gt;\[\int \frac{1}{x \ln x} \, dx = \ln(\ln x) \quad (\text{since } \ln x &gt; 0 \text{ for } x &gt; 1)\]&lt;br/&gt;\[\text{IF} = e^{\ln(\ln x)} = \ln x\]&lt;br/&gt;Multiplying the standard form by \(\ln x\) and integrating:&lt;br/&gt;\[y \ln x = \int 2 \ln x \, dx + C\]&lt;br/&gt;Using integration by parts for \(\int \ln x \, dx = x \ln x - x\):&lt;br/&gt;\[y \ln x = 2(x \ln x - x) + C\]&lt;br/&gt;Apply the initial condition \(y(e) = 2e\) (note \(\ln e = 1\)):&lt;br/&gt;\[2e(1) = 2(e \cdot 1 - e) + C \implies 2e = 0 + C \implies C = 2e\]&lt;br/&gt;Thus, the particular solution is:&lt;br/&gt;\[y \ln x = 2x(\ln x - 1) + 2e\]&lt;br/&gt;Substitute \(x = e^{2}\) (where \(\ln(e^{2}) = 2\)):&lt;br/&gt;\[y(e^{2}) \cdot 2 = 2e^{2}(2 - 1) + 2e = 2e^{2} + 2e\]&lt;br/&gt;Dividing by \(2\):&lt;br/&gt;\[y(e^{2}) = e^{2} + e\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = \frac{2x(\ln x - 1) + 2e}{\ln x}\) at \(x = e\) confirms \(y(e) = 2e\) and \((e \cdot 1)y'(e) + 2e = 2e\), matching the differential equation. Therefore, \(y(e^{2}) = e^{2} + e\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(e^{2} - e\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2e^{2} + e\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2e^{2} - 2e\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(e^{2} + e\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q05 - Locus of midpoints of ellipse chords</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A variable straight line passes through a fixed point \(P(h, k)\) lying strictly inside the ellipse \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) (with \(a &gt; b &gt; 0\)). Let \(M\) be the locus of the midpoints of all chords cut off by the ellipse on this variable line. Which of the following statements is always true regarding the locus \(M\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In conic sections, the equation of a chord of a central conic \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) whose midpoint is \((x_{1}, y_{1})\) is given by the standard relation \(T = S_{1}\), where \(T = \frac{xx_{1}}{a^{2}} + \frac{yy_{1}}{b^{2}} - 1\) and \(S_{1} = \frac{x_{1}^{2}}{a^{2}} + \frac{y_{1}^{2}}{b^{2}} - 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Equating \(T = S_{1}\) and cancelling \(-1\) on both sides yields the chord equation:&lt;br/&gt;\[\frac{xx_{1}}{a^{2}} + \frac{yy_{1}}{b^{2}} = \frac{x_{1}^{2}}{a^{2}} + \frac{y_{1}^{2}}{b^{2}}\]&lt;br/&gt;Since every such chord passes through the fixed point \(P(h, k)\), substituting \((x, y) = (h, k)\) and replacing \((x_{1}, y_{1})\) by the general locus point \((x, y)\) gives the equation of the locus \(M\):&lt;br/&gt;\[\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} - \frac{hx}{a^{2}} - \frac{ky}{b^{2}} = 0\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Completing the square for \(x\) and \(y\) transforms the equation into:&lt;br/&gt;\[\frac{\left(x - \frac{h}{2}\right)^{2}}{a^{2}} + \frac{\left(y - \frac{k}{2}\right)^{2}}{b^{2}} = \frac{h^{2}}{4a^{2}} + \frac{k^{2}}{4b^{2}}\]&lt;br/&gt;Because \(P(h, k)\) lies strictly inside the ellipse, \(\frac{h^{2}}{a^{2}} + \frac{k^{2}}{b^{2}} &lt; 1\), and if \((h, k) \neq (0, 0)\), the right-hand side \(R = \frac{h^{2}}{4a^{2}} + \frac{k^{2}}{4b^{2}}\) is strictly positive (if \((h, k) = (0, 0)\), the midpoint of every chord through the origin is the origin itself, though for any non-origin point it is a non-degenerate ellipse). Comparing with the standard form, the semi-axes of \(M\) are \(a\sqrt{R}\) and \(b\sqrt{R}\). Their ratio is identical to \(a : b\), so the eccentricity \(\sqrt{1 - \frac{b^{2}}{a^{2}}}\) is unchanged. Furthermore, substituting \((0, 0)\) and \((h, k)\) into \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = \frac{hx}{a^{2}} + \frac{ky}{b^{2}}\) satisfies the equation identically in both cases.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the locus \(M\) is an ellipse having the same eccentricity as the given ellipse and passing through both the origin and the fixed point \(P(h, k)\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(M\) is a circle centred at \(\left(\frac{h}{2}, \frac{k}{2}\right)\) that passes through the origin.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(M\) is an ellipse with the same eccentricity as the given ellipse and passes through both the origin and \(P(h, k)\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(M\) is an ellipse with eccentricity strictly greater than that of the given ellipse and centred at \(P(h, k)\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(M\) is a hyperbola whose asymptotes are parallel to the coordinate axes.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:coordinate-geometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q06 - Circle passing through two points with centre on line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A circle \(C\) passes through the points \((1, 0)\) and \((0, 1)\), and its centre lies on the straight line \(2x + 3y = 10\). If the general equation of the circle \(C\) is \(x^{2} + y^{2} + 2gx + 2fy + c = 0\), what is the value of \(g + f + c\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circle \(C: x^{2} + y^{2} + 2gx + 2fy + c = 0\) passes through \(A(1, 0)\) and \(B(0, 1)\), and its centre lies on the line \(2x + 3y = 10\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In the standard general form \(x^{2} + y^{2} + 2gx + 2fy + c = 0\), the coordinates of the centre are \((-g, -f)\) and the radius is \(r = \sqrt{g^{2} + f^{2} - c}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The centre of a circle passing through two points \(A\) and \(B\) lies on the perpendicular bisector of the chord \(AB\).&lt;br/&gt;2. Any point \((x_{0}, y_{0})\) on the circle satisfies \(x_{0}^{2} + y_{0}^{2} + 2gx_{0} + 2fy_{0} + c = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let the centre of the circle be \(O(h, k) = (-g, -f)\).&lt;br/&gt;Since \(OA = OB\), we have:&lt;br/&gt;\[(h - 1)^{2} + (k - 0)^{2} = (h - 0)^{2} + (k - 1)^{2} \implies h^{2} - 2h + 1 + k^{2} = h^{2} + k^{2} - 2k + 1 \implies h = k\]&lt;br/&gt;Because the centre \((h, k)\) lies on \(2x + 3y = 10\):&lt;br/&gt;\[2h + 3h = 10 \implies 5h = 10 \implies h = 2\]&lt;br/&gt;Thus, the centre is \((2, 2)\), which gives \(-g = 2 \implies g = -2\) and \(-f = 2 \implies f = -2\).&lt;br/&gt;Now, substitute the point \((1, 0)\) into the circle equation \(x^{2} + y^{2} - 4x - 4y + c = 0\):&lt;br/&gt;\[1^{2} + 0^{2} - 4(1) - 4(0) + c = 0 \implies 1 - 4 + c = 0 \implies c = 3\]&lt;br/&gt;Computing the required sum:&lt;br/&gt;\[g + f + c = -2 + (-2) + 3 = -1\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \((0, 1)\) in \(x^{2} + y^{2} - 4x - 4y + 3 = 0\): \(0 + 1 - 0 - 4 + 3 = 0\), and the radius is \(\sqrt{4 + 4 - 3} = \sqrt{5} &gt; 0\). Hence, \(g + f + c = -1\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-3\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(-1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_Q08 - Shortest distance between skew lines with parameter</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the two lines \(L_{1}: \frac{x - 1}{2} = \frac{y + 1}{-1} = \frac{z - 2}{1}\) and \(L_{2}: \frac{x - 3}{1} = \frac{y - k}{2} = \frac{z + 1}{-1}\). If the shortest distance between \(L_{1}\) and \(L_{2}\) is \(\frac{7}{\sqrt{35}}\), what is the sum of all possible real values of \(k\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_{1}\) passes through \(A(1, -1, 2)\) with direction vector \(\vec{b}_{1} = 2\hat{i} - \hat{j} + \hat{k}\). Line \(L_{2}\) passes through \(B(3, k, -1)\) with direction vector \(\vec{b}_{2} = \hat{i} + 2\hat{j} - \hat{k}\). The shortest distance between \(L_{1}\) and \(L_{2}\) is given as \(d = \frac{7}{\sqrt{35}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}_{1}\) and \(\vec{b}_{2}\) are not proportional, the lines are non-parallel (skew or intersecting). The shortest distance is always taken as non-negative.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance between two skew lines \(\vec{r} = \vec{a}_{1} + \lambda \vec{b}_{1}\) and \(\vec{r} = \vec{a}_{2} + \mu \vec{b}_{2}\) is:&lt;br/&gt;\[d = \frac{\left|(\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2})\right|}{\left|\vec{b}_{1} \times \vec{b}_{2}\right|}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the vector \(\vec{a}_{2} - \vec{a}_{1}\):&lt;br/&gt;\[\vec{a}_{2} - \vec{a}_{1} = (3 - 1)\hat{i} + (k - (-1))\hat{j} + (-1 - 2)\hat{k} = 2\hat{i} + (k + 1)\hat{j} - 3\hat{k}\]&lt;br/&gt;Next, compute the cross product \(\vec{b}_{1} \times \vec{b}_{2}\):&lt;br/&gt;\[\vec{b}_{1} \times \vec{b}_{2} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; -1 &amp;amp; 1 \\ 1 &amp;amp; 2 &amp;amp; -1 \end{vmatrix} = \hat{i}(1 - 2) - \hat{j}(-2 - 1) + \hat{k}(4 - (-1)) = -\hat{i} + 3\hat{j} + 5\hat{k}\]&lt;br/&gt;Its magnitude is:&lt;br/&gt;\[\left|\vec{b}_{1} \times \vec{b}_{2}\right| = \sqrt{(-1)^{2} + 3^{2} + 5^{2}} = \sqrt{1 + 9 + 25} = \sqrt{35}\]&lt;br/&gt;Now compute the scalar triple product:&lt;br/&gt;\[(\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2}) = 2(-1) + (k + 1)(3) + (-3)(5) = -2 + 3k + 3 - 15 = 3k - 14\]&lt;br/&gt;Equating the shortest distance formula to \(\frac{7}{\sqrt{35}}\):&lt;br/&gt;\[\frac{|3k - 14|}{\sqrt{35}} = \frac{7}{\sqrt{35}} \implies |3k - 14| = 7\]&lt;br/&gt;This gives two cases:&lt;br/&gt;Case 1: \(3k - 14 = 7 \implies 3k = 21 \implies k = 7\).&lt;br/&gt;Case 2: \(3k - 14 = -7 \implies 3k = 7 \implies k = \frac{7}{3}\).&lt;br/&gt;The sum of all possible values of \(k\) is:&lt;br/&gt;\[7 + \frac{7}{3} = \frac{28}{3}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(k = 7\) gives \(|21 - 14| = 7\), and \(k = \frac{7}{3}\) gives \(|7 - 14| = 7\). Both yield \(d = \frac{7}{\sqrt{35}}\). Thus, the sum of all possible values of \(k\) is \(\frac{28}{3}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{14}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{21}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{28}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q10 - Mean and variance of seven observations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of \(7\) observations are \(8\) and \(16\), respectively. If five of the observations are \(2, 4, 10, 12,\) and \(14\), and the remaining two observations are \(x\) and \(y\), what is the value of \(|x - y|\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total number of observations \(n = 7\). Mean \(\bar{x} = 8\) and variance \(\sigma^{2} = 16\). Five of the observations are \(2, 4, 10, 12, 14\), and the remaining two are \(x\) and \(y\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Population variance is used in standard JEE Main statistics problems unless sample variance is explicitly specified: \(\sigma^{2} = \frac{1}{n}\sum_{i=1}^{n} x_{i}^{2} - (\bar{x})^{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_{i}\)&lt;br/&gt;2. \(\sigma^{2} = \frac{1}{n}\sum_{i=1}^{n} x_{i}^{2} - \bar{x}^{2}\)&lt;br/&gt;3. Algebraic identity: \((x - y)^{2} = 2(x^{2} + y^{2}) - (x + y)^{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the mean:&lt;br/&gt;\[\sum_{i=1}^{7} x_{i} = 7 \times 8 = 56\]&lt;br/&gt;The sum of the five known observations is \(2 + 4 + 10 + 12 + 14 = 42\). Therefore:&lt;br/&gt;\[x + y = 56 - 42 = 14\]&lt;br/&gt;From the variance formula:&lt;br/&gt;\[16 = \frac{1}{7}\sum_{i=1}^{7} x_{i}^{2} - 8^{2} \implies \frac{1}{7}\sum_{i=1}^{7} x_{i}^{2} = 16 + 64 = 80 \implies \sum_{i=1}^{7} x_{i}^{2} = 560\]&lt;br/&gt;The sum of squares of the five known observations is:&lt;br/&gt;\[2^{2} + 4^{2} + 10^{2} + 12^{2} + 14^{2} = 4 + 16 + 100 + 144 + 196 = 460\]&lt;br/&gt;Therefore:&lt;br/&gt;\[x^{2} + y^{2} = 560 - 460 = 100\]&lt;br/&gt;Using the algebraic identity \((x - y)^{2} = 2(x^{2} + y^{2}) - (x + y)^{2}\):&lt;br/&gt;\[(x - y)^{2} = 2(100) - 14^{2} = 200 - 196 = 4\]&lt;br/&gt;Taking the non-negative square root:&lt;br/&gt;\[|x - y| = 2\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 14\) and \(|x - y| = 2\) gives \(\{x, y\} = \{6, 8\}\). For \(\{2, 4, 6, 8, 10, 12, 14\}\), the mean is \(8\) and the squared deviations from \(8\) are \(36 + 16 + 4 + 0 + 4 + 16 + 36 = 112\), giving variance \(112/7 = 16\). Hence, \(|x - y| = 2\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q11 - Conditional probability via Bayes theorem with urns</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Urn \(U_{1}\) contains \(3\) red and \(5\) black balls, while Urn \(U_{2}\) contains \(4\) red and \(4\) black balls. Two balls are transferred at random from \(U_{1}\) to \(U_{2}\) without replacement, and then one ball is drawn at random from \(U_{2}\). Given that the ball drawn from \(U_{2}\) is red, what is the probability that one red and one black ball were transferred from \(U_{1}\) to \(U_{2}\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Urn \(U_{1}\) initially has \(3\) red and \(5\) black balls (total \(8\)). Urn \(U_{2}\) initially has \(4\) red and \(4\) black balls (total \(8\)). Two balls are transferred from \(U_{1}\) to \(U_{2}\) without replacement, after which \(U_{2}\) contains \(10\) balls. A single ball drawn from \(U_{2}\) is observed to be red.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All balls are equally likely to be drawn at each stage. Let \(E_{1}, E_{2}, E_{3}\) be the mutually exclusive and exhaustive events that the two transferred balls are: \(2\) red (\(E_{1}\)), \(1\) red and \(1\) black (\(E_{2}\)), and \(2\) black (\(E_{3}\)). Let \(R\) be the event that the ball drawn from \(U_{2}\) is red.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' Theorem:&lt;br/&gt;\[P(E_{2} \mid R) = \frac{P(E_{2})P(R \mid E_{2})}{P(E_{1})P(R \mid E_{1}) + P(E_{2})P(R \mid E_{2}) + P(E_{3})P(R \mid E_{3})}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The total number of ways to choose \(2\) balls from \(U_{1}\) is \(\binom{8}{2} = 28\).&lt;br/&gt;Compute the prior probabilities:&lt;br/&gt;\[P(E_{1}) = \frac{\binom{3}{2}}{28} = \frac{3}{28}, \quad P(E_{2}) = \frac{\binom{3}{1}\binom{5}{1}}{28} = \frac{15}{28}, \quad P(E_{3}) = \frac{\binom{5}{2}}{28} = \frac{10}{28}\]&lt;br/&gt;Compute the conditional probabilities of drawing a red ball from \(U_{2}\) (which now has \(10\) balls):&lt;br/&gt;- Under \(E_{1}\), \(U_{2}\) has \(4 + 2 = 6\) red balls: \(P(R \mid E_{1}) = \frac{6}{10}\).&lt;br/&gt;- Under \(E_{2}\), \(U_{2}\) has \(4 + 1 = 5\) red balls: \(P(R \mid E_{2}) = \frac{5}{10}\).&lt;br/&gt;- Under \(E_{3}\), \(U_{2}\) has \(4 + 0 = 4\) red balls: \(P(R \mid E_{3}) = \frac{4}{10}\).&lt;br/&gt;Applying Bayes' Theorem:&lt;br/&gt;\[P(E_{2} \mid R) = \frac{\frac{15}{28} \cdot \frac{5}{10}}{\frac{3}{28} \cdot \frac{6}{10} + \frac{15}{28} \cdot \frac{5}{10} + \frac{10}{28} \cdot \frac{4}{10}} = \frac{75}{18 + 75 + 40} = \frac{75}{133}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check that \(\frac{3}{28} + \frac{15}{28} + \frac{10}{28} = 1\), and \(\gcd(75, 133) = 1\) (since \(75 = 3 \cdot 5^{2}\) and \(133 = 7 \cdot 19\)). The required probability is \(\frac{75}{133}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{15}{28}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{75}{133}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{40}{133}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{75}{128}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_Q12 - Principal value branch of inverse sine composition</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f(x) = \sin^{-1}(\sin x)\) defined for all \(x \in \mathbb{R}\). Which of the following statements accurately describes the expression for \(f(x)\) on the interval \(\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The inverse sine function \(\sin^{-1}(u)\) is defined with range equal to its principal value branch \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Thus, for any \(x \in \mathbb{R}\), \(\sin^{-1}(\sin x)\) equals the unique angle \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) such that \(\sin \theta = \sin x\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;On the interval \(x \in \left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\), \(x\) itself lies outside the principal range \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) (except at the endpoint \(x = \frac{\pi}{2}\)), so \(f(x)\) cannot simply equal \(x\) across the interval.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Using the supplementary angle identity \(\sin(\pi - x) = \sin x\), we examine the values of \(\theta = \pi - x\) as \(x\) varies from \(\frac{\pi}{2}\) to \(\frac{3\pi}{2}\):&lt;br/&gt;- When \(x = \frac{\pi}{2}\), \(\pi - x = \frac{\pi}{2}\).&lt;br/&gt;- When \(x = \frac{3\pi}{2}\), \(\pi - x = -\frac{\pi}{2}\).&lt;br/&gt;Since \(\pi - x\) decreases linearly from \(\frac{\pi}{2}\) to \(-\frac{\pi}{2}\), it lies strictly within the principal value branch \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) for all \(x \in \left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\), and \(\sin(\pi - x) = \sin x\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, on the interval \(\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\), \(f(x) = \pi - x\) because the output of \(\sin^{-1}\) must lie in the principal value branch \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\sin(\pi - x) = \sin x\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x) = x\), because \(\sin^{-1}\) and \(\sin\) are inverse functions of each other for all real \(x\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x) = x - \pi\), because \(x\) exceeds \(\frac{\pi}{2}\) and the function has period \(\pi\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f(x) = \pi - x\), because \(f(x)\) must lie in the principal value branch \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\sin(\pi - x) = \sin x\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x) = \pi + x\), because \(\sin(\pi + x) = \sin x\) on the given interval.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q07 - Area of rhombus formed by ellipse latera recta tangents</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the parabola \(y^{2} = 8x\) and the ellipse \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) (\(a &amp;gt; b &amp;gt; 0\)). Suppose the length of the latus rectum of the parabola is equal to the length of the major axis of the ellipse, and the focus of the parabola coincides with one of the foci of the ellipse. Find the area of the quadrilateral formed by the tangents drawn at the four ends of the two latera recta of the ellipse.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Parabola: \(y^{2} = 8x\). Ellipse: \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) with \(a &amp;gt; b &amp;gt; 0\). The length of the latus rectum of the parabola equals the major axis \(2a\) of the ellipse, and the focus of the parabola coincides with a focus of the ellipse.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the standard parabola \(y^{2} = 4px\), \(p &amp;gt; 0\), the focus is \((p, 0)\) and the latus rectum has length \(4p\). For the ellipse with \(a &amp;gt; b &amp;gt; 0\), the major axis lies along the \(x\)-axis, the foci are \((\pm ae, 0)\) with \(0 &amp;lt; e &amp;lt; 1\), and the four ends of the two latera recta are \(\left(\pm ae, \pm \frac{b^{2}}{a}\right)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Tangent to the ellipse \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) at \((x_{1}, y_{1})\) is \(\frac{xx_{1}}{a^{2}} + \frac{yy_{1}}{b^{2}} = 1\).&lt;br/&gt;2. Area of a rhombus formed by four symmetric tangents in the four quadrants is \(4\) times the area of the right triangle formed by the tangent in the first quadrant and the coordinate axes.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(y^{2} = 8x\), we have \(4p = 8 \implies p = 2\).&lt;br/&gt;Thus, the focus of the parabola is \((2, 0)\) and the length of its latus rectum is \(8\).&lt;br/&gt;Equating the major axis of the ellipse to the latus rectum of the parabola:&lt;br/&gt;\[2a = 8 \implies a = 4\]&lt;br/&gt;Since the focus \((2, 0)\) coincides with the positive focus \((ae, 0)\) of the ellipse:&lt;br/&gt;\[ae = 2 \implies 4e = 2 \implies e = \frac{1}{2}\]&lt;br/&gt;Now consider the tangent to the ellipse at the first-quadrant end of the latus rectum, \(\left(ae, \frac{b^{2}}{a}\right)\):&lt;br/&gt;\[\frac{x(ae)}{a^{2}} + \frac{y(b^{2}/a)}{b^{2}} = 1 \implies \frac{ex}{a} + \frac{y}{a} = 1\]&lt;br/&gt;Its \(x\)-intercept is \(\frac{a}{e}\) and its \(y\)-intercept is \(a\).&lt;br/&gt;By symmetry across both coordinate axes, the four tangents at \(\left(\pm ae, \pm \frac{b^{2}}{a}\right)\) form a rhombus with vertices \(\left(\pm \frac{a}{e}, 0\right)\) and \((0, \pm a)\).&lt;br/&gt;The area of this rhombus is:&lt;br/&gt;\[A = 4 \times \left(\frac{1}{2} \cdot \frac{a}{e} \cdot a\right) = \frac{2a^{2}}{e}\]&lt;br/&gt;Substituting \(a = 4\) and \(e = \frac{1}{2}\):&lt;br/&gt;\[A = \frac{2 \times 4^{2}}{1/2} = 4 \times 16 = 64\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(a = 4\) and \(e = \frac{1}{2}\), \(b^{2} = a^{2}(1 - e^{2}) = 12\). The first-quadrant tangent at \((2, 3)\) is \(\frac{2x}{16} + \frac{3y}{12} = 1 \implies \frac{x}{8} + \frac{y}{4} = 1\), which has intercepts \(8\) and \(4\), giving area \(4 \times \frac{1}{2}(8)(4) = 64\). The area of the quadrilateral is \(64\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>64</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:coordinate-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_Q09 - Squared magnitude of vector from dot and cross products</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = \hat{i} + \hat{j} - 2\hat{k}\). If \(\vec{c}\) is a vector such that \(\vec{a} \times \vec{c} = \vec{b}\) and \(\vec{a} \cdot \vec{c} = 3\), find the value of \(|\vec{c}|^{2}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} + \hat{j} - 2\hat{k}\), and a vector \(\vec{c}\) satisfying \(\vec{a} \times \vec{c} = \vec{b}\) and \(\vec{a} \cdot \vec{c} = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;First verify consistency: \(\vec{a} \cdot \vec{b} = (1)(1) + (1)(1) + (1)(-2) = 0\), so \(\vec{b}\) is perpendicular to \(\vec{a}\), ensuring a unique solution \(\vec{c}\) exists.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use Lagrange's identity for vectors in \(\mathbb{R}^{3}\):&lt;br/&gt;\[|\vec{a} \times \vec{c}|^{2} + (\vec{a} \cdot \vec{c})^{2} = |\vec{a}|^{2}|\vec{c}|^{2}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the squared magnitudes of \(\vec{a}\) and \(\vec{b}\):&lt;br/&gt;\[|\vec{a}|^{2} = 1^{2} + 1^{2} + 1^{2} = 3\]&lt;br/&gt;\[|\vec{a} \times \vec{c}|^{2} = |\vec{b}|^{2} = 1^{2} + 1^{2} + (-2)^{2} = 1 + 1 + 4 = 6\]&lt;br/&gt;We are also given \(\vec{a} \cdot \vec{c} = 3\), so \((\vec{a} \cdot \vec{c})^{2} = 9\).&lt;br/&gt;Substituting into Lagrange's identity:&lt;br/&gt;\[6 + 9 = 3|\vec{c}|^{2} \implies 15 = 3|\vec{c}|^{2} \implies |\vec{c}|^{2} = 5\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, taking \(\vec{a} \times (\vec{a} \times \vec{c}) = \vec{a} \times \vec{b}\) gives \(3\vec{a} - 3\vec{c} = -3\hat{i} + 3\hat{j}\), so \(\vec{c} = 2\hat{i} + 0\hat{j} + \hat{k}\), which has \(\vec{a} \cdot \vec{c} = 3\), \(\vec{a} \times \vec{c} = \hat{i} + \hat{j} - 2\hat{k} = \vec{b}\), and \(|\vec{c}|^{2} = 2^{2} + 0^{2} + 1^{2} = 5\). Thus, \(|\vec{c}|^{2} = 5\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

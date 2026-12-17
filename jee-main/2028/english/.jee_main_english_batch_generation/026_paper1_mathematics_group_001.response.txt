@@ -1,0 +1,324 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_SECTIONA_Q01 - Properties of symmetric and transitive relations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4\}\). A relation \(R\) on \(A\) is symmetric and transitive, and for every \(a \in A\), there exists at least one \(b \in A\) such that \((a, b) \in R\). Which of the following statements is necessarily true about \(R\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a non-empty set \(A\) is an equivalence relation if it is reflexive, symmetric, and transitive. We are already given that \(R\) is symmetric and transitive, and that every element \(a \in A\) is related to at least one element \(b \in A\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Let \(a\) be any arbitrary element of \(A\). By the given condition, there exists some \(b \in A\) such that \((a, b) \in R\). Since \(R\) is symmetric, \((a, b) \in R\) implies \((b, a) \in R\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Now both \((a, b) \in R\) and \((b, a) \in R\). By the transitivity of \(R\), \((a, b) \in R\) and \((b, a) \in R\) together imply \((a, a) \in R\). Because \(a \in A\) was arbitrary, \((a, a) \in R\) holds for every \(a \in A\), which proves that \(R\) is reflexive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Since \(R\) is reflexive, symmetric, and transitive, \(R\) is necessarily an equivalence relation on \(A\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is reflexive, but not necessarily an equivalence relation.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is necessarily an equivalence relation.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation only if \(R = A \times A\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) need not be reflexive if \(R\) does not contain all pairs of the form \((a, a)\) initially.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_SECTIONA_Q02 - Counting onto functions with a restriction</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3\}\). Find the total number of onto functions \(f : A \to B\) such that \(f(1) \ne 1\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given sets \(A = \{1, 2, 3, 4, 5\}\) with \(|A| = 5\), and \(B = \{1, 2, 3\}\) with \(|B| = 3\). We need the number of surjective (onto) functions \(f : A \to B\) satisfying \(f(1) \ne 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Each element of \(A\) must be mapped to exactly one element of \(B\), and every element of \(B\) must have at least one pre-image in \(A\). By symmetry among the three elements of \(B\), the total number of onto functions is equally distributed among the three possible values of \(f(1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Principle of Inclusion-Exclusion, the number of onto functions from a set of size \(m\) to a set of size \(n\) (\(m \ge n\)) is:&lt;br/&gt;\[N_{\text{onto}}(m, n) = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(m = 5\) and \(n = 3\), the total number of onto functions from \(A\) to \(B\) is:&lt;br/&gt;\[N_{\text{onto}}(5, 3) = 3^5 - \binom{3}{1} 2^5 + \binom{3}{2} 1^5 = 243 - 3(32) + 3(1) = 243 - 96 + 3 = 150\]&lt;br/&gt;Since the elements \(1, 2, 3 \in B\) are completely symmetric with respect to the onto condition, the number of onto functions with \(f(1) = 1\), \(f(1) = 2\), and \(f(1) = 3\) are all equal. Therefore, the number of onto functions with \(f(1) = 1\) is:&lt;br/&gt;\[\frac{150}{3} = 50\]&lt;br/&gt;Subtracting this from the total number of onto functions gives the number of onto functions with \(f(1) \ne 1\):&lt;br/&gt;\[150 - 50 = 100\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can verify directly for \(f(1) = 1\): either \(1\) has no other pre-image in \(\{2, 3, 4, 5\}\) (giving \(N_{\text{onto}}(4, 2) = 2^4 - 2 = 14\) functions), or \(1\) has at least one more pre-image in \(\{2, 3, 4, 5\}\) (giving \(N_{\text{onto}}(4, 3) = 3^4 - 3 \cdot 2^4 + 3 = 36\) functions), totaling \(14 + 36 = 50\). Subtracting from \(150\) confirms \(100\). Thus, the required number of onto functions is \(100\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(50\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(114\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(100\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(150\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q03 - Modulus of a rational complex expression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z = \dfrac{(1 + i\sqrt{3})^2}{1 - i}\), where \(i = \sqrt{-1}\). What is the value of \(|z|\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the complex number \(z = \dfrac{(1 + i\sqrt{3})^2}{1 - i}\), where \(i = \sqrt{-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The modulus of any complex number \(a + ib\) (with \(a, b \in \mathbb{R}\)) is non-negative and defined as \(|a + ib| = \sqrt{a^2 + b^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any two complex numbers \(z_1, z_2\) with \(z_2 \ne 0\) and integer \(n\):&lt;br/&gt;\[\left|\frac{z_1^n}{z_2}\right| = \frac{|z_1|^n}{|z_2|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the moduli of the numerator base and the denominator:&lt;br/&gt;\[|1 + i\sqrt{3}| = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{1 + 3} = \sqrt{4} = 2\]&lt;br/&gt;\[|1 - i| = \sqrt{1^2 + (-1)^2} = \sqrt{1 + 1} = \sqrt{2}\]&lt;br/&gt;Now apply the modulus properties to \(z\):&lt;br/&gt;\[|z| = \frac{|1 + i\sqrt{3}|^2}{|1 - i|} = \frac{2^2}{\sqrt{2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(|z| &gt; 0\) and rationalizing \(\frac{4}{\sqrt{2}} = \frac{4\sqrt{2}}{2} = 2\sqrt{2}\) is exact, the modulus of \(z\) is \(2\sqrt{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q04 - Coefficients from power sums of quadratic roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(p, q \in \mathbb{R}\) be such that the quadratic equation \(x^2 + px + q = 0\) has two distinct positive real roots \(\alpha\) and \(\beta\). If \(\alpha^2 + \beta^2 = 13\) and \(\alpha^3 + \beta^3 = 35\), then the value of \(2p^2 - 3q\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The quadratic equation \(x^2 + px + q = 0\) has two distinct positive real roots \(\alpha\) and \(\beta\), with \(\alpha^2 + \beta^2 = 13\) and \(\alpha^3 + \beta^3 = 35\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\alpha &gt; 0\) and \(\beta &gt; 0\), their sum \(s = \alpha + \beta &gt; 0\) and their product \(m = \alpha\beta &gt; 0\). Also, for distinct real roots, the discriminant must satisfy \(s^2 - 4m &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, \(\alpha + \beta = -p = s\) and \(\alpha\beta = q = m\). Furthermore:&lt;br/&gt;\[\alpha^2 + \beta^2 = s^2 - 2m\]&lt;br/&gt;\[\alpha^3 + \beta^3 = s^3 - 3ms\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(\alpha^2 + \beta^2 = 13\), we get:&lt;br/&gt;\[s^2 - 2m = 13 \implies m = \frac{s^2 - 13}{2}\]&lt;br/&gt;Substituting this expression for \(m\) into \(\alpha^3 + \beta^3 = 35\):&lt;br/&gt;\[s^3 - 3s\left(\frac{s^2 - 13}{2}\right) = 35\]&lt;br/&gt;Multiplying throughout by \(2\):&lt;br/&gt;\[2s^3 - 3s^3 + 39s = 70 \implies s^3 - 39s + 70 = 0\]&lt;br/&gt;Testing \(s = 2\): \(2^3 - 39(2) + 70 = 8 - 78 + 70 = 0\), so \((s - 2)\) is a factor. Factoring the cubic:&lt;br/&gt;\[(s - 2)(s^2 + 2s - 35) = 0 \implies (s - 2)(s - 5)(s + 7) = 0\]&lt;br/&gt;Thus \(s \in \{2, 5, -7\}\). Since \(\alpha, \beta &gt; 0\), both \(s &gt; 0\) and \(m &gt; 0\) must hold.&lt;br/&gt;- If \(s = 2\), then \(m = \frac{4 - 13}{2} = -\frac{9}{2} &lt; 0\), which contradicts \(\alpha, \beta &gt; 0\).&lt;br/&gt;- If \(s = 5\), then \(m = \frac{25 - 13}{2} = 6 &gt; 0\), and the discriminant is \(s^2 - 4m = 25 - 24 = 1 &gt; 0\), giving two distinct positive roots.&lt;br/&gt;Hence \(s = 5\) and \(m = 6\), which means \(p = -5\) and \(q = 6\).&lt;br/&gt;Therefore:&lt;br/&gt;\[2p^2 - 3q = 2(-5)^2 - 3(6) = 50 - 18 = 32\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(p = -5\) and \(q = 6\), the equation is \(x^2 - 5x + 6 = 0\), whose roots are \(2\) and \(3\). Indeed \(2^2 + 3^2 = 13\) and \(2^3 + 3^3 = 35\). Thus, \(2p^2 - 3q = 32\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(26\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(28\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(36\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(32\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_SECTIONA_Q05 - Consistency of singular linear systems via adjoint</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix such that \(\det(A) = 0\) and \(\operatorname{adj}(A) \ne O\), where \(O\) denotes the \(3 \times 3\) zero matrix. Consider the system of linear equations \(AX = B\), where \(B\) is a \(3 \times 1\) column matrix. Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For any \(3 \times 3\) square matrix \(A\), the fundamental adjoint identity states that \((\operatorname{adj}(A)) A = \det(A) I_3\). When \(\det(A) = 0\), this gives \((\operatorname{adj}(A)) A = O\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Multiplying the system \(AX = B\) on the left by \(\operatorname{adj}(A)\) yields \((\operatorname{adj}(A)) A X = (\operatorname{adj}(A)) B\), which simplifies to \(O = (\operatorname{adj}(A)) B\). Consequently, if \((\operatorname{adj}(A)) B \ne O\), no vector \(X\) can satisfy the system, so the system has no solution.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since \(\det(A) = 0\) and \(\operatorname{adj}(A) \ne O\), not all \(2 \times 2\) cofactors of \(A\) are zero, which implies that the rank of \(A\) is \(2\). Because \((\operatorname{adj}(A)) A = O\), the \(2\)-dimensional column space of \(A\) is contained in the nullspace of \(\operatorname{adj}(A)\). Since \(\operatorname{adj}(A) \ne O\), its rank is at least \(1\), so its nullspace has dimension at most \(2\). Therefore, the column space of \(A\) is precisely the nullspace of \(\operatorname{adj}(A)\). Thus, \((\operatorname{adj}(A)) B = O\) guarantees that \(B\) lies in the column space of \(A\), making the system consistent; since \(\operatorname{rank}(A) = 2 &lt; 3\), it has infinitely many solutions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The system \(AX = B\) has infinitely many solutions if \((\operatorname{adj}(A)) B = O\), and has no solution if \((\operatorname{adj}(A)) B \ne O\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The system \(AX = B\) always has infinitely many solutions regardless of \(B\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The system \(AX = B\) is always inconsistent for any non-zero matrix \(B\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The system \(AX = B\) has infinitely many solutions if \((\operatorname{adj}(A))B = O\), and has no solution if \((\operatorname{adj}(A))B \ne O\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The system \(AX = B\) has a unique solution if \((\operatorname{adj}(A))B = O\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_SECTIONA_Q06 - Determinant of scalar multiple of adjoint</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) invertible matrix such that \(\det(A) = 2\). What is the value of \(\det\left(3 \operatorname{adj}(2A^{-1})\right)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a \(3 \times 3\) invertible matrix \(A\) of order \(n = 3\) with \(\det(A) = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(A\) is invertible, \(A^{-1}\) exists and \(\det(A^{-1}) \ne 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) invertible matrix \(M\) and scalar \(k\):&lt;br/&gt;1. \(\det(kM) = k^n \det(M)\)&lt;br/&gt;2. \(\det(M^{-1}) = \dfrac{1}{\det(M)}\)&lt;br/&gt;3. \(\det(\operatorname{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find \(\det(2A^{-1})\) for \(n = 3\):&lt;br/&gt;\[\det(2A^{-1}) = 2^3 \det(A^{-1}) = 8 \cdot \frac{1}{\det(A)} = 8 \cdot \frac{1}{2} = 4\]&lt;br/&gt;Next, compute the determinant of \(\operatorname{adj}(2A^{-1})\):&lt;br/&gt;\[\det(\operatorname{adj}(2A^{-1})) = \left(\det(2A^{-1})\right)^{3-1} = 4^2 = 16\]&lt;br/&gt;Finally, apply the scalar factor \(3\) to the \(3 \times 3\) matrix \(\operatorname{adj}(2A^{-1})\):&lt;br/&gt;\[\det\left(3\operatorname{adj}(2A^{-1})\right) = 3^3 \det(\operatorname{adj}(2A^{-1})) = 27 \times 16 = 432\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the arithmetic: \(27 \times 16 = 27 \times 10 + 27 \times 6 = 270 + 162 = 432\). Thus, \(\det\left(3\operatorname{adj}(2A^{-1})\right) = 432\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(108\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(432\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(216\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(144\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_SECTIONA_Q07 - Coefficient of a specific power in binomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What is the coefficient of \(x^7\) in the binomial expansion of \(\left(2x^2 - \dfrac{1}{x}\right)^{11}\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the coefficient of \(x^7\) in the expansion of \(\left(2x^2 - \dfrac{1}{x}\right)^{11}\), where \(n = 11\) and \(x \ne 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The terms are indexed by \(r \in \{0, 1, 2, \dots, 11\}\) in the standard binomial expansion of \((a + b)^n\) with \(a = 2x^2\) and \(b = -x^{-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The \((r+1)\)-th (general) term in the expansion of \((a + b)^n\) is:&lt;br/&gt;\[T_{r+1} = \binom{n}{r} a^{n-r} b^r\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Writing the general term for \(\left(2x^2 - \dfrac{1}{x}\right)^{11}\):&lt;br/&gt;\[T_{r+1} = \binom{11}{r} (2x^2)^{11-r} \left(-\frac{1}{x}\right)^r = \binom{11}{r} 2^{11-r} (-1)^r x^{22 - 2r - r} = \binom{11}{r} 2^{11-r} (-1)^r x^{22 - 3r}\]&lt;br/&gt;To obtain the term containing \(x^7\), equate the exponent of \(x\) to \(7\):&lt;br/&gt;\[22 - 3r = 7 \implies 3r = 15 \implies r = 5\]&lt;br/&gt;Since \(r = 5\) is a valid integer in \([0, 11]\), the coefficient of \(x^7\) is:&lt;br/&gt;\[\binom{11}{5} 2^{11-5} (-1)^5 = -\binom{11}{5} 2^6\]&lt;br/&gt;Evaluating the binomial coefficient and power of \(2\):&lt;br/&gt;\[\binom{11}{5} = \frac{11 \times 10 \times 9 \times 8 \times 7}{5 \times 4 \times 3 \times 2 \times 1} = 462, \qquad 2^6 = 64\]&lt;br/&gt;Multiplying them together:&lt;br/&gt;\[-462 \times 64 = -(462 \times 60 + 462 \times 4) = -(27720 + 1848) = -29568\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(r = 5\) is odd, the factor \((-1)^5 = -1\) makes the coefficient negative. Thus, the coefficient of \(x^7\) is \(-29568\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(-29568\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(29568\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-14784\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(14784\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-5-binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_SECTIONA_Q08 - Difference of two numbers from AM and GM</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The arithmetic mean of two positive real numbers \(a\) and \(b\) is \(10\) and their geometric mean is \(8\). What is the value of \(|a - b|\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For two positive real numbers \(a\) and \(b\), their arithmetic mean is \(\text{A.M.} = 10\) and their geometric mean is \(\text{G.M.} = 8\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a &gt; 0\) and \(b &gt; 0\), the geometric mean is the positive square root \(\sqrt{ab}\), and \(|a - b| \ge 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\text{A.M.} = \dfrac{a + b}{2}\) and \(\text{G.M.} = \sqrt{ab}\)&lt;br/&gt;2. Algebraic identity: \((a - b)^2 = (a + b)^2 - 4ab\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given means:&lt;br/&gt;\[\frac{a + b}{2} = 10 \implies a + b = 20\]&lt;br/&gt;\[\sqrt{ab} = 8 \implies ab = 64\]&lt;br/&gt;Substituting into the algebraic identity:&lt;br/&gt;\[(a - b)^2 = 20^2 - 4(64) = 400 - 256 = 144\]&lt;br/&gt;Taking the non-negative square root:&lt;br/&gt;\[|a - b| = \sqrt{144} = 12\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The two numbers are the roots of \(t^2 - 20t + 64 = 0\), which are \(16\) and \(4\), and \(|16 - 4| = 12\). Thus, \(|a - b| = 12\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(12\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONA_Q09 - Limit involving logarithmic and trigonometric functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the limit: \[\lim_{x \to 0} \frac{\ln(1 + 3x^2) - 3x\sin x}{x^4}\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the limit \(L = \lim_{x \to 0} \dfrac{\ln(1 + 3x^2) - 3x\sin x}{x^4}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both the numerator and denominator approach \(0\), giving an indeterminate form of type \(\frac{0}{0}\). Since \(3x^2 &gt; -1\) near \(x = 0\), \(\ln(1 + 3x^2)\) is well-defined and analytic around \(x = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using Maclaurin series expansions about \(x = 0\):&lt;br/&gt;\[\ln(1 + u) = u - \frac{u^2}{2} + O(u^3) \quad (|u| &lt; 1)\]&lt;br/&gt;\[\sin x = x - \frac{x^3}{6} + O(x^5)\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(u = 3x^2\) into the logarithmic expansion:&lt;br/&gt;\[\ln(1 + 3x^2) = 3x^2 - \frac{(3x^2)^2}{2} + O(x^6) = 3x^2 - \frac{9}{2}x^4 + O(x^6)\]&lt;br/&gt;Multiply the sine expansion by \(3x\):&lt;br/&gt;\[3x\sin x = 3x\left(x - \frac{x^3}{6} + O(x^5)\right) = 3x^2 - \frac{1}{2}x^4 + O(x^6)\]&lt;br/&gt;Subtract the two expressions in the numerator:&lt;br/&gt;\[\ln(1 + 3x^2) - 3x\sin x = \left(3x^2 - \frac{9}{2}x^4\right) - \left(3x^2 - \frac{1}{2}x^4\right) + O(x^6) = -4x^4 + O(x^6)\]&lt;br/&gt;Divide by \(x^4\) and take the limit as \(x \to 0\):&lt;br/&gt;\[L = \lim_{x \to 0} \left(-4 + O(x^2)\right) = -4\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Applying L'Hôpital's rule or series expansion confirms that the \(x^2\) terms cancel out completely, leaving the leading \(x^4\) coefficient as \(-\frac{9}{2} + \frac{1}{2} = -4\). Thus, the value of the limit is \(-4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-5\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(-4\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-\dfrac{9}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONA_Q10 - Absolute extrema of a piecewise absolute function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x) = |x^2 - 4x + 3| + |x - 2|\) for \(x \in [0, 4]\). What is the sum of the absolute maximum value and the absolute minimum value of \(f(x)\) on \([0, 4]\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = |x^2 - 4x + 3| + |x - 2|\) defined on the closed interval \([0, 4]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is continuous on the closed and bounded interval \([0, 4]\), it attains both its absolute maximum and absolute minimum values at either the endpoints, critical points where \(f'(x) = 0\), or points where \(f\) is not differentiable.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Factoring the quadratic inside the first modulus gives \(x^2 - 4x + 3 = (x - 1)(x - 3)\). The sign-change points on \([0, 4]\) are \(x = 1, 2, 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write \(f(x)\) piecewise on the subintervals:&lt;br/&gt;1. For \(x \in [0, 1]\): \(x^2 - 4x + 3 \ge 0\) and \(x - 2 \le 0\), so \(f(x) = x^2 - 4x + 3 - (x - 2) = x^2 - 5x + 5\). Here \(f'(x) = 2x - 5 &lt; 0\), so \(f\) decreases from \(f(0) = 5\) to \(f(1) = 1\).&lt;br/&gt;2. For \(x \in [1, 2]\): \(x^2 - 4x + 3 \le 0\) and \(x - 2 \le 0\), so \(f(x) = -(x^2 - 4x + 3) - (x - 2) = -x^2 + 3x - 1\). Setting \(f'(x) = -2x + 3 = 0\) gives \(x = \frac{3}{2} \in [1, 2]\), with \(f\left(\frac{3}{2}\right) = -\frac{9}{4} + \frac{9}{2} - 1 = \frac{5}{4}\), while \(f(2) = 1\).&lt;br/&gt;3. For \(x \in [2, 3]\): \(x^2 - 4x + 3 \le 0\) and \(x - 2 \ge 0\), so \(f(x) = -(x^2 - 4x + 3) + (x - 2) = -x^2 + 5x - 5\). Setting \(f'(x) = -2x + 5 = 0\) gives \(x = \frac{5}{2} \in [2, 3]\), with \(f\left(\frac{5}{2}\right) = \frac{5}{4}\), while \(f(3) = 1\).&lt;br/&gt;4. For \(x \in [3, 4]\): \(x^2 - 4x + 3 \ge 0\) and \(x - 2 \ge 0\), so \(f(x) = x^2 - 4x + 3 + x - 2 = x^2 - 3x + 1\). Here \(f'(x) = 2x - 3 &gt; 0\), so \(f\) increases from \(f(3) = 1\) to \(f(4) = 5\).&lt;br/&gt;&lt;br/&gt;Comparing all candidate values \(\left\{5, 1, \frac{5}{4}\right\}\), the absolute maximum value is \(M = 5\) and the absolute minimum value is \(m = 1\). Their sum is \(M + m = 5 + 1 = 6\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice \(f(4 - x) = |(4-x)^2 - 4(4-x) + 3| + |(4-x) - 2| = |x^2 - 4x + 3| + |2 - x| = f(x)\), confirming symmetry about \(x = 2\). The sum of the absolute maximum and absolute minimum values is \(6\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{25}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_SECTIONB_Q11 - Arrangements of letters with vowel block</text></name>
+    <questiontext format="html"><text>&lt;p&gt;How many \(5\)-letter words (with or without meaning) can be formed using \(3\) vowels and \(2\) consonants from the letters of the word \(\text{ALGORITHM}\) (without repetition) such that all \(3\) vowels are together and the word begins with a consonant?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The word \(\text{ALGORITHM}\) consists of \(9\) distinct letters: \(3\) vowels (\(\text{A, O, I}\)) and \(6\) consonants (\(\text{L, G, R, T, H, M}\)). We must form \(5\)-letter words using \(3\) vowels and \(2\) consonants without repetition, such that all \(3\) vowels stay together and the first letter is a consonant.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Treat the \(3\) vowels as a single contiguous block \(V\), while the \(2\) chosen consonants are individual units \(C_1\) and \(C_2\). Since all letters in \(\text{ALGORITHM}\) are distinct, there are no repeated-letter adjustments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the fundamental principle of counting, the total number of arrangements is the product of the number of ways to select the letters, arrange the blocks under the starting constraint, and permute the vowels internally.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Select \(3\) vowels from \(3\): \(\binom{3}{3} = 1\) way.&lt;br/&gt;2. Select \(2\) consonants from \(6\): \(\binom{6}{2} = \frac{6 \times 5}{2} = 15\) ways.&lt;br/&gt;3. Arrange the \(3\) units \(\{C_1, C_2, V\}\) such that the first unit is a consonant: there are \(2\) choices for the first position (\(C_1\) or \(C_2\)), and the remaining \(2\) units (the other consonant and the vowel block \(V\)) can be arranged in \(2! = 2\) ways. This gives \(2 \times 2 = 4\) valid block arrangements.&lt;br/&gt;4. Arrange the \(3\) vowels inside the block \(V\): \(3! = 6\) ways.&lt;br/&gt;&lt;br/&gt;Multiplying all counts together:&lt;br/&gt;\[\text{Total words} = 1 \times 15 \times 4 \times 6 = 360\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Without the starting-with-a-consonant restriction, there would be \(15 \times 3! \times 3! = 540\) words; of the \(3\) unit positions, \(2\) out of \(3\) start with a consonant, and \(\frac{2}{3} \times 540 = 360\). Thus, the total number of such \(5\)-letter words is \(360\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>360</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-4-permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_SECTIONB_Q12 - Telescoping sum of a rational series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S = \displaystyle\sum_{k=1}^{20} \frac{k}{k^4 + k^2 + 1}\). If \(S = \dfrac{m}{n}\), where \(m\) and \(n\) are coprime positive integers, then what is the value of \(n - m\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the finite sum \(S = \sum_{k=1}^{20} \dfrac{k}{k^4 + k^2 + 1}\), expressed in lowest terms as \(\dfrac{m}{n}\) with \(\gcd(m, n) = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All terms in the sum are positive, so \(0 &lt; m &lt; n\) and both \(m, n\) are positive integers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Sophie Germain-type factorization: \(k^4 + k^2 + 1 = (k^2 + 1)^2 - k^2 = (k^2 - k + 1)(k^2 + k + 1)\).&lt;br/&gt;2. Partial fraction decomposition into a telescoping difference.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factor the denominator of the \(k\)-th term:&lt;br/&gt;\[k^4 + k^2 + 1 = (k^2 - k + 1)(k^2 + k + 1)\]&lt;br/&gt;Notice that \((k^2 + k + 1) - (k^2 - k + 1) = 2k\). Therefore:&lt;br/&gt;\[\frac{k}{k^4 + k^2 + 1} = \frac{1}{2} \left( \frac{1}{k^2 - k + 1} - \frac{1}{k^2 + k + 1} \right)\]&lt;br/&gt;Let \(f(k) = \dfrac{1}{k^2 - k + 1}\). Then \(f(k + 1) = \dfrac{1}{(k + 1)^2 - (k + 1) + 1} = \dfrac{1}{k^2 + k + 1}\). Thus the sum telescopes:&lt;br/&gt;\[S = \frac{1}{2} \sum_{k=1}^{20} \left(f(k) - f(k + 1)\right) = \frac{1}{2}\left(f(1) - f(21)\right)\]&lt;br/&gt;Evaluating \(f(1)\) and \(f(21)\):&lt;br/&gt;\[f(1) = \frac{1}{1^2 - 1 + 1} = 1, \qquad f(21) = \frac{1}{21^2 - 21 + 1} = \frac{1}{441 - 21 + 1} = \frac{1}{421}\]&lt;br/&gt;Substituting back:&lt;br/&gt;\[S = \frac{1}{2}\left(1 - \frac{1}{421}\right) = \frac{1}{2} \cdot \frac{420}{421} = \frac{210}{421}\]&lt;br/&gt;Since \(421 = 2(210) + 1\), we have \(\gcd(210, 421) = 1\). Thus \(m = 210\) and \(n = 421\), giving:&lt;br/&gt;\[n - m = 421 - 210 = 211\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The fraction \(\frac{210}{421}\) is strictly between \(0\) and \(\frac{1}{2}\) and is in lowest terms. Therefore, \(n - m = 211\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>211</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONB_Q13 - Differentiable function from functional equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function satisfying \(f(x + y) = f(x) + f(y) + 3xy(x + y) - 2xy\) for all \(x, y \in \mathbb{R}\), and \(\lim_{h \to 0} \dfrac{f(h)}{h} = 4\). What is the value of \(f(3)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(x + y) = f(x) + f(y) + 3xy(x + y) - 2xy\) for all \(x, y \in \mathbb{R}\), along with \(\lim_{h \to 0} \dfrac{f(h)}{h} = 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable on \(\mathbb{R}\), its derivative \(f'(x)\) exists for every \(x \in \mathbb{R}\) and can be found from first principles.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Definition of the derivative:&lt;br/&gt;\[f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, set \(x = 0\) and \(y = 0\) in the functional equation:&lt;br/&gt;\[f(0) = f(0) + f(0) + 0 - 0 \implies f(0) = 0\]&lt;br/&gt;Next, compute \(f'(x)\) using the functional equation with \(y = h\):&lt;br/&gt;\[f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h} = \lim_{h \to 0} \frac{f(h) + 3xh(x + h) - 2xh}{h}\]&lt;br/&gt;Simplifying inside the limit (for \(h \ne 0\)):&lt;br/&gt;\[f'(x) = \lim_{h \to 0} \left(\frac{f(h)}{h} + 3x(x + h) - 2x\right) = 4 + 3x^2 - 2x\]&lt;br/&gt;Integrating \(f'(x)\) with respect to \(x\):&lt;br/&gt;\[f(x) = \int (3x^2 - 2x + 4)\,dx = x^3 - x^2 + 4x + C\]&lt;br/&gt;Using \(f(0) = 0\), we find \(C = 0\), so:&lt;br/&gt;\[f(x) = x^3 - x^2 + 4x\]&lt;br/&gt;Evaluating at \(x = 3\):&lt;br/&gt;\[f(3) = 3^3 - 3^2 + 4(3) = 27 - 9 + 12 = 30\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(x) = x^3 - x^2 + 4x\) back into the functional equation gives \(f(x+y) - f(x) - f(y) = ((x+y)^3 - x^3 - y^3) - ((x+y)^2 - x^2 - y^2) = 3xy(x+y) - 2xy\), and \(\lim_{h \to 0} \frac{f(h)}{h} = 4\), which both match. Thus, \(f(3) = 30\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

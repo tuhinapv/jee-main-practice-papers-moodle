@@ -1,0 +1,400 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q01 - Equivalence relation and partition of a set</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4\}\) and let \(R\) be a relation on \(A\) defined by \((x, y) \in R\) if and only if \(x^2 - y^2\) is divisible by \(4\). Which of the following statements accurately describes the relation \(R\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a non-empty set \(A\) is an equivalence relation if it is reflexive, symmetric, and transitive. Every equivalence relation on \(A\) partitions \(A\) into pairwise disjoint equivalence classes, where the equivalence class of \(a \in A\) is \([a] = \{x \in A : (x, a) \in R\}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For any \(x \in A\), \(x^2 - x^2 = 0 = 4 \cdot 0\), so \((x, x) \in R\); hence \(R\) is reflexive. If \((x, y) \in R\), then \(x^2 - y^2 = 4k\) for some integer \(k\), which implies \(y^2 - x^2 = 4(-k)\), so \((y, x) \in R\); hence \(R\) is symmetric. If \((x, y) \in R\) and \((y, z) \in R\), then \(x^2 - y^2 = 4k_1\) and \(y^2 - z^2 = 4k_2\) for integers \(k_1, k_2\); adding gives \(x^2 - z^2 = 4(k_1 + k_2)\), so \((x, z) \in R\); hence \(R\) is transitive. Thus, \(R\) is an equivalence relation.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Compute \(x^2 \pmod{4}\) for each element of \(A\): \(1^2 = 1 \equiv 1 \pmod{4}\), \(2^2 = 4 \equiv 0 \pmod{4}\), \(3^2 = 9 \equiv 1 \pmod{4}\), and \(4^2 = 16 \equiv 0 \pmod{4}\). Elements with the same remainder modulo \(4\) have differences of squares divisible by \(4\). Therefore, the distinct equivalence classes are \(\{1, 3\}\) and \(\{2, 4\}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The relation \(R\) is an equivalence relation on \(A\) that partitions \(A\) into two equivalence classes, \(\{1, 3\}\) and \(\{2, 4\}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive on \(A\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(A\) that partitions \(A\) into two equivalence classes, \(\{1, 3\}\) and \(\{2, 4\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(A\) that partitions \(A\) into four distinct singleton equivalence classes.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is symmetric and transitive, but not reflexive on \(A\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q02 - Composition of a function and an inverse function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \setminus \{2\} \to \mathbb{R} \setminus \{3\}\) be defined by \(f(x) = \dfrac{3x - 5}{x - 2}\), and let \(g : \mathbb{R} \to \mathbb{R}\) be defined by \(g(x) = 2x^2 - 3x + 1\). What is the value of \((g \circ f^{-1})(4)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a bijective function \(f : \mathbb{R} \setminus \{2\} \to \mathbb{R} \setminus \{3\}\) defined by \(f(x) = \dfrac{3x - 5}{x - 2}\), and a polynomial function \(g(x) = 2x^2 - 3x + 1\) for all \(x \in \mathbb{R}\). We need to evaluate \((g \circ f^{-1})(4)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The domain of \(f^{-1}\) is \(\mathbb{R} \setminus \{3\}\) and its codomain is \(\mathbb{R} \setminus \{2\}\). Since \(4 \in \mathbb{R} \setminus \{3\}\), \(f^{-1}(4)\) is well-defined.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a composition of functions, \((g \circ f^{-1})(4) = g(f^{-1}(4))\). To find \(f^{-1}(4)\), we solve \(f(x) = 4\) for \(x \in \mathbb{R} \setminus \{2\}\), or explicitly invert \(y = f(x)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Set \(y = \dfrac{3x - 5}{x - 2}\). Multiplying both sides by \(x - 2\) gives:&lt;br/&gt;\(y(x - 2) = 3x - 5\)&lt;br/&gt;\(yx - 2y = 3x - 5\)&lt;br/&gt;\(x(y - 3) = 2y - 5\)&lt;br/&gt;\(x = \dfrac{2y - 5}{y - 3}\)&lt;br/&gt;Thus, \(f^{-1}(y) = \dfrac{2y - 5}{y - 3}\). Substituting \(y = 4\):&lt;br/&gt;\(f^{-1}(4) = \dfrac{2(4) - 5}{4 - 3} = \dfrac{8 - 5}{1} = 3\)&lt;br/&gt;Now evaluate \(g(3)\):&lt;br/&gt;\(g(3) = 2(3)^2 - 3(3) + 1 = 18 - 9 + 1 = 10\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the inverse: \(f(3) = \dfrac{3(3) - 5}{3 - 2} = \dfrac{4}{1} = 4\), confirming \(f^{-1}(4) = 3\). Substituting \(3\) into \(g\) yields \(10\). Hence, \((g \circ f^{-1})(4) = 10\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(15\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q03 - Modulus and principal argument of a complex number</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z = \dfrac{(1 + i\sqrt{3})^4}{(1 - i)^6}\), where \(i = \sqrt{-1}\). Find the modulus \(|z|\) and the principal argument \(\operatorname{Arg}(z) \in (-\pi, \pi]\) of \(z\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the complex number \(z = \dfrac{(1 + i\sqrt{3})^4}{(1 - i)^6}\) and asked to determine its modulus \(|z|\) and principal argument \(\operatorname{Arg}(z)\) in the interval \((-\pi, \pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The principal argument \(\operatorname{Arg}(w)\) of a non-zero complex number \(w\) lies in \((-\pi, \pi]\). Angles are measured counterclockwise from the positive real axis in radians.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using polar form \(w = r e^{i\theta}\):&lt;br/&gt;\(w^n = r^n e^{in\theta}\), \(\left|\dfrac{w_1}{w_2}\right| = \dfrac{|w_1|}{|w_2|}\), and \(\arg\left(\dfrac{w_1}{w_2}\right) = \arg(w_1) - \arg(w_2) + 2k\pi\) for an integer \(k\) chosen so the result lies in \((-\pi, \pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Convert the numerator base \(1 + i\sqrt{3}\) to polar form:&lt;br/&gt;\(|1 + i\sqrt{3}| = \sqrt{1^2 + (\sqrt{3})^2} = 2\), and \(\operatorname{Arg}(1 + i\sqrt{3}) = \dfrac{\pi}{3}\).&lt;br/&gt;Thus, \(1 + i\sqrt{3} = 2 e^{i\pi/3}\), so \((1 + i\sqrt{3})^4 = 2^4 e^{i 4\pi/3} = 16 e^{i 4\pi/3}\).&lt;br/&gt;Convert the denominator base \(1 - i\) to polar form:&lt;br/&gt;\(|1 - i| = \sqrt{1^2 + (-1)^2} = \sqrt{2}\), and \(\operatorname{Arg}(1 - i) = -\dfrac{\pi}{4}\).&lt;br/&gt;Thus, \(1 - i = \sqrt{2} e^{-i\pi/4}\), so \((1 - i)^6 = (\sqrt{2})^6 e^{-i 6\pi/4} = 8 e^{-i 3\pi/2}\).&lt;br/&gt;Dividing the two expressions:&lt;br/&gt;\(z = \dfrac{16 e^{i 4\pi/3}}{8 e^{-i 3\pi/2}} = 2 e^{i\left(\frac{4\pi}{3} + \frac{3\pi}{2}\right)} = 2 e^{i \frac{17\pi}{6}}\).&lt;br/&gt;Subtracting \(2\pi = \dfrac{12\pi}{6}\) from the angle gives \(\dfrac{17\pi}{6} - \dfrac{12\pi}{6} = \dfrac{5\pi}{6}\), which lies in \((-\pi, \pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice \(e^{-i 3\pi/2} = e^{i\pi/2}\), and \(\dfrac{4\pi}{3} - \dfrac{\pi}{2} = \dfrac{5\pi}{6} \in (-\pi, \pi]\), confirming the argument. Thus, \(|z| = 2\) and \(\operatorname{Arg}(z) = \dfrac{5\pi}{6}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(|z| = 2,\; \operatorname{Arg}(z) = \dfrac{5\pi}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(|z| = 2,\; \operatorname{Arg}(z) = -\dfrac{\pi}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(|z| = 4,\; \operatorname{Arg}(z) = \dfrac{5\pi}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(|z| = 2,\; \operatorname{Arg}(z) = \dfrac{\pi}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q04 - Newton identities and formation of a quadratic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\alpha\) and \(\beta\) be the roots of the quadratic equation \(x^2 - 4x + 2 = 0\), and let \(a_n = \alpha^n + \beta^n\) for all integers \(n \ge 0\). If \(p = \dfrac{a_{10} + 2a_8}{a_9}\) and \(q = \dfrac{\alpha^2}{\beta + 1} + \dfrac{\beta^2}{\alpha + 1}\), then the quadratic equation whose roots are \(p\) and \(q\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\alpha\) and \(\beta\) are the roots of \(x^2 - 4x + 2 = 0\), with \(a_n = \alpha^n + \beta^n\). We define \(p = \dfrac{a_{10} + 2a_8}{a_9}\) and \(q = \dfrac{\alpha^2}{\beta + 1} + \dfrac{\beta^2}{\alpha + 1}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the discriminant of \(x^2 - 4x + 2 = 0\) is \((-4)^2 - 4(1)(2) = 8 &amp;gt; 0\), \(\alpha\) and \(\beta\) are distinct positive real numbers, so \(a_9 &amp;gt; 0\), \(\alpha + 1 &amp;gt; 0\), and \(\beta + 1 &amp;gt; 0\). Thus, all denominators are non-zero.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, \(\alpha + \beta = 4\) and \(\alpha\beta = 2\). Since \(\alpha\) and \(\beta\) satisfy \(x^2 - 4x + 2 = 0\), multiplying by \(x^{n-2}\) gives the recurrence \(a_n - 4a_{n-1} + 2a_{n-2} = 0\). A quadratic equation with roots \(p\) and \(q\) is \(x^2 - (p + q)x + pq = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the recurrence \(a_n + 2a_{n-2} = 4a_{n-1}\) for \(n = 10\):&lt;br/&gt;\(a_{10} + 2a_8 = 4a_9 \implies p = \dfrac{4a_9}{a_9} = 4\).&lt;br/&gt;Next, simplify \(q\):&lt;br/&gt;\(q = \dfrac{\alpha^2(\alpha + 1) + \beta^2(\beta + 1)}{(\alpha + 1)(\beta + 1)} = \dfrac{(\alpha^3 + \beta^3) + (\alpha^2 + \beta^2)}{\alpha\beta + (\alpha + \beta) + 1}\).&lt;br/&gt;Compute the symmetric sums:&lt;br/&gt;\(\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta = 4^2 - 2(2) = 12\)&lt;br/&gt;\(\alpha^3 + \beta^3 = (\alpha + \beta)^3 - 3\alpha\beta(\alpha + \beta) = 4^3 - 3(2)(4) = 64 - 24 = 40\)&lt;br/&gt;Denominator: \(\alpha\beta + (\alpha + \beta) + 1 = 2 + 4 + 1 = 7\).&lt;br/&gt;Therefore, \(q = \dfrac{40 + 12}{7} = \dfrac{52}{7}\).&lt;br/&gt;Now find the sum and product of \(p\) and \(q\):&lt;br/&gt;\(p + q = 4 + \dfrac{52}{7} = \dfrac{80}{7}\), \(\quad pq = 4 \cdot \dfrac{52}{7} = \dfrac{208}{7}\).&lt;br/&gt;The required quadratic equation is \(x^2 - \dfrac{80}{7}x + \dfrac{208}{7} = 0\), or \(7x^2 - 80x + 208 = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(x = 4\) into \(7x^2 - 80x + 208\) gives \(7(16) - 320 + 208 = 112 - 320 + 208 = 0\), verifying \(p = 4\) is a root. Thus, the quadratic equation is \(7x^2 - 80x + 208 = 0\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7x^2 - 76x + 192 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7x^2 + 80x + 208 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7x^2 - 52x + 112 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(7x^2 - 80x + 208 = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q05 - Area of a triangle using determinants</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the area of a triangle with vertices \(A(k, 2)\), \(B(-3, -4)\), and \(C(1, 2)\) is \(18\) square units and \(k &amp;lt; 0\), then the value of \(k\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The vertices of \(\triangle ABC\) are \(A(k, 2)\), \(B(-3, -4)\), and \(C(1, 2)\). The area of the triangle is \(18\) square units, with the constraint \(k &amp;lt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is always a positive scalar quantity, so we take the absolute value of the determinant expression when equating it to \(18\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area \(\Delta\) of a triangle with vertices \((x_1, y_1)\), \((x_2, y_2)\), and \((x_3, y_3)\) is given by:&lt;br/&gt;\(\Delta = \dfrac{1}{2} \left| \begin{vmatrix} x_1 &amp;amp; y_1 &amp;amp; 1 \\ x_2 &amp;amp; y_2 &amp;amp; 1 \\ x_3 &amp;amp; y_3 &amp;amp; 1 \end{vmatrix} \right|\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the coordinates into the area formula:&lt;br/&gt;\(18 = \dfrac{1}{2} \left| \begin{vmatrix} k &amp;amp; 2 &amp;amp; 1 \\ -3 &amp;amp; -4 &amp;amp; 1 \\ 1 &amp;amp; 2 &amp;amp; 1 \end{vmatrix} \right|\)&lt;br/&gt;Expand the determinant along the first row:&lt;br/&gt;\(D = k(-4 - 2) - 2(-3 - 1) + 1(-6 - (-4))\)&lt;br/&gt;\(D = -6k + 8 - 2 = -6k + 6\)&lt;br/&gt;Equating to the area condition:&lt;br/&gt;\(\dfrac{1}{2} |-6k + 6| = 18 \implies |6 - 6k| = 36 \implies |1 - k| = 6\).&lt;br/&gt;This yields two cases: \(1 - k = 6 \implies k = -5\), or \(1 - k = -6 \implies k = 7\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(k &amp;lt; 0\) is required, we discard \(k = 7\) and retain \(k = -5\). Checking with \(A(-5, 2)\): the horizontal base \(AC\) has length \(1 - (-5) = 6\) along \(y = 2\), and the height from \(B(-3, -4)\) to \(y = 2\) is \(6\), giving area \(\dfrac{1}{2}(6)(6) = 18\). Thus, \(k = -5\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-7\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(-5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-6\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q06 - Properties of the adjoint of a square matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 0 \\ -1 &amp;amp; 1 &amp;amp; 2 \\ 1 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\). If \(B = \operatorname{adj}(2A)\) and \(C = \operatorname{adj}(B)\), then the sum of all elements of the matrix \(C\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a \(3 \times 3\) matrix \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 0 \\ -1 &amp;amp; 1 &amp;amp; 2 \\ 1 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\), with \(B = \operatorname{adj}(2A)\) and \(C = \operatorname{adj}(B)\). We must find the sum of all entries of \(C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The order of matrix \(A\) is \(n = 3\). Standard properties of the adjugate (adjoint) matrix apply provided \(A\) is a square matrix of order \(n \ge 2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) matrix \(M\) and scalar \(k\):&lt;br/&gt;1. \(\operatorname{adj}(kM) = k^{n-1} \operatorname{adj}(M)\)&lt;br/&gt;2. \(\operatorname{adj}(\operatorname{adj}(M)) = |M|^{n-2} M\)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(|A|\) by expanding along the first row:&lt;br/&gt;\(|A| = 1(1 \cdot 1 - 2 \cdot 0) - 2(-1 \cdot 1 - 2 \cdot 1) + 0 = 1(1) - 2(-3) = 1 + 6 = 7\).&lt;br/&gt;Next, express \(B\) in terms of \(\operatorname{adj}(A)\) for \(n = 3\):&lt;br/&gt;\(B = \operatorname{adj}(2A) = 2^{3-1} \operatorname{adj}(A) = 4\operatorname{adj}(A)\).&lt;br/&gt;Now express \(C = \operatorname{adj}(B)\):&lt;br/&gt;\(C = \operatorname{adj}(4\operatorname{adj}(A)) = 4^{3-1} \operatorname{adj}(\operatorname{adj}(A)) = 16 |A|^{3-2} A = 16 |A| A\).&lt;br/&gt;Substituting \(|A| = 7\) gives \(C = 16 \cdot 7 A = 112 A\).&lt;br/&gt;The sum of all elements of \(A\) is:&lt;br/&gt;\((1 + 2 + 0) + (-1 + 1 + 2) + (1 + 0 + 1) = 3 + 2 + 2 = 7\).&lt;br/&gt;Therefore, the sum of all elements of \(C = 112 A\) is \(112 \times 7 = 784\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verify the scaling power: \(B\) scales by \(2^2 = 4\), and taking the adjoint again scales by \(4^2 = 16\), giving \(16 |A| A = 112 A\). Multiplying the entry sum \(7\) by \(112\) yields \(784\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(196\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(392\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(784\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(49\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_Q07 - Counting five-digit numbers divisible by four</text></name>
+    <questiontext format="html"><text>&lt;p&gt;How many \(5\)-digit numbers divisible by \(4\) can be formed using the digits \(\{1, 2, 3, 4, 5, 6\}\) without repetition of digits?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to form \(5\)-digit numbers divisible by \(4\) using digits from the set \(\{1, 2, 3, 4, 5, 6\}\) such that no digit is repeated.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(0\) is not in the given set, any arrangement of \(5\) distinct digits from \(\{1, 2, 3, 4, 5, 6\}\) forms a valid \(5\)-digit number.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A positive integer is divisible by \(4\) if and only if the two-digit number formed by its last two digits (tens and units places) is divisible by \(4\). By the Fundamental Principle of Counting, the total count is the product of the number of valid last-two-digit endings and the number of ways to fill the remaining three places, \(P(4, 3)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;List all \(2\)-digit numbers formed from \(\{1, 2, 3, 4, 5, 6\}\) without repetition that are divisible by \(4\):&lt;br/&gt;- Ending in \(2\): \(12, 32, 52\) (\(3\) pairs)&lt;br/&gt;- Ending in \(4\): \(24, 64\) (\(2\) pairs; \(44\) is excluded as repetition is not allowed)&lt;br/&gt;- Ending in \(6\): \(16, 36, 56\) (\(3\) pairs)&lt;br/&gt;Total valid pairs for the last two digits \(= 3 + 2 + 3 = 8\).&lt;br/&gt;For each valid ending, \(2\) digits are used, leaving \(6 - 2 = 4\) digits for the first three places. These \(3\) places can be filled in:&lt;br/&gt;\(P(4, 3) = 4 \times 3 \times 2 = 24\) ways.&lt;br/&gt;Total number of such \(5\)-digit numbers \(= 8 \times 24 = 192\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking multiples of \(4\) from \(12\) to \(64\) with digits in \(\{1,2,3,4,5,6\}\) and distinct digits confirms exactly \(8\) endings (\(12, 16, 24, 32, 36, 52, 56, 64\)). Multiplying by \(24\) gives \(192\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(192\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(216\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(144\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(240\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_Q08 - Term independent of x in a binomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the term independent of \(x\) in the binomial expansion of \(\left(2x^2 - \dfrac{1}{2x^3}\right)^{10}\), where \(x \ne 0\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the binomial expression \(\left(2x^2 - \dfrac{1}{2x^3}\right)^{10}\) with \(x \ne 0\), and we need the term independent of \(x\) (the coefficient of \(x^0\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In the expansion of \((a + b)^n\), the second term here is negative: \(b = -\dfrac{1}{2x^3}\), so the sign \((-1)^r\) must be retained in the general term.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The \((r+1)\)-th general term in the expansion of \((a + b)^n\) is \(T_{r+1} = \binom{n}{r} a^{n-r} b^r\) for \(r = 0, 1, \dots, n\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write the general term for \(n = 10\), \(a = 2x^2\), and \(b = -\dfrac{1}{2x^3}\):&lt;br/&gt;\(T_{r+1} = \binom{10}{r} (2x^2)^{10-r} \left(-\dfrac{1}{2x^3}\right)^r\)&lt;br/&gt;\(T_{r+1} = \binom{10}{r} (-1)^r 2^{10-r} 2^{-r} x^{2(10-r) - 3r}\)&lt;br/&gt;\(T_{r+1} = \binom{10}{r} (-1)^r 2^{10-2r} x^{20-5r}\)&lt;br/&gt;For the term to be independent of \(x\), set the exponent of \(x\) to zero:&lt;br/&gt;\(20 - 5r = 0 \implies r = 4\).&lt;br/&gt;Substitute \(r = 4\) into the coefficient:&lt;br/&gt;\(T_5 = \binom{10}{4} (-1)^4 2^{10 - 2(4)} = \binom{10}{4} \cdot 1 \cdot 2^2\).&lt;br/&gt;Calculate \(\binom{10}{4} = \dfrac{10 \times 9 \times 8 \times 7}{4 \times 3 \times 2 \times 1} = 210\).&lt;br/&gt;Thus, \(T_5 = 210 \times 4 = 840\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(r = 4\) is an integer in \([0, 10]\) and \((-1)^4 = +1\), the term independent of \(x\) is positive and equals \(840\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-840\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(210\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1680\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(840\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q09 - Sum of terms of a geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a geometric progression (G.P.) of positive terms, the \(3\text{rd}\) term is \(12\) and the \(6\text{th}\) term is \(96\). Find the sum of the first \(5\) terms of this G.P.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For a geometric progression of positive terms, \(t_3 = 12\) and \(t_6 = 96\). We need to find \(S_5\), the sum of the first \(5\) terms.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the first term be \(a\) and the common ratio be \(r\). Since all terms are positive, \(a &amp;gt; 0\) and \(r &amp;gt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The \(n\)-th term of a G.P. is \(t_n = a r^{n-1}\). For \(r \ne 1\), the sum of the first \(n\) terms is \(S_n = \dfrac{a(r^n - 1)}{r - 1}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given terms:&lt;br/&gt;\(a r^2 = 12\) and \(a r^5 = 96\).&lt;br/&gt;Divide the second equation by the first:&lt;br/&gt;\(\dfrac{a r^5}{a r^2} = \dfrac{96}{12} \implies r^3 = 8 \implies r = 2\) (since \(r &amp;gt; 0\)).&lt;br/&gt;Substitute \(r = 2\) into \(a r^2 = 12\):&lt;br/&gt;\(a(2)^2 = 12 \implies 4a = 12 \implies a = 3\).&lt;br/&gt;Now calculate \(S_5\):&lt;br/&gt;\(S_5 = \dfrac{3(2^5 - 1)}{2 - 1} = 3(32 - 1) = 3 \times 31 = 93\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The first five terms are \(3, 6, 12, 24, 48\), and the \(6\text{th}\) term is \(96\). Their sum is \(3 + 6 + 12 + 24 + 48 = 93\). Thus, \(S_5 = 93\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(96\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(93\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(45\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(189\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q10 - Differentiability of a product involving a continuous non-differentiable function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a continuous function such that \(f\) is &lt;strong&gt;not&lt;/strong&gt; differentiable at \(x = c\). Which of the following statements is ALWAYS true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(g\) is differentiable at \(x = c\) if and only if the limit \(\lim_{h \to 0} \dfrac{g(c + h) - g(c)}{h}\) exists as a finite real number (meaning both the right-hand and left-hand derivatives exist and are equal). Continuity of \(f\) at \(x = c\) means \(\lim_{h \to 0} (f(c + h) - f(c)) = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Consider \(g(x) = (f(x) - f(c)) |x - c|\). At \(x = c\), \(g(c) = 0\). For \(h \ne 0\), the difference quotient is \(\dfrac{g(c + h) - g(c)}{h} = \dfrac{(f(c + h) - f(c)) |h|}{h}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Taking one-sided limits as \(h \to 0\):&lt;br/&gt;For \(h &amp;gt; 0\), \(\dfrac{|h|}{h} = 1\), so \(\lim_{h \to 0^+} \dfrac{g(c + h) - g(c)}{h} = \lim_{h \to 0^+} (f(c + h) - f(c)) = 0\) by continuity of \(f\) at \(c\).&lt;br/&gt;For \(h &amp;lt; 0\), \(\dfrac{|h|}{h} = -1\), so \(\lim_{h \to 0^-} \dfrac{g(c + h) - g(c)}{h} = \lim_{h \to 0^-} -(f(c + h) - f(c)) = 0\) by continuity of \(f\) at \(c\).&lt;br/&gt;Since both one-sided derivatives equal \(0\), \(g\) is always differentiable at \(x = c\) with \(g'(c) = 0\). By contrast, \(f(x) = |x|\) at \(c = 0\) shows that \(f\) can have a local minimum at a point of non-differentiability and \((f(x))^2 = x^2\) can be differentiable; and \(f(x) = x^{1/3}\) at \(c = 0\) shows that non-differentiability need not produce finite distinct one-sided derivatives.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The function \(g(x) = (f(x) - f(c)) |x - c|\) is always differentiable at \(x = c\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) cannot have a local maximum or local minimum at \(x = c\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The graph of \(y = f(x)\) must have distinct finite left-hand and right-hand derivatives at \(x = c\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The function \(g(x) = (f(x) - f(c)) |x - c|\) is differentiable at \(x = c\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The function \(h(x) = (f(x))^2\) must also be non-differentiable at \(x = c\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q11 - Maximum value using AM-GM inequality</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(a, b, c\) be three positive real numbers such that \(a + b + c = 12\). If the maximum possible value of \(a^2 b^3 c\) is \(M\), find the value of \(\dfrac{M}{27}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(a, b, c &amp;gt; 0\) satisfying \(a + b + c = 12\). Let \(M\) be the maximum possible value of \(a^2 b^3 c\). We need to find \(\dfrac{M}{27}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a, b, c\) are strictly positive real numbers, the AM–GM inequality applies directly to any positive multiples of \(a, b, c\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n\) positive real numbers \(x_1, x_2, \dots, x_n\), the Arithmetic Mean–Geometric Mean (AM–GM) inequality states:&lt;br/&gt;\(\dfrac{x_1 + x_2 + \dots + x_n}{n} \ge (x_1 x_2 \cdots x_n)^{1/n}\), with equality if and only if \(x_1 = x_2 = \dots = x_n\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;To match the powers \(a^2, b^3, c^1\), split \(a\) into \(2\) equal parts \(\dfrac{a}{2}\), \(b\) into \(3\) equal parts \(\dfrac{b}{3}\), and keep \(c\) as \(1\) part, giving \(2 + 3 + 1 = 6\) positive terms.&lt;br/&gt;Applying AM–GM to \(\dfrac{a}{2}, \dfrac{a}{2}, \dfrac{b}{3}, \dfrac{b}{3}, \dfrac{b}{3}, c\):&lt;br/&gt;\(\dfrac{\frac{a}{2} + \frac{a}{2} + \frac{b}{3} + \frac{b}{3} + \frac{b}{3} + c}{6} \ge \left(\left(\dfrac{a}{2}\right)^2 \left(\dfrac{b}{3}\right)^3 c\right)^{1/6}\)&lt;br/&gt;\(\dfrac{a + b + c}{6} \ge \left(\dfrac{a^2 b^3 c}{4 \cdot 27}\right)^{1/6}\)&lt;br/&gt;Substitute \(a + b + c = 12\):&lt;br/&gt;\(\dfrac{12}{6} = 2 \ge \left(\dfrac{a^2 b^3 c}{108}\right)^{1/6}\).&lt;br/&gt;Raising both sides to the \(6\text{th}\) power:&lt;br/&gt;\(64 \ge \dfrac{a^2 b^3 c}{108} \implies a^2 b^3 c \le 64 \times 108 = 6912\).&lt;br/&gt;Equality is achieved when \(\dfrac{a}{2} = \dfrac{b}{3} = c = 2\), i.e., \(a = 4, b = 6, c = 2\).&lt;br/&gt;Hence, \(M = 6912\), and \(\dfrac{M}{27} = \dfrac{64 \times 108}{27} = 64 \times 4 = 256\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(a = 4, b = 6, c = 2\), \(a + b + c = 12\) and \(a^2 b^3 c = 16 \times 216 \times 2 = 6912\). Dividing by \(27\) gives \(256\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>256</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:sequence-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q12 - Evaluation of an indeterminate exponential-trigonometric limit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the limit:&lt;br/&gt;\[L = \lim_{x \to 0} \dfrac{e^{3x} - 1 - 3x - \frac{9}{2}x^2}{x - \sin x}\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \dfrac{e^{3x} - 1 - 3x - \frac{9}{2}x^2}{x - \sin x}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both the numerator and denominator approach \(0\), yielding an indeterminate form of type \(\dfrac{0}{0}\). Both numerator and denominator are infinitely differentiable around \(x = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using Maclaurin series expansions around \(x = 0\):&lt;br/&gt;\(e^u = 1 + u + \dfrac{u^2}{2!} + \dfrac{u^3}{3!} + \cdots\)&lt;br/&gt;\(\sin x = x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \cdots\)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(u = 3x\) into the expansion of \(e^u\):&lt;br/&gt;\(e^{3x} = 1 + 3x + \dfrac{(3x)^2}{2} + \dfrac{(3x)^3}{6} + O(x^4) = 1 + 3x + \dfrac{9}{2}x^2 + \dfrac{27}{6}x^3 + O(x^4)\).&lt;br/&gt;Thus, the numerator becomes:&lt;br/&gt;\(e^{3x} - 1 - 3x - \dfrac{9}{2}x^2 = \dfrac{9}{2}x^3 + O(x^4)\).&lt;br/&gt;For the denominator:&lt;br/&gt;\(x - \sin x = x - \left(x - \dfrac{x^3}{6} + O(x^5)\right) = \dfrac{x^3}{6} + O(x^5)\).&lt;br/&gt;Dividing numerator and denominator by \(x^3\) for \(x \ne 0\):&lt;br/&gt;\(L = \lim_{x \to 0} \dfrac{\frac{9}{2} + O(x)}{\frac{1}{6} + O(x^2)} = \dfrac{9/2}{1/6} = \dfrac{9}{2} \times 6 = 27\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Applying L'Hôpital's rule three times yields \(\lim_{x \to 0} \dfrac{27e^{3x}}{\cos x} = \dfrac{27}{1} = 27\), confirming the result. Thus, \(L = 27\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>27</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q13 - Non-differentiability points and global maximum of an absolute value function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x) = \left| x^2 - 6x + 5 \right| + \left| x^2 - 4x + 3 \right|\) for \(x \in [0, 6]\). Let \(m\) be the number of points in the open interval \((0, 6)\) where \(f(x)\) is &lt;strong&gt;not&lt;/strong&gt; differentiable, and let \(M\) be the maximum value of \(f(x)\) on \([0, 6]\). Find the value of \(m + M\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = |x^2 - 6x + 5| + |x^2 - 4x + 3|\) on \([0, 6]\). Here, \(m\) is the count of points of non-differentiability in \((0, 6)\), and \(M\) is the global maximum of \(f\) on \([0, 6]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Factoring the quadratics gives \(x^2 - 6x + 5 = (x - 1)(x - 5)\) and \(x^2 - 4x + 3 = (x - 1)(x - 3)\). The critical sign-change points in \((0, 6)\) are \(x = 1, 3, 5\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A continuous piecewise polynomial function is differentiable at a junction point if and only if its left-hand derivative (LHD) equals its right-hand derivative (RHD) at that point. The global maximum on a closed interval occurs at a critical point, a point of non-differentiability, or an endpoint.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write \(f(x)\) piecewise on \([0, 6]\):&lt;br/&gt;- For \(x \in [0, 1]\): both quadratics are \(\ge 0\), so \(f(x) = 2x^2 - 10x + 8\), with \(f'(x) = 4x - 10 &amp;lt; 0\).&lt;br/&gt;- For \(x \in [1, 3]\): both quadratics are \(\le 0\), so \(f(x) = -2x^2 + 10x - 8\), with \(f'(x) = -4x + 10\).&lt;br/&gt;- For \(x \in [3, 5]\): \(x^2 - 6x + 5 \le 0\) and \(x^2 - 4x + 3 \ge 0\), so \(f(x) = -(x^2 - 6x + 5) + (x^2 - 4x + 3) = 2x - 2\), with \(f'(x) = 2\).&lt;br/&gt;- For \(x \in [5, 6]\): both quadratics are \(\ge 0\), so \(f(x) = 2x^2 - 10x + 8\), with \(f'(x) = 4x - 10 &amp;gt; 0\).&lt;br/&gt;Check differentiability at \(x = 1, 3, 5\):&lt;br/&gt;- At \(x = 1\): \(\text{LHD} = 4(1) - 10 = -6\), \(\text{RHD} = -4(1) + 10 = 6\). Since \(-6 \ne 6\), not differentiable.&lt;br/&gt;- At \(x = 3\): \(\text{LHD} = -4(3) + 10 = -2\), \(\text{RHD} = 2\). Since \(-2 \ne 2\), not differentiable.&lt;br/&gt;- At \(x = 5\): \(\text{LHD} = 2\), \(\text{RHD} = 4(5) - 10 = 10\). Since \(2 \ne 10\), not differentiable.&lt;br/&gt;Thus, \(m = 3\).&lt;br/&gt;Now evaluate \(f(x)\) at endpoints, junction points, and interior critical point \(x = \frac{5}{2} \in (1, 3)\):&lt;br/&gt;\(f(0) = 8\), \(f(1) = 0\), \(f(2.5) = -2(6.25) + 25 - 8 = 4.5\), \(f(3) = 4\), \(f(5) = 8\), \(f(6) = |36 - 36 + 5| + |36 - 24 + 3| = 5 + 15 = 20\).&lt;br/&gt;Thus, \(M = 20\), and \(m + M = 3 + 20 = 23\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([5, 6]\), \(f'(x) = 4x - 10 \ge 10 &amp;gt; 0\), so \(f\) increases strictly to \(f(6) = 20\), which exceeds all other candidate values. With \(m = 3\) and \(M = 20\), the final answer is \(23\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>23</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,444 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_SECTIONA_Q01 - Injectivity and surjectivity of a real function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a function defined by \(f(x) = x^3 + x + \sin x\) for all \(x \in \mathbb{R}\). Which of the following statements correctly describes the function \(f\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : \mathbb{R} \to \mathbb{R}\) एक फलन है जो सभी \(x \in \mathbb{R}\) के लिए \(f(x) = x^3 + x + \sin x\) द्वारा परिभाषित है। निम्नलिखित में से कौन-सा कथन फलन \(f\) का सही वर्णन करता है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A differentiable function \(f : \mathbb{R} \to \mathbb{R}\) is one-one (injective) if it is strictly monotonic on \(\mathbb{R}\), which is guaranteed if \(f'(x) &gt; 0\) for all \(x \in \mathbb{R}\). A continuous function \(f : \mathbb{R} \to \mathbb{R}\) is onto (surjective) if its range equals its codomain \(\mathbb{R}\), which holds when \(\lim_{x \to -\infty} f(x) = -\infty\) and \(\lim_{x \to \infty} f(x) = \infty\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Injectivity&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x) = x^3 + x + \sin x\) with respect to \(x\), we obtain \(f'(x) = 3x^2 + 1 + \cos x\). Since \(-1 \le \cos x \le 1\) for all \(x \in \mathbb{R}\), we have \(1 + \cos x \ge 0\). Also, \(3x^2 \ge 0\) for all \(x \in \mathbb{R}\), and \(3x^2 = 0\) only at \(x = 0\). At \(x = 0\), \(f'(0) = 0 + 1 + \cos 0 = 2 &gt; 0\). Thus, \(f'(x) &gt; 0\) for every \(x \in \mathbb{R}\), so \(f\) is strictly increasing on \(\mathbb{R}\) and therefore one-one.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Surjectivity&lt;/strong&gt;&lt;br/&gt;Since \(f(x)\) is the sum of a polynomial and \(\sin x\), it is continuous everywhere on \(\mathbb{R}\). Because \(|\sin x| \le 1\), as \(x \to \infty\), \(x^3 + x + \sin x \to \infty\), and as \(x \to -\infty\), \(x^3 + x + \sin x \to -\infty\). By the Intermediate Value Theorem, \(f\) attains every real value in \((-\infty, \infty)\). Thus, the range of \(f\) is \(\mathbb{R}\), making \(f\) onto.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The function \(f\) is both one-one and onto (bijective).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;एक अवकलनीय फलन \(f : \mathbb{R} \to \mathbb{R}\) एकैकी (one-one) होता है यदि वह \(\mathbb{R}\) पर निरंतर एकदिष्ट हो, जो तब सुनिश्चित होता है जब सभी \(x \in \mathbb{R}\) के लिए \(f'(x) &gt; 0\) हो। एक संतत फलन \(f : \mathbb{R} \to \mathbb{R}\) आच्छादक (onto) होता है यदि उसका परिसर उसके सहप्रांत \(\mathbb{R}\) के बराबर हो, जो तब सत्य होता है जब \(\lim_{x \to -\infty} f(x) = -\infty\) और \(\lim_{x \to \infty} f(x) = \infty\) हो।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: एकैकी होने का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;\(f(x) = x^3 + x + \sin x\) का \(x\) के सापेक्ष अवकलन करने पर \(f'(x) = 3x^2 + 1 + \cos x\) प्राप्त होता है। चूँकि सभी \(x \in \mathbb{R}\) के लिए \(-1 \le \cos x \le 1\) है, इसलिए \(1 + \cos x \ge 0\) होता है। साथ ही, सभी \(x \in \mathbb{R}\) के लिए \(3x^2 \ge 0\) है, और \(3x^2 = 0\) केवल \(x = 0\) पर होता है। \(x = 0\) पर, \(f'(0) = 0 + 1 + \cos 0 = 2 &gt; 0\) है। अतः प्रत्येक \(x \in \mathbb{R}\) के लिए \(f'(x) &gt; 0\) है, जिससे \(f\), \(\mathbb{R}\) पर निरंतर वर्धमान है और इसलिए एकैकी है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: आच्छादक होने का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;चूँकि \(f(x)\) एक बहुपद और \(\sin x\) का योग है, यह \(\mathbb{R}\) पर सर्वत्र संतत है। चूँकि \(|\sin x| \le 1\) है, इसलिए \(x \to \infty\) पर \(x^3 + x + \sin x \to \infty\) तथा \(x \to -\infty\) पर \(x^3 + x + \sin x \to -\infty\) होता है। मध्यवर्ती मान प्रमेय से, \(f\) अंतराल \((-\infty, \infty)\) का प्रत्येक वास्तविक मान ग्रहण करता है। अतः \(f\) का परिसर \(\mathbb{R}\) है, जिससे \(f\) आच्छादक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;फलन \(f\) एकैकी तथा आच्छादक दोनों है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) is one-one but not onto&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) is both one-one and onto&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) is onto but not one-one&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) is neither one-one nor onto&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_SECTIONA_Q02 - Range and inverse of a rational function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \setminus \{2\} \to \mathbb{R} \setminus \{k\}\) be an onto function defined by \(f(x) = \frac{4x + 5}{x - 2}\). What is the value of \(k + f^{-1}(5)\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : \mathbb{R} \setminus \{2\} \to \mathbb{R} \setminus \{k\}\) एक आच्छादक फलन है जो \(f(x) = \frac{4x + 5}{x - 2}\) द्वारा परिभाषित है। \(k + f^{-1}(5)\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given an onto function \(f : \mathbb{R} \setminus \{2\} \to \mathbb{R} \setminus \{k\}\) defined by \(f(x) = \frac{4x + 5}{x - 2}\). We need to find \(k + f^{-1}(5)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For an onto (surjective) function, the codomain \(\mathbb{R} \setminus \{k\}\) must equal the range of \(f\). The inverse \(f^{-1}(y)\) exists for any \(y\) in the range if \(f\) is also one-one.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Let \(y = f(x) = \frac{4x + 5}{x - 2}\). Expressing \(x\) in terms of \(y\) yields both the range of \(f\) (values of \(y\) for which \(x \in \mathbb{R} \setminus \{2\}\) exists) and the formula for \(f^{-1}(y)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(y = \frac{4x + 5}{x - 2}\), we get:&lt;br/&gt;\(y(x - 2) = 4x + 5 \implies xy - 2y = 4x + 5 \implies x(y - 4) = 2y + 5\).&lt;br/&gt;Thus, \(x = \frac{2y + 5}{y - 4}\), which is defined for all \(y \in \mathbb{R} \setminus \{4\}\). Also, \(x = 2\) would require \(2(y - 4) = 2y + 5 \implies -8 = 5\), which is impossible. Hence, the range of \(f\) is \(\mathbb{R} \setminus \{4\}\). Since \(f\) is onto, we have \(k = 4\).&lt;br/&gt;Moreover, \(f^{-1}(y) = \frac{2y + 5}{y - 4}\). Substituting \(y = 5\):&lt;br/&gt;\(f^{-1}(5) = \frac{2(5) + 5}{5 - 4} = \frac{15}{1} = 15\).&lt;br/&gt;Therefore, \(k + f^{-1}(5) = 4 + 15 = 19\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(f(15) = \frac{4(15) + 5}{15 - 2} = \frac{65}{13} = 5\), which confirms \(f^{-1}(5) = 15\). The required value is \(19\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक आच्छादक फलन \(f : \mathbb{R} \setminus \{2\} \to \mathbb{R} \setminus \{k\}\) दिया गया है जो \(f(x) = \frac{4x + 5}{x - 2}\) द्वारा परिभाषित है। हमें \(k + f^{-1}(5)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;एक आच्छादक फलन के लिए, सहप्रांत \(\mathbb{R} \setminus \{k\}\) फलन \(f\) के परिसर के बराबर होना चाहिए। यदि \(f\) एकैकी भी है, तो परिसर में किसी भी \(y\) के लिए प्रतिलोम \(f^{-1}(y)\) का अस्तित्व होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(y = f(x) = \frac{4x + 5}{x - 2}\) है। \(x\) को \(y\) के पदों में व्यक्त करने पर \(f\) का परिसर तथा \(f^{-1}(y)\) का सूत्र दोनों प्राप्त होते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(y = \frac{4x + 5}{x - 2}\) से हमें प्राप्त होता है:&lt;br/&gt;\(y(x - 2) = 4x + 5 \implies xy - 2y = 4x + 5 \implies x(y - 4) = 2y + 5\)।&lt;br/&gt;अतः \(x = \frac{2y + 5}{y - 4}\), जो सभी \(y \in \mathbb{R} \setminus \{4\}\) के लिए परिभाषित है। साथ ही, \(x = 2\) के लिए \(2(y - 4) = 2y + 5 \implies -8 = 5\) आवश्यक होगा, जो असंभव है। इसलिए, \(f\) का परिसर \(\mathbb{R} \setminus \{4\}\) है। चूँकि \(f\) आच्छादक है, इसलिए \(k = 4\) है।&lt;br/&gt;इसके अतिरिक्त, \(f^{-1}(y) = \frac{2y + 5}{y - 4}\) है। \(y = 5\) रखने पर:&lt;br/&gt;\(f^{-1}(5) = \frac{2(5) + 5}{5 - 4} = \frac{15}{1} = 15\)।&lt;br/&gt;अतः, \(k + f^{-1}(5) = 4 + 15 = 19\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;जाँच करने पर \(f(15) = \frac{4(15) + 5}{15 - 2} = \frac{65}{13} = 5\), जो \(f^{-1}(5) = 15\) की पुष्टि करता है। अभीष्ट मान \(19\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(15\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(17\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(21\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(19\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q03 - Modulus identity for two complex numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1\) and \(z_2\) be two complex numbers such that \(|z_1| = |z_2| = 2\) and \(|z_1 + z_2| = \sqrt{3}\,|z_1 - z_2|\). What is the value of \(|z_1 + 2z_2|^2\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(z_1\) और \(z_2\) दो सम्मिश्र संख्याएँ इस प्रकार हैं कि \(|z_1| = |z_2| = 2\) तथा \(|z_1 + z_2| = \sqrt{3}\,|z_1 - z_2|\) है। \(|z_1 + 2z_2|^2\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two complex numbers \(z_1\) and \(z_2\) satisfying \(|z_1| = 2\), \(|z_2| = 2\), and \(|z_1 + z_2| = \sqrt{3}\,|z_1 - z_2|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For any complex number \(w\), \(|w|^2 = w\bar{w}\) is a non-negative real number, and \(\text{Re}(z_1 \bar{z}_2) = \frac{1}{2}(z_1 \bar{z}_2 + \bar{z}_1 z_2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any complex numbers \(a\) and \(b\):&lt;br/&gt;\[|a + b|^2 = |a|^2 + |b|^2 + 2\,\text{Re}(a\bar{b})\]&lt;br/&gt;\[|a - b|^2 = |a|^2 + |b|^2 - 2\,\text{Re}(a\bar{b})\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Squaring both sides of \(|z_1 + z_2| = \sqrt{3}\,|z_1 - z_2|\), we obtain:&lt;br/&gt;\[|z_1 + z_2|^2 = 3|z_1 - z_2|^2\]&lt;br/&gt;Expanding both sides gives:&lt;br/&gt;\[|z_1|^2 + |z_2|^2 + 2\,\text{Re}(z_1 \bar{z}_2) = 3\left(|z_1|^2 + |z_2|^2 - 2\,\text{Re}(z_1 \bar{z}_2)\right)\]&lt;br/&gt;Substituting \(|z_1|^2 = 4\) and \(|z_2|^2 = 4\):&lt;br/&gt;\[4 + 4 + 2\,\text{Re}(z_1 \bar{z}_2) = 3\left(4 + 4 - 2\,\text{Re}(z_1 \bar{z}_2)\right)\]&lt;br/&gt;\[8 + 2\,\text{Re}(z_1 \bar{z}_2) = 24 - 6\,\text{Re}(z_1 \bar{z}_2)\]&lt;br/&gt;\[8\,\text{Re}(z_1 \bar{z}_2) = 16 \implies \text{Re}(z_1 \bar{z}_2) = 2\]&lt;br/&gt;Now, we compute \(|z_1 + 2z_2|^2\):&lt;br/&gt;\[|z_1 + 2z_2|^2 = |z_1|^2 + 4|z_2|^2 + 4\,\text{Re}(z_1 \bar{z}_2) = 4 + 4(4) + 4(2) = 4 + 16 + 8 = 28\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(|\text{Re}(z_1 \bar{z}_2)| = 2 \le |z_1||z_2| = 4\), so such complex numbers exist (with angle \(\pi/3\) between them). Thus, \(|z_1 + 2z_2|^2 = 28\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो सम्मिश्र संख्याएँ \(z_1\) और \(z_2\) दी गई हैं जो \(|z_1| = 2\), \(|z_2| = 2\), तथा \(|z_1 + z_2| = \sqrt{3}\,|z_1 - z_2|\) को संतुष्ट करती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;किसी भी सम्मिश्र संख्या \(w\) के लिए \(|w|^2 = w\bar{w}\) एक ऋणेतर वास्तविक संख्या होती है, और \(\text{Re}(z_1 \bar{z}_2) = \frac{1}{2}(z_1 \bar{z}_2 + \bar{z}_1 z_2)\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;किन्हीं भी दो सम्मिश्र संख्याओं \(a\) और \(b\) के लिए:&lt;br/&gt;\[|a + b|^2 = |a|^2 + |b|^2 + 2\,\text{Re}(a\bar{b})\]&lt;br/&gt;\[|a - b|^2 = |a|^2 + |b|^2 - 2\,\text{Re}(a\bar{b})\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(|z_1 + z_2| = \sqrt{3}\,|z_1 - z_2|\) के दोनों पक्षों का वर्ग करने पर:&lt;br/&gt;\[|z_1 + z_2|^2 = 3|z_1 - z_2|^2\]&lt;br/&gt;दोनों पक्षों का प्रसार करने पर:&lt;br/&gt;\[|z_1|^2 + |z_2|^2 + 2\,\text{Re}(z_1 \bar{z}_2) = 3\left(|z_1|^2 + |z_2|^2 - 2\,\text{Re}(z_1 \bar{z}_2)\right)\]&lt;br/&gt;\(|z_1|^2 = 4\) और \(|z_2|^2 = 4\) रखने पर:&lt;br/&gt;\[4 + 4 + 2\,\text{Re}(z_1 \bar{z}_2) = 3\left(4 + 4 - 2\,\text{Re}(z_1 \bar{z}_2)\right)\]&lt;br/&gt;\[8 + 2\,\text{Re}(z_1 \bar{z}_2) = 24 - 6\,\text{Re}(z_1 \bar{z}_2)\]&lt;br/&gt;\[8\,\text{Re}(z_1 \bar{z}_2) = 16 \implies \text{Re}(z_1 \bar{z}_2) = 2\]&lt;br/&gt;अब, \(|z_1 + 2z_2|^2\) की गणना करने पर:&lt;br/&gt;\[|z_1 + 2z_2|^2 = |z_1|^2 + 4|z_2|^2 + 4\,\text{Re}(z_1 \bar{z}_2) = 4 + 4(4) + 4(2) = 4 + 16 + 8 = 28\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;यहाँ \(|\text{Re}(z_1 \bar{z}_2)| = 2 \le |z_1||z_2| = 4\) है, अतः ऐसी सम्मिश्र संख्याएँ (उनके बीच \(\pi/3\) कोण के साथ) विद्यमान हैं। इसलिए \(|z_1 + 2z_2|^2 = 28\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(28\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(24\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(20\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(32\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q04 - Common positive root of three quadratic equations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the three quadratic equations \(x^2 + ax + 12 = 0\), \(x^2 + bx + 15 = 0\), and \(x^2 + (a + b)x + 36 = 0\) have a common positive root, then what is the value of \(a^2 + b^2\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;यदि तीन द्विघात समीकरणों \(x^2 + ax + 12 = 0\), \(x^2 + bx + 15 = 0\), और \(x^2 + (a + b)x + 36 = 0\) का एक उभयनिष्ठ धनात्मक मूल है, तो \(a^2 + b^2\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Three quadratic equations are given: \(x^2 + ax + 12 = 0\), \(x^2 + bx + 15 = 0\), and \(x^2 + (a + b)x + 36 = 0\). They share a common positive root.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(r &gt; 0\) be the common positive root of all three equations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(r\) is a root of a quadratic equation \(p(x) = 0\), then \(p(r) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(x = r\) into each of the three equations gives:&lt;br/&gt;1) \(r^2 + ar + 12 = 0\)&lt;br/&gt;2) \(r^2 + br + 15 = 0\)&lt;br/&gt;3) \(r^2 + (a + b)r + 36 = 0\)&lt;br/&gt;Adding equations (1) and (2):&lt;br/&gt;\[2r^2 + (a + b)r + 27 = 0\]&lt;br/&gt;Subtracting equation (3) from this sum eliminates \((a + b)r\):&lt;br/&gt;\[(2r^2 + (a + b)r + 27) - (r^2 + (a + b)r + 36) = 0\]&lt;br/&gt;\[r^2 - 9 = 0 \implies r^2 = 9\]&lt;br/&gt;Since \(r &gt; 0\), we obtain \(r = 3\).&lt;br/&gt;Substituting \(r = 3\) into equation (1):&lt;br/&gt;\[9 + 3a + 12 = 0 \implies 3a = -21 \implies a = -7\]&lt;br/&gt;Substituting \(r = 3\) into equation (2):&lt;br/&gt;\[9 + 3b + 15 = 0 \implies 3b = -24 \implies b = -8\]&lt;br/&gt;Therefore, \(a^2 + b^2 = (-7)^2 + (-8)^2 = 49 + 64 = 113\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking equation (3) with \(r = 3\), \(a = -7\), and \(b = -8\): \(3^2 + (-15)(3) + 36 = 9 - 45 + 36 = 0\), which holds. Thus, \(a^2 + b^2 = 113\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;तीन द्विघात समीकरण दिए गए हैं: \(x^2 + ax + 12 = 0\), \(x^2 + bx + 15 = 0\), और \(x^2 + (a + b)x + 36 = 0\)। इन तीनों का एक उभयनिष्ठ धनात्मक मूल है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(r &gt; 0\) तीनों समीकरणों का उभयनिष्ठ धनात्मक मूल है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;यदि \(r\) किसी द्विघात समीकरण \(p(x) = 0\) का एक मूल है, तो \(p(r) = 0\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;तीनों समीकरणों में \(x = r\) रखने पर प्राप्त होता है:&lt;br/&gt;1) \(r^2 + ar + 12 = 0\)&lt;br/&gt;2) \(r^2 + br + 15 = 0\)&lt;br/&gt;3) \(r^2 + (a + b)r + 36 = 0\)&lt;br/&gt;समीकरण (1) और (2) को जोड़ने पर:&lt;br/&gt;\[2r^2 + (a + b)r + 27 = 0\]&lt;br/&gt;इस योग से समीकरण (3) को घटाने पर \((a + b)r\) विलुप्त हो जाता है:&lt;br/&gt;\[(2r^2 + (a + b)r + 27) - (r^2 + (a + b)r + 36) = 0\]&lt;br/&gt;\[r^2 - 9 = 0 \implies r^2 = 9\]&lt;br/&gt;चूँकि \(r &gt; 0\), इसलिए \(r = 3\) प्राप्त होता है।&lt;br/&gt;समीकरण (1) में \(r = 3\) रखने पर:&lt;br/&gt;\[9 + 3a + 12 = 0 \implies 3a = -21 \implies a = -7\]&lt;br/&gt;समीकरण (2) में \(r = 3\) रखने पर:&lt;br/&gt;\[9 + 3b + 15 = 0 \implies 3b = -24 \implies b = -8\]&lt;br/&gt;अतः, \(a^2 + b^2 = (-7)^2 + (-8)^2 = 49 + 64 = 113\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;समीकरण (3) में \(r = 3\), \(a = -7\) और \(b = -8\) से जाँच करने पर: \(3^2 + (-15)(3) + 36 = 9 - 45 + 36 = 0\), जो सत्य है। अतः \(a^2 + b^2 = 113\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(97\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(105\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(113\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(125\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_SECTIONA_Q05 - Singularity of non-zero matrices whose product is zero</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) and \(B\) be two non-zero square matrices of order \(3 \times 3\) such that \(AB = O\), where \(O\) is the \(3 \times 3\) zero matrix. Which of the following statements MUST be true?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(A\) और \(B\) कोटि \(3 \times 3\) के दो शून्येतर वर्ग आव्यूह इस प्रकार हैं कि \(AB = O\), जहाँ \(O\), \(3 \times 3\) का शून्य आव्यूह है। निम्नलिखित में से कौन-सा कथन अनिवार्यतः सत्य है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A square matrix \(M\) is non-singular (invertible) if and only if \(\det(M) \neq 0\), in which case \(M^{-1}\) exists. Conversely, \(M\) is singular if \(\det(M) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Singularity&lt;/strong&gt;&lt;br/&gt;Suppose, for the sake of contradiction, that \(A\) is non-singular. Then \(A^{-1}\) exists. Multiplying \(AB = O\) on the left by \(A^{-1}\) gives \(A^{-1}(AB) = A^{-1}O \implies B = O\), which contradicts the given condition that \(B\) is a non-zero matrix. Therefore, \(A\) must be singular.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to the Second Matrix and Reverse Product&lt;/strong&gt;&lt;br/&gt;Similarly, if \(B\) were non-singular, multiplying \(AB = O\) on the right by \(B^{-1}\) would yield \(A = O\), contradicting that \(A\) is non-zero. Thus, \(B\) must also be singular. Note that \(BA\) need not be \(O\); for instance, if \(A\) has \(1\) only in the \((1,2)\) entry and \(B\) has \(1\) only in the \((1,1)\) entry, then \(AB = O\) while \(BA \neq O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Both \(A\) and \(B\) must be singular matrices.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;एक वर्ग आव्यूह \(M\) व्युत्क्रमणीय (non-singular) होता है यदि और केवल यदि \(\det(M) \neq 0\), और इस स्थिति में \(M^{-1}\) का अस्तित्व होता है। इसके विपरीत, यदि \(\det(M) = 0\) हो, तो \(M\) अव्युत्क्रमणीय (singular) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: अव्युत्क्रमणीयता का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;विरोधाभास के लिए मान लीजिए कि \(A\) व्युत्क्रमणीय है। तब \(A^{-1}\) का अस्तित्व होगा। \(AB = O\) के बाईं ओर \(A^{-1}\) से गुणा करने पर \(A^{-1}(AB) = A^{-1}O \implies B = O\) प्राप्त होता है, जो इस शर्त का विरोध करता है कि \(B\) एक शून्येतर आव्यूह है। अतः \(A\) अनिवार्यतः अव्युत्क्रमणीय (singular) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: दूसरे आव्यूह और विपरीत गुणनफल पर अनुप्रयोग&lt;/strong&gt;&lt;br/&gt;इसी प्रकार, यदि \(B\) व्युत्क्रमणीय होता, तो \(AB = O\) के दाईं ओर \(B^{-1}\) से गुणा करने पर \(A = O\) प्राप्त होता, जो \(A\) के शून्येतर होने का विरोध करता है। अतः \(B\) भी अनिवार्यतः अव्युत्क्रमणीय है। ध्यान दें कि \(BA\) का \(O\) होना आवश्यक नहीं है; उदाहरण के लिए, यदि \(A\) में केवल \((1,2)\) प्रविष्टि \(1\) हो और \(B\) में केवल \((1,1)\) प्रविष्टि \(1\) हो, तो \(AB = O\) होता है जबकि \(BA \neq O\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;\(A\) और \(B\) दोनों अनिवार्यतः अव्युत्क्रमणीय (singular) आव्यूह हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Both \(A\) and \(B\) are singular matrices.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;At least one of \(A\) or \(B\) must be the zero matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both \(A\) and \(B\) are non-singular matrices.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(BA\) must also be the zero matrix.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_SECTIONA_Q06 - Determinant of iterated adjoint of a scaled matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) matrix with \(\det(A) &gt; 0\) such that \(\det(\text{adj}(2A)) = 2^{10} \cdot 3^2\). What is the value of \(\det\left(\text{adj}\left(\text{adj}\left(\frac{A}{2}\right)\right)\right)\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(A\) एक \(3 \times 3\) आव्यूह है जिसमें \(\det(A) &gt; 0\) तथा \(\det(\text{adj}(2A)) = 2^{10} \cdot 3^2\) है। \(\det\left(\text{adj}\left(\text{adj}\left(\frac{A}{2}\right)\right)\right)\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) matrix (\(n = 3\)) with \(\det(A) &gt; 0\) and \(\det(\text{adj}(2A)) = 2^{10} \cdot 3^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\det(A) &gt; 0\), the matrix \(A\) is invertible and we take the positive root when solving for \(\det(A)\) from \((\det(A))^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) matrix \(M\) and scalar \(k\):&lt;br/&gt;1) \(\det(kM) = k^n \det(M)\)&lt;br/&gt;2) \(\det(\text{adj}(M)) = (\det(M))^{n - 1}\)&lt;br/&gt;3) \(\det(\text{adj}(\text{adj}(M))) = (\det(M))^{(n - 1)^2}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(n = 3\), we have:&lt;br/&gt;\[\det(\text{adj}(2A)) = (\det(2A))^{3 - 1} = (2^3 \det(A))^2 = 2^6 (\det(A))^2\]&lt;br/&gt;Equating this to the given value:&lt;br/&gt;\[2^6 (\det(A))^2 = 2^{10} \cdot 3^2 \implies (\det(A))^2 = 2^4 \cdot 3^2 = 144\]&lt;br/&gt;Since \(\det(A) &gt; 0\), we get \(\det(A) = 12\).&lt;br/&gt;Next, for the matrix \(M = \frac{A}{2}\):&lt;br/&gt;\[\det\left(\frac{A}{2}\right) = \left(\frac{1}{2}\right)^3 \det(A) = \frac{12}{8} = \frac{3}{2}\]&lt;br/&gt;Now, applying the iterated adjoint determinant formula for \(n = 3\):&lt;br/&gt;\[\det\left(\text{adj}\left(\text{adj}\left(\frac{A}{2}\right)\right)\right) = \left(\det\left(\frac{A}{2}\right)\right)^{(3 - 1)^2} = \left(\frac{3}{2}\right)^4 = \frac{81}{16}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verify step-by-step: \(\det(\text{adj}(A/2)) = (3/2)^2 = 9/4\), and \(\det(\text{adj}(\text{adj}(A/2))) = (9/4)^2 = 81/16\). The required value is \(\frac{81}{16}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;\(A\) एक \(3 \times 3\) आव्यूह (\(n = 3\)) है जिसमें \(\det(A) &gt; 0\) और \(\det(\text{adj}(2A)) = 2^{10} \cdot 3^2\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(\det(A) &gt; 0\) है, आव्यूह \(A\) व्युत्क्रमणीय है और \((\det(A))^2\) से \(\det(A)\) का मान निकालते समय हम धनात्मक वर्गमूल लेते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;किसी भी \(n \times n\) आव्यूह \(M\) और अदिश \(k\) के लिए:&lt;br/&gt;1) \(\det(kM) = k^n \det(M)\)&lt;br/&gt;2) \(\det(\text{adj}(M)) = (\det(M))^{n - 1}\)&lt;br/&gt;3) \(\det(\text{adj}(\text{adj}(M))) = (\det(M))^{(n - 1)^2}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(n = 3\) का उपयोग करने पर:&lt;br/&gt;\[\det(\text{adj}(2A)) = (\det(2A))^{3 - 1} = (2^3 \det(A))^2 = 2^6 (\det(A))^2\]&lt;br/&gt;इसे दिए गए मान के बराबर रखने पर:&lt;br/&gt;\[2^6 (\det(A))^2 = 2^{10} \cdot 3^2 \implies (\det(A))^2 = 2^4 \cdot 3^2 = 144\]&lt;br/&gt;चूँकि \(\det(A) &gt; 0\), इसलिए \(\det(A) = 12\) प्राप्त होता है।&lt;br/&gt;अब, आव्यूह \(M = \frac{A}{2}\) के लिए:&lt;br/&gt;\[\det\left(\frac{A}{2}\right) = \left(\frac{1}{2}\right)^3 \det(A) = \frac{12}{8} = \frac{3}{2}\]&lt;br/&gt;अतः \(n = 3\) के लिए पुनरावृत्त सहखंडज सारणिक सूत्र लागू करने पर:&lt;br/&gt;\[\det\left(\text{adj}\left(\text{adj}\left(\frac{A}{2}\right)\right)\right) = \left(\det\left(\frac{A}{2}\right)\right)^{(3 - 1)^2} = \left(\frac{3}{2}\right)^4 = \frac{81}{16}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चरण-दर-चरण जाँच: \(\det(\text{adj}(A/2)) = (3/2)^2 = 9/4\), तथा \(\det(\text{adj}(\text{adj}(A/2))) = (9/4)^2 = 81/16\)। अतः अभीष्ट मान \(\frac{81}{16}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{27}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{81}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{27}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{81}{16}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_SECTIONA_Q07 - Counting 5-digit numbers divisible by 3</text></name>
+    <questiontext format="html"><text>&lt;p&gt;How many \(5\)-digit numbers divisible by \(3\) can be formed using the digits \(0, 1, 2, 3, 4, 5\) without repetition of digits?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;अंकों \(0, 1, 2, 3, 4, 5\) का उपयोग करके बिना किसी अंक की पुनरावृत्ति के \(3\) से विभाज्य कितनी \(5\)-अंकीय संख्याएँ बनाई जा सकती हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Available digits are \(\{0, 1, 2, 3, 4, 5\}\). We need to form \(5\)-digit numbers that are divisible by \(3\) without repeating any digit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a number to be a valid \(5\)-digit number, its leading (ten-thousands) digit cannot be \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A number is divisible by \(3\) if and only if the sum of its digits is divisible by \(3\). The number of permutations of \(n\) distinct objects taken \(r\) at a time is \(P(n, r) = \frac{n!}{(n-r)!}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The sum of all six available digits is \(0 + 1 + 2 + 3 + 4 + 5 = 15\), which is divisible by \(3\).&lt;br/&gt;To select \(5\) digits whose sum is divisible by \(3\), the excluded \(1\) digit must itself be divisible by \(3\). Thus, we must exclude either \(0\) or \(3\):&lt;br/&gt;&lt;strong&gt;Case 1: Exclude \(0\).&lt;/strong&gt; The selected digits are \(\{1, 2, 3, 4, 5\}\). Since all \(5\) digits are non-zero, any permutation forms a valid \(5\)-digit number. The number of such numbers is \(5! = 120\).&lt;br/&gt;&lt;strong&gt;Case 2: Exclude \(3\).&lt;/strong&gt; The selected digits are \(\{0, 1, 2, 4, 5\}\). The first digit cannot be \(0\), so there are \(4\) choices for the first place. The remaining \(4\) places can be filled by the remaining \(4\) digits in \(4!\) ways. The number of such numbers is \(4 \times 4! = 4 \times 24 = 96\).&lt;br/&gt;Adding both mutually exclusive cases, the total number of \(5\)-digit numbers is \(120 + 96 = 216\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(4 \times 4! + 5! = 96 + 120 = 216\). All numbers formed have \(5\) distinct digits, non-zero leading digit, and digit sum \(15\) or \(12\) (both divisible by \(3\)). The total count is \(216\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;उपलब्ध अंक \(\{0, 1, 2, 3, 4, 5\}\) हैं। हमें बिना किसी अंक की पुनरावृत्ति के \(3\) से विभाज्य \(5\)-अंकीय संख्याएँ बनानी हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;एक वैध \(5\)-अंकीय संख्या के लिए, उसका पहला (दस-हज़ारवाँ) अंक \(0\) नहीं हो सकता।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;कोई संख्या \(3\) से विभाज्य होती है यदि और केवल यदि उसके अंकों का योग \(3\) से विभाज्य हो। \(n\) भिन्न वस्तुओं में से एक समय में \(r\) वस्तुओं के क्रमचयों की संख्या \(P(n, r) = \frac{n!}{(n-r)!}\) होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सभी छह उपलब्ध अंकों का योग \(0 + 1 + 2 + 3 + 4 + 5 = 15\) है, जो \(3\) से विभाज्य है।&lt;br/&gt;ऐसे \(5\) अंक चुनने के लिए जिनका योग \(3\) से विभाज्य हो, छोड़ा गया \(1\) अंक स्वयं \(3\) से विभाज्य होना चाहिए। अतः हमें या तो \(0\) को छोड़ना होगा या \(3\) को:&lt;br/&gt;&lt;strong&gt;स्थिति 1: \(0\) को छोड़ने पर।&lt;/strong&gt; चुने गए अंक \(\{1, 2, 3, 4, 5\}\) हैं। चूँकि सभी \(5\) अंक शून्येतर हैं, प्रत्येक क्रमचय एक वैध \(5\)-अंकीय संख्या बनाता है। ऐसी संख्याओं की संख्या \(5! = 120\) है।&lt;br/&gt;&lt;strong&gt;स्थिति 2: \(3\) को छोड़ने पर।&lt;/strong&gt; चुने गए अंक \(\{0, 1, 2, 4, 5\}\) हैं। पहला अंक \(0\) नहीं हो सकता, इसलिए पहले स्थान के लिए \(4\) विकल्प हैं। शेष \(4\) स्थानों को शेष \(4\) अंकों से \(4!\) तरीकों से भरा जा सकता है। ऐसी संख्याओं की संख्या \(4 \times 4! = 4 \times 24 = 96\) है।&lt;br/&gt;दोनों परस्पर अपवर्जी स्थितियों को जोड़ने पर, कुल \(5\)-अंकीय संख्याएँ \(= 120 + 96 = 216\) हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(4 \times 4! + 5! = 96 + 120 = 216\) है। बनाई गई सभी संख्याओं में \(5\) भिन्न अंक, शून्येतर प्रथम अंक और अंकों का योग \(15\) या \(12\) (दोनों \(3\) से विभाज्य) है। अतः कुल संख्या \(216\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(192\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(216\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(240\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(120\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-4-permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_SECTIONA_Q08 - Term independent of x in a binomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What is the term independent of \(x\) in the binomial expansion of \(\left(\frac{3}{2}x^2 - \frac{1}{3x}\right)^9\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\left(\frac{3}{2}x^2 - \frac{1}{3x}\right)^9\) के द्विपद प्रसार में \(x\) से स्वतंत्र पद क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The given binomial expression is \(\left(\frac{3}{2}x^2 - \frac{1}{3x}\right)^9\), where \(n = 9\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Here \(x \neq 0\), and the term independent of \(x\) corresponds to the term where the exponent of \(x\) is \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In the binomial expansion of \((a + b)^n\), the general \((r + 1)\)-th term is given by \(T_{r+1} = \binom{n}{r} a^{n-r} b^r\), for \(0 \le r \le n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(a = \frac{3}{2}x^2\) and \(b = -\frac{1}{3x}\). Thus, the general term is:&lt;br/&gt;\[T_{r+1} = \binom{9}{r} \left(\frac{3}{2}x^2\right)^{9-r} \left(-\frac{1}{3x}\right)^r\]&lt;br/&gt;\[T_{r+1} = \binom{9}{r} (-1)^r \frac{3^{9-r}}{2^{9-r}} \cdot \frac{1}{3^r} \cdot x^{2(9-r) - r} = \binom{9}{r} (-1)^r \frac{3^{9-2r}}{2^{9-r}} x^{18 - 3r}\]&lt;br/&gt;For the term to be independent of \(x\), we set the exponent of \(x\) to zero:&lt;br/&gt;\[18 - 3r = 0 \implies r = 6\]&lt;br/&gt;Substituting \(r = 6\) into the coefficient:&lt;br/&gt;\[T_7 = \binom{9}{6} (-1)^6 \frac{3^{9 - 12}}{2^{9 - 6}} = \binom{9}{3} \cdot 1 \cdot \frac{3^{-3}}{2^3}\]&lt;br/&gt;\[T_7 = \frac{9 \times 8 \times 7}{3 \times 2 \times 1} \cdot \frac{1}{27 \times 8} = 84 \cdot \frac{1}{216} = \frac{7}{18}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(84 / 12 = 7\) and \(216 / 12 = 18\), the simplified fraction is \(\frac{7}{18}\), and \((-1)^6 = +1\). Thus, the term independent of \(x\) is \(\frac{7}{18}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;दिया गया द्विपद व्यंजक \(\left(\frac{3}{2}x^2 - \frac{1}{3x}\right)^9\) है, जहाँ \(n = 9\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;यहाँ \(x \neq 0\) है, और \(x\) से स्वतंत्र पद वह पद है जिसमें \(x\) का घातांक \(0\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\((a + b)^n\) के द्विपद प्रसार में व्यापक \((r + 1)\)-वाँ पद \(0 \le r \le n\) के लिए \(T_{r+1} = \binom{n}{r} a^{n-r} b^r\) द्वारा दिया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;यहाँ \(a = \frac{3}{2}x^2\) और \(b = -\frac{1}{3x}\) है। अतः व्यापक पद है:&lt;br/&gt;\[T_{r+1} = \binom{9}{r} \left(\frac{3}{2}x^2\right)^{9-r} \left(-\frac{1}{3x}\right)^r\]&lt;br/&gt;\[T_{r+1} = \binom{9}{r} (-1)^r \frac{3^{9-r}}{2^{9-r}} \cdot \frac{1}{3^r} \cdot x^{2(9-r) - r} = \binom{9}{r} (-1)^r \frac{3^{9-2r}}{2^{9-r}} x^{18 - 3r}\]&lt;br/&gt;\(x\) से स्वतंत्र पद के लिए, \(x\) के घातांक को शून्य के बराबर रखने पर:&lt;br/&gt;\[18 - 3r = 0 \implies r = 6\]&lt;br/&gt;गुणांक में \(r = 6\) रखने पर:&lt;br/&gt;\[T_7 = \binom{9}{6} (-1)^6 \frac{3^{9 - 12}}{2^{9 - 6}} = \binom{9}{3} \cdot 1 \cdot \frac{3^{-3}}{2^3}\]&lt;br/&gt;\[T_7 = \frac{9 \times 8 \times 7}{3 \times 2 \times 1} \cdot \frac{1}{27 \times 8} = 84 \cdot \frac{1}{216} = \frac{7}{18}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(84 / 12 = 7\) और \(216 / 12 = 18\) है, सरल भिन्न \(\frac{7}{18}\) प्राप्त होती है, तथा \((-1)^6 = +1\) है। अतः \(x\) से स्वतंत्र पद \(\frac{7}{18}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{18}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-\frac{7}{18}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{9}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{14}{27}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-5-binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_SECTIONA_Q09 - Sum of first five terms of a geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a geometric progression (G.P.) of positive terms, the \(3\text{rd}\) term is \(24\) and the \(6\text{th}\) term is \(192\). What is the sum of the first \(5\) terms of this G.P.?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;धनात्मक पदों वाली एक गुणोत्तर श्रेणी (G.P.) में, \(3\)-रा पद \(24\) है और \(6\)-ठा पद \(192\) है। इस गुणोत्तर श्रेणी के प्रथम \(5\) पदों का योग क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In a G.P. of positive terms, \(T_3 = 24\) and \(T_6 = 192\). We need the sum of the first \(5\) terms, \(S_5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the first term be \(a &gt; 0\) and the common ratio be \(r &gt; 0\) (since all terms are positive).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The \(n\)-th term of a G.P. is \(T_n = a r^{n-1}\). The sum of the first \(n\) terms (for \(r \neq 1\)) is \(S_n = \frac{a(r^n - 1)}{r - 1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given terms:&lt;br/&gt;\[T_3 = ar^2 = 24\]&lt;br/&gt;\[T_6 = ar^5 = 192\]&lt;br/&gt;Dividing \(T_6\) by \(T_3\):&lt;br/&gt;\[\frac{ar^5}{ar^2} = \frac{192}{24} \implies r^3 = 8 \implies r = 2\]&lt;br/&gt;Substituting \(r = 2\) into \(ar^2 = 24\):&lt;br/&gt;\[a(2^2) = 24 \implies 4a = 24 \implies a = 6\]&lt;br/&gt;Now, calculating \(S_5\):&lt;br/&gt;\[S_5 = \frac{6(2^5 - 1)}{2 - 1} = 6(32 - 1) = 6 \times 31 = 186\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Listing the first five terms: \(6, 12, 24, 48, 96\). Their sum is \(6 + 12 + 24 + 48 + 96 = 186\), and the \(6\text{th}\) term is \(96 \times 2 = 192\). Thus, \(S_5 = 186\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;धनात्मक पदों वाली एक गुणोत्तर श्रेणी में, \(T_3 = 24\) और \(T_6 = 192\) है। हमें प्रथम \(5\) पदों का योग \(S_5\) ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए प्रथम पद \(a &gt; 0\) और सार्वअनुपात \(r &gt; 0\) है (चूँकि सभी पद धनात्मक हैं)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;गुणोत्तर श्रेणी का \(n\)-वाँ पद \(T_n = a r^{n-1}\) होता है। प्रथम \(n\) पदों का योग (\(r \neq 1\) के लिए) \(S_n = \frac{a(r^n - 1)}{r - 1}\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए पदों से:&lt;br/&gt;\[T_3 = ar^2 = 24\]&lt;br/&gt;\[T_6 = ar^5 = 192\]&lt;br/&gt;\(T_6\) को \(T_3\) से भाग देने पर:&lt;br/&gt;\[\frac{ar^5}{ar^2} = \frac{192}{24} \implies r^3 = 8 \implies r = 2\]&lt;br/&gt;\(ar^2 = 24\) में \(r = 2\) रखने पर:&lt;br/&gt;\[a(2^2) = 24 \implies 4a = 24 \implies a = 6\]&lt;br/&gt;अब, \(S_5\) की गणना करने पर:&lt;br/&gt;\[S_5 = \frac{6(2^5 - 1)}{2 - 1} = 6(32 - 1) = 6 \times 31 = 186\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;प्रथम पाँच पद \(6, 12, 24, 48, 96\) हैं। इनका योग \(6 + 12 + 24 + 48 + 96 = 186\) है, तथा \(6\)-ठा पद \(96 \times 2 = 192\) है। अतः \(S_5 = 186\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(168\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(180\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(186\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(192\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONA_Q10 - Trigonometric limit using series expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What is the value of \(\lim_{x \to 0} \frac{x \tan(2x) - 2x \tan x}{(1 - \cos 2x)^2}\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\lim_{x \to 0} \frac{x \tan(2x) - 2x \tan x}{(1 - \cos 2x)^2}\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the limit \(L = \lim_{x \to 0} \frac{x \tan(2x) - 2x \tan x}{(1 - \cos 2x)^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both numerator and denominator approach \(0\), giving an indeterminate form \(\frac{0}{0}\). We consider a deleted neighborhood of \(x = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1) \(1 - \cos 2x = 2\sin^2 x\) and \(\lim_{x \to 0} \frac{\sin x}{x} = 1\).&lt;br/&gt;2) \(\tan(2x) = \frac{2\tan x}{1 - \tan^2 x}\), or the series expansion \(\tan u = u + \frac{u^3}{3} + O(u^5)\) as \(u \to 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the identity \(\tan(2x) = \frac{2\tan x}{1 - \tan^2 x}\) in the numerator:&lt;br/&gt;\[x \tan(2x) - 2x \tan x = x \left(\frac{2\tan x}{1 - \tan^2 x} - 2\tan x\right) = 2x \tan x \left(\frac{1 - (1 - \tan^2 x)}{1 - \tan^2 x}\right) = \frac{2x \tan^3 x}{1 - \tan^2 x}\]&lt;br/&gt;In the denominator:&lt;br/&gt;\[(1 - \cos 2x)^2 = (2\sin^2 x)^2 = 4\sin^4 x\]&lt;br/&gt;Substituting these into the limit:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{2x \tan^3 x}{4\sin^4 x (1 - \tan^2 x)} = \lim_{x \to 0} \frac{1}{2(1 - \tan^2 x)} \cdot \left(\frac{\tan x}{x}\right)^3 \cdot \left(\frac{x}{\sin x}\right)^4\]&lt;br/&gt;Since \(\lim_{x \to 0} \frac{\tan x}{x} = 1\), \(\lim_{x \to 0} \frac{x}{\sin x} = 1\), and \(\lim_{x \to 0} (1 - \tan^2 x) = 1\):&lt;br/&gt;\[L = \frac{1}{2(1)} \cdot 1^3 \cdot 1^4 = \frac{1}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using Taylor series: \(x(2x + \frac{8}{3}x^3) - 2x(x + \frac{1}{3}x^3) = 2x^4 + O(x^6)\) and \((2\sin^2 x)^2 = 4x^4 + O(x^6)\), whose ratio tends to \(\frac{2}{4} = \frac{1}{2}\). Thus, the limit is \(\frac{1}{2}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें सीमा \(L = \lim_{x \to 0} \frac{x \tan(2x) - 2x \tan x}{(1 - \cos 2x)^2}\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;जैसे-जैसे \(x \to 0\), अंश और हर दोनों \(0\) की ओर अग्रसर होते हैं, जिससे \(\frac{0}{0}\) अनिर्धार्य रूप प्राप्त होता है। हम \(x = 0\) के एक निष्कासित सामीप्य पर विचार करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1) \(1 - \cos 2x = 2\sin^2 x\) और \(\lim_{x \to 0} \frac{\sin x}{x} = 1\)।&lt;br/&gt;2) \(\tan(2x) = \frac{2\tan x}{1 - \tan^2 x}\), अथवा \(u \to 0\) पर श्रेणी प्रसार \(\tan u = u + \frac{u^3}{3} + O(u^5)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;अंश में सर्वसमिका \(\tan(2x) = \frac{2\tan x}{1 - \tan^2 x}\) का उपयोग करने पर:&lt;br/&gt;\[x \tan(2x) - 2x \tan x = x \left(\frac{2\tan x}{1 - \tan^2 x} - 2\tan x\right) = 2x \tan x \left(\frac{1 - (1 - \tan^2 x)}{1 - \tan^2 x}\right) = \frac{2x \tan^3 x}{1 - \tan^2 x}\]&lt;br/&gt;हर में:&lt;br/&gt;\[(1 - \cos 2x)^2 = (2\sin^2 x)^2 = 4\sin^4 x\]&lt;br/&gt;इन्हें सीमा में रखने पर:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{2x \tan^3 x}{4\sin^4 x (1 - \tan^2 x)} = \lim_{x \to 0} \frac{1}{2(1 - \tan^2 x)} \cdot \left(\frac{\tan x}{x}\right)^3 \cdot \left(\frac{x}{\sin x}\right)^4\]&lt;br/&gt;चूँकि \(\lim_{x \to 0} \frac{\tan x}{x} = 1\), \(\lim_{x \to 0} \frac{x}{\sin x} = 1\), तथा \(\lim_{x \to 0} (1 - \tan^2 x) = 1\) है:&lt;br/&gt;\[L = \frac{1}{2(1)} \cdot 1^3 \cdot 1^4 = \frac{1}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;टेलर श्रेणी से जाँच करने पर: \(x(2x + \frac{8}{3}x^3) - 2x(x + \frac{1}{3}x^3) = 2x^4 + O(x^6)\) और \((2\sin^2 x)^2 = 4x^4 + O(x^6)\), जिनका अनुपात \(\frac{2}{4} = \frac{1}{2}\) की ओर अग्रसर होता है। अतः सीमा का मान \(\frac{1}{2}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_SECTIONB_Q11 - Maximum value using AM-GM inequality</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(x, y, z\) be positive real numbers such that \(x + 2y + 3z = 12\). Find the maximum possible value of \(x^2 y^3 z\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(x, y, z\) ऐसी धनात्मक वास्तविक संख्याएँ हैं कि \(x + 2y + 3z = 12\) है। \(x^2 y^3 z\) का अधिकतम संभव मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(x, y, z &gt; 0\) satisfying the constraint \(x + 2y + 3z = 12\). We need to maximize the product \(x^2 y^3 z\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x, y, z &gt; 0\), all split terms are strictly positive, allowing the application of the AM-GM inequality.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n\) positive real numbers \(a_1, a_2, \dots, a_n\), the Arithmetic Mean–Geometric Mean (AM-GM) inequality states:&lt;br/&gt;\[\frac{a_1 + a_2 + \dots + a_n}{n} \ge (a_1 a_2 \cdots a_n)^{1/n}\]&lt;br/&gt;with equality if and only if \(a_1 = a_2 = \dots = a_n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;To match the powers \(x^2\), \(y^3\), and \(z^1\), we split \(x\) into \(2\) equal parts, \(2y\) into \(3\) equal parts, and \(3z\) into \(1\) part. Consider the \(6\) positive numbers:&lt;br/&gt;\[\frac{x}{2}, \frac{x}{2}, \frac{2y}{3}, \frac{2y}{3}, \frac{2y}{3}, 3z\]&lt;br/&gt;Their sum is \(\frac{x}{2} + \frac{x}{2} + \frac{2y}{3} + \frac{2y}{3} + \frac{2y}{3} + 3z = x + 2y + 3z = 12\).&lt;br/&gt;Applying the AM-GM inequality to these \(6\) numbers:&lt;br/&gt;\[\frac{x + 2y + 3z}{6} \ge \left[\left(\frac{x}{2}\right)^2 \left(\frac{2y}{3}\right)^3 (3z)\right]^{1/6}\]&lt;br/&gt;\[\frac{12}{6} \ge \left(\frac{x^2}{4} \cdot \frac{8y^3}{27} \cdot 3z\right)^{1/6} = \left(\frac{2}{9} x^2 y^3 z\right)^{1/6}\]&lt;br/&gt;Raising both sides to the power \(6\):&lt;br/&gt;\[2^6 \ge \frac{2}{9} x^2 y^3 z \implies 64 \ge \frac{2}{9} x^2 y^3 z \implies x^2 y^3 z \le 32 \times 9 = 288\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equality holds when \(\frac{x}{2} = \frac{2y}{3} = 3z = 2\), which gives \(x = 4\), \(y = 3\), and \(z = \frac{2}{3}\). Checking the constraint: \(4 + 2(3) + 3\left(\frac{2}{3}\right) = 4 + 6 + 2 = 12\), and \(x^2 y^3 z = 16 \times 27 \times \frac{2}{3} = 288\). Thus, the maximum value is \(288\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x, y, z &gt; 0\) दिए गए हैं जो प्रतिबंध \(x + 2y + 3z = 12\) को संतुष्ट करते हैं। हमें गुणनफल \(x^2 y^3 z\) का अधिकतम मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x, y, z &gt; 0\) हैं, सभी विभाजित पद पूर्णतः धनात्मक हैं, जिससे AM-GM असमिका का प्रयोग किया जा सकता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(n\) धनात्मक वास्तविक संख्याओं \(a_1, a_2, \dots, a_n\) के लिए, समांतर माध्य–गुणोत्तर माध्य (AM-GM) असमिका के अनुसार:&lt;br/&gt;\[\frac{a_1 + a_2 + \dots + a_n}{n} \ge (a_1 a_2 \cdots a_n)^{1/n}\]&lt;br/&gt;जहाँ समता केवल और केवल तभी होती है जब \(a_1 = a_2 = \dots = a_n\) हो।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;घातों \(x^2\), \(y^3\), और \(z^1\) से मिलान करने के लिए, हम \(x\) को \(2\) बराबर भागों में, \(2y\) को \(3\) बराबर भागों में, और \(3z\) को \(1\) भाग में विभाजित करते हैं। निम्नलिखित \(6\) धनात्मक संख्याओं पर विचार करें:&lt;br/&gt;\[\frac{x}{2}, \frac{x}{2}, \frac{2y}{3}, \frac{2y}{3}, \frac{2y}{3}, 3z\]&lt;br/&gt;इनका योग \(\frac{x}{2} + \frac{x}{2} + \frac{2y}{3} + \frac{2y}{3} + \frac{2y}{3} + 3z = x + 2y + 3z = 12\) है।&lt;br/&gt;इन \(6\) संख्याओं पर AM-GM असमिका लागू करने पर:&lt;br/&gt;\[\frac{x + 2y + 3z}{6} \ge \left[\left(\frac{x}{2}\right)^2 \left(\frac{2y}{3}\right)^3 (3z)\right]^{1/6}\]&lt;br/&gt;\[\frac{12}{6} \ge \left(\frac{x^2}{4} \cdot \frac{8y^3}{27} \cdot 3z\right)^{1/6} = \left(\frac{2}{9} x^2 y^3 z\right)^{1/6}\]&lt;br/&gt;दोनों पक्षों की घात \(6\) लेने पर:&lt;br/&gt;\[2^6 \ge \frac{2}{9} x^2 y^3 z \implies 64 \ge \frac{2}{9} x^2 y^3 z \implies x^2 y^3 z \le 32 \times 9 = 288\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;समता तब प्राप्त होती है जब \(\frac{x}{2} = \frac{2y}{3} = 3z = 2\) हो, जिससे \(x = 4\), \(y = 3\), और \(z = \frac{2}{3}\) मिलता है। प्रतिबंध की जाँच करने पर: \(4 + 2(3) + 3\left(\frac{2}{3}\right) = 4 + 6 + 2 = 12\), तथा \(x^2 y^3 z = 16 \times 27 \times \frac{2}{3} = 288\)। अतः अधिकतम मान \(288\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>288</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONB_Q12 - Differentiability of a piecewise-defined function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be defined by
+\[f(x) = \begin{cases} ax^2 + b, &amp; x \le 1 \\ \dfrac{6}{x}, &amp; x &gt; 1 \end{cases}\]
+If \(f(x)\) is differentiable at \(x = 1\), find the value of \(a^2 + b^2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : \mathbb{R} \to \mathbb{R}\) निम्न प्रकार परिभाषित है:
+\[f(x) = \begin{cases} ax^2 + b, &amp; x \le 1 \\ \dfrac{6}{x}, &amp; x &gt; 1 \end{cases}\]
+यदि \(f(x)\), \(x = 1\) पर अवकलनीय है, तो \(a^2 + b^2\) का मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The piecewise function \(f(x)\) is \(ax^2 + b\) for \(x \le 1\) and \(\frac{6}{x}\) for \(x &gt; 1\), and it is differentiable at \(x = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both branches are polynomial or rational functions defined on neighborhoods to the left and right of \(x = 1\) (with \(x &gt; 0\) on the right branch).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(f(x)\) is differentiable at \(x = 1\), then:&lt;br/&gt;1) \(f(x)\) must be continuous at \(x = 1\): \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\).&lt;br/&gt;2) Left-hand derivative equals right-hand derivative at \(x = 1\): \(f'(1^-) = f'(1^+)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From continuity at \(x = 1\):&lt;br/&gt;\[\lim_{x \to 1^-} (ax^2 + b) = \lim_{x \to 1^+} \frac{6}{x} \implies a(1)^2 + b = \frac{6}{1} \implies a + b = 6\]&lt;br/&gt;Differentiating each branch for \(x \neq 1\):&lt;br/&gt;\[f'(x) = \begin{cases} 2ax, &amp; x &lt; 1 \\ -\dfrac{6}{x^2}, &amp; x &gt; 1 \end{cases}\]&lt;br/&gt;Equating the left-hand and right-hand derivatives at \(x = 1\):&lt;br/&gt;\[f'(1^-) = f'(1^+) \implies 2a(1) = -\frac{6}{1^2} \implies 2a = -6 \implies a = -3\]&lt;br/&gt;Substituting \(a = -3\) into \(a + b = 6\):&lt;br/&gt;\[-3 + b = 6 \implies b = 9\]&lt;br/&gt;Therefore, \(a^2 + b^2 = (-3)^2 + 9^2 = 9 + 81 = 90\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(a = -3\) and \(b = 9\), \(f(1) = -3 + 9 = 6 = \lim_{x \to 1^+} \frac{6}{x}\), and \(f'(1^-) = 2(-3)(1) = -6 = f'(1^+)\). Thus, \(a^2 + b^2 = 90\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;खंडशः परिभाषित फलन \(f(x)\), \(x \le 1\) के लिए \(ax^2 + b\) तथा \(x &gt; 1\) के लिए \(\frac{6}{x}\) है, और यह \(x = 1\) पर अवकलनीय है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दोनों शाखाएँ \(x = 1\) के बाएँ और दाएँ सामीप्य में परिभाषित बहुपद या परिमेय फलन हैं (दाईं शाखा में \(x &gt; 0\) है)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;यदि \(f(x)\), \(x = 1\) पर अवकलनीय है, तो:&lt;br/&gt;1) \(f(x)\) को \(x = 1\) पर संतत होना चाहिए: \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\)।&lt;br/&gt;2) \(x = 1\) पर बायाँ अवकलज दाएँ अवकलज के बराबर होना चाहिए: \(f'(1^-) = f'(1^+)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(x = 1\) पर सांतत्य से:&lt;br/&gt;\[\lim_{x \to 1^-} (ax^2 + b) = \lim_{x \to 1^+} \frac{6}{x} \implies a(1)^2 + b = \frac{6}{1} \implies a + b = 6\]&lt;br/&gt;\(x \neq 1\) के लिए प्रत्येक शाखा का अवकलन करने पर:&lt;br/&gt;\[f'(x) = \begin{cases} 2ax, &amp; x &lt; 1 \\ -\dfrac{6}{x^2}, &amp; x &gt; 1 \end{cases}\]&lt;br/&gt;\(x = 1\) पर बाएँ और दाएँ अवकलजों को बराबर करने पर:&lt;br/&gt;\[f'(1^-) = f'(1^+) \implies 2a(1) = -\frac{6}{1^2} \implies 2a = -6 \implies a = -3\]&lt;br/&gt;\(a + b = 6\) में \(a = -3\) रखने पर:&lt;br/&gt;\[-3 + b = 6 \implies b = 9\]&lt;br/&gt;अतः, \(a^2 + b^2 = (-3)^2 + 9^2 = 9 + 81 = 90\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(a = -3\) और \(b = 9\) के साथ, \(f(1) = -3 + 9 = 6 = \lim_{x \to 1^+} \frac{6}{x}\) है, और \(f'(1^-) = 2(-3)(1) = -6 = f'(1^+)\) है। अतः \(a^2 + b^2 = 90\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>90</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONB_Q13 - Absolute extrema of a cubic polynomial on a closed interval</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(M\) and \(m\) be the absolute maximum and absolute minimum values, respectively, of the function \(f(x) = 2x^3 - 15x^2 + 36x + 5\) on the closed interval \([1, 5]\). Find the value of \(M + m\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए बंद अंतराल \([1, 5]\) पर फलन \(f(x) = 2x^3 - 15x^2 + 36x + 5\) के निरपेक्ष उच्चतम और निरपेक्ष निम्नतम मान क्रमशः \(M\) और \(m\) हैं। \(M + m\) का मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = 2x^3 - 15x^2 + 36x + 5\) on the closed interval \([1, 5]\). \(M\) is the absolute maximum value and \(m\) is the absolute minimum value on \([1, 5]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f(x)\) is a polynomial, it is continuous on \([1, 5]\) and differentiable on \((1, 5)\), guaranteeing that absolute extrema exist and occur either at critical points inside \((1, 5)\) or at the endpoints \(x = 1, 5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Critical points satisfy \(f'(x) = 0\). Compare \(f(x)\) at all critical points in \((1, 5)\) and at the endpoints \(x = 1\) and \(x = 5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x)\) with respect to \(x\):&lt;br/&gt;\[f'(x) = 6x^2 - 30x + 36 = 6(x^2 - 5x + 6) = 6(x - 2)(x - 3)\]&lt;br/&gt;Setting \(f'(x) = 0\) gives the critical points \(x = 2\) and \(x = 3\), both of which lie in \((1, 5)\).&lt;br/&gt;Evaluating \(f(x)\) at the endpoints and critical points:&lt;br/&gt;\(f(1) = 2(1)^3 - 15(1)^2 + 36(1) + 5 = 2 - 15 + 36 + 5 = 28\)&lt;br/&gt;\(f(2) = 2(2)^3 - 15(2)^2 + 36(2) + 5 = 16 - 60 + 72 + 5 = 33\)&lt;br/&gt;\(f(3) = 2(3)^3 - 15(3)^2 + 36(3) + 5 = 54 - 135 + 108 + 5 = 32\)&lt;br/&gt;\(f(5) = 2(5)^3 - 15(5)^2 + 36(5) + 5 = 250 - 375 + 180 + 5 = 60\)&lt;br/&gt;Comparing these values, the absolute maximum is \(M = 60\) (at \(x = 5\)) and the absolute minimum is \(m = 28\) (at \(x = 1\)).&lt;br/&gt;Therefore, \(M + m = 60 + 28 = 88\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;\(f(x)\) increases on \([1, 2]\) from \(28\) to \(33\), decreases on \([2, 3]\) from \(33\) to \(32\), and increases on \([3, 5]\) from \(32\) to \(60\). Hence \(M = 60\), \(m = 28\), and \(M + m = 88\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;बंद अंतराल \([1, 5]\) पर फलन \(f(x) = 2x^3 - 15x^2 + 36x + 5\) दिया गया है। \([1, 5]\) पर \(M\) निरपेक्ष उच्चतम मान और \(m\) निरपेक्ष निम्नतम मान है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(f(x)\) एक बहुपद है, यह \([1, 5]\) पर संतत और \((1, 5)\) पर अवकलनीय है, जिससे यह सुनिश्चित होता है कि निरपेक्ष चरम मान या तो \((1, 5)\) के आंतरिक क्रांतिक बिंदुओं पर या अंत्य बिंदुओं \(x = 1, 5\) पर प्राप्त होते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;क्रांतिक बिंदु \(f'(x) = 0\) को संतुष्ट करते हैं। \((1, 5)\) में स्थित सभी क्रांतिक बिंदुओं तथा अंत्य बिंदुओं \(x = 1\) और \(x = 5\) पर \(f(x)\) के मानों की तुलना करें।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(f(x)\) का \(x\) के सापेक्ष अवकलन करने पर:&lt;br/&gt;\[f'(x) = 6x^2 - 30x + 36 = 6(x^2 - 5x + 6) = 6(x - 2)(x - 3)\]&lt;br/&gt;\(f'(x) = 0\) रखने पर क्रांतिक बिंदु \(x = 2\) और \(x = 3\) प्राप्त होते हैं, जो दोनों \((1, 5)\) में स्थित हैं।&lt;br/&gt;अंत्य बिंदुओं और क्रांतिक बिंदुओं पर \(f(x)\) का मान ज्ञात करने पर:&lt;br/&gt;\(f(1) = 2(1)^3 - 15(1)^2 + 36(1) + 5 = 2 - 15 + 36 + 5 = 28\)&lt;br/&gt;\(f(2) = 2(2)^3 - 15(2)^2 + 36(2) + 5 = 16 - 60 + 72 + 5 = 33\)&lt;br/&gt;\(f(3) = 2(3)^3 - 15(3)^2 + 36(3) + 5 = 54 - 135 + 108 + 5 = 32\)&lt;br/&gt;\(f(5) = 2(5)^3 - 15(5)^2 + 36(5) + 5 = 250 - 375 + 180 + 5 = 60\)&lt;br/&gt;इन मानों की तुलना करने पर, निरपेक्ष उच्चतम मान \(M = 60\) (\(x = 5\) पर) और निरपेक्ष निम्नतम मान \(m = 28\) (\(x = 1\) पर) है।&lt;br/&gt;अतः, \(M + m = 60 + 28 = 88\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(f(x)\), \([1, 2]\) पर \(28\) से \(33\) तक बढ़ता है, \([2, 3]\) पर \(33\) से \(32\) तक घटता है, और \([3, 5]\) पर \(32\) से \(60\) तक बढ़ता है। अतः \(M = 60\), \(m = 28\), और \(M + m = 88\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>88</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,618 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q01 - Symmetry of antiderivative of odd function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a continuous odd function, and let \(a &amp;gt; 0\) be a real constant. Define a function \(g : [-a, a] \to \mathbb{R}\) by \(g(x) = \int_{-a}^{x} f(t)\,dt\). Which of the following statements is always true?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : \mathbb{R} \to \mathbb{R}\) एक सतत विषम फलन है, तथा \(a &amp;gt; 0\) एक वास्तविक अचर है। एक फलन \(g : [-a, a] \to \mathbb{R}\) को \(g(x) = \int_{-a}^{x} f(t)\,dt\) द्वारा परिभाषित किया जाता है। निम्नलिखित में से कौन-सा कथन सदैव सत्य है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(f\) is odd if \(f(-t) = -f(t)\) for all \(t \in \mathbb{R}\). By the Fundamental Theorem of Calculus, the definite integral \(g(x) = \int_{-a}^{x} f(t)\,dt\) represents a continuous antiderivative of \(f\) on \([-a, a]\) satisfying \(g(-a) = 0\). Moreover, the definite integral of a continuous odd function over a symmetric interval \([-a, a]\) is zero.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Evaluate \(g(-x)\) using the substitution \(t = -u\) (so \(dt = -du\)):
+\[g(-x) = \int_{-a}^{-x} f(t)\,dt = \int_{a}^{x} f(-u)(-du) = \int_{a}^{x} f(u)\,du = -\int_{x}^{a} f(u)\,du.\]
+Since \(f\) is odd, \(\int_{-a}^{a} f(t)\,dt = 0\). Splitting this integral at \(x\) gives:
+\[\int_{-a}^{x} f(t)\,dt + \int_{x}^{a} f(t)\,dt = 0 \implies g(x) = -\int_{x}^{a} f(t)\,dt.\]
+Comparing the two expressions yields \(g(-x) = g(x)\) for all \(x \in [-a, a]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since \(g(-x) = g(x)\) for all \(x \in [-a, a]\), \(g(x)\) is an even function on \([-a, a]\). Furthermore, setting \(x = a\) gives \(g(a) = \int_{-a}^{a} f(t)\,dt = 0\). Note that \(g'(x) = f(x)\) can take both positive and negative values (for instance, if \(f(x) = x\)), so \(g(x)\) is not necessarily strictly increasing on \([-a, a]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(g(x)\) is an even function on \([-a, a]\) and \(g(a) = 0\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: सैद्धांतिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;कोई फलन \(f\) विषम होता है यदि सभी \(t \in \mathbb{R}\) के लिए \(f(-t) = -f(t)\) हो। कलन के मूलभूत प्रमेय के अनुसार, निश्चित समाकल \(g(x) = \int_{-a}^{x} f(t)\,dt\), अंतराल \([-a, a]\) पर \(f\) के एक सतत प्रतिअवकलज को निरूपित करता है जो \(g(-a) = 0\) को संतुष्ट करता है। इसके अतिरिक्त, एक सममित अंतराल \([-a, a]\) पर किसी सतत विषम फलन का निश्चित समाकल शून्य होता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मूल्यांकन&lt;/strong&gt;&lt;br/&gt;प्रतिस्थापन \(t = -u\) (जिससे \(dt = -du\)) का उपयोग करके \(g(-x)\) का मान ज्ञात करें:
+\[g(-x) = \int_{-a}^{-x} f(t)\,dt = \int_{a}^{x} f(-u)(-du) = \int_{a}^{x} f(u)\,du = -\int_{x}^{a} f(u)\,du.\]
+चूँकि \(f\) विषम है, अतः \(\int_{-a}^{a} f(t)\,dt = 0\)। इस समाकल को \(x\) पर विभाजित करने पर प्राप्त होता है:
+\[\int_{-a}^{x} f(t)\,dt + \int_{x}^{a} f(t)\,dt = 0 \implies g(x) = -\int_{x}^{a} f(t)\,dt.\]
+दोनों व्यंजकों की तुलना करने पर सभी \(x \in [-a, a]\) के लिए \(g(-x) = g(x)\) प्राप्त होता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: अनुप्रयोग&lt;/strong&gt;&lt;br/&gt;चूँकि सभी \(x \in [-a, a]\) के लिए \(g(-x) = g(x)\) है, अतः \(g(x)\) अंतराल \([-a, a]\) पर एक सम फलन है। इसके अलावा, \(x = a\) रखने पर \(g(a) = \int_{-a}^{a} f(t)\,dt = 0\) प्राप्त होता है। ध्यान दें कि \(g'(x) = f(x)\) धनात्मक और ऋणात्मक दोनों मान ले सकता है (उदाहरण के लिए, यदि \(f(x) = x\)), इसलिए \(g(x)\) का \([-a, a]\) पर निरंतर वर्धमान होना आवश्यक नहीं है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;अतः, \(g(x)\) अंतराल \([-a, a]\) पर एक सम फलन है तथा \(g(a) = 0\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an odd function on \([-a, a]\) and \(g(a) = 2\int_{0}^{a} f(t)\,dt\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an even function on \([-a, a]\) and \(g(a) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is strictly increasing on \([-a, a]\) and \(g(0) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is neither even nor odd on \([-a, a]\) unless \(f\) is constant&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch008-unit-8-integral-calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q02 - Definite integral using trigonometric substitution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral:
+\[I = \int_{0}^{\pi/4} \frac{\sin x + \cos x}{9 + 16\sin 2x}\,dx\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;निश्चित समाकल का मान ज्ञात कीजिए:
+\[I = \int_{0}^{\pi/4} \frac{\sin x + \cos x}{9 + 16\sin 2x}\,dx\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{0}^{\pi/4} \frac{\sin x + \cos x}{9 + 16\sin 2x}\,dx\) over the interval \(\left[0, \frac{\pi}{4}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x \in \left[0, \frac{\pi}{4}\right]\), we have \(\sin 2x \ge 0\), so the denominator \(9 + 16\sin 2x\) is strictly positive and continuous on the interval. Let \(t = \sin x - \cos x\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the identity \((\sin x - \cos x)^2 = 1 - \sin 2x\), we can express \(\sin 2x = 1 - t^2\). Also, the standard integral formula is:
+\[\int \frac{dt}{a^2 - t^2} = \frac{1}{2a} \ln\left|\frac{a + t}{a - t}\right| + C.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating \(t = \sin x - \cos x\) with respect to \(x\) gives \(dt = (\cos x + \sin x)\,dx\).
+Changing the limits of integration:
+At \(x = 0\), \(t = \sin 0 - \cos 0 = -1\).
+At \(x = \frac{\pi}{4}\), \(t = \sin\frac{\pi}{4} - \cos\frac{\pi}{4} = 0\).
+Substituting into the integral:
+\[I = \int_{-1}^{0} \frac{dt}{9 + 16(1 - t^2)} = \int_{-1}^{0} \frac{dt}{25 - 16t^2} = \frac{1}{16} \int_{-1}^{0} \frac{dt}{\left(\frac{5}{4}\right)^2 - t^2}.\]
+Applying the standard integral formula with \(a = \frac{5}{4}\):
+\[I = \frac{1}{16} \cdot \frac{1}{2 \cdot \frac{5}{4}} \left[ \ln\left|\frac{\frac{5}{4} + t}{\frac{5}{4} - t}\right| \right]_{-1}^{0} = \frac{1}{40} \left[ \ln(1) - \ln\left(\frac{\frac{5}{4} - 1}{\frac{5}{4} + 1}\right) \right].\]
+Simplifying:
+\[I = \frac{1}{40} \left[ 0 - \ln\left(\frac{1/4}{9/4}\right) \right] = -\frac{1}{40} \ln\left(\frac{1}{9}\right) = \frac{1}{40} \ln 9 = \frac{2\ln 3}{40} = \frac{1}{20}\ln 3.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is positive on \(\left[0, \frac{\pi}{4}\right]\), the integral must be positive, and \(\frac{1}{20}\ln 3 &amp;gt; 0\). The value of the integral is \(\frac{1}{20}\ln 3\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें अंतराल \(\left[0, \frac{\pi}{4}\right]\) पर निश्चित समाकल \(I = \int_{0}^{\pi/4} \frac{\sin x + \cos x}{9 + 16\sin 2x}\,dx\) दिया गया है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(x \in \left[0, \frac{\pi}{4}\right]\) के लिए, \(\sin 2x \ge 0\) है, इसलिए हर \(9 + 16\sin 2x\) इस अंतराल पर पूर्णतः धनात्मक और सतत है। माना \(t = \sin x - \cos x\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;सर्वसमिका \((\sin x - \cos x)^2 = 1 - \sin 2x\) का उपयोग करके, हम \(\sin 2x = 1 - t^2\) लिख सकते हैं। मानक समाकल सूत्र है:
+\[\int \frac{dt}{a^2 - t^2} = \frac{1}{2a} \ln\left|\frac{a + t}{a - t}\right| + C.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(t = \sin x - \cos x\) का \(x\) के सापेक्ष अवकलन करने पर \(dt = (\cos x + \sin x)\,dx\) प्राप्त होता है।
+समाकलन की सीमाएँ बदलने पर:
+\(x = 0\) पर, \(t = \sin 0 - \cos 0 = -1\)।
+\(x = \frac{\pi}{4}\) पर, \(t = \sin\frac{\pi}{4} - \cos\frac{\pi}{4} = 0\)।
+समाकल में प्रतिस्थापित करने पर:
+\[I = \int_{-1}^{0} \frac{dt}{9 + 16(1 - t^2)} = \int_{-1}^{0} \frac{dt}{25 - 16t^2} = \frac{1}{16} \int_{-1}^{0} \frac{dt}{\left(\frac{5}{4}\right)^2 - t^2}.\]
+\(a = \frac{5}{4}\) के साथ मानक समाकल सूत्र लगाने पर:
+\[I = \frac{1}{16} \cdot \frac{1}{2 \cdot \frac{5}{4}} \left[ \ln\left|\frac{\frac{5}{4} + t}{\frac{5}{4} - t}\right| \right]_{-1}^{0} = \frac{1}{40} \left[ \ln(1) - \ln\left(\frac{\frac{5}{4} - 1}{\frac{5}{4} + 1}\right) \right].\]
+सरल करने पर:
+\[I = \frac{1}{40} \left[ 0 - \ln\left(\frac{1/4}{9/4}\right) \right] = -\frac{1}{40} \ln\left(\frac{1}{9}\right) = \frac{1}{40} \ln 9 = \frac{2\ln 3}{40} = \frac{1}{20}\ln 3.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(\left[0, \frac{\pi}{4}\right]\) पर समाकल्य धनात्मक है, अतः समाकल धनात्मक होना चाहिए, और \(\frac{1}{20}\ln 3 &amp;gt; 0\) है। समाकल का मान \(\frac{1}{20}\ln 3\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{40}\ln 3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{10}\ln 3\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{20}\ln 3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{40}\ln 5\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch008-unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q03 - Area bounded by parabola and piecewise linear curves</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The area (in square units) of the region \(S = \{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3,\, 6 - x)\}\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;क्षेत्र \(S = \{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3,\, 6 - x)\}\) का क्षेत्रफल (वर्ग इकाई में) है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(S\) is bounded below by the upward parabola \(y = x^2\) and above by the curve \(y = \min(2x + 3, 6 - x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the region to be non-empty, we require \(x^2 \le \min(2x + 3, 6 - x)\), which means \(y_{\text{upper}} \ge y_{\text{lower}}\). The area is obtained by integrating \((y_{\text{upper}} - y_{\text{lower}})\) with respect to \(x\) over the valid interval.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area bounded between \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\) is \(A = \int_{a}^{b} \big(f(x) - g(x)\big)\,dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the switching point where \(2x + 3 = 6 - x\):
+\[3x = 3 \implies x = 1.\]
+For \(x \le 1\), \(2x + 3 \le 6 - x\), so \(\min(2x + 3, 6 - x) = 2x + 3\).
+Solving \(x^2 \le 2x + 3\) gives \(x^2 - 2x - 3 \le 0 \implies (x - 3)(x + 1) \le 0 \implies -1 \le x \le 3\).
+Intersecting with \(x \le 1\) gives the interval \([-1, 1]\).
+
+For \(x \ge 1\), \(6 - x \le 2x + 3\), so \(\min(2x + 3, 6 - x) = 6 - x\).
+Solving \(x^2 \le 6 - x\) gives \(x^2 + x - 6 \le 0 \implies (x + 3)(x - 2) \le 0 \implies -3 \le x \le 2\).
+Intersecting with \(x \ge 1\) gives the interval \([1, 2]\).
+
+Therefore, the total area \(A\) is:
+\[A = \int_{-1}^{1} (2x + 3 - x^2)\,dx + \int_{1}^{2} (6 - x - x^2)\,dx.\]
+For the first integral, since \(2x\) is odd on \([-1, 1]\) and \(3 - x^2\) is even:
+\[\int_{-1}^{1} (2x + 3 - x^2)\,dx = 2\int_{0}^{1} (3 - x^2)\,dx = 2\left[3x - \frac{x^3}{3}\right]_{0}^{1} = 2\left(3 - \frac{1}{3}\right) = \frac{16}{3}.\]
+For the second integral:
+\[\int_{1}^{2} (6 - x - x^2)\,dx = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}.\]
+Adding both parts:
+\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both sub-integrals are positive, and at \(x = 1\) the upper boundary value is \(5 &amp;gt; 1^2\), confirming a continuous region from \(x = -1\) to \(x = 2\). The required area is \(\frac{15}{2}\) square units.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;क्षेत्र \(S\) नीचे की ओर परवलय \(y = x^2\) से तथा ऊपर की ओर वक्र \(y = \min(2x + 3, 6 - x)\) से घिरा हुआ है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;क्षेत्र के अरिक्त होने के लिए \(x^2 \le \min(2x + 3, 6 - x)\) आवश्यक है, जिसका अर्थ है \(y_{\text{upper}} \ge y_{\text{lower}}\)। क्षेत्रफल वैध अंतराल पर \(x\) के सापेक्ष \((y_{\text{upper}} - y_{\text{lower}})\) का समाकलन करके प्राप्त किया जाता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\([a, b]\) पर \(f(x) \ge g(x)\) के साथ \(y = f(x)\) और \(y = g(x)\) के बीच घिरा क्षेत्रफल \(A = \int_{a}^{b} \big(f(x) - g(x)\big)\,dx\) होता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, वह बिंदु ज्ञात करें जहाँ \(2x + 3 = 6 - x\):
+\[3x = 3 \implies x = 1.\]
+\(x \le 1\) के लिए, \(2x + 3 \le 6 - x\), अतः \(\min(2x + 3, 6 - x) = 2x + 3\)।
+\(x^2 \le 2x + 3\) को हल करने पर \(x^2 - 2x - 3 \le 0 \implies (x - 3)(x + 1) \le 0 \implies -1 \le x \le 3\)।
+\(x \le 1\) के साथ सर्वनिष्ठ लेने पर अंतराल \([-1, 1]\) प्राप्त होता है।
+
+\(x \ge 1\) के लिए, \(6 - x \le 2x + 3\), अतः \(\min(2x + 3, 6 - x) = 6 - x\)।
+\(x^2 \le 6 - x\) को हल करने पर \(x^2 + x - 6 \le 0 \implies (x + 3)(x - 2) \le 0 \implies -3 \le x \le 2\)।
+\(x \ge 1\) के साथ सर्वनिष्ठ लेने पर अंतराल \([1, 2]\) प्राप्त होता है।
+
+अतः, कुल क्षेत्रफल \(A\) है:
+\[A = \int_{-1}^{1} (2x + 3 - x^2)\,dx + \int_{1}^{2} (6 - x - x^2)\,dx.\]
+पहले समाकल के लिए, चूँकि \([-1, 1]\) पर \(2x\) विषम है और \(3 - x^2\) सम है:
+\[\int_{-1}^{1} (2x + 3 - x^2)\,dx = 2\int_{0}^{1} (3 - x^2)\,dx = 2\left[3x - \frac{x^3}{3}\right]_{0}^{1} = 2\left(3 - \frac{1}{3}\right) = \frac{16}{3}.\]
+दूसरे समाकल के लिए:
+\[\int_{1}^{2} (6 - x - x^2)\,dx = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}.\]
+दोनों भागों को जोड़ने पर:
+\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;दोनों उप-समाकल धनात्मक हैं, और \(x = 1\) पर ऊपरी सीमा का मान \(5 &amp;gt; 1^2\) है, जो \(x = -1\) से \(x = 2\) तक एक सतत क्षेत्र की पुष्टि करता है। अभीष्ट क्षेत्रफल \(\frac{15}{2}\) वर्ग इकाई है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{15}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{13}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{17}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{29}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch008-unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q04 - First-order linear differential equation initial value problem</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation
+\[(x + 1)\frac{dy}{dx} - y = e^{3x}(x + 1)^2, \quad x &amp;gt; -1,\]
+satisfying the initial condition \(y(0) = \frac{4}{3}\). Then the value of \(y(1)\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(y = y(x)\) अवकल समीकरण
+\[(x + 1)\frac{dy}{dx} - y = e^{3x}(x + 1)^2, \quad x &amp;gt; -1,\]
+का हल है, जो प्रारंभिक शर्त \(y(0) = \frac{4}{3}\) को संतुष्ट करता है। तब \(y(1)\) का मान है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the differential equation \((x + 1)\frac{dy}{dx} - y = e^{3x}(x + 1)^2\) for \(x &amp;gt; -1\), with the initial condition \(y(0) = \frac{4}{3}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; -1\), we have \(x + 1 &amp;gt; 0\), so we can divide through by \((x + 1)\) without division by zero, and \(|x + 1| = x + 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by:
+\[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given equation by \(x + 1\):
+\[\frac{dy}{dx} - \frac{1}{x + 1}y = (x + 1)e^{3x}.\]
+Here, \(P(x) = -\frac{1}{x + 1}\) and \(Q(x) = (x + 1)e^{3x}\).
+Compute the integrating factor:
+\[\text{IF} = e^{\int -\frac{1}{x+1}\,dx} = e^{-\ln(x+1)} = \frac{1}{x+1}.\]
+Multiplying the linear equation by the integrating factor and integrating both sides:
+\[\frac{y}{x + 1} = \int (x + 1)e^{3x} \cdot \frac{1}{x + 1}\,dx = \int e^{3x}\,dx = \frac{e^{3x}}{3} + C.\]
+Using the initial condition \(y(0) = \frac{4}{3}\):
+\[\frac{4/3}{0 + 1} = \frac{e^0}{3} + C \implies \frac{4}{3} = \frac{1}{3} + C \implies C = 1.\]
+Thus, the particular solution is:
+\[y(x) = (x + 1)\left(\frac{e^{3x}}{3} + 1\right).\]
+Evaluating at \(x = 1\):
+\[y(1) = (1 + 1)\left(\frac{e^3}{3} + 1\right) = 2\left(\frac{e^3 + 3}{3}\right) = \frac{2e^3 + 6}{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{1}{3}(x+1)e^{3x} + x + 1\) gives \(y'(x) = \frac{1}{3}e^{3x} + (x+1)e^{3x} + 1\), so \((x+1)y' - y = (x+1)^2 e^{3x}\), which matches the original differential equation. Therefore, \(y(1) = \frac{2e^3 + 6}{3}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x &amp;gt; -1\) के लिए अवकल समीकरण \((x + 1)\frac{dy}{dx} - y = e^{3x}(x + 1)^2\) तथा प्रारंभिक शर्त \(y(0) = \frac{4}{3}\) दी गई है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &amp;gt; -1\) है, अतः \(x + 1 &amp;gt; 0\) है, इसलिए हम बिना शून्य से भाग किए पूरे समीकरण को \((x + 1)\) से भाग दे सकते हैं, और \(|x + 1| = x + 1\) होगा।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(\frac{dy}{dx} + P(x)y = Q(x)\) रूप के प्रथम-कोटि रैखिक अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल होता है:
+\[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरण को \(x + 1\) से भाग देने पर:
+\[\frac{dy}{dx} - \frac{1}{x + 1}y = (x + 1)e^{3x}.\]
+यहाँ, \(P(x) = -\frac{1}{x + 1}\) और \(Q(x) = (x + 1)e^{3x}\) है।
+समाकलन गुणक ज्ञात करने पर:
+\[\text{IF} = e^{\int -\frac{1}{x+1}\,dx} = e^{-\ln(x+1)} = \frac{1}{x+1}.\]
+रैखिक समीकरण को समाकलन गुणक से गुणा करके दोनों पक्षों का समाकलन करने पर:
+\[\frac{y}{x + 1} = \int (x + 1)e^{3x} \cdot \frac{1}{x + 1}\,dx = \int e^{3x}\,dx = \frac{e^{3x}}{3} + C.\]
+प्रारंभिक शर्त \(y(0) = \frac{4}{3}\) का उपयोग करने पर:
+\[\frac{4/3}{0 + 1} = \frac{e^0}{3} + C \implies \frac{4}{3} = \frac{1}{3} + C \implies C = 1.\]
+अतः विशिष्ट हल है:
+\[y(x) = (x + 1)\left(\frac{e^{3x}}{3} + 1\right).\]
+\(x = 1\) पर मान ज्ञात करने पर:
+\[y(1) = (1 + 1)\left(\frac{e^3}{3} + 1\right) = 2\left(\frac{e^3 + 3}{3}\right) = \frac{2e^3 + 6}{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \frac{1}{3}(x+1)e^{3x} + x + 1\) का अवकलन करने पर \(y'(x) = \frac{1}{3}e^{3x} + (x+1)e^{3x} + 1\) प्राप्त होता है, जिससे \((x+1)y' - y = (x+1)^2 e^{3x}\) मिलता है, जो मूल अवकल समीकरण से मेल खाता है। अतः \(y(1) = \frac{2e^3 + 6}{3}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{2e^3 - 3}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{e^3 + 3}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{2e^3 + 3}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{2e^3 + 6}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch009-unit-9-differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q05 - Euler line relationship of triangle centres</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider a non-equilateral triangle \(ABC\) in the coordinate plane with centroid \(G\), orthocentre \(H\), and circumcentre \(O\). Which of the following statements is always true?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;निर्देशांक तल में एक असमबाहु त्रिभुज \(ABC\) पर विचार कीजिए जिसका केंद्रक \(G\), लंबकेंद्र \(H\) तथा परिकेंद्र \(O\) है। निम्नलिखित में से कौन-सा कथन सदैव सत्य है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In any non-equilateral triangle \(ABC\), the orthocentre \(H\), centroid \(G\), and circumcentre \(O\) are distinct and lie on a single straight line known as the Euler line.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;By the geometric properties of the Euler line (proven using homothety centred at \(G\) with scale factor \(-\frac{1}{2}\), which maps each vertex to the midpoint of the opposite side and maps the orthocentre \(H\) to the circumcentre \(O\)), the position vectors satisfy:
+\[\vec{G} = \frac{\vec{H} + 2\vec{O}}{3}.\]
+Rearranging gives \(\vec{H} - \vec{G} = 2(\vec{G} - \vec{O})\), which means \(G\) lies between \(H\) and \(O\) and divides the segment \(HO\) internally in the ratio \(2 : 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Examining the other geometric properties of a triangle: the centroid \(G\) is the arithmetic mean of the three vertices lying on the circumcircle, so by convexity of the circular disc, \(G\) always lies strictly inside the circumcircle even for an obtuse-angled triangle. Meanwhile, the orthocentre \(H\) lies outside the triangle whenever the triangle is obtuse-angled.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(H\), \(G\), and \(O\) are collinear, and \(G\) divides the line segment \(HO\) internally in the ratio \(2 : 1\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: सैद्धांतिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;किसी भी असमबाहु त्रिभुज \(ABC\) में, लंबकेंद्र \(H\), केंद्रक \(G\) और परिकेंद्र \(O\) भिन्न-भिन्न होते हैं तथा एक ही सरल रेखा पर स्थित होते हैं, जिसे ऑयलर रेखा (Euler line) कहते हैं।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मूल्यांकन&lt;/strong&gt;&lt;br/&gt;ऑयलर रेखा के ज्यामितीय गुणों के अनुसार (जिसे \(G\) पर केंद्रित \(-\frac{1}{2}\) स्केल गुणक वाली समरूपता से सिद्ध किया जाता है, जो प्रत्येक शीर्ष को सम्मुख भुजा के मध्य-बिंदु पर तथा लंबकेंद्र \(H\) को परिकेंद्र \(O\) पर प्रतिचित्रित करती है), स्थिति सदिश संतुष्ट करते हैं:
+\[\vec{G} = \frac{\vec{H} + 2\vec{O}}{3}.\]
+पुनर्व्यवस्थित करने पर \(\vec{H} - \vec{G} = 2(\vec{G} - \vec{O})\) प्राप्त होता है, जिसका अर्थ है कि \(G\), \(H\) और \(O\) के बीच स्थित है तथा रेखाखंड \(HO\) को \(2 : 1\) के अनुपात में अंतःविभाजित करता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: अनुप्रयोग&lt;/strong&gt;&lt;br/&gt;त्रिभुज के अन्य ज्यामितीय गुणों की जाँच करने पर: केंद्रक \(G\) परिवृत्त पर स्थित तीनों शीर्षों का समांतर माध्य है, अतः वृत्तीय चक्र की उत्तलता के कारण \(G\) अधिककोण त्रिभुज के लिए भी सदैव परिवृत्त के पूर्णतः अंदर स्थित होता है। वहीं, अधिककोण त्रिभुज होने पर लंबकेंद्र \(H\) त्रिभुज के बाहर स्थित होता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;अतः, बिंदु \(H\), \(G\) और \(O\) संरेख हैं, तथा \(G\) रेखाखंड \(HO\) को \(2 : 1\) के अनुपात में अंतःविभाजित करता है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(H\), \(G\), and \(O\) are collinear, and \(G\) divides the line segment \(HO\) internally in the ratio \(2 : 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(H\), \(G\), and \(O\) are collinear, and \(G\) divides the line segment \(HO\) internally in the ratio \(1 : 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The centroid \(G\) lies outside the circumcircle whenever \(\triangle ABC\) is obtuse-angled.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The orthocentre \(H\) always lies strictly inside \(\triangle ABC\) regardless of its angles.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch010-unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q06 - Circle passing through two points and x-axis intercept</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A circle \(C\) passes through the points \((0, 2)\) and \((4, 0)\), and its centre lies on the line \(x + y = 6\). What is the length of the intercept cut off by the circle \(C\) on the \(x\)-axis?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;एक वृत्त \(C\) बिंदुओं \((0, 2)\) और \((4, 0)\) से होकर जाता है, तथा इसका केंद्र रेखा \(x + y = 6\) पर स्थित है। वृत्त \(C\) द्वारा \(x\)-अक्ष पर काटे गए अंतःखंड की लंबाई क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circle \(C\) passes through \(A(0, 2)\) and \(B(4, 0)\), and its centre \((h, k)\) lies on the line \(x + y = 6\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the centre of the circle be \((h, k)\) and its radius be \(r &amp;gt; 0\). The centre must lie on the perpendicular bisector of the chord \(AB\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Equation of a circle with centre \((h, k)\) and radius \(r\): \((x - h)^2 + (y - k)^2 = r^2\).
+2. For a circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the length of the \(x\)-intercept is \(2\sqrt{g^2 - c}\) (when \(g^2 \ge c\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since the centre \((h, k)\) lies on \(x + y = 6\), we have:
+\[h + k = 6 \implies k = 6 - h.\]
+Also, the centre is equidistant from \(A(0, 2)\) and \(B(4, 0)\):
+\[(h - 0)^2 + (k - 2)^2 = (h - 4)^2 + (k - 0)^2.\]
+Expanding both sides:
+\[h^2 + k^2 - 4k + 4 = h^2 - 8h + 16 + k^2 \implies 8h - 4k = 12 \implies 2h - k = 3.\]
+Substituting \(k = 6 - h\) into \(2h - k = 3\):
+\[2h - (6 - h) = 3 \implies 3h = 9 \implies h = 3.\]
+Then \(k = 6 - 3 = 3\), so the centre is \((3, 3)\).
+The radius squared is:
+\[r^2 = (3 - 0)^2 + (3 - 2)^2 = 9 + 1 = 10.\]
+Thus, the equation of the circle is \((x - 3)^2 + (y - 3)^2 = 10\).
+To find the \(x\)-intercepts, set \(y = 0\):
+\[(x - 3)^2 + (0 - 3)^2 = 10 \implies (x - 3)^2 = 1 \implies x - 3 = \pm 1 \implies x = 2 \text{ or } x = 4.\]
+The length of the \(x\)-intercept is \(|4 - 2| = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;In general form, the circle is \(x^2 + y^2 - 6x - 6y + 8 = 0\), giving \(g = -3, c = 8\) and \(x\)-intercept \(2\sqrt{(-3)^2 - 8} = 2\). Both methods agree. The length of the \(x\)-intercept is \(2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;वृत्त \(C\) बिंदुओं \(A(0, 2)\) और \(B(4, 0)\) से होकर जाता है, तथा इसका केंद्र \((h, k)\) रेखा \(x + y = 6\) पर स्थित है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;माना वृत्त का केंद्र \((h, k)\) और त्रिज्या \(r &amp;gt; 0\) है। केंद्र जीवा \(AB\) के लंब समद्विभाजक पर स्थित होना चाहिए।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. केंद्र \((h, k)\) और त्रिज्या \(r\) वाले वृत्त का समीकरण: \((x - h)^2 + (y - k)^2 = r^2\)।
+2. वृत्त \(x^2 + y^2 + 2gx + 2fy + c = 0\) के लिए, \(x\)-अंतःखंड की लंबाई \(2\sqrt{g^2 - c}\) होती है (जब \(g^2 \ge c\))।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;चूँकि केंद्र \((h, k)\) रेखा \(x + y = 6\) पर स्थित है, अतः:
+\[h + k = 6 \implies k = 6 - h.\]
+साथ ही, केंद्र बिंदुओं \(A(0, 2)\) और \(B(4, 0)\) से समदूरस्थ है:
+\[(h - 0)^2 + (k - 2)^2 = (h - 4)^2 + (k - 0)^2.\]
+दोनों पक्षों का विस्तार करने पर:
+\[h^2 + k^2 - 4k + 4 = h^2 - 8h + 16 + k^2 \implies 8h - 4k = 12 \implies 2h - k = 3.\]
+\(k = 6 - h\) को \(2h - k = 3\) में रखने पर:
+\[2h - (6 - h) = 3 \implies 3h = 9 \implies h = 3.\]
+तब \(k = 6 - 3 = 3\), अतः केंद्र \((3, 3)\) है।
+त्रिज्या का वर्ग है:
+\[r^2 = (3 - 0)^2 + (3 - 2)^2 = 9 + 1 = 10.\]
+इस प्रकार, वृत्त का समीकरण \((x - 3)^2 + (y - 3)^2 = 10\) है।
+\(x\)-अंतःखंड ज्ञात करने के लिए \(y = 0\) रखने पर:
+\[(x - 3)^2 + (0 - 3)^2 = 10 \implies (x - 3)^2 = 1 \implies x - 3 = \pm 1 \implies x = 2 \text{ या } x = 4.\]
+\(x\)-अंतःखंड की लंबाई \(|4 - 2| = 2\) है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;व्यापक रूप में वृत्त \(x^2 + y^2 - 6x - 6y + 8 = 0\) है, जिससे \(g = -3, c = 8\) और \(x\)-अंतःखंड \(2\sqrt{(-3)^2 - 8} = 2\) प्राप्त होता है। दोनों विधियों से समान उत्तर मिलता है। \(x\)-अंतःखंड की लंबाई \(2\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch010-unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q07 - Area of focal triangle of an ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S_1\) and \(S_2\) be the foci of the ellipse \(\frac{x^2}{25} + \frac{y^2}{9} = 1\). If \(P\) is a point on the ellipse such that \(\angle S_1 P S_2 = 60^\circ\), then the area of \(\triangle S_1 P S_2\) (in square units) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(S_1\) और \(S_2\) दीर्घवृत्त \(\frac{x^2}{25} + \frac{y^2}{9} = 1\) की नाभियाँ हैं। यदि \(P\) दीर्घवृत्त पर स्थित एक ऐसा बिंदु है कि \(\angle S_1 P S_2 = 60^\circ\) है, तो \(\triangle S_1 P S_2\) का क्षेत्रफल (वर्ग इकाई में) है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the standard ellipse \(\frac{x^2}{25} + \frac{y^2}{9} = 1\) with foci \(S_1\) and \(S_2\), and a point \(P\) on the ellipse such that \(\angle S_1 P S_2 = 60^\circ\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(r_1 = PS_1 &amp;gt; 0\) and \(r_2 = PS_2 &amp;gt; 0\) be the focal distances of point \(P\). Here \(a^2 = 25\) and \(b^2 = 9\), so \(a = 5\) and \(b = 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Focal property of an ellipse: \(PS_1 + PS_2 = 2a\).
+2. Distance between foci: \(S_1 S_2 = 2c\), where \(c = \sqrt{a^2 - b^2}\).
+3. Cosine rule in \(\triangle S_1 P S_2\): \((S_1 S_2)^2 = r_1^2 + r_2^2 - 2 r_1 r_2 \cos \angle S_1 P S_2\).
+4. Area of \(\triangle S_1 P S_2 = \frac{1}{2} r_1 r_2 \sin \angle S_1 P S_2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(c = \sqrt{25 - 9} = \sqrt{16} = 4\), so \(S_1 S_2 = 2c = 8\).
+Also, \(r_1 + r_2 = 2a = 10\).
+Applying the cosine rule in \(\triangle S_1 P S_2\) with \(\angle S_1 P S_2 = 60^\circ\):
+\[8^2 = r_1^2 + r_2^2 - 2r_1 r_2 \cos 60^\circ \implies 64 = (r_1 + r_2)^2 - 2r_1 r_2 - r_1 r_2.\]
+Substituting \(r_1 + r_2 = 10\):
+\[64 = 100 - 3r_1 r_2 \implies 3r_1 r_2 = 36 \implies r_1 r_2 = 12.\]
+Now, calculate the area of \(\triangle S_1 P S_2\):
+\[\text{Area} = \frac{1}{2} r_1 r_2 \sin 60^\circ = \frac{1}{2} (12) \left(\frac{\sqrt{3}}{2}\right) = 3\sqrt{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At the end of the minor axis \((0, 3)\), \(\sin(\angle S_1 P S_2 / 2) = \frac{c}{a} = \frac{4}{5} &amp;gt; \frac{1}{2}\), so the maximum possible angle is greater than \(60^\circ\) and such a point \(P\) exists. Also, the standard formula \(b^2 \tan(\theta/2) = 9 \tan 30^\circ = 3\sqrt{3}\) confirms the result. The area of \(\triangle S_1 P S_2\) is \(3\sqrt{3}\) square units.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें मानक दीर्घवृत्त \(\frac{x^2}{25} + \frac{y^2}{9} = 1\) जिसकी नाभियाँ \(S_1\) और \(S_2\) हैं, तथा दीर्घवृत्त पर एक बिंदु \(P\) दिया गया है जिसके लिए \(\angle S_1 P S_2 = 60^\circ\) है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;माना बिंदु \(P\) की नाभीय दूरियाँ \(r_1 = PS_1 &amp;gt; 0\) और \(r_2 = PS_2 &amp;gt; 0\) हैं। यहाँ \(a^2 = 25\) और \(b^2 = 9\) है, अतः \(a = 5\) और \(b = 3\) है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. दीर्घवृत्त का नाभीय गुण: \(PS_1 + PS_2 = 2a\)।
+2. नाभियों के बीच की दूरी: \(S_1 S_2 = 2c\), जहाँ \(c = \sqrt{a^2 - b^2}\)।
+3. \(\triangle S_1 P S_2\) में कोज्या नियम: \((S_1 S_2)^2 = r_1^2 + r_2^2 - 2 r_1 r_2 \cos \angle S_1 P S_2\)।
+4. \(\triangle S_1 P S_2\) का क्षेत्रफल \(= \frac{1}{2} r_1 r_2 \sin \angle S_1 P S_2\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(c = \sqrt{25 - 9} = \sqrt{16} = 4\) ज्ञात करने पर \(S_1 S_2 = 2c = 8\) प्राप्त होता है।
+साथ ही, \(r_1 + r_2 = 2a = 10\) है।
+\(\angle S_1 P S_2 = 60^\circ\) के साथ \(\triangle S_1 P S_2\) में कोज्या नियम लगाने पर:
+\[8^2 = r_1^2 + r_2^2 - 2r_1 r_2 \cos 60^\circ \implies 64 = (r_1 + r_2)^2 - 2r_1 r_2 - r_1 r_2.\]
+\(r_1 + r_2 = 10\) रखने पर:
+\[64 = 100 - 3r_1 r_2 \implies 3r_1 r_2 = 36 \implies r_1 r_2 = 12.\]
+अब, \(\triangle S_1 P S_2\) का क्षेत्रफल ज्ञात करने पर:
+\[\text{क्षेत्रफल} = \frac{1}{2} r_1 r_2 \sin 60^\circ = \frac{1}{2} (12) \left(\frac{\sqrt{3}}{2}\right) = 3\sqrt{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;लघु अक्ष के सिरे \((0, 3)\) पर \(\sin(\angle S_1 P S_2 / 2) = \frac{c}{a} = \frac{4}{5} &amp;gt; \frac{1}{2}\) है, अतः अधिकतम संभव कोण \(60^\circ\) से अधिक है और ऐसा बिंदु \(P\) अस्तित्व में है। मानक सूत्र \(b^2 \tan(\theta/2) = 9 \tan 30^\circ = 3\sqrt{3}\) से भी इसी परिणाम की पुष्टि होती है। \(\triangle S_1 P S_2\) का क्षेत्रफल \(3\sqrt{3}\) वर्ग इकाई है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(9\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch010-unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q08 - Shortest distance between two skew lines in 3D</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The shortest distance between the lines
+\[\frac{x - 1}{2} = \frac{y + 1}{1} = \frac{z - 2}{-1} \quad \text{and} \quad \frac{x - 3}{1} = \frac{y - 2}{-2} = \frac{z - 1}{1}\]
+is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;रेखाओं
+\[\frac{x - 1}{2} = \frac{y + 1}{1} = \frac{z - 2}{-1} \quad \text{तथा} \quad \frac{x - 3}{1} = \frac{y - 2}{-2} = \frac{z - 1}{1}\]
+के बीच की न्यूनतम दूरी है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two lines in symmetric Cartesian form:
+\(L_1 : \frac{x - 1}{2} = \frac{y + 1}{1} = \frac{z - 2}{-1}\) and \(L_2 : \frac{x - 3}{1} = \frac{y - 2}{-2} = \frac{z - 1}{1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\vec{a}_1, \vec{a}_2\) be the position vectors of points on \(L_1, L_2\) respectively, and \(\vec{b}_1, \vec{b}_2\) be their direction vectors. Distance is always non-negative.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For two skew lines \(\vec{r} = \vec{a}_1 + \lambda\vec{b}_1\) and \(\vec{r} = \vec{a}_2 + \mu\vec{b}_2\) (where \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\)), the shortest distance \(d\) is:
+\[d = \frac{\left| (\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) \right|}{|\vec{b}_1 \times \vec{b}_2|}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given equations:
+\(\vec{a}_1 = \hat{i} - \hat{j} + 2\hat{k}\), \(\vec{b}_1 = 2\hat{i} + \hat{j} - \hat{k}\),
+\(\vec{a}_2 = 3\hat{i} + 2\hat{j} + \hat{k}\), \(\vec{b}_2 = \hat{i} - 2\hat{j} + \hat{k}\).
+
+Compute \(\vec{a}_2 - \vec{a}_1\):
+\[\vec{a}_2 - \vec{a}_1 = (3 - 1)\hat{i} + (2 - (-1))\hat{j} + (1 - 2)\hat{k} = 2\hat{i} + 3\hat{j} - \hat{k}.\]
+Compute \(\vec{b}_1 \times \vec{b}_2\):
+\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; 1 &amp;amp; -1 \\ 1 &amp;amp; -2 &amp;amp; 1 \end{vmatrix} = (1 - 2)\hat{i} - (2 + 1)\hat{j} + (-4 - 1)\hat{k} = -\hat{i} - 3\hat{j} - 5\hat{k}.\]
+Its magnitude is:
+\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-1)^2 + (-3)^2 + (-5)^2} = \sqrt{1 + 9 + 25} = \sqrt{35}.\]
+Compute the scalar triple product:
+\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = (2)(-1) + (3)(-3) + (-1)(-5) = -2 - 9 + 5 = -6.\]
+Thus, the shortest distance is:
+\[d = \frac{|-6|}{\sqrt{35}} = \frac{6}{\sqrt{35}}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\) and the scalar triple product is non-zero, the lines are indeed skew and non-intersecting. The shortest distance between the two lines is \(\frac{6}{\sqrt{35}}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें सममित कार्तीय रूप में दो रेखाएँ दी गई हैं:
+\(L_1 : \frac{x - 1}{2} = \frac{y + 1}{1} = \frac{z - 2}{-1}\) तथा \(L_2 : \frac{x - 3}{1} = \frac{y - 2}{-2} = \frac{z - 1}{1}\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;माना \(\vec{a}_1, \vec{a}_2\) क्रमशः \(L_1, L_2\) पर स्थित बिंदुओं के स्थिति सदिश हैं, और \(\vec{b}_1, \vec{b}_2\) उनके दिक्-सदिश हैं। दूरी सदैव ऋणेतर होती है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;दो विषमतलीय रेखाओं \(\vec{r} = \vec{a}_1 + \lambda\vec{b}_1\) और \(\vec{r} = \vec{a}_2 + \mu\vec{b}_2\) (जहाँ \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\)) के बीच की न्यूनतम दूरी \(d\) है:
+\[d = \frac{\left| (\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) \right|}{|\vec{b}_1 \times \vec{b}_2|}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरणों से:
+\(\vec{a}_1 = \hat{i} - \hat{j} + 2\hat{k}\), \(\vec{b}_1 = 2\hat{i} + \hat{j} - \hat{k}\),
+\(\vec{a}_2 = 3\hat{i} + 2\hat{j} + \hat{k}\), \(\vec{b}_2 = \hat{i} - 2\hat{j} + \hat{k}\)।
+
+\(\vec{a}_2 - \vec{a}_1\) ज्ञात करने पर:
+\[\vec{a}_2 - \vec{a}_1 = (3 - 1)\hat{i} + (2 - (-1))\hat{j} + (1 - 2)\hat{k} = 2\hat{i} + 3\hat{j} - \hat{k}.\]
+\(\vec{b}_1 \times \vec{b}_2\) ज्ञात करने पर:
+\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; 1 &amp;amp; -1 \\ 1 &amp;amp; -2 &amp;amp; 1 \end{vmatrix} = (1 - 2)\hat{i} - (2 + 1)\hat{j} + (-4 - 1)\hat{k} = -\hat{i} - 3\hat{j} - 5\hat{k}.\]
+इसका परिमाण है:
+\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-1)^2 + (-3)^2 + (-5)^2} = \sqrt{1 + 9 + 25} = \sqrt{35}.\]
+अदिश त्रिक गुणनफल ज्ञात करने पर:
+\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = (2)(-1) + (3)(-3) + (-1)(-5) = -2 - 9 + 5 = -6.\]
+अतः न्यूनतम दूरी है:
+\[d = \frac{|-6|}{\sqrt{35}} = \frac{6}{\sqrt{35}}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\) और अदिश त्रिक गुणनफल अशून्य है, अतः रेखाएँ वास्तव में विषमतलीय और अप्रतिच्छेदी हैं। दोनों रेखाओं के बीच की न्यूनतम दूरी \(\frac{6}{\sqrt{35}}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{4}{\sqrt{35}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5}{\sqrt{35}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{6}{\sqrt{35}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{8}{\sqrt{35}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch011-unit-11-three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONA_Q09 - Finding missing observations from mean and variance</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of \(6\) observations are \(10\) and \(23\), respectively. If four of the observations are \(3, 9, 12,\) and \(18\), then the absolute difference between the remaining two observations is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(6\) प्रेक्षणों का माध्य और प्रसरण क्रमशः \(10\) और \(23\) हैं। यदि इनमें से चार प्रेक्षण \(3, 9, 12,\) और \(18\) हैं, तो शेष दो प्रेक्षणों के बीच का निरपेक्ष अंतर है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of observations \(n = 6\), mean \(\bar{x} = 10\), variance \(\sigma^2 = 23\). Four observations are \(3, 9, 12, 18\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the remaining two observations be \(x\) and \(y\). We need to find \(|x - y| \ge 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Mean: \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\).
+2. Variance: \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - (\bar{x})^2\).
+3. Algebraic identity: \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the mean:
+\[3 + 9 + 12 + 18 + x + y = 6 \times 10 = 60 \implies 42 + x + y = 60 \implies x + y = 18.\]
+From the variance:
+\[23 = \frac{\sum x_i^2}{6} - 10^2 \implies \frac{\sum x_i^2}{6} = 123 \implies \sum x_i^2 = 738.\]
+The sum of squares of the four given observations is:
+\[3^2 + 9^2 + 12^2 + 18^2 = 9 + 81 + 144 + 324 = 558.\]
+Therefore,
+\[x^2 + y^2 = 738 - 558 = 180.\]
+Using the identity \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\):
+\[(x - y)^2 = 2(180) - 18^2 = 360 - 324 = 36.\]
+Taking the non-negative square root gives \(|x - y| = 6\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 18\) and \(|x - y| = 6\) gives the two observations as \(6\) and \(12\). Checking the six observations \(\{3, 6, 9, 12, 12, 18\}\): their sum is \(60\) (mean \(10\)) and the sum of squared deviations from \(10\) is \(49 + 16 + 1 + 4 + 4 + 64 = 138\), giving variance \(\frac{138}{6} = 23\). The absolute difference is \(6\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रेक्षणों की संख्या \(n = 6\), माध्य \(\bar{x} = 10\), प्रसरण \(\sigma^2 = 23\) है। चार प्रेक्षण \(3, 9, 12, 18\) हैं।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;माना शेष दो प्रेक्षण \(x\) और \(y\) हैं। हमें \(|x - y| \ge 0\) ज्ञात करना है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. माध्य: \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\)।
+2. प्रसरण: \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - (\bar{x})^2\)।
+3. बीजीय सर्वसमिका: \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;माध्य से:
+\[3 + 9 + 12 + 18 + x + y = 6 \times 10 = 60 \implies 42 + x + y = 60 \implies x + y = 18.\]
+प्रसरण से:
+\[23 = \frac{\sum x_i^2}{6} - 10^2 \implies \frac{\sum x_i^2}{6} = 123 \implies \sum x_i^2 = 738.\]
+दिए गए चार प्रेक्षणों के वर्गों का योग है:
+\[3^2 + 9^2 + 12^2 + 18^2 = 9 + 81 + 144 + 324 = 558.\]
+अतः,
+\[x^2 + y^2 = 738 - 558 = 180.\]
+सर्वसमिका \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\) का उपयोग करने पर:
+\[(x - y)^2 = 2(180) - 18^2 = 360 - 324 = 36.\]
+ऋणेतर वर्गमूल लेने पर \(|x - y| = 6\) प्राप्त होता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x + y = 18\) और \(|x - y| = 6\) को हल करने पर दो प्रेक्षण \(6\) और \(12\) प्राप्त होते हैं। छह प्रेक्षणों \(\{3, 6, 9, 12, 12, 18\}\) की जाँच करने पर: इनका योग \(60\) (माध्य \(10\)) है तथा \(10\) से विचलनों के वर्गों का योग \(49 + 16 + 1 + 4 + 4 + 64 = 138\) है, जिससे प्रसरण \(\frac{138}{6} = 23\) प्राप्त होता है। निरपेक्ष अंतर \(6\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch013-unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_SECTIONA_Q10 - Sum of solutions of trigonometric product equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The sum of all solutions of the equation \(\cos\theta \cos 2\theta \cos 3\theta = \frac{1}{4}\) in the interval \([0, \pi]\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;अंतराल \([0, \pi]\) में समीकरण \(\cos\theta \cos 2\theta \cos 3\theta = \frac{1}{4}\) के सभी हलों का योग है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the trigonometric equation \(\cos\theta \cos 2\theta \cos 3\theta = \frac{1}{4}\) for \(\theta \in [0, \pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All angles are in radians, and only distinct solutions belonging to the closed interval \([0, \pi]\) are included in the sum.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product-to-sum identity: \(2\cos A \cos B = \cos(A + B) + \cos(A - B)\).
+2. Half-angle identity: \(2\cos^2 A = 1 + \cos 2A\).
+3. Sum-to-product identity: \(\cos C + \cos D = 2\cos\left(\frac{C + D}{2}\right)\cos\left(\frac{C - D}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Multiply both sides of the equation by \(4\):
+\[2(2\cos 3\theta \cos\theta)\cos 2\theta = 1.\]
+Using \(2\cos 3\theta \cos\theta = \cos 4\theta + \cos 2\theta\):
+\[2(\cos 4\theta + \cos 2\theta)\cos 2\theta = 1 \implies 2\cos 4\theta \cos 2\theta + 2\cos^2 2\theta = 1.\]
+Applying product-to-sum and half-angle identities:
+\[(\cos 6\theta + \cos 2\theta) + (1 + \cos 4\theta) = 1 \implies \cos 6\theta + \cos 4\theta + \cos 2\theta = 0.\]
+Group \(\cos 6\theta + \cos 2\theta = 2\cos 4\theta \cos 2\theta\):
+\[2\cos 4\theta \cos 2\theta + \cos 4\theta = 0 \implies \cos 4\theta (2\cos 2\theta + 1) = 0.\]
+This yields two cases for \(\theta \in [0, \pi]\):
+Case 1: \(\cos 4\theta = 0\), where \(4\theta \in [0, 4\pi]\).
+Thus \(4\theta \in \left\{\frac{\pi}{2}, \frac{3\pi}{2}, \frac{5\pi}{2}, \frac{7\pi}{2}\right\}\), giving:
+\[\theta \in \left\{\frac{\pi}{8}, \frac{3\pi}{8}, \frac{5\pi}{8}, \frac{7\pi}{8}\right\}.\]
+Sum of these solutions \(= \frac{1 + 3 + 5 + 7}{8}\pi = 2\pi\).
+
+Case 2: \(\cos 2\theta = -\frac{1}{2}\), where \(2\theta \in [0, 2\pi]\).
+Thus \(2\theta \in \left\{\frac{2\pi}{3}, \frac{4\pi}{3}\right\}\), giving:
+\[\theta \in \left\{\frac{\pi}{3}, \frac{2\pi}{3}\right\}.\]
+Sum of these solutions \(= \frac{\pi}{3} + \frac{2\pi}{3} = \pi\).
+
+All six solutions are distinct. Total sum \(= 2\pi + \pi = 3\pi\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking representative solutions: at \(\theta = \frac{\pi}{3}\), \(\cos\frac{\pi}{3}\cos\frac{2\pi}{3}\cos\pi = \left(\frac{1}{2}\right)\left(-\frac{1}{2}\right)(-1) = \frac{1}{4}\); at \(\theta = \frac{\pi}{8}\), \(\cos\frac{\pi}{8}\cos\frac{\pi}{4}\cos\frac{3\pi}{8} = \frac{1}{2\sqrt{2}}\left(\cos\frac{\pi}{2} + \cos\frac{\pi}{4}\right) = \frac{1}{4}\). Both satisfy the equation. The sum of all solutions is \(3\pi\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\theta \in [0, \pi]\) के लिए त्रिकोणमितीय समीकरण \(\cos\theta \cos 2\theta \cos 3\theta = \frac{1}{4}\) दिया गया है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी कोण रेडियन में हैं, तथा योग में केवल संवृत अंतराल \([0, \pi]\) से संबंधित भिन्न हलों को ही शामिल किया जाता है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. गुणनफल-से-योग सर्वसमिका: \(2\cos A \cos B = \cos(A + B) + \cos(A - B)\)।
+2. अर्ध-कोण सर्वसमिका: \(2\cos^2 A = 1 + \cos 2A\)।
+3. योग-से-गुणनफल सर्वसमिका: \(\cos C + \cos D = 2\cos\left(\frac{C + D}{2}\right)\cos\left(\frac{C - D}{2}\right)\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;समीकरण के दोनों पक्षों को \(4\) से गुणा करने पर:
+\[2(2\cos 3\theta \cos\theta)\cos 2\theta = 1.\]
+\(2\cos 3\theta \cos\theta = \cos 4\theta + \cos 2\theta\) का उपयोग करने पर:
+\[2(\cos 4\theta + \cos 2\theta)\cos 2\theta = 1 \implies 2\cos 4\theta \cos 2\theta + 2\cos^2 2\theta = 1.\]
+गुणनफल-से-योग और अर्ध-कोण सर्वसमिकाओं को लागू करने पर:
+\[(\cos 6\theta + \cos 2\theta) + (1 + \cos 4\theta) = 1 \implies \cos 6\theta + \cos 4\theta + \cos 2\theta = 0.\]
+\(\cos 6\theta + \cos 2\theta = 2\cos 4\theta \cos 2\theta\) का समूह बनाने पर:
+\[2\cos 4\theta \cos 2\theta + \cos 4\theta = 0 \implies \cos 4\theta (2\cos 2\theta + 1) = 0.\]
+इससे \(\theta \in [0, \pi]\) के लिए दो स्थितियाँ प्राप्त होती हैं:
+स्थिति 1: \(\cos 4\theta = 0\), जहाँ \(4\theta \in [0, 4\pi]\)।
+अतः \(4\theta \in \left\{\frac{\pi}{2}, \frac{3\pi}{2}, \frac{5\pi}{2}, \frac{7\pi}{2}\right\}\), जिससे प्राप्त होता है:
+\[\theta \in \left\{\frac{\pi}{8}, \frac{3\pi}{8}, \frac{5\pi}{8}, \frac{7\pi}{8}\right\}.\]
+इन हलों का योग \(= \frac{1 + 3 + 5 + 7}{8}\pi = 2\pi\)।
+
+स्थिति 2: \(\cos 2\theta = -\frac{1}{2}\), जहाँ \(2\theta \in [0, 2\pi]\)।
+अतः \(2\theta \in \left\{\frac{2\pi}{3}, \frac{4\pi}{3}\right\}\), जिससे प्राप्त होता है:
+\[\theta \in \left\{\frac{\pi}{3}, \frac{2\pi}{3}\right\}.\]
+इन हलों का योग \(= \frac{\pi}{3} + \frac{2\pi}{3} = \pi\)।
+
+सभी छह हल भिन्न हैं। कुल योग \(= 2\pi + \pi = 3\pi\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;प्रतिनिधि हलों की जाँच करने पर: \(\theta = \frac{\pi}{3}\) पर, \(\cos\frac{\pi}{3}\cos\frac{2\pi}{3}\cos\pi = \left(\frac{1}{2}\right)\left(-\frac{1}{2}\right)(-1) = \frac{1}{4}\); \(\theta = \frac{\pi}{8}\) पर, \(\cos\frac{\pi}{8}\cos\frac{\pi}{4}\cos\frac{3\pi}{8} = \frac{1}{2\sqrt{2}}\left(\cos\frac{\pi}{2} + \cos\frac{\pi}{4}\right) = \frac{1}{4}\)। दोनों समीकरण को संतुष्ट करते हैं। सभी हलों का योग \(3\pi\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:ch014-unit-14-trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_SECTIONB_Q11 - Vector equation involving cross and dot products</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\) and \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\). If \(\vec{c}\) is a vector such that \(\vec{a} \times \vec{c} = \vec{b} \times \vec{a}\) and \(\vec{c} \cdot \vec{a} = 13\), then the value of \(|\vec{c}|^2\) is _______.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\) और \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\) हैं। यदि \(\vec{c}\) एक ऐसा सदिश है कि \(\vec{a} \times \vec{c} = \vec{b} \times \vec{a}\) तथा \(\vec{c} \cdot \vec{a} = 13\) है, तो \(|\vec{c}|^2\) का मान _______ है।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\), \(\vec{a} \times \vec{c} = \vec{b} \times \vec{a}\), and \(\vec{c} \cdot \vec{a} = 13\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using the anti-commutativity of the vector (cross) product, \(\vec{b} \times \vec{a} = -\vec{a} \times \vec{b}\). Two non-zero vectors have a zero cross product if and only if they are collinear.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. If \(\vec{u} \times \vec{v} = \vec{0}\) and \(\vec{u} \neq \vec{0}\), then \(\vec{v} = \lambda\vec{u}\) for some scalar \(\lambda \in \mathbb{R}\).
+2. For \(\vec{v} = v_1\hat{i} + v_2\hat{j} + v_3\hat{k}\), \(|\vec{v}|^2 = v_1^2 + v_2^2 + v_3^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the given cross-product condition:
+\[\vec{a} \times \vec{c} = -\vec{a} \times \vec{b} \implies \vec{a} \times (\vec{c} + \vec{b}) = \vec{0}.\]
+Since \(\vec{a} \neq \vec{0}\), \(\vec{c} + \vec{b}\) must be parallel to \(\vec{a}\):
+\[\vec{c} + \vec{b} = \lambda\vec{a} \implies \vec{c} = \lambda\vec{a} - \vec{b}, \quad \lambda \in \mathbb{R}.\]
+Taking the dot product with \(\vec{a}\) on both sides:
+\[\vec{c} \cdot \vec{a} = \lambda |\vec{a}|^2 - \vec{b} \cdot \vec{a}.\]
+Compute \(|\vec{a}|^2 = 1^2 + 2^2 + (-1)^2 = 6\), and \(\vec{b} \cdot \vec{a} = (2)(1) + (-1)(2) + (1)(-1) = 2 - 2 - 1 = -1\).
+Substituting \(\vec{c} \cdot \vec{a} = 13\):
+\[13 = 6\lambda - (-1) = 6\lambda + 1 \implies 6\lambda = 12 \implies \lambda = 2.\]
+Now find \(\vec{c}\):
+\[\vec{c} = 2(\hat{i} + 2\hat{j} - \hat{k}) - (2\hat{i} - \hat{j} + \hat{k}) = 0\hat{i} + 5\hat{j} - 3\hat{k}.\]
+Therefore,
+\[|\vec{c}|^2 = 0^2 + 5^2 + (-3)^2 = 25 + 9 = 34.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the dot product: \(\vec{c} \cdot \vec{a} = 0(1) + 5(2) + (-3)(-1) = 13\). Checking the cross product: \(\vec{a} \times \vec{c} = (1, 2, -1) \times (0, 5, -3) = (-1, 3, 5)\) and \(\vec{b} \times \vec{a} = (2, -1, 1) \times (1, 2, -1) = (-1, 3, 5)\). Thus, \(|\vec{c}|^2 = 34\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\), \(\vec{a} \times \vec{c} = \vec{b} \times \vec{a}\), और \(\vec{c} \cdot \vec{a} = 13\) दिया गया है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सदिश (वज्र) गुणनफल की प्रति-क्रमविनिमेयता का उपयोग करते हुए, \(\vec{b} \times \vec{a} = -\vec{a} \times \vec{b}\)। दो अशून्य सदिशों का वज्र गुणनफल शून्य होता है यदि और केवल यदि वे संरेख हों।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. यदि \(\vec{u} \times \vec{v} = \vec{0}\) और \(\vec{u} \neq \vec{0}\), तो किसी अदिश \(\lambda \in \mathbb{R}\) के लिए \(\vec{v} = \lambda\vec{u}\) होता है।
+2. \(\vec{v} = v_1\hat{i} + v_2\hat{j} + v_3\hat{k}\) के लिए, \(|\vec{v}|^2 = v_1^2 + v_2^2 + v_3^2\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दी गई वज्र-गुणनफल शर्त को पुनः लिखने पर:
+\[\vec{a} \times \vec{c} = -\vec{a} \times \vec{b} \implies \vec{a} \times (\vec{c} + \vec{b}) = \vec{0}.\]
+चूँकि \(\vec{a} \neq \vec{0}\), अतः \(\vec{c} + \vec{b}\) सदिश \(\vec{a}\) के समांतर होना चाहिए:
+\[\vec{c} + \vec{b} = \lambda\vec{a} \implies \vec{c} = \lambda\vec{a} - \vec{b}, \quad \lambda \in \mathbb{R}.\]
+दोनों पक्षों में \(\vec{a}\) के साथ अदिश गुणनफल लेने पर:
+\[\vec{c} \cdot \vec{a} = \lambda |\vec{a}|^2 - \vec{b} \cdot \vec{a}.\]
+\(|\vec{a}|^2 = 1^2 + 2^2 + (-1)^2 = 6\), तथा \(\vec{b} \cdot \vec{a} = (2)(1) + (-1)(2) + (1)(-1) = 2 - 2 - 1 = -1\) ज्ञात करने पर।
+\(\vec{c} \cdot \vec{a} = 13\) रखने पर:
+\[13 = 6\lambda - (-1) = 6\lambda + 1 \implies 6\lambda = 12 \implies \lambda = 2.\]
+अब \(\vec{c}\) ज्ञात करने पर:
+\[\vec{c} = 2(\hat{i} + 2\hat{j} - \hat{k}) - (2\hat{i} - \hat{j} + \hat{k}) = 0\hat{i} + 5\hat{j} - 3\hat{k}.\]
+अतः,
+\[|\vec{c}|^2 = 0^2 + 5^2 + (-3)^2 = 25 + 9 = 34.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अदिश गुणनफल की जाँच: \(\vec{c} \cdot \vec{a} = 0(1) + 5(2) + (-3)(-1) = 13\)। वज्र गुणनफल की जाँच: \(\vec{a} \times \vec{c} = (1, 2, -1) \times (0, 5, -3) = (-1, 3, 5)\) तथा \(\vec{b} \times \vec{a} = (2, -1, 1) \times (1, 2, -1) = (-1, 3, 5)\)। अतः, \(|\vec{c}|^2 = 34\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>34</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:ch012-unit-12-vector-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONB_Q12 - Bayes theorem with die roll and ball selection</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Box I contains \(3\) red and \(4\) blue balls, while Box II contains \(4\) red and \(5\) blue balls. A fair six-sided die is rolled. If a multiple of \(3\) appears, Box I is chosen; otherwise, Box II is chosen. Two balls are then drawn at random without replacement from the chosen box. If both drawn balls are found to be red, the probability that they were drawn from Box I is \(\frac{p}{q}\), where \(p\) and \(q\) are coprime positive integers. Find the value of \(p + q\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;बॉक्स I में \(3\) लाल और \(4\) नीली गेंदें हैं, जबकि बॉक्स II में \(4\) लाल और \(5\) नीली गेंदें हैं। एक निष्पक्ष छह-फलकीय पासा फेंका जाता है। यदि \(3\) का गुणज आता है, तो बॉक्स I चुना जाता है; अन्यथा बॉक्स II चुना जाता है। इसके बाद चुने गए बॉक्स से बिना प्रतिस्थापन के यादृच्छया दो गेंदें निकाली जाती हैं। यदि निकाली गई दोनों गेंदें लाल पाई जाती हैं, तो उनके बॉक्स I से निकाले जाने की प्रायिकता \(\frac{p}{q}\) है, जहाँ \(p\) और \(q\) सह-अभाज्य धनात्मक पूर्णांक हैं। \(p + q\) का मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Box I: \(3\) red, \(4\) blue balls (total \(7\)).
+Box II: \(4\) red, \(5\) blue balls (total \(9\)).
+Box I is selected if a fair die shows a multiple of \(3\) (i.e., \(3\) or \(6\)); otherwise Box II is selected. Two balls are drawn without replacement, and both are red.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(B_1\) and \(B_2\) be the events of choosing Box I and Box II, respectively. Since \(B_1\) and \(B_2\) are mutually exclusive and exhaustive, \(P(B_1) + P(B_2) = 1\). Let \(E\) be the event that both drawn balls are red.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' theorem:
+\[P(B_1 \mid E) = \frac{P(B_1) P(E \mid B_1)}{P(B_1) P(E \mid B_1) + P(B_2) P(E \mid B_2)}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the prior probabilities:
+\[P(B_1) = \frac{2}{6} = \frac{1}{3}, \qquad P(B_2) = 1 - \frac{1}{3} = \frac{2}{3}.\]
+Calculate the conditional probabilities of drawing \(2\) red balls without replacement:
+\[P(E \mid B_1) = \frac{\binom{3}{2}}{\binom{7}{2}} = \frac{3}{21} = \frac{1}{7},\]
+\[P(E \mid B_2) = \frac{\binom{4}{2}}{\binom{9}{2}} = \frac{6}{36} = \frac{1}{6}.\]
+Applying Bayes' theorem:
+\[P(B_1 \mid E) = \frac{\frac{1}{3} \cdot \frac{1}{7}}{\frac{1}{3} \cdot \frac{1}{7} + \frac{2}{3} \cdot \frac{1}{6}} = \frac{\frac{1}{21}}{\frac{1}{21} + \frac{1}{9}}.\]
+Finding the common denominator \(63\) for the denominator:
+\[\frac{1}{21} + \frac{1}{9} = \frac{3 + 7}{63} = \frac{10}{63}.\]
+Therefore:
+\[P(B_1 \mid E) = \frac{1/21}{10/63} = \frac{1}{21} \times \frac{63}{10} = \frac{3}{10}.\]
+Since \(\gcd(3, 10) = 1\), we have \(p = 3\) and \(q = 10\).
+Thus, \(p + q = 3 + 10 = 13\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The posterior probability \(\frac{3}{10}\) lies in \((0, 1)\), and \(P(B_2 \mid E) = \frac{1/9}{10/63} = \frac{7}{10}\), so \(P(B_1 \mid E) + P(B_2 \mid E) = 1\). Therefore, \(p + q = 13\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;बॉक्स I: \(3\) लाल, \(4\) नीली गेंदें (कुल \(7\))।
+बॉक्स II: \(4\) लाल, \(5\) नीली गेंदें (कुल \(9\))।
+यदि निष्पक्ष पासे पर \(3\) का गुणज (अर्थात् \(3\) या \(6\)) आता है तो बॉक्स I चुना जाता है; अन्यथा बॉक्स II चुना जाता है। बिना प्रतिस्थापन के दो गेंदें निकाली जाती हैं और दोनों लाल हैं।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;माना \(B_1\) और \(B_2\) क्रमशः बॉक्स I और बॉक्स II के चुने जाने की घटनाएँ हैं। चूँकि \(B_1\) और \(B_2\) परस्पर अपवर्जी और निःशेष घटनाएँ हैं, अतः \(P(B_1) + P(B_2) = 1\)। माना \(E\) दोनों निकाली गई गेंदों के लाल होने की घटना है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;बेज़ प्रमेय से:
+\[P(B_1 \mid E) = \frac{P(B_1) P(E \mid B_1)}{P(B_1) P(E \mid B_1) + P(B_2) P(E \mid B_2)}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;पूर्व प्रायिकताओं की गणना करने पर:
+\[P(B_1) = \frac{2}{6} = \frac{1}{3}, \qquad P(B_2) = 1 - \frac{1}{3} = \frac{2}{3}.\]
+बिना प्रतिस्थापन के \(2\) लाल गेंदें निकालने की सप्रतिबंध प्रायिकताओं की गणना करने पर:
+\[P(E \mid B_1) = \frac{\binom{3}{2}}{\binom{7}{2}} = \frac{3}{21} = \frac{1}{7},\]
+\[P(E \mid B_2) = \frac{\binom{4}{2}}{\binom{9}{2}} = \frac{6}{36} = \frac{1}{6}.\]
+बेज़ प्रमेय लागू करने पर:
+\[P(B_1 \mid E) = \frac{\frac{1}{3} \cdot \frac{1}{7}}{\frac{1}{3} \cdot \frac{1}{7} + \frac{2}{3} \cdot \frac{1}{6}} = \frac{\frac{1}{21}}{\frac{1}{21} + \frac{1}{9}}.\]
+हर के लिए उभयनिष्ठ हर \(63\) लेने पर:
+\[\frac{1}{21} + \frac{1}{9} = \frac{3 + 7}{63} = \frac{10}{63}.\]
+अतः:
+\[P(B_1 \mid E) = \frac{1/21}{10/63} = \frac{1}{21} \times \frac{63}{10} = \frac{3}{10}.\]
+चूँकि \(\gcd(3, 10) = 1\), अतः \(p = 3\) और \(q = 10\) है।
+इस प्रकार, \(p + q = 3 + 10 = 13\) है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;पश्च प्रायिकता \(\frac{3}{10}\) अंतराल \((0, 1)\) में स्थित है, तथा \(P(B_2 \mid E) = \frac{1/9}{10/63} = \frac{7}{10}\) है, जिससे \(P(B_1 \mid E) + P(B_2 \mid E) = 1\) होता है। अतः, \(p + q = 13\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:ch013-unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

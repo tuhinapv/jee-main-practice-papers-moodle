@@ -1,0 +1,572 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_CURRENTELECTRICITY_Q01 - Terminal potential difference across opposing cell</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the DC circuit shown in the diagram, two cells with emfs \(E_1 = 12\text{ V}\) (internal resistance \(r_1 = 2\,\Omega\)) and \(E_2 = 6\text{ V}\) (internal resistance \(r_2 = 1\,\Omega\)) are connected in a single closed loop along with an external resistor \(R = 3\,\Omega\). What is the terminal potential difference across the \(6\text{ V}\) cell?&lt;/p&gt;
+&lt;p&gt;&lt;svg viewBox="0 0 440 220" width="440" height="220" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;border:1px solid #dddddd;"&gt;
+  &lt;!-- Outer loop --&gt;
+  &lt;polyline points="60,55 130,55" fill="none" stroke="#111111" stroke-width="2"/&gt;
+  &lt;polyline points="170,55 260,55" fill="none" stroke="#111111" stroke-width="2"/&gt;
+  &lt;polyline points="300,55 380,55 380,165 260,165" fill="none" stroke="#111111" stroke-width="2"/&gt;
+  &lt;polyline points="180,165 60,165 60,55" fill="none" stroke="#111111" stroke-width="2"/&gt;
+
+  &lt;!-- Cell E1 (12 V, + on left, - on right? Let's put + on right so + faces + of E2) --&gt;
+  &lt;!-- E1: - on left (short thick), + on right (long thin) --&gt;
+  &lt;line x1="130" y1="43" x2="130" y2="67" stroke="#111111" stroke-width="4"/&gt;
+  &lt;line x1="142" y1="33" x2="142" y2="77" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="142" y1="55" x2="170" y2="55" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="150" y="38" font-family="sans-serif" font-size="13" fill="#111111"&gt;+&lt;/text&gt;
+  &lt;text x="118" y="38" font-family="sans-serif" font-size="14" fill="#111111"&gt;−&lt;/text&gt;
+  &lt;text x="115" y="96" font-family="sans-serif" font-size="13" fill="#111111"&gt;E₁ = 12 V, r₁ = 2 Ω&lt;/text&gt;
+
+  &lt;!-- Cell E2 (6 V, + on left, - on right so + faces + of E1) --&gt;
+  &lt;line x1="260" y1="33" x2="260" y2="77" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="272" y1="43" x2="272" y2="67" stroke="#111111" stroke-width="4"/&gt;
+  &lt;line x1="272" y1="55" x2="300" y2="55" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="247" y="38" font-family="sans-serif" font-size="13" fill="#111111"&gt;+&lt;/text&gt;
+  &lt;text x="280" y="38" font-family="sans-serif" font-size="14" fill="#111111"&gt;−&lt;/text&gt;
+  &lt;text x="245" y="96" font-family="sans-serif" font-size="13" fill="#111111"&gt;E₂ = 6 V, r₂ = 1 Ω&lt;/text&gt;
+
+  &lt;!-- External Resistor R = 3 ohm --&gt;
+  &lt;polyline points="180,165 187,153 200,177 213,153 226,177 239,153 252,177 260,165" fill="none" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="195" y="198" font-family="sans-serif" font-size="14" fill="#111111"&gt;R = 3 Ω&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;চিত্রে প্রদর্শিত DC বর্তনীটিতে \(E_1 = 12\text{ V}\) (অভ্যন্তরীণ রোধ \(r_1 = 2\,\Omega\)) এবং \(E_2 = 6\text{ V}\) (অভ্যন্তরীণ রোধ \(r_2 = 1\,\Omega\)) তড়িচ্চালক বলবিশিষ্ট দুটি কোষকে \(R = 3\,\Omega\) বাহ্যিক রোধের সাথে একটি বদ্ধ লুপে যুক্ত করা হয়েছে। \(6\text{ V}\) কোষটির প্রান্তীয় বিভব পার্থক্য কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the circuit diagram, two cells are connected in a single series loop with an external resistor:&lt;br/&gt;First cell: \(E_1 = 12\text{ V}\), \(r_1 = 2\,\Omega\).&lt;br/&gt;Second cell: \(E_2 = 6\text{ V}\), \(r_2 = 1\,\Omega\).&lt;br/&gt;External resistance: \(R = 3\,\Omega\).&lt;br/&gt;In the diagram, the positive terminals of both cells face each other along the upper branch.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the positive terminals of \(E_1\) and \(E_2\) are connected together, the two cells oppose each other in the loop. Because \(E_1 &amp;gt; E_2\), the net current \(I\) flows out of the positive terminal of \(E_1\) (clockwise) and enters the positive terminal of \(E_2\). Thus, the \(6\text{ V}\) cell is being charged.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Voltage Law (KVL) for a single-loop circuit:&lt;br/&gt;\[I = \frac{E_1 - E_2}{r_1 + r_2 + R}\]&lt;br/&gt;When a cell of emf \(E\) and internal resistance \(r\) is being charged by a current \(I\) entering its positive terminal, its terminal potential difference is:&lt;br/&gt;\[V = E + I r\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the total resistance of the loop:&lt;br/&gt;\[R_{\text{total}} = 2\,\Omega + 1\,\Omega + 3\,\Omega = 6\,\Omega\]&lt;br/&gt;Calculate the net emf:&lt;br/&gt;\[E_{\text{net}} = 12\text{ V} - 6\text{ V} = 6\text{ V}\]&lt;br/&gt;Determine the loop current:&lt;br/&gt;\[I = \frac{6\text{ V}}{6\,\Omega} = 1\text{ A}\]&lt;br/&gt;Since \(I = 1\text{ A}\) enters the positive terminal of the \(6\text{ V}\) cell, the terminal potential difference across it is:&lt;br/&gt;\[V_2 = E_2 + I r_2 = 6\text{ V} + (1\text{ A})(1\,\Omega) = 7\text{ V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, the terminal potential difference across the \(12\text{ V}\) discharging cell is \(V_1 = 12 - (1)(2) = 10\text{ V}\), and the drop across the \(3\,\Omega\) resistor is \(1 \times 3 = 3\text{ V}\). Around the loop, \(10\text{ V} - 7\text{ V} - 3\text{ V} = 0\), satisfying KVL. The terminal potential difference across the \(6\text{ V}\) cell is \(7\text{ V}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;বর্তনী চিত্র থেকে দেখা যায়, দুটি কোষ এবং একটি বাহ্যিক রোধ একটি একক শ্রেণি লুপে যুক্ত:&lt;br/&gt;প্রথম কোষ: \(E_1 = 12\text{ V}\), \(r_1 = 2\,\Omega\)।&lt;br/&gt;দ্বিতীয় কোষ: \(E_2 = 6\text{ V}\), \(r_2 = 1\,\Omega\)।&lt;br/&gt;বাহ্যিক রোধ: \(R = 3\,\Omega\)।&lt;br/&gt;চিত্রানুযায়ী, উপরের শাখায় উভয় কোষের ধনাত্মক মেরু পরস্পরের মুখোমুখি যুক্ত আছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেহেতু \(E_1\) ও \(E_2\)-এর ধনাত্মক মেরু পরস্পর যুক্ত, তাই কোষ দুটি লুপে পরস্পরের বিপরীতমুখী। যেহেতু \(E_1 &amp;gt; E_2\), লব্ধি তড়িৎপ্রবাহ \(I\) \(E_1\)-এর ধনাত্মক মেরু থেকে বেরিয়ে (ঘড়ির কাঁটার দিকে) \(E_2\)-এর ধনাত্মক মেরুতে প্রবেশ করে। অর্থাৎ, \(6\text{ V}\) কোষটি চার্জ হচ্ছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;একক-লুপ বর্তনীর জন্য কার্শফের বিভব সূত্র (KVL) অনুসারে:&lt;br/&gt;\[I = \frac{E_1 - E_2}{r_1 + r_2 + R}\]&lt;br/&gt;যখন \(E\) তড়িচ্চালক বল এবং \(r\) অভ্যন্তরীণ রোধের কোনো কোষের ধনাত্মক মেরুতে \(I\) প্রবাহ প্রবেশ করে (চার্জিং অবস্থা), তখন তার প্রান্তীয় বিভব পার্থক্য হয়:&lt;br/&gt;\[V = E + I r\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;লুপের মোট রোধ নির্ণয়:&lt;br/&gt;\[R_{\text{total}} = 2\,\Omega + 1\,\Omega + 3\,\Omega = 6\,\Omega\]&lt;br/&gt;লব্ধি তড়িচ্চালক বল:&lt;br/&gt;\[E_{\text{net}} = 12\text{ V} - 6\text{ V} = 6\text{ V}\]&lt;br/&gt;লুপের তড়িৎপ্রবাহ:&lt;br/&gt;\[I = \frac{6\text{ V}}{6\,\Omega} = 1\text{ A}\]&lt;br/&gt;যেহেতু \(I = 1\text{ A}\) প্রবাহ \(6\text{ V}\) কোষটির ধনাত্মক মেরুতে প্রবেশ করছে, তাই এর প্রান্তীয় বিভব পার্থক্য:&lt;br/&gt;\[V_2 = E_2 + I r_2 = 6\text{ V} + (1\text{ A})(1\,\Omega) = 7\text{ V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যাচাইয়ের জন্য, ডিসচার্জিং অবস্থায় থাকা \(12\text{ V}\) কোষটির প্রান্তীয় বিভব \(V_1 = 12 - (1)(2) = 10\text{ V}\) এবং \(3\,\Omega\) রোধের দুই প্রান্তে বিভব পতন \(1 \times 3 = 3\text{ V}\)। লুপ বরাবর \(10\text{ V} - 7\text{ V} - 3\text{ V} = 0\), যা কার্শফের সূত্রকে সিদ্ধ করে। সুতরাং, \(6\text{ V}\) কোষটির প্রান্তীয় বিভব পার্থক্য \(7\text{ V}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(7\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(9\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3\text{ V}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_CURRENTELECTRICITY_Q02 - Steady temperature of heating element</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A heating element made of an alloy is connected to a constant \(200\text{ V}\) DC supply. At an initial room temperature of \(20^\circ\text{C}\), it draws a current of \(4.0\text{ A}\). After a few seconds, the current settles to a steady value of \(3.2\text{ A}\). If the temperature coefficient of resistance of the alloy averaged over the operating temperature range is \(\alpha = 2.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}\), calculate the steady-state temperature (in \(^\circ\text{C}\)) of the heating element.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;একটি সংকর ধাতু দিয়ে তৈরি হিটিং এলিমেন্টকে একটি স্থির \(200\text{ V}\) DC উৎসের সাথে যুক্ত করা হয়েছে। প্রাথমিক \(20^\circ\text{C}\) কক্ষ তাপমাত্রায় এটি \(4.0\text{ A}\) তড়িৎপ্রবাহ গ্রহণ করে। কয়েক সেকেন্ড পর তড়িৎপ্রবাহ কমে \(3.2\text{ A}\) স্থির মানে পৌঁছায়। কার্যকরী তাপমাত্রা পরিসরে সংকর ধাতুটির রোধের গড় উষ্ণতা গুণাঙ্ক \(\alpha = 2.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}\) হলে, হিটিং এলিমেন্টটির স্থির-অবস্থার তাপমাত্রা (^\circ\text{C} এককে) নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Supply voltage: \(V = 200\text{ V}\) (constant).&lt;br/&gt;Initial temperature: \(T_1 = 20^\circ\text{C}\).&lt;br/&gt;Initial current at \(T_1\): \(I_1 = 4.0\text{ A}\).&lt;br/&gt;Steady-state current at \(T_2\): \(I_2 = 3.2\text{ A}\).&lt;br/&gt;Temperature coefficient of resistance: \(\alpha = 2.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The supply voltage \(V\) remains strictly constant and the alloy obeys Ohm's law at each temperature, with resistance varying linearly with temperature as \(R_2 = R_1[1 + \alpha(T_2 - T_1)]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Ohm's law, \(R_1 = \frac{V}{I_1}\) and \(R_2 = \frac{V}{I_2}\).&lt;br/&gt;Using the temperature dependence of resistance:&lt;br/&gt;\[R_2 = R_1 \left[1 + \alpha (T_2 - T_1)\right] \implies T_2 - T_1 = \frac{R_2 - R_1}{R_1 \alpha}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the resistances at the two temperatures:&lt;br/&gt;\[R_1 = \frac{200\text{ V}}{4.0\text{ A}} = 50\,\Omega\]&lt;br/&gt;\[R_2 = \frac{200\text{ V}}{3.2\text{ A}} = 62.5\,\Omega\]&lt;br/&gt;Compute the fractional change in resistance:&lt;br/&gt;\[\frac{R_2 - R_1}{R_1} = \frac{62.5 - 50}{50} = \frac{12.5}{50} = 0.25\]&lt;br/&gt;Solve for the temperature rise \(\Delta T = T_2 - T_1\):&lt;br/&gt;\[T_2 - 20^\circ\text{C} = \frac{0.25}{2.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}} = 1000^\circ\text{C}\]&lt;br/&gt;Therefore:&lt;br/&gt;\[T_2 = 1000^\circ\text{C} + 20^\circ\text{C} = 1020^\circ\text{C}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(\frac{R_2 - R_1}{R_1} = \frac{I_1 - I_2}{I_2} = \frac{4.0 - 3.2}{3.2} = 0.25\), which is independent of \(V\) and confirms \(T_2 = 1020^\circ\text{C}\). The steady-state temperature is \(1020\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;উৎসের বিভব: \(V = 200\text{ V}\) (স্থির)।&lt;br/&gt;প্রাথমিক তাপমাত্রা: \(T_1 = 20^\circ\text{C}\)।&lt;br/&gt;\(T_1\) তাপমাত্রায় প্রাথমিক তড়িৎপ্রবাহ: \(I_1 = 4.0\text{ A}\)।&lt;br/&gt;\(T_2\) তাপমাত্রায় স্থির-অবস্থার তড়িৎপ্রবাহ: \(I_2 = 3.2\text{ A}\)।&lt;br/&gt;রোধের উষ্ণতা গুণাঙ্ক: \(\alpha = 2.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;উৎসের বিভব \(V\) সম্পূর্ণ স্থির থাকে এবং প্রতিটি তাপমাত্রায় সংকর ধাতুটি ওহমের সূত্র মেনে চলে, যেখানে রোধ তাপমাত্রার সাথে রৈখিকভাবে পরিবর্তিত হয়: \(R_2 = R_1[1 + \alpha(T_2 - T_1)]\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;ওহমের সূত্র অনুসারে, \(R_1 = \frac{V}{I_1}\) এবং \(R_2 = \frac{V}{I_2}\)।&lt;br/&gt;রোধের উষ্ণতা নির্ভরতার সূত্র ব্যবহার করে:&lt;br/&gt;\[R_2 = R_1 \left[1 + \alpha (T_2 - T_1)\right] \implies T_2 - T_1 = \frac{R_2 - R_1}{R_1 \alpha}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;দুটি তাপমাত্রায় রোধ নির্ণয়:&lt;br/&gt;\[R_1 = \frac{200\text{ V}}{4.0\text{ A}} = 50\,\Omega\]&lt;br/&gt;\[R_2 = \frac{200\text{ V}}{3.2\text{ A}} = 62.5\,\Omega\]&lt;br/&gt;রোধের আনুপাতিক পরিবর্তন:&lt;br/&gt;\[\frac{R_2 - R_1}{R_1} = \frac{62.5 - 50}{50} = \frac{12.5}{50} = 0.25\]&lt;br/&gt;তাপমাত্রার বৃদ্ধি \(\Delta T = T_2 - T_1\) নির্ণয়:&lt;br/&gt;\[T_2 - 20^\circ\text{C} = \frac{0.25}{2.5 \times 10^{-4}\text{ }^\circ\text{C}^{-1}} = 1000^\circ\text{C}\]&lt;br/&gt;সুতরাং:&lt;br/&gt;\[T_2 = 1000^\circ\text{C} + 20^\circ\text{C} = 1020^\circ\text{C}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;লক্ষণীয় যে \(\frac{R_2 - R_1}{R_1} = \frac{I_1 - I_2}{I_2} = \frac{4.0 - 3.2}{3.2} = 0.25\), যা \(V\)-এর ওপর নির্ভরশীল নয় এবং \(T_2 = 1020^\circ\text{C}\) নিশ্চিত করে। স্থির-অবস্থার তাপমাত্রা \(1020\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1020</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_MAGNETISM_Q03 - Magnetic field of perpendicular circular coils</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Two concentric circular coils \(C_1\) and \(C_2\) of radii \(r\) and \(2r\) respectively lie in mutually perpendicular planes with their centres coinciding. Coil \(C_1\) carries a steady current \(I\) and coil \(C_2\) carries a steady current \(2I\). What is the magnitude of the net magnetic field at their common centre?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;যথাক্রমে \(r\) এবং \(2r\) ব্যাসার্ধের দুটি সমকেন্দ্রিক বৃত্তাকার কুণ্ডলী \(C_1\) ও \(C_2\) পরস্পর লম্ব তলে এমনভাবে অবস্থিত যাতে তাদের কেন্দ্র অভিন্ন। কুণ্ডলী \(C_1\)-এ \(I\) মানের এবং কুণ্ডলী \(C_2\)-এ \(2I\) মানের স্থির তড়িৎ প্রবাহিত হচ্ছে। তাদের সাধারণ কেন্দ্রে লব্ধি চৌম্বক ক্ষেত্রের মান কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Coil \(C_1\): radius \(r_1 = r\), current \(I_1 = I\), single turn.&lt;br/&gt;Coil \(C_2\): radius \(r_2 = 2r\), current \(I_2 = 2I\), single turn.&lt;br/&gt;The two coils are concentric and their planes are mutually perpendicular.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The magnetic field at the centre of a circular current-carrying loop is directed along its axis (perpendicular to the plane of the loop). Since the planes of \(C_1\) and \(C_2\) are perpendicular, their axes—and hence the magnetic field vectors \(\vec{B}_1\) and \(\vec{B}_2\)—are mutually perpendicular.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;From the Biot-Savart law, the magnitude of the magnetic field at the centre of a circular loop of radius \(R\) carrying current \(I\) is:&lt;br/&gt;\[B = \frac{\mu_0 I}{2R}\]&lt;br/&gt;For two mutually perpendicular vectors \(\vec{B}_1\) and \(\vec{B}_2\), the resultant magnitude is:&lt;br/&gt;\[B_{\text{net}} = \sqrt{B_1^2 + B_2^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Magnitude of magnetic field due to \(C_1\):&lt;br/&gt;\[B_1 = \frac{\mu_0 I}{2r}\]&lt;br/&gt;Magnitude of magnetic field due to \(C_2\):&lt;br/&gt;\[B_2 = \frac{\mu_0 (2I)}{2(2r)} = \frac{\mu_0 I}{2r}\]&lt;br/&gt;Since \(\vec{B}_1 \perp \vec{B}_2\):&lt;br/&gt;\[B_{\text{net}} = \sqrt{\left(\frac{\mu_0 I}{2r}\right)^2 + \left(\frac{\mu_0 I}{2r}\right)^2} = \sqrt{2}\,\frac{\mu_0 I}{2r} = \frac{\mu_0 I}{\sqrt{2}\,r}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The dimensions \(\frac{\mu_0 I}{r}\) match those of magnetic field, and the resultant magnitude lies between \(B_1\) and \(B_1 + B_2\). The magnitude of the net magnetic field at the common centre is \(\frac{\mu_0 I}{\sqrt{2}\,r}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;কুণ্ডলী \(C_1\): ব্যাসার্ধ \(r_1 = r\), তড়িৎপ্রবাহ \(I_1 = I\), এক পাক।&lt;br/&gt;কুণ্ডলী \(C_2\): ব্যাসার্ধ \(r_2 = 2r\), তড়িৎপ্রবাহ \(I_2 = 2I\), এক পাক।&lt;br/&gt;কুণ্ডলী দুটি সমকেন্দ্রিক এবং এদের তল দুটি পরস্পর লম্ব।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;একটি বৃত্তাকার তড়িৎবাহী লুপের কেন্দ্রে চৌম্বক ক্ষেত্র তার অক্ষ বরাবর (লুপের তলের সাথে লম্বভাবে) ক্রিয়া করে। যেহেতু \(C_1\) ও \(C_2\)-এর তল পরস্পর লম্ব, তাই এদের অক্ষ—এবং ফলে চৌম্বক ক্ষেত্র ভেক্টর \(\vec{B}_1\) ও \(\vec{B}_2\)—পরস্পর লম্ব।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;বায়ো-সাভার্ট সূত্র থেকে, \(R\) ব্যাসার্ধের এবং \(I\) তড়িৎপ্রবাহবাহী একটি বৃত্তাকার লুপের কেন্দ্রে চৌম্বক ক্ষেত্রের মান:&lt;br/&gt;\[B = \frac{\mu_0 I}{2R}\]&lt;br/&gt;দুটি পরস্পর লম্ব ভেক্টর \(\vec{B}_1\) ও \(\vec{B}_2\)-এর লব্ধির মান:&lt;br/&gt;\[B_{\text{net}} = \sqrt{B_1^2 + B_2^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(C_1\)-এর জন্য চৌম্বক ক্ষেত্রের মান:&lt;br/&gt;\[B_1 = \frac{\mu_0 I}{2r}\]&lt;br/&gt;\(C_2\)-এর জন্য চৌম্বক ক্ষেত্রের মান:&lt;br/&gt;\[B_2 = \frac{\mu_0 (2I)}{2(2r)} = \frac{\mu_0 I}{2r}\]&lt;br/&gt;যেহেতু \(\vec{B}_1 \perp \vec{B}_2\):&lt;br/&gt;\[B_{\text{net}} = \sqrt{\left(\frac{\mu_0 I}{2r}\right)^2 + \left(\frac{\mu_0 I}{2r}\right)^2} = \sqrt{2}\,\frac{\mu_0 I}{2r} = \frac{\mu_0 I}{\sqrt{2}\,r}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(\frac{\mu_0 I}{r}\)-এর মাত্রা চৌম্বক ক্ষেত্রের মাত্রার সাথে মেলে এবং লব্ধি মানটি \(B_1\) ও \(B_1 + B_2\)-এর মধ্যবর্তী। সাধারণ কেন্দ্রে লব্ধি চৌম্বক ক্ষেত্রের মান \(\frac{\mu_0 I}{\sqrt{2}\,r}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{2r}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{r}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{\sqrt{2}\,r}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\sqrt{5}\,\mu_0 I}{2r}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_EMI_AC_Q04 - Average power dissipated in coil under alternating field</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A flat coil of \(50\) turns, cross-sectional area \(0.02\text{ m}^2\), and total electrical resistance \(20\,\Omega\) is placed with its plane perpendicular to a spatially uniform magnetic field that varies with time as \(B(t) = 0.4 \sin(100 t)\text{ T}\), where \(t\) is in seconds. What is the average power dissipated as heat in the coil over one complete cycle?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(50\) পাকবিশিষ্ট, \(0.02\text{ m}^2\) প্রস্থচ্ছেদের ক্ষেত্রফল এবং \(20\,\Omega\) মোট তড়িৎ রোধসম্পন্ন একটি সমতল কুণ্ডলীকে একটি স্থানিকভাবে সুষম চৌম্বক ক্ষেত্রের সাথে লম্বভাবে রাখা হয়েছে, যেখানে চৌম্বক ক্ষেত্র সময়ের সাথে \(B(t) = 0.4 \sin(100 t)\text{ T}\) অনুযায়ী পরিবর্তিত হয় (এখানে \(t\) সেকেন্ড এককে)। একটি পূর্ণ চক্রে কুণ্ডলীটিতে তাপ হিসেবে অপচিত গড় ক্ষমতা কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of turns: \(N = 50\).&lt;br/&gt;Area of each turn: \(A = 0.02\text{ m}^2\).&lt;br/&gt;Total resistance of the coil: \(R = 20\,\Omega\).&lt;br/&gt;Time-varying magnetic field: \(B(t) = B_0 \sin(\omega t)\) with \(B_0 = 0.4\text{ T}\) and \(\omega = 100\text{ rad/s}\).&lt;br/&gt;Angle between area vector and magnetic field: \(\theta = 0^\circ\) (plane is perpendicular to \(\vec{B}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The coil's self-inductance is negligible compared to its resistance \(R\), and the magnetic field is uniform across the entire cross-sectional area \(A\) of the coil.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Magnetic flux linked with the coil: \(\Phi(t) = N B(t) A = N B_0 A \sin(\omega t)\).&lt;br/&gt;By Faraday's law of electromagnetic induction, the induced emf is:&lt;br/&gt;\[\mathcal{E}(t) = -\frac{d\Phi}{dt} = -N B_0 A \omega \cos(\omega t)\]&lt;br/&gt;The peak induced emf is \(\mathcal{E}_0 = N B_0 A \omega\), and the RMS emf is \(\mathcal{E}_{\text{rms}} = \frac{\mathcal{E}_0}{\sqrt{2}}\).&lt;br/&gt;Average power dissipated in a purely resistive coil over one complete cycle is:&lt;br/&gt;\[P_{\text{avg}} = \frac{\mathcal{E}_{\text{rms}}^2}{R} = \frac{\mathcal{E}_0^2}{2R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the peak induced emf:&lt;br/&gt;\[\mathcal{E}_0 = 50 \times 0.4\text{ T} \times 0.02\text{ m}^2 \times 100\text{ s}^{-1} = 40\text{ V}\]&lt;br/&gt;Calculate the average power dissipated:&lt;br/&gt;\[P_{\text{avg}} = \frac{(40\text{ V})^2}{2 \times 20\,\Omega} = \frac{1600}{40}\text{ W} = 40\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using \(\mathcal{E}_{\text{rms}} = \frac{40}{\sqrt{2}} = 20\sqrt{2}\text{ V}\), \(P_{\text{avg}} = \frac{(20\sqrt{2})^2}{20} = \frac{800}{20} = 40\text{ W}\), confirming the result. The average power dissipated in the coil is \(40\text{ W}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;পাকসংখ্যা: \(N = 50\)।&lt;br/&gt;প্রতিটি পাকের ক্ষেত্রফল: \(A = 0.02\text{ m}^2\)।&lt;br/&gt;কুণ্ডলীর মোট রোধ: \(R = 20\,\Omega\)।&lt;br/&gt;সময়ের সাথে পরিবর্তনশীল চৌম্বক ক্ষেত্র: \(B(t) = B_0 \sin(\omega t)\), যেখানে \(B_0 = 0.4\text{ T}\) এবং \(\omega = 100\text{ rad/s}\)।&lt;br/&gt;ক্ষেত্রফল ভেক্টর ও চৌম্বক ক্ষেত্রের মধ্যবর্তী কোণ: \(\theta = 0^\circ\) (কুণ্ডলীর তল \(\vec{B}\)-এর সাথে লম্ব)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;কুণ্ডলীর রোধ \(R\)-এর তুলনায় এর স্ব-আবেশাঙ্ক নগণ্য এবং কুণ্ডলীর সমগ্র ক্ষেত্রফল \(A\) জুড়ে চৌম্বক ক্ষেত্র সুষম।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কুণ্ডলীর সাথে জড়িত চৌম্বক ফ্লাক্স: \(\Phi(t) = N B(t) A = N B_0 A \sin(\omega t)\)।&lt;br/&gt;ফ্যারাডের তড়িৎ-চৌম্বকীয় আবেশের সূত্র অনুসারে, আবিষ্ট তড়িচ্চালক বল:&lt;br/&gt;\[\mathcal{E}(t) = -\frac{d\Phi}{dt} = -N B_0 A \omega \cos(\omega t)\]&lt;br/&gt;আবিষ্ট তড়িচ্চালক বলের শীর্ষ মান \(\mathcal{E}_0 = N B_0 A \omega\) এবং RMS মান \(\mathcal{E}_{\text{rms}} = \frac{\mathcal{E}_0}{\sqrt{2}}\)।&lt;br/&gt;একটি পূর্ণ চক্রে বিশুদ্ধ রোধক কুণ্ডলীতে অপচিত গড় ক্ষমতা:&lt;br/&gt;\[P_{\text{avg}} = \frac{\mathcal{E}_{\text{rms}}^2}{R} = \frac{\mathcal{E}_0^2}{2R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;আবিষ্ট তড়িচ্চালক বলের শীর্ষ মান নির্ণয়:&lt;br/&gt;\[\mathcal{E}_0 = 50 \times 0.4\text{ T} \times 0.02\text{ m}^2 \times 100\text{ s}^{-1} = 40\text{ V}\]&lt;br/&gt;অপচিত গড় ক্ষমতা নির্ণয়:&lt;br/&gt;\[P_{\text{avg}} = \frac{(40\text{ V})^2}{2 \times 20\,\Omega} = \frac{1600}{40}\text{ W} = 40\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(\mathcal{E}_{\text{rms}} = \frac{40}{\sqrt{2}} = 20\sqrt{2}\text{ V}\) ব্যবহার করে পাই, \(P_{\text{avg}} = \frac{(20\sqrt{2})^2}{20} = \frac{800}{20} = 40\text{ W}\), যা ফলাফলটি নিশ্চিত করে। কুণ্ডলীটিতে অপচিত গড় ক্ষমতা \(40\text{ W}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(40\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(80\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(20\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(160\text{ W}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_EMWAVES_Q05 - Conduction and displacement current in capacitor</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A parallel-plate capacitor with vacuum between its plates is being charged by a steady current \(I\) flowing through the connecting wires. Which of the following correctly describes the currents and magnetic field in the region between the capacitor plates during the charging process?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;দুটি পাতের মধ্যবর্তী স্থানে শূন্যস্থান (vacuum) বিশিষ্ট একটি সমান্তরাল পাত ধারককে সংযোগকারী তারের মাধ্যমে প্রবাহিত একটি স্থির তড়িৎপ্রবাহ \(I\) দ্বারা চার্জ করা হচ্ছে। চার্জিং প্রক্রিয়া চলাকালীন ধারকের পাত দুটির মধ্যবর্তী অঞ্চলে তড়িৎপ্রবাহ এবং চৌম্বক ক্ষেত্রের প্রকৃতি নিচের কোনটি দ্বারা সঠিকভাবে বর্ণিত হয়?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Maxwell's modification of Ampere's circuital law, the total current across any surface is the sum of the conduction current \(I_c\) (due to flow of free charges) and the displacement current \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\) (due to a time-varying electric flux).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;In the vacuum space between the plates of a charging capacitor, no free charges move across the gap, so the conduction current is zero (\(I_c = 0\)). However, as charge \(q(t)\) accumulates on the plates at rate \(I = \frac{dq}{dt}\), the electric field \(E = \frac{q}{\varepsilon_0 A}\) and electric flux \(\Phi_E = \frac{q}{\varepsilon_0}\) between the plates increase with time.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;The displacement current between the plates is \(I_d = \varepsilon_0 \frac{d}{dt}\left(\frac{q}{\varepsilon_0}\right) = \frac{dq}{dt} = I\). By the Ampere-Maxwell law, \(\oint \vec{B}\cdot d\vec{l} = \mu_0 (I_c + I_d) = \mu_0 I_d\), this displacement current produces a magnetic field in the region between the plates just as a conduction current \(I\) does in the wires.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Between the plates, the conduction current is zero, while the displacement current equals \(I\) and produces a magnetic field.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: ধারণাগত নীতি&lt;/strong&gt;&lt;br/&gt;অ্যাম্পিয়ারের বদ্ধপথ সূত্রের ম্যাক্সওয়েলীয় সংশোধন অনুসারে, যেকোনো তলের মধ্য দিয়ে অতিক্রান্ত মোট তড়িৎপ্রবাহ হলো পরিবহণ প্রবাহ \(I_c\) (মুক্ত আধানের প্রবাহের কারণে) এবং সরণ প্রবাহ \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\) (সময়ের সাথে পরিবর্তনশীল তড়িৎ ফ্লাক্সের কারণে)-এর সমষ্টি।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;চার্জ হতে থাকা ধারকের পাত দুটির মধ্যবর্তী শূন্যস্থানে কোনো মুক্ত আধান চলাচল করে না, তাই সেখানে পরিবহণ প্রবাহ শূন্য (\(I_c = 0\))। তবে \(I = \frac{dq}{dt}\) হারে পাতগুলিতে আধান \(q(t)\) সঞ্চিত হওয়ার ফলে পাত দুটির মধ্যে তড়িৎ ক্ষেত্র \(E = \frac{q}{\varepsilon_0 A}\) এবং তড়িৎ ফ্লাক্স \(\Phi_E = \frac{q}{\varepsilon_0}\) সময়ের সাথে বৃদ্ধি পায়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;পাত দুটির মধ্যবর্তী অঞ্চলে সরণ প্রবাহ হলো \(I_d = \varepsilon_0 \frac{d}{dt}\left(\frac{q}{\varepsilon_0}\right) = \frac{dq}{dt} = I\)। অ্যাম্পিয়ার-ম্যাক্সওয়েলের সূত্র \(\oint \vec{B}\cdot d\vec{l} = \mu_0 (I_c + I_d) = \mu_0 I_d\) অনুসারে, পরিবাহী তারে পরিবহণ প্রবাহ \(I\) যেভাবে চৌম্বক ক্ষেত্র সৃষ্টি করে, এই সরণ প্রবাহও পাত দুটির মধ্যবর্তী অঞ্চলে ঠিক একইভাবে চৌম্বক ক্ষেত্র সৃষ্টি করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;পাত দুটির মধ্যবর্তী স্থানে পরিবহণ প্রবাহ শূন্য, কিন্তু সরণ প্রবাহ \(I\)-এর সমান এবং এটি একটি চৌম্বক ক্ষেত্র সৃষ্টি করে।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both the conduction current and displacement current are zero, so no magnetic field exists between the plates.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The conduction current is zero, while the displacement current equals \(I\) and produces a magnetic field between the plates.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The conduction current equals \(I\), while the displacement current is zero between the plates.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both the conduction current and displacement current equal \(I/2\) between the plates.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_OPTICS_Q06 - Final image by lens and concave mirror</text></name>
+    <questiontext format="html"><text>&lt;p&gt;As shown in the diagram, a thin convex lens of focal length \(f = 20\text{ cm}\) and a concave mirror of radius of curvature \(R = 20\text{ cm}\) are placed coaxially at a separation of \(50\text{ cm}\). A point object \(O\) is placed on the principal axis at a distance of \(30\text{ cm}\) to the left of the lens. Considering light rays that first refract through the lens, reflect from the concave mirror, and then refract back through the lens, where is the final image formed?&lt;/p&gt;
+&lt;p&gt;&lt;svg viewBox="0 0 480 200" width="480" height="200" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;border:1px solid #dddddd;"&gt;
+  &lt;!-- Principal axis --&gt;
+  &lt;line x1="20" y1="100" x2="460" y2="100" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/&gt;
+
+  &lt;!-- Point Object O --&gt;
+  &lt;circle cx="70" cy="100" r="4" fill="#111111"/&gt;
+  &lt;text x="64" y="88" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111111"&gt;O&lt;/text&gt;
+
+  &lt;!-- Convex Lens at x=190 --&gt;
+  &lt;path d="M 190 40 Q 204 100 190 160 Q 176 100 190 40 Z" fill="#e6f2ff" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="165" y="30" font-family="sans-serif" font-size="12" fill="#111111"&gt;f = 20 cm&lt;/text&gt;
+
+  &lt;!-- Concave Mirror at x=390 --&gt;
+  &lt;path d="M 380 40 Q 400 100 380 160" fill="none" stroke="#111111" stroke-width="3"/&gt;
+  &lt;!-- Mirror hatching --&gt;
+  &lt;line x1="383" y1="50" x2="391" y2="44" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="387" y1="70" x2="395" y2="64" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="390" y1="90" x2="398" y2="84" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="390" y1="110" x2="398" y2="104" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="387" y1="130" x2="395" y2="124" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="383" y1="150" x2="391" y2="144" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;text x="355" y="30" font-family="sans-serif" font-size="12" fill="#111111"&gt;R = 20 cm&lt;/text&gt;
+
+  &lt;!-- Dimension 30 cm --&gt;
+  &lt;line x1="70" y1="172" x2="190" y2="172" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="70" y1="166" x2="70" y2="178" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="190" y1="166" x2="190" y2="178" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;text x="112" y="190" font-family="sans-serif" font-size="13" fill="#111111"&gt;30 cm&lt;/text&gt;
+
+  &lt;!-- Dimension 50 cm --&gt;
+  &lt;line x1="190" y1="172" x2="390" y2="172" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;line x1="390" y1="166" x2="390" y2="178" stroke="#111111" stroke-width="1.2"/&gt;
+  &lt;text x="272" y="190" font-family="sans-serif" font-size="13" fill="#111111"&gt;50 cm&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;চিত্রে প্রদর্শিত মতো, \(f = 20\text{ cm}\) ফোকাস দৈর্ঘ্যের একটি পাতলা উত্তল লেন্স এবং \(R = 20\text{ cm}\) বক্রতা ব্যাসার্ধের একটি অবতল দর্পণকে সমাক্ষীয়ভাবে \(50\text{ cm}\) ব্যবধানে রাখা হয়েছে। একটি বিন্দু বস্তু \(O\)-কে প্রধান অক্ষের ওপর লেন্সের বাম দিকে \(30\text{ cm}\) দূরে রাখা হয়েছে। আলোকরশ্মি প্রথমে লেন্সে প্রতিসৃত হয়ে, তারপর অবতল দর্পণে প্রতিফলিত হয়ে এবং পুনরায় লেন্সের মধ্য দিয়ে প্রতিসৃত হলে চূড়ান্ত প্রতিবিম্ব কোথায় গঠিত হবে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Focal length of convex lens: \(f_L = +20\text{ cm}\).&lt;br/&gt;Radius of curvature of concave mirror: \(R = 20\text{ cm}\), so its focal length magnitude is \(|f_M| = R/2 = 10\text{ cm}\).&lt;br/&gt;Separation between lens and mirror: \(d = 50\text{ cm}\).&lt;br/&gt;Object distance to the left of the lens: \(30\text{ cm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the paraxial approximation and standard Cartesian sign convention: distances measured in the direction of incident light are positive, and those opposite to incident light are negative.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f_L}\).&lt;br/&gt;Spherical mirror formula: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{f_M}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;&lt;em&gt;First refraction through the lens&lt;/em&gt; (light travels left to right, so \(+x\) is to the right):&lt;br/&gt;\(u_1 = -30\text{ cm}\), \(f_L = +20\text{ cm}\).&lt;br/&gt;\[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{20} \implies \frac{1}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +60\text{ cm}\]&lt;br/&gt;Thus, the first image \(I_1\) would form \(60\text{ cm}\) to the right of the lens, which is \(60 - 50 = 10\text{ cm}\) behind the mirror.&lt;br/&gt;&lt;br/&gt;&lt;em&gt;Reflection from the concave mirror&lt;/em&gt; (light still travels left to right, so \(+x\) is to the right):&lt;br/&gt;\(I_1\) acts as a virtual object for the mirror at \(u_2 = +10\text{ cm}\), with \(f_M = -10\text{ cm}\).&lt;br/&gt;\[\frac{1}{v_2} + \frac{1}{+10} = \frac{1}{-10} \implies \frac{1}{v_2} = -\frac{2}{10} = -\frac{1}{5} \implies v_2 = -5\text{ cm}\]&lt;br/&gt;The reflected image \(I_2\) forms \(5\text{ cm}\) to the left of the mirror, which is \(50 - 5 = 45\text{ cm}\) to the right of the lens.&lt;br/&gt;&lt;br/&gt;&lt;em&gt;Second refraction through the lens&lt;/em&gt; (reflected light now travels right to left, so \(+x\) is to the left):&lt;br/&gt;\(I_2\) acts as a real object for the lens at \(u_3 = -45\text{ cm}\), with \(f_L = +20\text{ cm}\).&lt;br/&gt;\[\frac{1}{v_3} - \frac{1}{-45} = \frac{1}{20} \implies \frac{1}{v_3} = \frac{1}{20} - \frac{1}{45} = \frac{9 - 4}{180} = \frac{5}{180} = \frac{1}{36} \implies v_3 = +36\text{ cm}\]&lt;br/&gt;Since \(v_3\) is positive in the direction of the reflected light (to the left), the final real image is formed \(36\text{ cm}\) to the left of the lens.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each step yields a real or virtual image consistent with the converging nature of both optical elements. The final image is formed \(36\text{ cm}\) to the left of the lens.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;উত্তল লেন্সের ফোকাস দৈর্ঘ্য: \(f_L = +20\text{ cm}\)।&lt;br/&gt;অবতল দর্পণের বক্রতা ব্যাসার্ধ: \(R = 20\text{ cm}\), তাই এর ফোকাস দৈর্ঘ্যের মান \(|f_M| = R/2 = 10\text{ cm}\)।&lt;br/&gt;লেন্স ও দর্পণের মধ্যবর্তী দূরত্ব: \(d = 50\text{ cm}\)।&lt;br/&gt;লেন্সের বাম দিকে বস্তুর দূরত্ব: \(30\text{ cm}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;আমরা উপাক্ষীয় অনুমান এবং প্রচলিত কার্তেসীয় চিহ্ন প্রথা ব্যবহার করি: আপতিত আলোর দিকের দূরত্ব ধনাত্মক এবং বিপরীত দিকের দূরত্ব ঋণাত্মক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;পাতলা লেন্সের সূত্র: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f_L}\)।&lt;br/&gt;গোলীয় দর্পণের সূত্র: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{f_M}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;&lt;em&gt;লেন্সের মধ্য দিয়ে প্রথম প্রতিসরণ&lt;/em&gt; (আলো বাম থেকে ডানে যায়, তাই ডান দিক ধনাত্মক):&lt;br/&gt;\(u_1 = -30\text{ cm}\), \(f_L = +20\text{ cm}\)।&lt;br/&gt;\[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{20} \implies \frac{1}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +60\text{ cm}\]&lt;br/&gt;সুতরাং, প্রথম প্রতিবিম্ব \(I_1\) লেন্সের ডান দিকে \(60\text{ cm}\) দূরে অর্থাৎ দর্পণের \(60 - 50 = 10\text{ cm}\) পিছনে গঠিত হতো।&lt;br/&gt;&lt;br/&gt;&lt;em&gt;অবতল দর্পণে প্রতিফলন&lt;/em&gt; (আলো বাম থেকে ডানে যায়, তাই ডান দিক ধনাত্মক):&lt;br/&gt;\(I_1\) দর্পণের জন্য \(u_2 = +10\text{ cm}\) দূরত্বে অসদ বস্তু হিসেবে কাজ করে, যেখানে \(f_M = -10\text{ cm}\)।&lt;br/&gt;\[\frac{1}{v_2} + \frac{1}{+10} = \frac{1}{-10} \implies \frac{1}{v_2} = -\frac{2}{10} = -\frac{1}{5} \implies v_2 = -5\text{ cm}\]&lt;br/&gt;প্রতিফলিত প্রতিবিম্ব \(I_2\) দর্পণের বাম দিকে \(5\text{ cm}\) দূরে অর্থাৎ লেন্সের ডান দিকে \(50 - 5 = 45\text{ cm}\) দূরে গঠিত হয়।&lt;br/&gt;&lt;br/&gt;&lt;em&gt;লেন্সের মধ্য দিয়ে দ্বিতীয় প্রতিসরণ&lt;/em&gt; (প্রতিফলিত আলো ডান থেকে বামে যায়, তাই বাম দিক ধনাত্মক):&lt;br/&gt;\(I_2\) লেন্সের জন্য \(u_3 = -45\text{ cm}\) দূরত্বে সদ বস্তু হিসেবে কাজ করে, যেখানে \(f_L = +20\text{ cm}\)।&lt;br/&gt;\[\frac{1}{v_3} - \frac{1}{-45} = \frac{1}{20} \implies \frac{1}{v_3} = \frac{1}{20} - \frac{1}{45} = \frac{9 - 4}{180} = \frac{5}{180} = \frac{1}{36} \implies v_3 = +36\text{ cm}\]&lt;br/&gt;যেহেতু প্রতিফলিত আলোর দিকে (বাম দিকে) \(v_3\) ধনাত্মক, তাই চূড়ান্ত সদ প্রতিবিম্বটি লেন্সের বাম দিকে \(36\text{ cm}\) দূরে গঠিত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;প্রতিটি ধাপে প্রাপ্ত প্রতিবিম্ব অভিসারী আলোকীয় উপাদানগুলোর প্রকৃতির সাথে সামঞ্জস্যপূর্ণ। চূড়ান্ত প্রতিবিম্বটি লেন্সের বাম দিকে \(36\text{ cm}\) দূরে গঠিত হয়।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(45\text{ cm}\) to the right of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(15\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(60\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(36\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_OPTICS_Q07 - Width of central diffraction maximum</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A parallel beam of monochromatic light of wavelength \(\lambda = 600\text{ nm}\) is incident normally on a single slit of width \(a = 0.3\text{ mm}\). The diffraction pattern is observed on a screen placed at a distance \(D = 1.5\text{ m}\) from the slit. Calculate the linear width (in \(\text{mm}\)) of the central diffraction maximum on the screen.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(\lambda = 600\text{ nm}\) তরঙ্গদৈর্ঘ্যের একবর্ণী আলোর একটি সমান্তরাল রশ্মিগুচ্ছ \(a = 0.3\text{ mm}\) প্রস্থের একটি একক ছিদ্রের ওপর লম্বভাবে আপতিত হয়। ছিদ্রটি থেকে \(D = 1.5\text{ m}\) দূরে অবস্থিত একটি পর্দায় অপবর্তন পটি পর্যবেক্ষণ করা হয়। পর্দায় কেন্দ্রীয় অপবর্তন চরমের রৈখিক প্রস্থ (\(\text{mm}\) এককে) নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Wavelength of light: \(\lambda = 600\text{ nm} = 600 \times 10^{-9}\text{ m} = 6 \times 10^{-7}\text{ m}\).&lt;br/&gt;Slit width: \(a = 0.3\text{ mm} = 3 \times 10^{-4}\text{ m}\).&lt;br/&gt;Distance to the screen: \(D = 1.5\text{ m}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Fraunhofer diffraction applies with small diffraction angles (\(\sin\theta \approx \theta \approx \tan\theta\)) since \(\lambda \ll a\) and \(D \gg a\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In single-slit diffraction, the first minima on either side of the central maximum occur at angular position \(\theta = \frac{\lambda}{a}\).&lt;br/&gt;The linear distance of each first minimum from the centre of the screen is \(y_1 = \frac{\lambda D}{a}\).&lt;br/&gt;The linear width \(W\) of the central maximum (distance between the two first-order minima) is:&lt;br/&gt;\[W = 2 y_1 = \frac{2\lambda D}{a}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the given values in SI units:&lt;br/&gt;\[W = \frac{2 \times (6 \times 10^{-7}\text{ m}) \times 1.5\text{ m}}{3 \times 10^{-4}\text{ m}}\]&lt;br/&gt;\[W = \frac{1.8 \times 10^{-6}\text{ m}^2}{3 \times 10^{-4}\text{ m}} = 6 \times 10^{-3}\text{ m} = 6\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\theta = \frac{6 \times 10^{-7}}{3 \times 10^{-4}} = 2 \times 10^{-3}\text{ rad} \ll 1\), the small-angle approximation is well justified. The linear width of the central diffraction maximum is \(6\text{ mm}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আলোর তরঙ্গদৈর্ঘ্য: \(\lambda = 600\text{ nm} = 600 \times 10^{-9}\text{ m} = 6 \times 10^{-7}\text{ m}\)।&lt;br/&gt;ছিদ্রের প্রস্থ: \(a = 0.3\text{ mm} = 3 \times 10^{-4}\text{ m}\)।&lt;br/&gt;পর্দার দূরত্ব: \(D = 1.5\text{ m}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেহেতু \(\lambda \ll a\) এবং \(D \gg a\), তাই ক্ষুদ্র কোণের আসন্ন মান (\(\sin\theta \approx \theta \approx \tan\theta\)) সহ ফ্রনহোফার অপবর্তন প্রযোজ্য।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;একক-ছিদ্র অপবর্তনে কেন্দ্রীয় চরমের উভয় পাশে প্রথম অবমগুলি \(\theta = \frac{\lambda}{a}\) কৌণিক অবস্থানে গঠিত হয়।&lt;br/&gt;পর্দার কেন্দ্র থেকে প্রতিটি প্রথম অবমের রৈখিক দূরত্ব \(y_1 = \frac{\lambda D}{a}\)।&lt;br/&gt;কেন্দ্রীয় চরমের রৈখিক প্রস্থ \(W\) (দুটি প্রথম-ক্রমের অবমের মধ্যবর্তী দূরত্ব):&lt;br/&gt;\[W = 2 y_1 = \frac{2\lambda D}{a}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;SI এককে প্রদত্ত মানগুলি বসিয়ে পাই:&lt;br/&gt;\[W = \frac{2 \times (6 \times 10^{-7}\text{ m}) \times 1.5\text{ m}}{3 \times 10^{-4}\text{ m}}\]&lt;br/&gt;\[W = \frac{1.8 \times 10^{-6}\text{ m}^2}{3 \times 10^{-4}\text{ m}} = 6 \times 10^{-3}\text{ m} = 6\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(\theta = \frac{6 \times 10^{-7}}{3 \times 10^{-4}} = 2 \times 10^{-3}\text{ rad} \ll 1\), ক্ষুদ্র কোণের আসন্ন মানটি সম্পূর্ণ যথার্থ। কেন্দ্রীয় অপবর্তন চরমের রৈখিক প্রস্থ \(6\text{ mm}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_DUALNATURE_Q08 - Photoelectric saturation current and kinetic energy</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Given below are two statements regarding the photoelectric effect:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; For a given photosensitive metal and monochromatic light of frequency greater than the threshold frequency, doubling the intensity of the incident light doubles the saturation photoelectric current while keeping the stopping potential unchanged.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; According to Einstein's photoelectric equation, the maximum kinetic energy of emitted photoelectrons is directly proportional to the frequency of the incident radiation.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the most appropriate answer from the options given below:&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;আলোক-তড়িৎ ক্রিয়া সংক্রান্ত নিচের দুটি বিবৃতি বিবেচনা করো:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি I:&lt;/strong&gt; একটি নির্দিষ্ট আলোক-সংবেদী ধাতু এবং সূচনা কম্পাঙ্কের চেয়ে বেশি কম্পাঙ্কের একবর্ণী আলোর ক্ষেত্রে, আপতিত আলোর তীব্রতা দ্বিগুণ করলে নিবৃত্তি বিভব অপরিবর্তিত থাকে কিন্তু সম্পৃক্ত আলোক-তড়িৎ প্রবাহ দ্বিগুণ হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি II:&lt;/strong&gt; আইনস্টাইনের আলোক-তড়িৎ সমীকরণ অনুসারে, নির্গত ফটোইলেকট্রনগুলির সর্বোচ্চ গতিশক্তি আপতিত বিকিরণের কম্পাঙ্কের সাথে সরাসরি সমানুপাতিক।&lt;/p&gt;
+&lt;p&gt;উপরোক্ত বিবৃতিগুলির আলোকে, নিচের বিকল্পগুলি থেকে সবচেয়ে উপযুক্ত উত্তরটি বেছে নাও:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to the photon picture of light, intensity \(I\) at a fixed frequency \(\nu\) is proportional to the number of photons incident per unit area per unit time, while each photon carries energy \(h\nu\). Einstein's photoelectric equation relates maximum kinetic energy to frequency via \(K_{\max} = h\nu - \phi_0\), where \(\phi_0 = h\nu_0\) is the work function of the metal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Assertion&lt;/strong&gt;&lt;br/&gt;Doubling the intensity of monochromatic light of frequency \(\nu &amp;gt; \nu_0\) doubles the number of incident photons per second, which doubles the rate of photoelectron emission and hence doubles the saturation photoelectric current. Because the energy of each individual photon (\(h\nu\)) remains unchanged, \(K_{\max}\) and the stopping potential \(V_0 = K_{\max}/e\) remain unchanged. Thus, the first assertion is physically valid.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Assertion&lt;/strong&gt;&lt;br/&gt;From \(K_{\max} = h\nu - \phi_0\), \(K_{\max}\) varies linearly with \(\nu\) (with slope \(h\) and non-zero negative intercept \(-\phi_0\)). Because of the non-zero work function \(\phi_0\), \(K_{\max}\) does not pass through the origin and is not directly proportional to \(\nu\). Thus, the second assertion is physically invalid.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first assertion regarding saturation current and stopping potential is correct, whereas the second assertion claiming direct proportionality between maximum kinetic energy and frequency is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: ধারণাগত নীতি&lt;/strong&gt;&lt;br/&gt;আলোর ফোটন তত্ত্ব অনুসারে, নির্দিষ্ট কম্পাঙ্ক \(\nu\)-তে আলোর তীব্রতা \(I\) প্রতি একক সময়ে প্রতি একক ক্ষেত্রফলে আপতিত ফোটন সংখ্যার সমানুপাতিক, এবং প্রতিটি ফোটনের শক্তি \(h\nu\)। আইনস্টাইনের আলোক-তড়িৎ সমীকরণ অনুসারে সর্বোচ্চ গতিশক্তি ও কম্পাঙ্কের সম্পর্ক হলো \(K_{\max} = h\nu - \phi_0\), যেখানে \(\phi_0 = h\nu_0\) হলো ধাতুটির কার্য অপেক্ষক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: প্রথম বক্তব্যের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;\(\nu &amp;gt; \nu_0\) কম্পাঙ্কের একবর্ণী আলোর তীব্রতা দ্বিগুণ করলে প্রতি সেকেন্ডে আপতিত ফোটন সংখ্যা দ্বিগুণ হয়, ফলে নির্গত ফটোইলেকট্রনের হার এবং সম্পৃক্ত আলোক-তড়িৎ প্রবাহ দ্বিগুণ হয়। প্রতিটি ফোটনের শক্তি (\(h\nu\)) অপরিবর্তিত থাকায় \(K_{\max}\) এবং নিবৃত্তি বিভব \(V_0 = K_{\max}/e\) অপরিবর্তিত থাকে। তাই প্রথম বক্তব্যটি সঠিক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: দ্বিতীয় বক্তব্যের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;\(K_{\max} = h\nu - \phi_0\) সমীকরণ অনুযায়ী, \(K_{\max}\) কম্পাঙ্ক \(\nu\)-এর সাথে রৈখিকভাবে পরিবর্তিত হয় (নতি \(h\) এবং অশূন্য ঋণাত্মক ছেদিতাংশ \(-\phi_0\))। অশূন্য কার্য অপেক্ষক \(\phi_0\)-এর উপস্থিতির কারণে \(K_{\max}\) vs \(\nu\) লেখচিত্র মূলবিন্দুগামী নয় এবং তাই \(K_{\max}\), \(\nu\)-এর সাথে সরাসরি সমানুপাতিক নয়। তাই দ্বিতীয় বক্তব্যটি ভুল।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;সম্পৃক্ত প্রবাহ ও নিবৃত্তি বিভব সংক্রান্ত প্রথম বক্তব্যটি সঠিক, কিন্তু সর্বোচ্চ গতিশক্তি ও কম্পাঙ্কের সরাসরি সমানুপাতিকতা সংক্রান্ত দ্বিতীয় বক্তব্যটি ভুল।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_ATOMSNUCLEI_Q09 - Nuclear density binding energy and mass defect</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following three statements regarding nuclear properties:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The radius \(R\) of an atomic nucleus of mass number \(A\) is proportional to \(A^{1/3}\), which implies that nuclear matter density is nearly independent of \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In both nuclear fission of heavy nuclei and nuclear fusion of very light nuclei, the binding energy per nucleon of the product nuclei is greater than that of the reactant nuclei.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; The rest mass of a stable bound nucleus is always greater than the sum of the rest masses of its constituent free protons and neutrons.&lt;/p&gt;
+&lt;p&gt;Which of the statements given above are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;পারমাণবিক নিউক্লিয়াসের ধর্মাবলি সংক্রান্ত নিচের তিনটি বিবৃতি বিবেচনা করো:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি I:&lt;/strong&gt; \(A\) ভরসংখ্যার একটি পারমাণবিক নিউক্লিয়াসের ব্যাসার্ধ \(R\), \(A^{1/3}\)-এর সমানুপাতিক, যা নির্দেশ করে যে নিউক্লীয় পদার্থের ঘনত্ব প্রায় \(A\)-এর ওপর নির্ভরশীল নয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি II:&lt;/strong&gt; ভারী নিউক্লিয়াসের নিউক্লীয় বিভাজন (fission) এবং অত্যন্ত হালকা নিউক্লিয়াসের নিউক্লীয় সংযোজন (fusion) উভয় প্রক্রিয়াতেই উৎপন্ন নিউক্লিয়াসগুলির নিউক্লিয়ন প্রতি বন্ধন শক্তি বিক্রিয়ক নিউক্লিয়াসগুলির তুলনায় বেশি হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি III:&lt;/strong&gt; একটি স্থিতিশীল আবদ্ধ নিউক্লিয়াসের স্থির ভর সর্বদা এর উপাদান মুক্ত প্রোটন ও নিউট্রনগুলির স্থির ভরের সমষ্টির চেয়ে বেশি হয়।&lt;/p&gt;
+&lt;p&gt;উপরে প্রদত্ত বিবৃতিগুলির মধ্যে কোনগুলি সঠিক?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Nuclear radius follows \(R = R_0 A^{1/3}\), nuclear stability is governed by the binding energy per nucleon curve, and the binding energy of a nucleus arises from its mass defect \(\Delta m = [Z m_p + (A - Z) m_n] - M_{\text{nucleus}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Nuclear Density&lt;/strong&gt;&lt;br/&gt;Since \(R = R_0 A^{1/3}\), the nuclear volume \(V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A\) is directly proportional to \(A\). Because nuclear mass is approximately \(A m_u\), the ratio \(\rho = \text{mass}/V\) is nearly constant and independent of \(A\). Hence, the assertion on nuclear density is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Fission and Fusion&lt;/strong&gt;&lt;br/&gt;The binding energy per nucleon curve peaks around \(A \approx 56\). Both splitting a very heavy nucleus (\(A &amp;gt; 200\)) into intermediate-mass nuclei and fusing very light nuclei (\(A &amp;lt; 10\)) into heavier nuclei move the products closer to the peak, increasing the binding energy per nucleon and releasing energy. Hence, the assertion on fission and fusion is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Evaluation of Mass Defect&lt;/strong&gt;&lt;br/&gt;To bind nucleons together into a stable nucleus, an amount of energy equal to the binding energy \(E_b = \Delta m\,c^2 &amp;gt; 0\) is released. Consequently, the rest mass of a stable bound nucleus is always &lt;em&gt;less&lt;/em&gt; than the sum of the rest masses of its constituent free protons and neutrons. Hence, the assertion on rest mass is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the first two assertions (regarding nuclear density and binding energy per nucleon in fission and fusion) are correct, while the third assertion regarding nuclear rest mass is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: ধারণাগত নীতি&lt;/strong&gt;&lt;br/&gt;নিউক্লিয়াসের ব্যাসার্ধ \(R = R_0 A^{1/3}\) সূত্র মেনে চলে, নিউক্লীয় স্থায়িত্ব নিউক্লিয়ন প্রতি বন্ধন শক্তি লেখচিত্র দ্বারা নিয়ন্ত্রিত হয় এবং নিউক্লিয়াসের বন্ধন শক্তি ভর ত্রুটি \(\Delta m = [Z m_p + (A - Z) m_n] - M_{\text{nucleus}}\) থেকে উদ্ভূত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: নিউক্লীয় ঘনত্বের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;যেহেতু \(R = R_0 A^{1/3}\), তাই নিউক্লিয়াসের আয়তন \(V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A\) সরাসরি \(A\)-এর সমানুপাতিক। নিউক্লিয়াসের ভর প্রায় \(A m_u\) হওয়ায়, \(\rho = \text{ভর}/V\) অনুপাতটি প্রায় ধ্রুবক এবং \(A\)-এর ওপর নির্ভরশীল নয়। সুতরাং, নিউক্লীয় ঘনত্ব সংক্রান্ত বক্তব্যটি সঠিক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: বিভাজন ও সংযোজনের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;নিউক্লিয়ন প্রতি বন্ধন শক্তি লেখচিত্রের সর্বোচ্চ চূড়া \(A \approx 56\)-এর কাছাকাছি অবস্থিত। একটি খুব ভারী নিউক্লিয়াসকে (\(A &amp;gt; 200\)) মধ্যবর্তী ভরের নিউক্লিয়াসে বিভাজিত করলে অথবা খুব হালকা নিউক্লিয়াসগুলিকে (\(A &amp;lt; 10\)) সংযোজিত করলে উৎপন্ন নিউক্লিয়াসগুলি চূড়ার কাছাকাছি আসে, ফলে নিউক্লিয়ন প্রতি বন্ধন শক্তি বৃদ্ধি পায় এবং শক্তি নির্গত হয়। সুতরাং, বিভাজন ও সংযোজন সংক্রান্ত বক্তব্যটি সঠিক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ভর ত্রুটির মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;নিউক্লিয়নগুলিকে একটি স্থিতিশীল নিউক্লিয়াসে আবদ্ধ করতে বন্ধন শক্তি \(E_b = \Delta m\,c^2 &amp;gt; 0\) পরিমাণ শক্তি নির্গত হয়। এর ফলে, একটি স্থিতিশীল আবদ্ধ নিউক্লিয়াসের স্থির ভর সর্বদা তার উপাদান মুক্ত প্রোটন ও নিউট্রনগুলির স্থির ভরের সমষ্টির চেয়ে &lt;em&gt;কম&lt;/em&gt; হয়। সুতরাং, স্থির ভর সংক্রান্ত বক্তব্যটি ভুল।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;শুধুমাত্র প্রথম দুটি বক্তব্য (নিউক্লীয় ঘনত্ব এবং বিভাজন ও সংযোজনে নিউক্লিয়ন প্রতি বন্ধন শক্তি সংক্রান্ত) সঠিক, এবং তৃতীয় বক্তব্যটি ভুল।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statements I and II only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements II and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements I, II, and III&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch019-unit-19-electronic-devices] JEEMAIN_PHYSICS_ELECTRONICDEVICES_Q10 - Zener diode current in voltage regulator</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the Zener diode voltage regulator circuit shown in the diagram, the unregulated DC input voltage is \(V_{\text{in}} = 15\text{ V}\), the series resistor is \(R_s = 250\,\Omega\), the load resistor is \(R_L = 500\,\Omega\), and the Zener breakdown voltage is \(V_Z = 5\text{ V}\). What is the current flowing through the Zener diode?&lt;/p&gt;
+&lt;p&gt;&lt;svg viewBox="0 0 420 210" width="420" height="210" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;border:1px solid #dddddd;"&gt;
+  &lt;!-- Top rail with Rs --&gt;
+  &lt;line x1="60" y1="55" x2="120" y2="55" stroke="#111111" stroke-width="2"/&gt;
+  &lt;polyline points="120,55 126,43 136,67 146,43 156,67 166,43 176,67 182,55" fill="none" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="182" y1="55" x2="340" y2="55" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="122" y="34" font-family="sans-serif" font-size="13" fill="#111111"&gt;Rₛ = 250 Ω&lt;/text&gt;
+
+  &lt;!-- Bottom rail --&gt;
+  &lt;line x1="60" y1="165" x2="340" y2="165" stroke="#111111" stroke-width="2"/&gt;
+
+  &lt;!-- Input DC source Vin = 15 V --&gt;
+  &lt;line x1="60" y1="55" x2="60" y2="98" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="45" y1="98" x2="75" y2="98" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="52" y1="110" x2="68" y2="110" stroke="#111111" stroke-width="4"/&gt;
+  &lt;line x1="60" y1="110" x2="60" y2="165" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="15" y="135" font-family="sans-serif" font-size="13" fill="#111111"&gt;Vᵢₙ = 15 V&lt;/text&gt;
+
+  &lt;!-- Zener diode in reverse bias at x=240 --&gt;
+  &lt;circle cx="240" cy="55" r="3" fill="#111111"/&gt;
+  &lt;circle cx="240" cy="165" r="3" fill="#111111"/&gt;
+  &lt;line x1="240" y1="55" x2="240" y2="98" stroke="#111111" stroke-width="2"/&gt;
+  &lt;!-- Zener cathode bar with wings --&gt;
+  &lt;polyline points="222,92 227,98 253,98 258,104" fill="none" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;!-- Diode triangle pointing up --&gt;
+  &lt;polygon points="240,98 227,122 253,122" fill="#111111" stroke="#111111" stroke-width="1.5"/&gt;
+  &lt;line x1="240" y1="122" x2="240" y2="165" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="180" y="116" font-family="sans-serif" font-size="13" fill="#111111"&gt;V_Z = 5 V&lt;/text&gt;
+
+  &lt;!-- Load Resistor RL = 500 ohm at x=340 --&gt;
+  &lt;line x1="340" y1="55" x2="340" y2="80" stroke="#111111" stroke-width="2"/&gt;
+  &lt;polyline points="340,80 352,86 328,96 352,106 328,116 352,126 328,136 340,142" fill="none" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="340" y1="142" x2="340" y2="165" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="355" y="115" font-family="sans-serif" font-size="13" fill="#111111"&gt;R_L = 500 Ω&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;চিত্রে প্রদর্শিত জেনার ডায়োড ভোল্টেজ রেগুলেটর বর্তনীটিতে অনিয়ন্ত্রিত DC ইনপুট বিভব \(V_{\text{in}} = 15\text{ V}\), শ্রেণি রোধ \(R_s = 250\,\Omega\), লোড রোধ \(R_L = 500\,\Omega\) এবং জেনার ব্রেকডাউন বিভব \(V_Z = 5\text{ V}\)। জেনার ডায়োডের মধ্য দিয়ে প্রবাহিত তড়িৎপ্রবাহের মান কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Input voltage: \(V_{\text{in}} = 15\text{ V}\).&lt;br/&gt;Series resistance: \(R_s = 250\,\Omega\).&lt;br/&gt;Load resistance: \(R_L = 500\,\Omega\).&lt;br/&gt;Zener breakdown voltage: \(V_Z = 5\text{ V}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The Zener diode is ideal in breakdown (zero dynamic resistance), so once reverse-biased beyond \(V_Z\), it maintains a constant voltage \(V_Z = 5\text{ V}\) across the parallel load \(R_L\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;First check whether the Zener diode is in breakdown: the open-circuit voltage across \(R_L\) (if the Zener were absent) is:&lt;br/&gt;\[V_{\text{oc}} = V_{\text{in}} \frac{R_L}{R_s + R_L}\]&lt;br/&gt;Since \(V_{\text{oc}} &amp;gt; V_Z\), the Zener conducts in breakdown and regulates the load voltage at \(V_L = V_Z\).&lt;br/&gt;By Ohm's law and Kirchhoff's Current Law (KCL) at the upper node:&lt;br/&gt;\[I_s = \frac{V_{\text{in}} - V_Z}{R_s}, \quad I_L = \frac{V_Z}{R_L}, \quad I_Z = I_s - I_L\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Verify breakdown:&lt;br/&gt;\[V_{\text{oc}} = 15 \times \frac{500}{250 + 500} = 10\text{ V} &amp;gt; 5\text{ V}\]&lt;br/&gt;So the Zener diode is in breakdown.&lt;br/&gt;Current through the series resistor \(R_s\):&lt;br/&gt;\[I_s = \frac{15\text{ V} - 5\text{ V}}{250\,\Omega} = \frac{10}{250}\text{ A} = 0.04\text{ A} = 40\text{ mA}\]&lt;br/&gt;Current through the load resistor \(R_L\):&lt;br/&gt;\[I_L = \frac{5\text{ V}}{500\,\Omega} = 0.01\text{ A} = 10\text{ mA}\]&lt;br/&gt;Current through the Zener diode:&lt;br/&gt;\[I_Z = I_s - I_L = 40\text{ mA} - 10\text{ mA} = 30\text{ mA}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All currents are positive and \(I_Z + I_L = 30\text{ mA} + 10\text{ mA} = 40\text{ mA} = I_s\), satisfying KCL. The current flowing through the Zener diode is \(30\text{ mA}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;ইনপুট বিভব: \(V_{\text{in}} = 15\text{ V}\)।&lt;br/&gt;শ্রেণি রোধ: \(R_s = 250\,\Omega\)।&lt;br/&gt;লোড রোধ: \(R_L = 500\,\Omega\)।&lt;br/&gt;জেনার ব্রেকডাউন বিভব: \(V_Z = 5\text{ V}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ব্রেকডাউন অবস্থায় জেনার ডায়োডটি আদর্শ (শূন্য গতীয় রোধ), তাই \(V_Z\)-এর বেশি বিপরীত বায়াসে এটি সমান্তরাল লোড \(R_L\)-এর দুই প্রান্তে একটি স্থির বিভব \(V_Z = 5\text{ V}\) বজায় রাখে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;প্রথমে যাচাই করতে হবে জেনার ডায়োডটি ব্রেকডাউনে আছে কি না: জেনার না থাকলে \(R_L\)-এর দুই প্রান্তে মুক্ত-বর্তনী বিভব হতো:&lt;br/&gt;\[V_{\text{oc}} = V_{\text{in}} \frac{R_L}{R_s + R_L}\]&lt;br/&gt;যেহেতু \(V_{\text{oc}} &amp;gt; V_Z\), জেনারটি ব্রেকডাউন অবস্থায় পরিবহণ করে এবং লোড বিভবকে \(V_L = V_Z\)-এ স্থির রাখে।&lt;br/&gt;ওহমের সূত্র এবং উপরের সংযোগবিন্দুতে কার্শফের প্রবাহ সূত্র (KCL) অনুসারে:&lt;br/&gt;\[I_s = \frac{V_{\text{in}} - V_Z}{R_s}, \quad I_L = \frac{V_Z}{R_L}, \quad I_Z = I_s - I_L\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;ব্রেকডাউন যাচাই:&lt;br/&gt;\[V_{\text{oc}} = 15 \times \frac{500}{250 + 500} = 10\text{ V} &amp;gt; 5\text{ V}\]&lt;br/&gt;সুতরাং জেনার ডায়োডটি ব্রেকডাউন অবস্থায় রয়েছে।&lt;br/&gt;শ্রেণি রোধ \(R_s\)-এর মধ্য দিয়ে প্রবাহ:&lt;br/&gt;\[I_s = \frac{15\text{ V} - 5\text{ V}}{250\,\Omega} = \frac{10}{250}\text{ A} = 0.04\text{ A} = 40\text{ mA}\]&lt;br/&gt;লোড রোধ \(R_L\)-এর মধ্য দিয়ে প্রবাহ:&lt;br/&gt;\[I_L = \frac{5\text{ V}}{500\,\Omega} = 0.01\text{ A} = 10\text{ mA}\]&lt;br/&gt;জেনার ডায়োডের মধ্য দিয়ে প্রবাহ:&lt;br/&gt;\[I_Z = I_s - I_L = 40\text{ mA} - 10\text{ mA} = 30\text{ mA}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;সব প্রবাহ ধনাত্মক এবং \(I_Z + I_L = 30\text{ mA} + 10\text{ mA} = 40\text{ mA} = I_s\), যা কার্শফের প্রবাহ সূত্রকে সিদ্ধ করে। জেনার ডায়োডের মধ্য দিয়ে প্রবাহিত তড়িৎপ্রবাহ হলো \(30\text{ mA}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\text{ mA}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(40\text{ mA}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(20\text{ mA}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(30\text{ mA}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:electronic-devices</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_EXPERIMENTALSKILLS_Q11 - Match physics experiments with physical quantities</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the physics experiment in List I with the corresponding physical quantity or phenomenon primarily determined in List II:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List I (Experiment)&lt;/th&gt;
+      &lt;th&gt;List II (Quantity / Phenomenon)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) Resonance tube method&lt;/td&gt;
+      &lt;td&gt;(1) Refractive index of a glass slab using real and apparent depth&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) Half-deflection method&lt;/td&gt;
+      &lt;td&gt;(2) Surface tension of water&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) Travelling microscope method&lt;/td&gt;
+      &lt;td&gt;(3) Speed of sound in air at room temperature&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) Capillary rise method&lt;/td&gt;
+      &lt;td&gt;(4) Resistance and figure of merit of a galvanometer&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;তালিকা I-এর পদার্থবিজ্ঞানের পরীক্ষাগুলির সাথে তালিকা II-এ প্রদত্ত সংশ্লিষ্ট ভৌত রাশি বা ঘটনাটি সঠিকভাবে মেলাও:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;তালিকা I (পরীক্ষা)&lt;/th&gt;
+      &lt;th&gt;তালিকা II (রাশি / ঘটনা)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) অনুনাদ নল (Resonance tube) পদ্ধতি&lt;/td&gt;
+      &lt;td&gt;(1) প্রকৃত ও আপাত গভীরতা ব্যবহার করে কাচের স্ল্যাবের প্রতিসরাঙ্ক&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) অর্ধ-বিক্ষেপ (Half-deflection) পদ্ধতি&lt;/td&gt;
+      &lt;td&gt;(2) জলের পৃষ্ঠটান&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) চলমান অণুবীক্ষণ যন্ত্র (Travelling microscope) পদ্ধতি&lt;/td&gt;
+      &lt;td&gt;(3) ঘরের তাপমাত্রায় বায়ুতে শব্দের বেগ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) কৈশিক উন্নতি (Capillary rise) পদ্ধতি&lt;/td&gt;
+      &lt;td&gt;(4) গ্যালভানোমিটারের রোধ এবং অঙ্কগুণাঙ্ক (figure of merit)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each standard laboratory experiment in physics is designed to measure a specific physical property using a characteristic apparatus and governing relation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Experiment&lt;/strong&gt;&lt;br/&gt;The resonance tube experiment uses standing sound waves in a closed air column of adjustable length to locate the first and second resonance lengths \(l_1\) and \(l_2\) for a tuning fork of known frequency \(f\), thereby determining the speed of sound in air as \(v = 2f(l_2 - l_1)\).&lt;br/&gt;The half-deflection method uses a high series resistance \(R\) and a parallel shunt \(S\) to reduce a galvanometer's deflection to half, determining the galvanometer's internal resistance \(G = \frac{RS}{R - S}\) and its figure of merit \(k\).&lt;br/&gt;The travelling microscope method measures the vertical shift in focus when a glass slab is placed over a mark, yielding the real and apparent depths to determine the refractive index \(\mu = \frac{\text{real depth}}{\text{apparent depth}}\).&lt;br/&gt;The capillary rise method measures the height \(h\) to which water rises in a narrow capillary tube of radius \(r\), determining the surface tension of water via \(T = \frac{r h \rho g}{2\cos\theta}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Combining these physical pairings gives P–3, Q–4, R–1, S–2.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: ধারণাগত নীতি&lt;/strong&gt;&lt;br/&gt;পদার্থবিজ্ঞানের প্রতিটি প্রচলিত পরীক্ষাগার পরীক্ষা একটি নির্দিষ্ট যন্ত্রপাতি ও গাণিতিক সম্পর্কের মাধ্যমে একটি বিশেষ ভৌত ধর্ম পরিমাপের জন্য নির্ধারিত।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: প্রতিটি পরীক্ষার মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;অনুনাদ নল পরীক্ষাটি পরিবর্তনশীল দৈর্ঘ্যের একটি বদ্ধ বায়ুস্তম্ভে স্থির শব্দতরঙ্গ ব্যবহার করে জানা কম্পাঙ্ক \(f\)-এর সুরশলাকার জন্য প্রথম ও দ্বিতীয় অনুনাদ দৈর্ঘ্য \(l_1\) ও \(l_2\) নির্ণয় করে, যার মাধ্যমে বায়ুতে শব্দের বেগ \(v = 2f(l_2 - l_1)\) নির্ণীত হয়।&lt;br/&gt;অর্ধ-বিক্ষেপ পদ্ধতিতে একটি উচ্চ শ্রেণি রোধ \(R\) এবং একটি সমান্তরাল শান্ট \(S\) ব্যবহার করে গ্যালভানোমিটারের বিক্ষেপ অর্ধেক করা হয়, যার মাধ্যমে গ্যালভানোমিটারের অভ্যন্তরীণ রোধ \(G = \frac{RS}{R - S}\) এবং অঙ্কগুণাঙ্ক \(k\) নির্ণয় করা হয়।&lt;br/&gt;চলমান অণুবীক্ষণ যন্ত্র পদ্ধতিতে একটি দাগের ওপর কাচের স্ল্যাব রাখলে ফোকাসের উল্লম্ব সরণ পরিমাপ করে প্রকৃত ও আপাত গভীরতা থেকে প্রতিসরাঙ্ক \(\mu = \frac{\text{প্রকৃত গভীরতা}}{\text{আপাত গভীরতা}}\) নির্ণয় করা হয়।&lt;br/&gt;কৈশিক উন্নতি পদ্ধতিতে \(r\) ব্যাসার্ধের একটি সরু কৈশিক নলে জল কত উচ্চতা \(h\) পর্যন্ত ওঠে তা মেপে \(T = \frac{r h \rho g}{2\cos\theta}\) সূত্রের সাহায্যে জলের পৃষ্ঠটান নির্ণয় করা হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;এই ভৌত সম্পর্কগুলি একত্রিত করলে সঠিক মিল হয় P–3, Q–4, R–1, S–2।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–1, Q–4, R–3, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–3, Q–4, R–1, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–2, R–1, S–4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–4, Q–3, R–2, S–1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

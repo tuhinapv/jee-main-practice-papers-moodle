@@ -1,0 +1,300 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECA_Q01 - Definite integral involving exponential and trigonometric terms</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[I = \int_{0}^{\pi/4} e^{2x} \left( \frac{1 + \sin 2x}{\cos^2 x} \right) dx\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{0}^{\pi/4} e^{2x} \left( \frac{1 + \sin 2x}{\cos^2 x} \right) dx\) over the interval \(\left[0, \frac{\pi}{4}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left[0, \frac{\pi}{4}\right]\), \(\cos x &amp;gt; 0\), so the integrand is continuous and well-defined everywhere on the domain of integration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Trigonometric identities: \(\sin 2x = 2\sin x \cos x\) and \(\frac{1}{\cos^2 x} = \sec^2 x\).&lt;br/&gt;2. Integration by parts identity: \(\int e^{kx}\left(k f(x) + f'(x)\right)dx = e^{kx} f(x) + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the trigonometric factor inside the integrand:&lt;br/&gt;\[\frac{1 + \sin 2x}{\cos^2 x} = \frac{1}{\cos^2 x} + \frac{2\sin x \cos x}{\cos^2 x} = \sec^2 x + 2\tan x\]&lt;br/&gt;Thus, the integral becomes:&lt;br/&gt;\[I = \int_{0}^{\pi/4} e^{2x} (2\tan x + \sec^2 x)\,dx\]&lt;br/&gt;Let \(f(x) = \tan x\). Then \(f'(x) = \sec^2 x\), and with \(k = 2\), the integrand matches \(e^{2x}(2f(x) + f'(x))\). Therefore:&lt;br/&gt;\[I = \left[ e^{2x} \tan x \right]_{0}^{\pi/4}\]&lt;br/&gt;Evaluating at the limits:&lt;br/&gt;\[I = e^{2(\pi/4)} \tan\left(\frac{\pi}{4}\right) - e^{0} \tan(0) = e^{\pi/2}(1) - 1(0) = e^{\pi/2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(e^{2x}\tan x\) gives \(2e^{2x}\tan x + e^{2x}\sec^2 x = e^{2x}(2\tan x + \sec^2 x)\), confirming the antiderivative. The value of the definite integral is \(e^{\pi/2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(e^{\pi/2} - 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(e^{\pi/2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{2}e^{\pi/2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2e^{\pi/2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECA_Q02 - Parity and differentiability of integral of odd function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a continuous odd function, and define \(g(x) = \int_{0}^{x} f(t)\,dt\) for all \(x \in \mathbb{R}\). Which of the following statements is always true regarding \(g(x)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;By the First Fundamental Theorem of Calculus, if \(f\) is continuous on \(\mathbb{R}\), then the accumulation function \(g(x) = \int_{0}^{x} f(t)\,dt\) is differentiable everywhere on \(\mathbb{R}\) with \(g'(x) = f(x)\). Additionally, a function \(g\) is even if \(g(-x) = g(x)\) for all \(x \in \mathbb{R}\), and odd if \(g(-x) = -g(x)\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Since \(f\) is an odd function, \(f(-t) = -f(t)\) for all \(t \in \mathbb{R}\). To test the parity of \(g\), evaluate \(g(-x)\):&lt;br/&gt;\[g(-x) = \int_{0}^{-x} f(t)\,dt\]&lt;br/&gt;Substituting \(t = -u\) so that \(dt = -du\) and the limits change from \(0\) to \(x\):&lt;br/&gt;\[g(-x) = \int_{0}^{x} f(-u)(-du) = \int_{0}^{x} (-f(u))(-du) = \int_{0}^{x} f(u)\,du = g(x)\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Because \(g(-x) = g(x)\) for all \(x \in \mathbb{R}\), \(g(x)\) is an even function. Furthermore, because \(f\) is continuous everywhere on \(\mathbb{R}\), \(g'(x) = f(x)\) exists for every \(x \in \mathbb{R}\), including \(x = 0\) where \(g'(0) = f(0) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(g(x)\) is an even function and is differentiable everywhere on \(\mathbb{R}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an even function and is differentiable everywhere on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an odd function and is differentiable everywhere on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an even function, but need not be differentiable at \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an odd function, and \(g'(0)\) need not exist.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECB_Q03 - Definite integral using symmetry and substitution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\). If \(I = \frac{\pi^2}{k}\), find the value of \(k\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x}\,dx = \frac{\pi^2}{k}\) and need to determine the value of \(k\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On \(\left(0, \frac{\pi}{2}\right)\), \(\sin x &amp;gt; 0\) and \(\cos x &amp;gt; 0\), and \(\sin^4 x + \cos^4 x &amp;gt; 0\) on the entire closed interval \(\left[0, \frac{\pi}{2}\right]\). Hence the integrand is continuous and non-negative on \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definite integral symmetry property: \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\).&lt;br/&gt;2. Complementary angle identities: \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\) and \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\).&lt;br/&gt;3. Standard integral: \(\int \frac{du}{u^2 + 1} = \tan^{-1}(u) + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the symmetry property \(x \to \frac{\pi}{2} - x\):&lt;br/&gt;\[I = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right) \cos x \sin x}{\cos^4 x + \sin^4 x}\,dx\]&lt;br/&gt;Adding this expression to the original integral \(I\):&lt;br/&gt;\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\]&lt;br/&gt;Divide both the numerator and the denominator by \(\cos^4 x\):&lt;br/&gt;\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\tan x \sec^2 x}{\tan^4 x + 1}\,dx\]&lt;br/&gt;Let \(u = \tan^2 x\), so that \(du = 2\tan x \sec^2 x\,dx\), or \(\tan x \sec^2 x\,dx = \frac{1}{2}du\). As \(x\) varies from \(0\) to \(\frac{\pi}{2}\), \(u\) varies from \(0\) to \(\infty\):&lt;br/&gt;\[2I = \frac{\pi}{4} \int_{0}^{\infty} \frac{du}{u^2 + 1} = \frac{\pi}{4} \left[ \tan^{-1} u \right]_{0}^{\infty} = \frac{\pi}{4} \left(\frac{\pi}{2} - 0\right) = \frac{\pi^2}{8}\]&lt;br/&gt;Dividing both sides by \(2\):&lt;br/&gt;\[I = \frac{\pi^2}{16}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Comparing \(I = \frac{\pi^2}{16}\) with \(I = \frac{\pi^2}{k}\), we obtain \(k = 16\). Since the integrand is positive on \((0, \pi/2)\), \(I &amp;gt; 0\), which matches \(k = 16 &amp;gt; 0\). The final answer is \(16\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_SECA_Q04 - First-order linear differential equation solution curve</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \((1 + x^2)\frac{dy}{dx} + y = e^{\tan^{-1} x}\) satisfying \(y(0) = 1\). Then the value of \(y(1)\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the differential equation \((1 + x^2)\frac{dy}{dx} + y = e^{\tan^{-1} x}\) with the initial condition \(y(0) = 1\), and we need to find \(y(1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 &amp;gt; 0\) for all \(x \in \mathbb{R}\), we can divide the equation by \(1 + x^2\) across the entire real line. Here \(\tan^{-1} x\) denotes the principal inverse tangent function taking values in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a first-order linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is given by \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing by \(1 + x^2\):&lt;br/&gt;\[\frac{dy}{dx} + \frac{1}{1 + x^2}y = \frac{e^{\tan^{-1} x}}{1 + x^2}\]&lt;br/&gt;Here \(P(x) = \frac{1}{1 + x^2}\) and \(Q(x) = \frac{e^{\tan^{-1} x}}{1 + x^2}\). The integrating factor is:&lt;br/&gt;\[\text{IF} = e^{\int \frac{1}{1 + x^2}\,dx} = e^{\tan^{-1} x}\]&lt;br/&gt;Multiplying the equation by the integrating factor and integrating:&lt;br/&gt;\[y e^{\tan^{-1} x} = \int \frac{e^{2\tan^{-1} x}}{1 + x^2}\,dx + C\]&lt;br/&gt;Substitute \(u = \tan^{-1} x\), so \(du = \frac{dx}{1 + x^2}\):&lt;br/&gt;\[y e^{\tan^{-1} x} = \int e^{2u}\,du + C = \frac{1}{2}e^{2\tan^{-1} x} + C\]&lt;br/&gt;Applying the initial condition \(y(0) = 1\) (with \(\tan^{-1}(0) = 0\)):&lt;br/&gt;\[1 \cdot e^0 = \frac{1}{2}e^0 + C \implies 1 = \frac{1}{2} + C \implies C = \frac{1}{2}\]&lt;br/&gt;Thus, the particular solution is:&lt;br/&gt;\[y(x) = \frac{1}{2}e^{\tan^{-1} x} + \frac{1}{2}e^{-\tan^{-1} x} = \frac{e^{\tan^{-1} x} + e^{-\tan^{-1} x}}{2}\]&lt;br/&gt;Evaluating at \(x = 1\) (where \(\tan^{-1}(1) = \frac{\pi}{4}\)):&lt;br/&gt;\[y(1) = \frac{e^{\pi/4} + e^{-\pi/4}}{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), \(y(0) = \frac{e^0 + e^0}{2} = 1\), and differentiating gives \(y'(x) = \frac{e^{\tan^{-1}x} - e^{-\tan^{-1}x}}{2(1+x^2)}\), so \((1+x^2)y'(x) + y(x) = e^{\tan^{-1}x}\). Hence, \(y(1) = \frac{e^{\pi/4} + e^{-\pi/4}}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{e^{\pi/4} - e^{-\pi/4}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(e^{\pi/4} + e^{-\pi/4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{e^{\pi/4} + e^{-\pi/4}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{e^{\pi/2} + 1}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-9-differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECA_Q05 - Distance between orthocentre and circumcentre of triangle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The vertices of a triangle are \(A(0, 0)\), \(B(6, 0)\), and \(C(2, 4)\). If \(H\) is the orthocentre and \(O\) is the circumcentre of \(\triangle ABC\), then the distance \(OH\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The vertices of \(\triangle ABC\) are \(A(0, 0)\), \(B(6, 0)\), and \(C(2, 4)\). \(H\) is the orthocentre and \(O\) is the circumcentre.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use standard Cartesian coordinates in the Euclidean plane. The orthocentre is the intersection of the altitudes, and the circumcentre is the intersection of the perpendicular bisectors of the sides.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Slope of a line through \((x_1, y_1)\) and \((x_2, y_2)\) is \(m = \frac{y_2 - y_1}{x_2 - x_1}\).&lt;br/&gt;2. Two non-vertical lines with slopes \(m_1\) and \(m_2\) are perpendicular if \(m_1 m_2 = -1\).&lt;br/&gt;3. Distance formula: \(d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the orthocentre \(H\):&lt;br/&gt;Since \(AB\) lies on the \(x\)-axis (\(y = 0\)), the altitude from \(C(2, 4)\) to \(AB\) is the vertical line \(x = 2\).&lt;br/&gt;The slope of \(AC\) is \(\frac{4 - 0}{2 - 0} = 2\), so the altitude from \(B(6, 0)\) to \(AC\) has slope \(-\frac{1}{2}\) and equation:&lt;br/&gt;\[y - 0 = -\frac{1}{2}(x - 6)\]&lt;br/&gt;Substituting \(x = 2\) gives \(y = -\frac{1}{2}(2 - 6) = 2\). Thus, \(H = (2, 2)\).&lt;br/&gt;&lt;br/&gt;Next, find the circumcentre \(O\):&lt;br/&gt;The midpoint of \(AB\) is \((3, 0)\), so the perpendicular bisector of \(AB\) is \(x = 3\).&lt;br/&gt;The midpoint of \(AC\) is \((1, 2)\), and the slope of the perpendicular bisector of \(AC\) is \(-\frac{1}{2}\), giving the equation:&lt;br/&gt;\[y - 2 = -\frac{1}{2}(x - 1)\]&lt;br/&gt;Substituting \(x = 3\) gives \(y = 2 - \frac{1}{2}(3 - 1) = 1\). Thus, \(O = (3, 1)\).&lt;br/&gt;&lt;br/&gt;Finally, calculate the distance \(OH\):&lt;br/&gt;\[OH = \sqrt{(3 - 2)^2 + (1 - 2)^2} = \sqrt{1 + 1} = \sqrt{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a check via the Euler line, the centroid \(G\) is \(\left(\frac{0+6+2}{3}, \frac{0+0+4}{3}\right) = \left(\frac{8}{3}, \frac{4}{3}\right)\), which equals \(\frac{H + 2O}{3} = \left(\frac{2+6}{3}, \frac{2+2}{3}\right) = \left(\frac{8}{3}, \frac{4}{3}\right)\). Thus \(O\), \(G\), and \(H\) are collinear in the correct ratio, and \(OH = \sqrt{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\sqrt{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECA_Q06 - Area of focal triangle of a hyperbola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point on the hyperbola \(\frac{x^2}{4} - \frac{y^2}{5} = 1\) in the first quadrant, and let \(S_1\) and \(S_2\) be its foci. If \(\angle S_1 P S_2 = 60^\circ\), then the area of \(\triangle S_1 P S_2\) (in square units) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The hyperbola is \(\frac{x^2}{4} - \frac{y^2}{5} = 1\), point \(P\) lies on it in the first quadrant, \(S_1\) and \(S_2\) are the foci, and \(\angle S_1 P S_2 = 60^\circ\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(S_1\) be the focus on the negative \(x\)-axis and \(S_2\) be the focus on the positive \(x\)-axis. Since \(P\) is in the first quadrant, it lies on the right branch of the hyperbola, so \(PS_1 &amp;gt; PS_2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), the focal distance parameter is \(c = \sqrt{a^2 + b^2}\), and the distance between the foci is \(S_1 S_2 = 2c\).&lt;br/&gt;2. Definition of hyperbola: \(|PS_1 - PS_2| = 2a\).&lt;br/&gt;3. Law of Cosines: \(S_1 S_2^2 = PS_1^2 + PS_2^2 - 2(PS_1)(PS_2)\cos(\angle S_1 P S_2)\).&lt;br/&gt;4. Area of triangle: \(\Delta = \frac{1}{2}(PS_1)(PS_2)\sin(\angle S_1 P S_2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the equation \(\frac{x^2}{4} - \frac{y^2}{5} = 1\), we have \(a^2 = 4\) (\(a = 2\)) and \(b^2 = 5\).&lt;br/&gt;Thus, \(c = \sqrt{4 + 5} = 3\), so \(S_1 S_2 = 2c = 6\).&lt;br/&gt;Since \(P\) is on the right branch, \(PS_1 - PS_2 = 2a = 4\).&lt;br/&gt;Applying the Law of Cosines to \(\triangle S_1 P S_2\):&lt;br/&gt;\[6^2 = PS_1^2 + PS_2^2 - 2(PS_1)(PS_2)\cos 60^\circ\]&lt;br/&gt;\[36 = (PS_1 - PS_2)^2 + 2(PS_1)(PS_2) - (PS_1)(PS_2)\]&lt;br/&gt;\[36 = 4^2 + (PS_1)(PS_2) \implies (PS_1)(PS_2) = 36 - 16 = 20\]&lt;br/&gt;Therefore, the area of \(\triangle S_1 P S_2\) is:&lt;br/&gt;\text{Area} = \(\frac{1}{2}(PS_1)(PS_2)\sin 60^\circ = \frac{1}{2}(20)\left(\frac{\sqrt{3}}{2}\right) = 5\sqrt{3}\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the standard focal triangle area formula for a hyperbola, \(\Delta = b^2 \cot\left(\frac{\theta}{2}\right) = 5 \cot 30^\circ = 5\sqrt{3}\), which confirms the result. The area of \(\triangle S_1 P S_2\) is \(5\sqrt{3}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECB_Q07 - Shortest distance between parabola and circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the shortest distance between the parabola \(y^2 = 8x\) and the circle \((x - 10)^2 + y^2 = 9\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the parabola \(y^2 = 8x\) and the circle \((x - 10)^2 + y^2 = 9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The shortest distance between a curve and a circle (when the curve does not intersect the circle or enclose its centre) occurs along the common normal passing through the centre of the circle, and equals the minimum distance from the centre to the curve minus the radius of the circle.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The circle \((x - h)^2 + (y - k)^2 = r^2\) has centre \((h, k)\) and radius \(r\).&lt;br/&gt;2. Distance between \((x_1, y_1)\) and \((x_2, y_2)\) is \(\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The circle \((x - 10)^2 + y^2 = 9\) has centre \(C(10, 0)\) and radius \(r = 3\).&lt;br/&gt;Let \(P(x, y)\) be any point on the parabola \(y^2 = 8x\), where \(x \ge 0\). The squared distance from \(C(10, 0)\) to \(P(x, y)\) is:&lt;br/&gt;\[CP^2 = (x - 10)^2 + y^2 = (x - 10)^2 + 8x\]&lt;br/&gt;Expanding and completing the square:&lt;br/&gt;\[CP^2 = x^2 - 20x + 100 + 8x = x^2 - 12x + 100 = (x - 6)^2 + 64\]&lt;br/&gt;Since \((x - 6)^2 \ge 0\) and \(x = 6 \ge 0\) is a valid \(x\)-coordinate on the parabola, the minimum value of \(CP^2\) is \(64\), which gives \(CP_{\min} = \sqrt{64} = 8\).&lt;br/&gt;Because \(CP_{\min} = 8 &amp;gt; r = 3\), the parabola lies completely outside the circle. Thus, the shortest distance between the parabola and the circle is:&lt;br/&gt;\[d = CP_{\min} - r = 8 - 3 = 5\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 6\), \(y = \pm 4\sqrt{3}\). The normal to \(y^2 = 8x\) at \((2t^2, 4t)\) is \(y + tx = 4t + 2t^3\); passing through \((10, 0)\) gives \(10t = 4t + 2t^3\), so \(t = 0\) (distance \(10\)) or \(t = \pm\sqrt{3}\) (point \((6, \pm 4\sqrt{3})\), distance \(8\)). Subtracting the radius \(3\) yields \(5\). The final answer is \(5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_SECA_Q08 - Shortest distance between two skew lines with parameter</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the shortest distance between the lines \(\frac{x - 1}{2} = \frac{y - 2}{3} = \frac{z - 3}{\lambda}\) and \(\frac{x - 2}{1} = \frac{y - 4}{4} = \frac{z - 5}{5}\) is \(\frac{1}{\sqrt{3}}\), then the sum of all possible values of \(\lambda\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two lines \(L_1 : \frac{x - 1}{2} = \frac{y - 2}{3} = \frac{z - 3}{\lambda}\) and \(L_2 : \frac{x - 2}{1} = \frac{y - 4}{4} = \frac{z - 5}{5}\), with shortest distance \(d = \frac{1}{\sqrt{3}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The lines pass through \(\vec{a}_1 = (1, 2, 3)\) and \(\vec{a}_2 = (2, 4, 5)\) with direction vectors \(\vec{b}_1 = (2, 3, \lambda)\) and \(\vec{b}_2 = (1, 4, 5)\), respectively.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_1 + t\vec{b}_1\) and \(\vec{r} = \vec{a}_2 + s\vec{b}_2\) is:&lt;br/&gt;\[d = \frac{\left| (\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) \right|}{|\vec{b}_1 \times \vec{b}_2|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{a}_2 - \vec{a}_1 = (2 - 1, 4 - 2, 5 - 3) = (1, 2, 2)\).&lt;br/&gt;Compute the cross product \(\vec{b}_1 \times \vec{b}_2\):&lt;br/&gt;\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; 3 &amp;amp; \lambda \\ 1 &amp;amp; 4 &amp;amp; 5 \end{vmatrix} = (15 - 4\lambda)\hat{i} + (\lambda - 10)\hat{j} + 5\hat{k}\]&lt;br/&gt;The scalar triple product is:&lt;br/&gt;\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = 1(15 - 4\lambda) + 2(\lambda - 10) + 2(5) = 5 - 2\lambda\]&lt;br/&gt;The squared magnitude of \(\vec{b}_1 \times \vec{b}_2\) is:&lt;br/&gt;\[|\vec{b}_1 \times \vec{b}_2|^2 = (15 - 4\lambda)^2 + (\lambda - 10)^2 + 25 = 17\lambda^2 - 140\lambda + 350\]&lt;br/&gt;Using \(d^2 = \frac{1}{3}\):&lt;br/&gt;\[\frac{(5 - 2\lambda)^2}{17\lambda^2 - 140\lambda + 350} = \frac{1}{3}\]&lt;br/&gt;\[3(4\lambda^2 - 20\lambda + 25) = 17\lambda^2 - 140\lambda + 350\]&lt;br/&gt;\[12\lambda^2 - 60\lambda + 75 = 17\lambda^2 - 140\lambda + 350\]&lt;br/&gt;\[5\lambda^2 - 80\lambda + 275 = 0 \implies \lambda^2 - 16\lambda + 55 = 0\]&lt;br/&gt;Factoring gives \((\lambda - 5)(\lambda - 11) = 0\), so \(\lambda = 5\) or \(\lambda = 11\).&lt;br/&gt;The sum of all possible values of \(\lambda\) is \(5 + 11 = 16\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(\lambda = 5\): \(|5 - 10| = 5\) and \(|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-5)^2 + (-5)^2 + 5^2} = 5\sqrt{3}\), giving \(d = \frac{5}{5\sqrt{3}} = \frac{1}{\sqrt{3}}\). For \(\lambda = 11\): \(|5 - 22| = 17\) and \(|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-29)^2 + 1^2 + 5^2} = \sqrt{867} = 17\sqrt{3}\), giving \(d = \frac{1}{\sqrt{3}}\). Thus the sum is \(16\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(16\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(14\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(11\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-11-three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_SECA_Q09 - Dot and cross product magnitude relation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors such that \(|\vec{a} + 2\vec{b}| = \sqrt{7}\). Then the value of \(|2\vec{a} \times \vec{b}|^2 + |\vec{a} - \vec{b}|^2\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given that \(\vec{a}\) and \(\vec{b}\) are unit vectors, so \(|\vec{a}| = |\vec{b}| = 1\), and \(|\vec{a} + 2\vec{b}| = \sqrt{7}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\theta \in [0, \pi]\) be the angle between \(\vec{a}\) and \(\vec{b}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 + 2(\vec{u} \cdot \vec{v})\).&lt;br/&gt;2. \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;3. \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\) and \(\sin^2\theta + \cos^2\theta = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Squaring \(|\vec{a} + 2\vec{b}| = \sqrt{7}\):&lt;br/&gt;\[|\vec{a}|^2 + 4|\vec{b}|^2 + 4(\vec{a} \cdot \vec{b}) = 7\]&lt;br/&gt;\[1 + 4(1) + 4\cos\theta = 7 \implies 4\cos\theta = 2 \implies \cos\theta = \frac{1}{2}\]&lt;br/&gt;Since \(\sin^2\theta = 1 - \cos^2\theta = 1 - \frac{1}{4} = \frac{3}{4}\), we have:&lt;br/&gt;\[|2\vec{a} \times \vec{b}|^2 = 4|\vec{a} \times \vec{b}|^2 = 4(1)^2(1)^2\sin^2\theta = 4 \cdot \frac{3}{4} = 3\]&lt;br/&gt;Next, compute \(|\vec{a} - \vec{b}|^2\):&lt;br/&gt;\[|\vec{a} - \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 - 2(\vec{a} \cdot \vec{b}) = 1 + 1 - 2\left(\frac{1}{2}\right) = 1\]&lt;br/&gt;Adding the two terms:&lt;br/&gt;\[|2\vec{a} \times \vec{b}|^2 + |\vec{a} - \vec{b}|^2 = 3 + 1 = 4\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(\theta = \frac{\pi}{3}\), \(\vec{a}\) and \(\vec{b}\) form an equilateral triangle with \(\vec{a} - \vec{b}\), confirming \(|\vec{a} - \vec{b}| = 1\). The total value is \(4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-12-vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECA_Q10 - Finding missing observations from mean and variance</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of \(6\) observations are \(5\) and \(8\), respectively. If four of the observations are \(2, 3, 6, 9\), and the remaining two observations are \(a\) and \(b\) (with \(a &amp;gt; b\)), then the value of \(a^2 - b^2\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of observations \(n = 6\), mean \(\bar{x} = 5\), variance \(\sigma^2 = 8\). Four observations are \(2, 3, 6, 9\), and the other two are \(a\) and \(b\) with \(a &amp;gt; b\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Variance is computed using the standard population variance formula for ungrouped data, \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - \bar{x}^2\). Since \(a &amp;gt; b\), \(a - b &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Mean: \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\).&lt;br/&gt;2. Variance: \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - \bar{x}^2\).&lt;br/&gt;3. Algebraic identity: \((a - b)^2 = 2(a^2 + b^2) - (a + b)^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the mean formula:&lt;br/&gt;\[\frac{2 + 3 + 6 + 9 + a + b}{6} = 5 \implies 20 + a + b = 30 \implies a + b = 10\]&lt;br/&gt;Using the variance formula:&lt;br/&gt;\[\frac{2^2 + 3^2 + 6^2 + 9^2 + a^2 + b^2}{6} - 5^2 = 8\]&lt;br/&gt;\[\frac{4 + 9 + 36 + 81 + a^2 + b^2}{6} = 33 \implies 130 + a^2 + b^2 = 198 \implies a^2 + b^2 = 68\]&lt;br/&gt;Now find \(a - b\):&lt;br/&gt;\[(a - b)^2 = 2(a^2 + b^2) - (a + b)^2 = 2(68) - 10^2 = 136 - 100 = 36\]&lt;br/&gt;Since \(a &amp;gt; b\), \(a - b = 6\). Therefore:&lt;br/&gt;\[a^2 - b^2 = (a + b)(a - b) = 10 \times 6 = 60\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(a + b = 10\) and \(a - b = 6\) gives \(a = 8, b = 2\). For \(\{2, 3, 6, 9, 8, 2\}\), the mean is \(30/6 = 5\) and the variance is \(198/6 - 25 = 8\). Thus, \(a^2 - b^2 = 60\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(40\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(48\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(64\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(60\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECA_Q11 - Conditional probability using Bayes theorem</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A factory has two machines \(M_1\) and \(M_2\) producing \(70\%\) and \(30\%\) of the total output of bolts, respectively. Of their outputs, \(3\%\) of the bolts produced by \(M_1\) and \(5\%\) of the bolts produced by \(M_2\) are defective. A bolt is chosen at random from the total output and is found to be defective. What is the probability that it was produced by machine \(M_1\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Let \(E_1\) be the event that a bolt is produced by \(M_1\), \(E_2\) be the event that it is produced by \(M_2\), and \(D\) be the event that the bolt is defective. We are given \(P(E_1) = 0.70\), \(P(E_2) = 0.30\), \(P(D \mid E_1) = 0.03\), and \(P(D \mid E_2) = 0.05\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The events \(E_1\) and \(E_2\) form a partition of the sample space since \(P(E_1) + P(E_2) = 1\) and they are mutually exclusive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' Theorem:&lt;br/&gt;\[P(E_1 \mid D) = \frac{P(E_1) P(D \mid E_1)}{P(E_1) P(D \mid E_1) + P(E_2) P(D \mid E_2)}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the joint probabilities:&lt;br/&gt;\[P(E_1) P(D \mid E_1) = 0.70 \times 0.03 = 0.021\]&lt;br/&gt;\[P(E_2) P(D \mid E_2) = 0.30 \times 0.05 = 0.015\]&lt;br/&gt;Total probability of a defective bolt:&lt;br/&gt;\[P(D) = 0.021 + 0.015 = 0.036\]&lt;br/&gt;Applying Bayes' Theorem:&lt;br/&gt;\[P(E_1 \mid D) = \frac{0.021}{0.036} = \frac{21}{36} = \frac{7}{12}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(P(E_2 \mid D) = \frac{0.015}{0.036} = \frac{5}{12}\), and \(\frac{7}{12} + \frac{5}{12} = 1\). Thus, the required probability is \(\frac{7}{12}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5}{12}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{12}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{3}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{10}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_SECA_Q12 - Periodicity and range of inverse sine of sine</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f(x) = \sin^{-1}(\sin x)\) defined for all \(x \in \mathbb{R}\). Which of the following statements is true regarding \(f(x)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The principal value branch of the inverse sine function \(\sin^{-1} u\) maps the domain \([-1, 1]\) onto the range \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Furthermore, a composition \(h(g(x))\) inherits the periodicity of the inner function \(g(x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Because \(\sin x\) is periodic with fundamental period \(2\pi\) and takes all values in \([-1, 1]\), the composite function \(f(x) = \sin^{-1}(\sin x)\) satisfies \(f(x + 2\pi) = \sin^{-1}(\sin(x + 2\pi)) = \sin^{-1}(\sin x) = f(x)\), so it is periodic with period \(2\pi\) and has range \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;The identity \(f(x) = x\) holds only for \(x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), not for all \(x \in \mathbb{R}\). At odd multiples of \(\frac{\pi}{2}\), the slope of \(f(x)\) changes from \(+1\) to \(-1\) (or vice versa), so \(f(x)\) is not differentiable there. Also, \(f(-x) = \sin^{-1}(\sin(-x)) = -\sin^{-1}(\sin x) = -f(x)\), making \(f(x)\) an odd function rather than an even function.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(f(x)\) is a periodic function with period \(2\pi\) and its range is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is a periodic function with period \(2\pi\) and its range is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x) = x\) for all \(x \in \mathbb{R}\) because \(\sin^{-1}\) and \(\sin\) are inverse functions.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is differentiable everywhere on \(\mathbb{R}\) with \(f'(x) = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is an even function with range \([0, \pi]\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-14-trigonometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

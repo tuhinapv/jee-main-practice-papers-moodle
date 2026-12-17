@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q01 - Equivalence relation on nonzero real numbers</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(R\) be a relation defined on the set of all non-zero real numbers \(\mathbb{R} \setminus \{0\}\) by \(a R b\) if and only if \(ab &amp;gt; 0\). Which of the following statements is true regarding \(R\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a non-empty set \(S\) is an equivalence relation if and only if it is reflexive, symmetric, and transitive on \(S\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Reflexivity&lt;/strong&gt;&lt;br/&gt;For every \(a \in \mathbb{R} \setminus \{0\}\), we have \(a \cdot a = a^2 &amp;gt; 0\) because the square of any non-zero real number is strictly positive. Hence, \(a R a\) holds for all \(a \in \mathbb{R} \setminus \{0\}\), so \(R\) is reflexive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Symmetry and Transitivity&lt;/strong&gt;&lt;br/&gt;If \(a R b\), then \(ab &amp;gt; 0\). Since multiplication of real numbers is commutative, \(ba = ab &amp;gt; 0\), so \(b R a\). Thus, \(R\) is symmetric. Next, suppose \(a R b\) and \(b R c\), so \(ab &amp;gt; 0\) and \(bc &amp;gt; 0\). Multiplying these two positive inequalities gives \((ab)(bc) = ab^2c &amp;gt; 0\). Since \(b \neq 0\), \(b^2 &amp;gt; 0\), dividing by \(b^2\) preserves the inequality and yields \(ac &amp;gt; 0\), meaning \(a R c\). Thus, \(R\) is transitive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Since \(R\) is reflexive, symmetric, and transitive on \(\mathbb{R} \setminus \{0\}\), \(R\) is an equivalence relation.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(R\) is an equivalence relation.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(R\) is symmetric and transitive, but not reflexive.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(R\) is reflexive and transitive, but not symmetric.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-1-sets-relations-and-functions</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q02 - Number of onto functions between finite sets</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3\}\). Find the total number of onto (surjective) functions from \(A\) to \(B\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two finite sets \(A\) and \(B\) with cardinalities \(|A| = m = 5\) and \(|B| = n = 3\). A function \(f : A \to B\) is required to be onto (surjective), meaning every element of \(B\) must have at least one pre-image in \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Each element of \(A\) can be mapped independently to any of the \(3\) elements of \(B\) when counting all functions. We use the Principle of Inclusion-Exclusion to exclude functions whose range misses at least one element of \(B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of onto functions from a set of size \(m\) to a set of size \(n\) (\(m \ge n\)) is given by:
+\[\sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(m = 5\) and \(n = 3\) into the formula:
+\[\text{Number of onto functions} = \binom{3}{0}3^5 - \binom{3}{1}2^5 + \binom{3}{2}1^5 - \binom{3}{3}0^5\]
+Evaluating each term:
+\[= 1 \times 243 - 3 \times 32 + 3 \times 1 - 0 = 243 - 96 + 3 = 150\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(150 &amp;lt; 243\) (the total number of functions from \(A\) to \(B\)) and \(150 &amp;gt; 0\), the result is reasonable. The total number of onto functions from \(A\) to \(B\) is \(150\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(150\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(243\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(147\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(180\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-1-sets-relations-and-functions</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q03 - Maximum modulus of a complex number</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(z\) is a complex number satisfying \(|z - 2 - 3i| = 2\), where \(i = \sqrt{-1}\), then the maximum possible value of \(|z + 1 + i|\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a complex number \(z\) that satisfies \(|z - (2 + 3i)| = 2\). We need to find the maximum value of \(|z + 1 + i| = |z - (-1 - i)|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In the Argand plane, \(|z - z_0| = r\) represents a circle centered at \(z_0\) with radius \(r &amp;gt; 0\). Here, \(z\) lies on the circle centered at \(C(2, 3)\) with radius \(2\), and \(|z + 1 + i|\) represents the distance from \(z\) to the fixed point \(P(-1, -1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the triangle inequality for complex numbers, for any \(u, v \in \mathbb{C}\):
+\[|u + v| \le |u| + |v|\]
+Equality holds when \(u\) and \(v\) have the same argument (direction).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite \(z + 1 + i\) in terms of \(z - 2 - 3i\):
+\[z + 1 + i = (z - 2 - 3i) + (3 + 4i)\]
+Applying the triangle inequality:
+\[|z + 1 + i| \le |z - 2 - 3i| + |3 + 4i|\]
+Substitute \(|z - 2 - 3i| = 2\) and compute \(|3 + 4i| = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = 5\):
+\[|z + 1 + i| \le 2 + 5 = 7\]
+Equality is achieved when \(z - 2 - 3i = 2 \cdot \frac{3 + 4i}{5}\), which lies on the given circle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Geometrically, the maximum distance from \(P(-1, -1)\) to the circle centered at \(C(2, 3)\) of radius \(2\) is \(PC + r = 5 + 2 = 7\). Thus, the maximum value of \(|z + 1 + i|\) is \(7\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(7\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(9\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-2-complex-numbers-and-quadratic-equations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q04 - Sum of powers of quadratic roots</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\alpha\) and \(\beta\) be the roots of the quadratic equation \(x^2 + x + 1 = 0\). Find the value of \(\displaystyle\sum_{k=1}^{15} (\alpha^k + \beta^k)^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\alpha\) and \(\beta\) are the roots of \(x^2 + x + 1 = 0\). We need to evaluate the finite sum \(S = \sum_{k=1}^{15} (\alpha^k + \beta^k)^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The roots of \(x^2 + x + 1 = 0\) are the non-real cube roots of unity, \(\omega\) and \(\omega^2\), where \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(\omega = e^{2\pi i / 3}\), we have \(\omega^3 = 1\) and \(\omega + \omega^2 = -1\). Therefore, \(\alpha^k + \beta^k = \omega^k + \omega^{2k}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Analyze \(\omega^k + \omega^{2k}\) based on the divisibility of \(k\) by \(3\):
+&lt;br/&gt;1. If \(k\) is a multiple of \(3\) (i.e., \(k = 3m\)), then \(\omega^k = (\omega^3)^m = 1\) and \(\omega^{2k} = (\omega^3)^{2m} = 1\). Thus:
+\[\alpha^k + \beta^k = 1 + 1 = 2 \implies (\alpha^k + \beta^k)^2 = 4\]
+2. If \(k\) is not a multiple of \(3\), then \(\{\omega^k, \omega^{2k}\} = \{\omega, \omega^2\}\), so:
+\[\alpha^k + \beta^k = \omega + \omega^2 = -1 \implies (\alpha^k + \beta^k)^2 = 1\]
+Among the integers \(k \in \{1, 2, \dots, 15\}\), the multiples of \(3\) are \(3, 6, 9, 12, 15\) (a total of \(5\) terms), and the remaining \(15 - 5 = 10\) terms are not divisible by \(3\).
+&lt;br/&gt;Summing over all \(15\) terms:
+\[S = 10 \times 1 + 5 \times 4 = 10 + 20 = 30\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each block of three consecutive integers \(\{3m-2, 3m-1, 3m\}\) contributes \(1 + 1 + 4 = 6\). Since there are \(5\) such blocks in \(1 \le k \le 15\), the total sum is \(5 \times 6 = 30\). The value of the sum is \(30\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-2-complex-numbers-and-quadratic-equations</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q05 - Infinitely many solutions of linear system</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the system of linear equations in \(x, y, z\):
+\[x + y + z = 6\]
+\[x + 2y + 3z = 10\]
+\[x + 2y + \lambda z = \mu\]
+For which of the following values of \(\lambda\) and \(\mu\) does the system have infinitely many solutions?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The given system of linear equations is:
+\[x + y + z = 6\]
+\[x + 2y + 3z = 10\]
+\[x + 2y + \lambda z = \mu\]
+We need the condition on \(\lambda, \mu \in \mathbb{R}\) for the system to have infinitely many solutions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using Cramer's rule / Gaussian elimination, a system of three linear equations in three variables has infinitely many solutions if the coefficient determinant \(\Delta = 0\) and all corresponding determinants \(\Delta_x = \Delta_y = \Delta_z = 0\) (provided the planes do not represent parallel distinct planes).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Eliminating \(x\) and \(y\) from the second and third equations directly tests consistency and the rank of the augmented matrix \([A \mid B]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Subtracting the second equation from the third equation yields:
+\[(x + 2y + \lambda z) - (x + 2y + 3z) = \mu - 10\]
+\[(\lambda - 3)z = \mu - 10\]
+If \(\lambda \neq 3\), then \(z = \frac{\mu - 10}{\lambda - 3}\) is uniquely determined, and substituting \(z\) into the first two equations uniquely determines \(x\) and \(y\), giving a unique solution.
+&lt;br/&gt;If \(\lambda = 3\) and \(\mu \neq 10\), we obtain \(0 \cdot z = \mu - 10 \neq 0\), which is inconsistent (no solution).
+&lt;br/&gt;If \(\lambda = 3\) and \(\mu = 10\), the second and third equations become identical (\(x + 2y + 3z = 10\)), leaving two independent equations in three variables: \(x + y + z = 6\) and \(x + 2y + 3z = 10\). Setting \(z = t \in \mathbb{R}\) gives \(y = 4 - 2t\) and \(x = 2 + t\), yielding infinitely many solutions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying the determinant \(\Delta = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 2 &amp;amp; 3 \\ 1 &amp;amp; 2 &amp;amp; \lambda \end{vmatrix} = \lambda - 3 = 0 \implies \lambda = 3\), and consistency requires \(\mu = 10\). Therefore, \(\lambda = 3\) and \(\mu = 10\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\lambda = 3, \mu \neq 10\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\lambda \neq 3, \mu = 10\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\lambda = 3, \mu = 10\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\lambda = 2, \mu = 10\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-3-matrices-and-determinants</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q06 - Trace of adjoint of a matrix</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) matrix satisfying \(A^2 - 5A + 6I = O\), where \(I\) is the \(3 \times 3\) identity matrix and \(O\) is the \(3 \times 3\) zero matrix. If \(\det(A) = 18\), find the value of \(\operatorname{tr}(\operatorname{adj}(A))\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) matrix such that \(A^2 - 5A + 6I = O\) and \(\det(A) = 18\). We need to find the trace of the adjoint of \(A\), \(\operatorname{tr}(\operatorname{adj}(A))\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\det(A) = 18 \neq 0\), \(A\) is invertible. The trace of a square matrix is the sum of its main diagonal entries, and \(\operatorname{tr}(cI) = 3c\) for a \(3 \times 3\) matrix.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For any invertible matrix \(A\), \(\operatorname{adj}(A) = \det(A) A^{-1}\).
+&lt;br/&gt;2. If \(p(A) = A^2 - 5A + 6I = O\), then every eigenvalue \(\lambda\) of \(A\) satisfies \(\lambda^2 - 5\lambda + 6 = 0\), so \(\lambda \in \{2, 3\}\).
+&lt;br/&gt;3. For a \(3 \times 3\) matrix, \(\det(A) = \lambda_1 \lambda_2 \lambda_3\) and \(\operatorname{tr}(A) = \lambda_1 + \lambda_2 + \lambda_3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, from \(A^2 - 5A + 6I = O\), multiply both sides by \(A^{-1}\):
+\[A - 5I + 6A^{-1} = O \implies A^{-1} = \frac{1}{6}(5I - A)\]
+Using \(\operatorname{adj}(A) = \det(A) A^{-1}\) with \(\det(A) = 18\):
+\[\operatorname{adj}(A) = 18 \cdot \frac{1}{6}(5I - A) = 3(5I - A) = 15I - 3A\]
+Taking the trace on both sides:
+\[\operatorname{tr}(\operatorname{adj}(A)) = \operatorname{tr}(15I) - 3\operatorname{tr}(A) = 45 - 3\operatorname{tr}(A)\]
+Now determine \(\operatorname{tr}(A)\). Since the eigenvalues \(\lambda_1, \lambda_2, \lambda_3\) of \(A\) belong to \(\{2, 3\}\) and their product is \(\det(A) = 18 = 2 \times 3 \times 3\), the three eigenvalues must be \(2, 3, 3\). Hence:
+\[\operatorname{tr}(A) = 2 + 3 + 3 = 8\]
+Substituting \(\operatorname{tr}(A) = 8\) gives:
+\[\operatorname{tr}(\operatorname{adj}(A)) = 45 - 3(8) = 45 - 24 = 21\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, the eigenvalues of \(\operatorname{adj}(A) = 18A^{-1}\) are \(\frac{18}{2} = 9\), \(\frac{18}{3} = 6\), and \(\frac{18}{3} = 6\), whose sum is \(9 + 6 + 6 = 21\). Thus, \(\operatorname{tr}(\operatorname{adj}(A)) = 21\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>21</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-3-matrices-and-determinants</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_Q07 - Five digit numbers divisible by three</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;How many \(5\)-digit numbers divisible by \(3\) can be formed using the digits \(0, 1, 2, 3, 4, 5\) without repetition?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Available digits are \(\{0, 1, 2, 3, 4, 5\}\) (\(6\) distinct digits). We must form \(5\)-digit numbers without repetition that are divisible by \(3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A \(5\)-digit number cannot have \(0\) as its leading (ten-thousands) digit. A number is divisible by \(3\) if and only if the sum of its digits is divisible by \(3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The sum of all \(6\) available digits is \(0 + 1 + 2 + 3 + 4 + 5 = 15\), which is divisible by \(3\). When choosing \(5\) digits out of \(6\) (equivalent to omitting \(1\) digit), the sum of the chosen \(5\) digits is divisible by \(3\) if and only if the omitted digit is divisible by \(3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The digits divisible by \(3\) in the set \(\{0, 1, 2, 3, 4, 5\}\) are \(0\) and \(3\). This gives two mutually exclusive cases:
+&lt;br/&gt;&lt;strong&gt;Case 1: Omit \(0\).&lt;/strong&gt; The remaining digits are \(\{1, 2, 3, 4, 5\}\). Since \(0\) is not among them, any permutation of these \(5\) digits forms a valid \(5\)-digit number.
+\[\text{Count}_1 = 5! = 120\]
+&lt;strong&gt;Case 2: Omit \(3\).&lt;/strong&gt; The remaining digits are \(\{0, 1, 2, 4, 5\}\). The leading digit cannot be \(0\), so there are \(4\) choices for the first position, and the remaining \(4\) positions can be filled in \(4!\) ways.
+\[\text{Count}_2 = 4 \times 4! = 4 \times 24 = 96\]
+Adding the two cases gives the total count:
+\[\text{Total} = 120 + 96 = 216\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both cases are disjoint and cover all valid \(5\)-digit subsets whose sum is divisible by \(3\). Thus, \(216\) such \(5\)-digit numbers can be formed.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(192\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(216\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(240\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(144\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-4-permutations-and-combinations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_Q08 - Coefficient of a term in binomial expansion</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The coefficient of \(x^4\) in the binomial expansion of \(\left(x^2 - \dfrac{2}{x}\right)^8\) (\(x \neq 0\)) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the binomial expression \(\left(x^2 - \frac{2}{x}\right)^8\) with \(x \neq 0\), and we need the coefficient of \(x^4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Here \(n = 8\) is a positive integer, the first term is \(a = x^2\), and the second term is \(b = -\frac{2}{x}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The general \((r+1)\)-th term in the expansion of \((a + b)^n\) is:
+\[T_{r+1} = \binom{n}{r} a^{n-r} b^r, \quad 0 \le r \le n\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(n = 8\), \(a = x^2\), and \(b = -2x^{-1}\):
+\[T_{r+1} = \binom{8}{r} (x^2)^{8-r} (-2x^{-1})^r = \binom{8}{r} (-2)^r x^{16 - 2r - r} = \binom{8}{r} (-2)^r x^{16 - 3r}\]
+To obtain the term containing \(x^4\), equate the exponent of \(x\) to \(4\):
+\[16 - 3r = 4 \implies 3r = 12 \implies r = 4\]
+Since \(r = 4\) is an integer satisfying \(0 \le 4 \le 8\), the coefficient of \(x^4\) is:
+\[\binom{8}{4} (-2)^4 = \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} \times 16 = 70 \times 16 = 1120\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(r = 4\) is even, \((-2)^4 = +16 &amp;gt; 0\), so the coefficient is positive. Thus, the coefficient of \(x^4\) is \(1120\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(560\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(-1120\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(1120\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(840\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-5-binomial-theorem-and-its-simple-applications</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q09 - Middle term of a geometric progression</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(a, b, c\) be three positive real numbers in a geometric progression (G.P.) such that \(a + b + c = 21\) and \(a^2 + b^2 + c^2 = 189\). What is the value of \(b\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Three positive real numbers \(a, b, c\) are in G.P., and they satisfy \(a + b + c = 21\) and \(a^2 + b^2 + c^2 = 189\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a, b, c &amp;gt; 0\) are in G.P., \(b\) is the geometric mean of \(a\) and \(c\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(a, b, c\) in G.P., \(ac = b^2\). Also, \((a + c)^2 = a^2 + c^2 + 2ac\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given equations, express \(a + c\) and \(a^2 + c^2\) in terms of \(b\):
+\[a + c = 21 - b\]
+\[a^2 + c^2 = 189 - b^2\]
+Substitute these along with \(ac = b^2\) into \((a + c)^2 = a^2 + c^2 + 2ac\):
+\[(21 - b)^2 = (189 - b^2) + 2b^2\]
+\[441 - 42b + b^2 = 189 + b^2\]
+Subtracting \(b^2\) from both sides:
+\[441 - 42b = 189 \implies 42b = 441 - 189 = 252 \implies b = \frac{252}{42} = 6\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;If \(b = 6\), then \(a + c = 15\) and \(ac = 36\), which yields \(\{a, c\} = \{3, 12\}\). The numbers \(3, 6, 12\) are positive, form a G.P. with common ratio \(2\), and satisfy \(3 + 6 + 12 = 21\) and \(9 + 36 + 144 = 189\). Thus, \(b = 6\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(6\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(8\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(9\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-6-sequence-and-series</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q10 - Maximum product using AM GM inequality</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(x, y, z\) are positive real numbers such that \(x + 2y + 3z = 12\), find the maximum possible value of \(x y^2 z^3\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(x, y, z &amp;gt; 0\) satisfying \(x + 2y + 3z = 12\). We want to maximize \(P = x y^2 z^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x, y, z\) are strictly positive real numbers, the Arithmetic Mean–Geometric Mean (A.M.–G.M.) inequality applies to any collection of positive terms formed from them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n\) positive real numbers \(a_1, a_2, \dots, a_n\):
+\[\frac{a_1 + a_2 + \dots + a_n}{n} \ge (a_1 a_2 \cdots a_n)^{1/n}\]
+with equality when \(a_1 = a_2 = \dots = a_n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Split the sum \(x + 2y + 3z\) into \(6\) positive terms matching the exponents in \(x y^2 z^3\):
+\[x, \; y, \; y, \; z, \; z, \; z\]
+Applying the A.M.–G.M. inequality to these \(6\) numbers:
+\[\frac{x + y + y + z + z + z}{6} \ge (x \cdot y \cdot y \cdot z \cdot z \cdot z)^{1/6}\]
+Substitute \(x + 2y + 3z = 12\):
+\[\frac{12}{6} \ge (x y^2 z^3)^{1/6}\]
+\[2 \ge (x y^2 z^3)^{1/6}\]
+Raising both sides to the \(6\)-th power:
+\[x y^2 z^3 \le 2^6 = 64\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equality holds when \(x = y = z\), which gives \(x + 2x + 3x = 6x = 12 \implies x = y = z = 2\). At this point, \(x y^2 z^3 = 2 \cdot 2^2 \cdot 2^3 = 64\). Thus, the maximum possible value is \(64\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>64</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-6-sequence-and-series</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q11 - Continuity and differentiability of real functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a real-valued function and \(c \in \mathbb{R}\). Which of the following statements is always true?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Differentiability at a point \(x = c\) is a stronger condition than continuity at \(x = c\), which in turn is stronger than the mere existence of the limit \(\lim_{x \to c} f(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Differentiability Implying Continuity&lt;/strong&gt;&lt;br/&gt;If \(f\) is differentiable at \(x = c\), then \(f'(c) = \lim_{x \to c} \frac{f(x) - f(c)}{x - c}\) exists finitely. Consequently:
+\[\lim_{x \to c} \big(f(x) - f(c)\big) = \lim_{x \to c} \left(\frac{f(x) - f(c)}{x - c} \cdot (x - c)\right) = f'(c) \cdot 0 = 0\]
+This implies \(\lim_{x \to c} f(x) = f(c)\), so \(f\) is necessarily continuous at \(x = c\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to Counterexamples for Other Claims&lt;/strong&gt;&lt;br/&gt;Continuity does not imply differentiability (for example, \(f(x) = |x|\) is continuous at \(x = 0\) but not differentiable there). Existence of \(\lim_{x \to c} f(x)\) does not imply continuity if \(\lim_{x \to c} f(x) \neq f(c)\) (a removable discontinuity). Finally, \(f'(c) = 0\) does not guarantee a local extremum (for example, \(f(x) = x^3\) has \(f'(0) = 0\) at an inflection point).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the only statement that always holds is that if \(f\) is differentiable at \(x = c\), then \(f\) is continuous at \(x = c\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;If \(f\) is continuous at \(x = c\), then \(f\) is differentiable at \(x = c\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;If \(f\) is differentiable at \(x = c\), then \(f\) is continuous at \(x = c\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;If \(\lim_{x \to c} f(x)\) exists finitely, then \(f\) is continuous at \(x = c\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;If \(f'(c) = 0\), then \(f\) has either a local maximum or a local minimum at \(x = c\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-7-limit-continuity-and-differentiability</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q12 - Limit of exponential and trigonometric functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the limit:
+\[\lim_{x \to 0} \frac{e^{x^2} - \cos x - \dfrac{3}{2}x^2}{x^4}\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \frac{e^{x^2} - \cos x - \frac{3}{2}x^2}{x^4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both the numerator \(e^{x^2} - \cos x - \frac{3}{2}x^2 \to 1 - 1 - 0 = 0\) and the denominator \(x^4 \to 0\), giving a \(\frac{0}{0}\) indeterminate form. Since the denominator is \(x^4\), we expand the numerator up to the \(x^4\) term using Maclaurin series.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(u \to 0\):
+\[e^u = 1 + u + \frac{u^2}{2!} + O(u^3)\]
+\[\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} + O(x^6)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Setting \(u = x^2\) in the exponential expansion gives:
+\[e^{x^2} = 1 + x^2 + \frac{x^4}{2} + O(x^6)\]
+Also,
+\[\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + O(x^6)\]
+Substitute both expansions into the numerator:
+\[e^{x^2} - \cos x - \frac{3}{2}x^2 = \left(1 + x^2 + \frac{x^4}{2} + O(x^6)\right) - \left(1 - \frac{x^2}{2} + \frac{x^4}{24} + O(x^6)\right) - \frac{3}{2}x^2\]
+Group like powers of \(x\):
+\[= (1 - 1) + \left(1 + \frac{1}{2} - \frac{3}{2}\right)x^2 + \left(\frac{1}{2} - \frac{1}{24}\right)x^4 + O(x^6)\]
+\[= 0 + 0 \cdot x^2 + \frac{12 - 1}{24}x^4 + O(x^6) = \frac{11}{24}x^4 + O(x^6)\]
+Dividing by \(x^4\) and taking the limit as \(x \to 0\):
+\[L = \lim_{x \to 0} \left(\frac{11}{24} + O(x^2)\right) = \frac{11}{24}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Applying L'Hôpital's rule four times confirms the same result: the fourth derivative of \(e^{x^2} - \cos x - \frac{3}{2}x^2\) at \(x = 0\) is \(12 - 1 = 11\), and dividing by \(4! = 24\) gives \(\frac{11}{24}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{13}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{7}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{5}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{11}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-7-limit-continuity-and-differentiability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q13 - Points of non differentiability of maximum function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = \max\{|x^2 - 4|, |x - 2|\}\). Find the number of points in \(\mathbb{R}\) at which \(f(x)\) is NOT differentiable.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = \max\{|x^2 - 4|, |x - 2|\}\) for all \(x \in \mathbb{R}\). We need to count all points where \(f(x)\) fails to be differentiable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Factor \(|x^2 - 4| = |x - 2||x + 2|\). Comparing \(|x^2 - 4|\) and \(|x - 2|\) reduces to comparing \(|x + 2|\) with \(1\) when \(x \neq 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A continuous piecewise-polynomial function is differentiable at a junction point \(x_0\) if and only if its left-hand derivative \(f'(x_0^-)\) equals its right-hand derivative \(f'(x_0^+)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Solve \(|x + 2| &amp;lt; 1 \iff -3 &amp;lt; x &amp;lt; -1\). Thus, we can write \(f(x)\) explicitly in piecewise form:
+&lt;br/&gt;- For \(x \le -3\): \(|x + 2| \ge 1\) and \(x^2 - 4 \ge 0\), so \(f(x) = x^2 - 4\).
+&lt;br/&gt;- For \(-3 &amp;lt; x \le -1\): \(|x + 2| &amp;lt; 1\) and \(x - 2 &amp;lt; 0\), so \(f(x) = 2 - x\).
+&lt;br/&gt;- For \(-1 &amp;lt; x \le 2\): \(|x + 2| &amp;gt; 1\) and \(x^2 - 4 \le 0\), so \(f(x) = 4 - x^2\).
+&lt;br/&gt;- For \(x &amp;gt; 2\): \(|x + 2| &amp;gt; 1\) and \(x^2 - 4 &amp;gt; 0\), so \(f(x) = x^2 - 4\).
+&lt;br/&gt;Every polynomial piece is differentiable on its open interval. Now check the three junction points \(x = -3, -1, 2\):
+&lt;br/&gt;1. At \(x = -3\): \(f'(-3^-) = \left.(2x)\right|_{x=-3} = -6\), whereas \(f'(-3^+) = -1\). Since \(-6 \neq -1\), \(f\) is not differentiable at \(x = -3\).
+&lt;br/&gt;2. At \(x = -1\): \(f'(-1^-) = -1\), whereas \(f'(-1^+) = \left.(-2x)\right|_{x=-1} = 2\). Since \(-1 \neq 2\), \(f\) is not differentiable at \(x = -1\).
+&lt;br/&gt;3. At \(x = 2\): \(f'(2^-) = \left.(-2x)\right|_{x=2} = -4\), whereas \(f'(2^+) = \left.(2x)\right|_{x=2} = 4\). Since \(-4 \neq 4\), \(f\) is not differentiable at \(x = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that at \(x = -2\), \(f(x) = 2 - x\) on an open neighborhood of \(-2\), so \(f\) is smooth there. Thus, \(f(x)\) is non-differentiable at exactly \(3\) points: \(x = -3, -1, 2\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:unit-7-limit-continuity-and-differentiability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

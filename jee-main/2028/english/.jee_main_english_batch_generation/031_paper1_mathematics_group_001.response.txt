@@ -1,0 +1,586 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_SECTIONA_CONCEPTUALMCQ_Q01 - Injective and surjective functions on finite sets</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(S\) be a non-empty finite set containing \(n\) elements, and let \(f: S \to S\) be a function. Consider the following two statements regarding \(f\):&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; If \(f\) is one-one (injective), then \(f\) must also be onto (surjective).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; If \(f\) is onto (surjective), then \(f\) must also be one-one (injective).&lt;/p&gt;&lt;p&gt;Which of the following is true?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For a function \(f: S \to S\) mapping a finite set \(S\) of cardinality \(|S| = n\) to itself, the Pigeonhole Principle governs the relationship between injectivity (one-one) and surjectivity (onto).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Suppose \(f\) is one-one. Then the \(n\) distinct elements of the domain \(S\) must map to \(n\) distinct images in the codomain \(S\). Since the codomain \(S\) has exactly \(n\) elements, the range \(f(S)\) has cardinality \(n\) and must equal the entire codomain \(S\). Hence, \(f\) is onto.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Conversely, suppose \(f\) is onto. Then every element of the codomain \(S\) has at least one pre-image in the domain \(S\). Since there are \(n\) elements in \(S\) and each element in the domain has exactly one image, the \(n\) elements of the domain must map to \(n\) distinct elements in the codomain; otherwise, fewer than \(n\) elements of the codomain would be covered, contradicting surjectivity. Hence, \(f\) is one-one.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;For a function from a finite set to itself, injectivity and surjectivity are equivalent properties. Therefore, both Statement I and Statement II are true.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;Both Statement I and Statement II are true.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Statement I is true, but Statement II is false.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Statement I is false, but Statement II is true.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;Both Statement I and Statement II are false.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q02 - Number of onto functions with restriction</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A = \{1, 2, 3, 4\}\) and \(B = \{1, 2, 3\}\). Find the total number of onto (surjective) functions \(f: A \to B\) such that \(f(1) \neq 1\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Domain \(A = \{1, 2, 3, 4\}\) with \(|A| = 4\), codomain \(B = \{1, 2, 3\}\) with \(|B| = 3\), and the function \(f: A \to B\) is onto with the restriction \(f(1) \neq 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All elements of \(B\) must have at least one pre-image in \(A\). Since \(|A| = 4\) and \(|B| = 3\), exactly one element in \(B\) has two pre-images and the other two elements have one pre-image each.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Principle of Inclusion-Exclusion, the total number of onto functions from a set of size \(m\) to a set of size \(n\) (\(m \ge n\)) is:
+\[\sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the total number of onto functions from \(A\) to \(B\) without any restriction (\(m = 4, n = 3\)):
+\[N_{\text{total}} = 3^4 - \binom{3}{1} 2^4 + \binom{3}{2} 1^4 = 81 - 3(16) + 3(1) = 81 - 48 + 3 = 36\]
+By symmetry among the elements \(\{1, 2, 3\}\) of the codomain \(B\), each element is equally likely to be the image \(f(1)\). Thus, the number of onto functions where \(f(1) = 1\) is:
+\[N_{f(1)=1} = \frac{36}{3} = 12\]
+Subtracting this from the total number of onto functions gives the number of onto functions with \(f(1) \neq 1\):
+\[N_{f(1) \neq 1} = 36 - 12 = 24\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, fixing \(f(1) = 2\) or \(3\) (2 choices), the remaining \(3\) elements \(\{2, 3, 4\}\) must map onto \(B\) while hitting both \(1\) and the other remaining element: \(3^3 - 2 \cdot 2^3 + 1^3 = 27 - 16 + 1 = 12\) ways each, yielding \(2 \times 12 = 24\). The final answer is \(24\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(12\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(18\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(24\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(36\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q03 - Modulus of a rational complex expression</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(z = \dfrac{(1 + i\sqrt{3})^2}{1 - i}\), where \(i = \sqrt{-1}\). What is the modulus \(|z|\) of the complex number \(z\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the complex number \(z = \dfrac{(1 + i\sqrt{3})^2}{1 - i}\), where \(i^2 = -1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The modulus of any complex number \(w = a + ib\) (\(a, b \in \mathbb{R}\)) is a non-negative real number given by \(|w| = \sqrt{a^2 + b^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any two complex numbers \(z_1\) and \(z_2\) (\(z_2 \neq 0\)), the modulus satisfies:
+\[\left|\frac{z_1^n}{z_2}\right| = \frac{|z_1|^n}{|z_2|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the modulus of the base in the numerator and the denominator separately:
+\[|1 + i\sqrt{3}| = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{1 + 3} = \sqrt{4} = 2\]
+\[|1 - i| = \sqrt{1^2 + (-1)^2} = \sqrt{1 + 1} = \sqrt{2}\]
+Now apply the modulus property to \(z\):
+\[|z| = \frac{|1 + i\sqrt{3}|^2}{|1 - i|} = \frac{2^2}{\sqrt{2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(|z| &gt; 0\) and rationalizing \(\frac{4}{\sqrt{2}}\) gives \(\frac{4\sqrt{2}}{2} = 2\sqrt{2}\), the modulus is \(2\sqrt{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q04 - Formation of quadratic equation from transformed roots</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(\alpha\) and \(\beta\) are the roots of the quadratic equation \(2x^2 - 3x + 5 = 0\), then the quadratic equation whose roots are \(\dfrac{\alpha}{\beta}\) and \(\dfrac{\beta}{\alpha}\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\alpha\) and \(\beta\) are the roots of \(2x^2 - 3x + 5 = 0\). We need to form a quadratic equation with roots \(\dfrac{\alpha}{\beta}\) and \(\dfrac{\beta}{\alpha}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the constant term \(5 \neq 0\), neither \(\alpha\) nor \(\beta\) is zero, so \(\dfrac{\alpha}{\beta}\) and \(\dfrac{\beta}{\alpha}\) are well-defined.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(ax^2 + bx + c = 0\) (\(a \neq 0\)), the sum of roots is \(\alpha + \beta = -\dfrac{b}{a}\) and the product of roots is \(\alpha\beta = \dfrac{c}{a}\). A quadratic equation with roots \(r_1, r_2\) is given by \(x^2 - (r_1 + r_2)x + r_1 r_2 = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(2x^2 - 3x + 5 = 0\):
+\[\alpha + \beta = \frac{3}{2}, \qquad \alpha\beta = \frac{5}{2}\]
+Compute the sum \(S\) of the new roots:
+\[S = \frac{\alpha}{\beta} + \frac{\beta}{\alpha} = \frac{\alpha^2 + \beta^2}{\alpha\beta} = \frac{(\alpha + \beta)^2 - 2\alpha\beta}{\alpha\beta}\]
+Substituting the values:
+\[S = \frac{\left(\frac{3}{2}\right)^2 - 2\left(\frac{5}{2}\right)}{\frac{5}{2}} = \frac{\frac{9}{4} - 5}{\frac{5}{2}} = \frac{-\frac{11}{4}}{\frac{5}{2}} = -\frac{11}{4} \cdot \frac{2}{5} = -\frac{11}{10}\]
+Compute the product \(P\) of the new roots:
+\[P = \frac{\alpha}{\beta} \cdot \frac{\beta}{\alpha} = 1\]
+Forming the quadratic equation:
+\[x^2 - \left(-\frac{11}{10}\right)x + 1 = 0 \implies 10x^2 + 11x + 10 = 0\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The discriminant of \(2x^2 - 3x + 5 = 0\) is \(9 - 40 &lt; 0\), so \(\alpha, \beta\) are complex conjugates. Their ratio \(\alpha/\beta\) has modulus \(1\) and non-real argument, so \(10x^2 + 11x + 10 = 0\) also has negative discriminant \(121 - 400 &lt; 0\) and product of roots \(1\). The required equation is \(10x^2 + 11x + 10 = 0\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(10x^2 - 11x + 10 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(10x^2 + 11x - 10 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(10x^2 - 19x + 10 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(10x^2 + 11x + 10 = 0\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q05 - Determinant of scaled adjoint of inverse matrix</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) non-singular matrix such that \(\det(A) = 2\). Find the value of \(\det\big(3\,\text{adj}(2A^{-1})\big)\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) non-singular square matrix (\(n = 3\)) with \(\det(A) = 2\). We need to evaluate \(\det\big(3\,\text{adj}(2A^{-1})\big)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(A\) is non-singular (\(\det(A) \neq 0\)), its inverse \(A^{-1}\) exists and is also a \(3 \times 3\) non-singular matrix.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) non-singular matrix \(M\) and scalar \(k\):
+1. \(\det(kM) = k^n \det(M)\)
+2. \(\det(M^{-1}) = \dfrac{1}{\det(M)}\)
+3. \(\det(\text{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the determinant of \(2A^{-1}\) using \(n = 3\):
+\[\det(2A^{-1}) = 2^3 \det(A^{-1}) = 8 \cdot \frac{1}{\det(A)} = \frac{8}{2} = 4\]
+Next, find the determinant of \(\text{adj}(2A^{-1})\):
+\[\det\big(\text{adj}(2A^{-1})\big) = \big(\det(2A^{-1})\big)^{3-1} = 4^2 = 16\]
+Finally, apply the scalar multiplication property with \(k = 3\):
+\[\det\big(3\,\text{adj}(2A^{-1})\big) = 3^3 \cdot \det\big(\text{adj}(2A^{-1})\big) = 27 \times 16 = 432\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying each power: \(3^3 = 27\), \(2^3 = 8\), \((8/2)^2 = 16\), and \(27 \times 16 = 432\). The final value is \(432\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(144\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(432\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(216\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(108\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q06 - Five-digit numbers divisible by three</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;How many \(5\)-digit numbers divisible by \(3\) can be formed using the digits \(0, 1, 2, 3, 4, 5\) without repetition?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Available digits are \(\{0, 1, 2, 3, 4, 5\}\). We must form \(5\)-digit numbers divisible by \(3\) without repeating any digit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A valid \(5\)-digit number cannot have \(0\) in the ten-thousands (leading) place.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A number is divisible by \(3\) if and only if the sum of its digits is divisible by \(3\). The number of permutations of \(n\) distinct objects is \(n!\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The sum of all six available digits is:
+\[0 + 1 + 2 + 3 + 4 + 5 = 15\]
+Since \(15\) is divisible by \(3\), removing one digit leaves a \(5\)-digit subset whose sum is divisible by \(3\) if and only if the removed digit is itself a multiple of \(3\). Thus, we can exclude either \(0\) or \(3\).&lt;br/&gt;&lt;strong&gt;Case 1 (Exclude \(0\)):&lt;/strong&gt; The remaining digits are \(\{1, 2, 3, 4, 5\}\). Since all five digits are non-zero, any permutation forms a valid \(5\)-digit number. Number of ways \(= 5! = 120\).&lt;br/&gt;&lt;strong&gt;Case 2 (Exclude \(3\)):&lt;/strong&gt; The remaining digits are \(\{0, 1, 2, 4, 5\}\). The leading digit cannot be \(0\), so there are \(4\) choices for the first place and \(4!\) ways to arrange the remaining \(4\) digits. Number of ways \(= 4 \times 4! = 4 \times 24 = 96\).&lt;br/&gt;Adding both mutually exclusive cases gives the total number of \(5\)-digit numbers:
+\[120 + 96 = 216\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both cases are disjoint and exhaust all valid digit combinations divisible by \(3\). The total count is \(216\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(216\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(240\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(192\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(120\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-4-permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q07 - Sum of terms in an arithmetic progression</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(a_1, a_2, a_3, \ldots\) be an Arithmetic Progression (A.P.). If \(a_4 + a_8 + a_{12} = 36\), then the sum of the first \(15\) terms, \(S_{15}\), of this A.P. is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(a_1, a_2, a_3, \ldots\) is an Arithmetic Progression satisfying \(a_4 + a_8 + a_{12} = 36\). We need to find \(S_{15} = \sum_{k=1}^{15} a_k\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(a_1 = a\) be the first term and \(d\) be the common difference of the A.P., so \(a_k = a + (k-1)d\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In an A.P., terms equidistant from a given term satisfy \(a_{k-m} + a_{k+m} = 2a_k\). Also, the sum of the first \(n\) terms is \(S_n = \dfrac{n}{2}(a_1 + a_n)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(4\) and \(12\) are equidistant from \(8\) (as \(8 - 4 = 12 - 8 = 4\)):
+\[a_4 + a_{12} = 2a_8\]
+Substituting this into the given equation:
+\[2a_8 + a_8 = 36 \implies 3a_8 = 36 \implies a_8 = 12\]
+Now, using the sum formula for \(n = 15\):
+\[S_{15} = \frac{15}{2}(a_1 + a_{15})\]
+Since \(1\) and \(15\) are also equidistant from \(8\) (\(1 + 15 = 16 = 2 \times 8\)), we have \(a_1 + a_{15} = 2a_8\). Therefore:
+\[S_{15} = \frac{15}{2}(2a_8) = 15 \cdot a_8 = 15 \times 12 = 180\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing with a constant sequence \(a_k = 12\) (\(d = 0\)), \(a_4 + a_8 + a_{12} = 12 + 12 + 12 = 36\) and \(S_{15} = 15 \times 12 = 180\). The sum \(S_{15}\) is \(180\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(144\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(165\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(195\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(180\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q08 - Telescoping sum of rational series</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the value of the sum \(\displaystyle S = \sum_{n=1}^{20} \frac{n}{n^4 + n^2 + 1}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the finite sum \(S = \sum_{n=1}^{20} \dfrac{n}{n^4 + n^2 + 1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For every integer \(n \ge 1\), the denominator \(n^4 + n^2 + 1\) is strictly positive, so each term is well-defined and positive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the algebraic identity \(n^4 + n^2 + 1 = (n^2 + 1)^2 - n^2 = (n^2 + n + 1)(n^2 - n + 1)\), we can decompose the general term into a telescoping difference.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Observe that:
+\[(n^2 + n + 1) - (n^2 - n + 1) = 2n\]
+Therefore, the \(n\)-th term \(T_n\) can be written as:
+\[T_n = \frac{n}{n^4 + n^2 + 1} = \frac{1}{2} \cdot \frac{(n^2 + n + 1) - (n^2 - n + 1)}{(n^2 - n + 1)(n^2 + n + 1)} = \frac{1}{2} \left( \frac{1}{n^2 - n + 1} - \frac{1}{n^2 + n + 1} \right)\]
+Let \(f(n) = n^2 - n + 1\). Note that:
+\[f(n+1) = (n+1)^2 - (n+1) + 1 = n^2 + 2n + 1 - n - 1 + 1 = n^2 + n + 1\]
+Thus, \(T_n = \dfrac{1}{2}\left(\dfrac{1}{f(n)} - \dfrac{1}{f(n+1)}\right)\). Summing from \(n = 1\) to \(20\), intermediate terms cancel in pairs:
+\[S = \frac{1}{2} \sum_{n=1}^{20} \left( \frac{1}{f(n)} - \frac{1}{f(n+1)} \right) = \frac{1}{2} \left( \frac{1}{f(1)} - \frac{1}{f(21)} \right)\]
+Compute \(f(1)\) and \(f(21)\):
+\[f(1) = 1^2 - 1 + 1 = 1\]
+\[f(21) = 21^2 - 21 + 1 = 441 - 21 + 1 = 421\]
+Substituting these values:
+\[S = \frac{1}{2} \left( 1 - \frac{1}{421} \right) = \frac{1}{2} \cdot \frac{420}{421} = \frac{210}{421}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(n=1\), \(T_1 = \frac{1}{3}\), and the formula gives \(\frac{1}{2}(1 - \frac{1}{3}) = \frac{1}{3}\). Also \(S &lt; \frac{1}{2}\), which is consistent with \(\frac{210}{421} &lt; \frac{1}{2}\). The final answer is \(\dfrac{210}{421}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{420}{421}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{209}{421}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{210}{421}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{211}{421}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONA_CONCEPTUALMCQ_Q09 - Continuity and differentiability of product of functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be two functions such that \(f(x)\) is continuous at \(x = 0\) with \(f(0) = 0\), and \(g(x)\) is discontinuous at \(x = 0\) but bounded in a neighborhood of \(x = 0\). Consider the product function \(h(x) = f(x)g(x)\). Which of the following statements is always true?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The continuity of a product function \(h(x) = f(x)g(x)\) at a point \(x = 0\) can be analyzed using the Squeeze (Sandwich) Theorem when one factor approaches zero and the other remains bounded.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Since \(g(x)\) is bounded in a neighborhood of \(x = 0\), there exist constants \(M &gt; 0\) and \(\delta &gt; 0\) such that \(|g(x)| \le M\) for all \(x \in (-\delta, \delta)\). Because \(f(x)\) is continuous at \(x = 0\) and \(f(0) = 0\), we have \(\lim_{x \to 0} f(x) = 0\). Consequently:
+\[0 \le |h(x)| = |f(x)|\,|g(x)| \le M|f(x)|\]
+As \(x \to 0\), \(M|f(x)| \to 0\), so by the Squeeze Theorem, \(\lim_{x \to 0} h(x) = 0 = f(0)g(0) = h(0)\). Thus, \(h(x)\) is necessarily continuous at \(x = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;However, \(h(x)\) need not be differentiable at \(x = 0\). For instance, taking \(f(x) = x\) and \(g(x) = \sin(1/x)\) for \(x \neq 0\) with \(g(0) = 0\) yields \(h'(0) = \lim_{x \to 0} \sin(1/x)\), which does not exist. On the other hand, taking \(f(x) = x^2\) with the same \(g(x)\) yields \(h'(0) = \lim_{x \to 0} x \sin(1/x) = 0\), which is differentiable.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(h(x)\) is necessarily continuous at \(x = 0\), but it may or may not be differentiable at \(x = 0\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(h(x)\) is necessarily discontinuous at \(x = 0\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(h(x)\) is necessarily continuous at \(x = 0\), but may or may not be differentiable at \(x = 0\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(h(x)\) is necessarily differentiable at \(x = 0\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(h(x)\) is continuous at \(x = 0\) if and only if \(\displaystyle \lim_{x \to 0} g(x)\) exists.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONA_CALCULATIONMCQ_Q10 - Limit involving exponential and trigonometric functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the limit: \(\displaystyle L = \lim_{x \to 0} \frac{e^{x^2} - \cos x - \frac{3}{2}x^2}{x^4}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \dfrac{e^{x^2} - \cos x - \frac{3}{2}x^2}{x^4}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), the numerator is \(e^0 - \cos 0 - 0 = 1 - 1 = 0\) and the denominator is \(0\), giving an indeterminate form of type \(\dfrac{0}{0}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using Maclaurin series expansions valid around \(x = 0\):
+\[e^u = 1 + u + \frac{u^2}{2!} + \frac{u^3}{3!} + \cdots\]
+\[\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(u = x^2\) into the exponential series up to the \(x^4\) term:
+\[e^{x^2} = 1 + x^2 + \frac{x^4}{2} + O(x^6)\]
+Write the cosine expansion up to the \(x^4\) term:
+\[\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + O(x^6)\]
+Now substitute both expansions into the numerator:
+\[e^{x^2} - \cos x - \frac{3}{2}x^2 = \left(1 + x^2 + \frac{x^4}{2} + O(x^6)\right) - \left(1 - \frac{x^2}{2} + \frac{x^4}{24} + O(x^6)\right) - \frac{3}{2}x^2\]
+Group like powers of \(x\):
+\[= (1 - 1) + \left(1 + \frac{1}{2} - \frac{3}{2}\right)x^2 + \left(\frac{1}{2} - \frac{1}{24}\right)x^4 + O(x^6) = \frac{11}{24}x^4 + O(x^6)\]
+Divide by \(x^4\) and take the limit as \(x \to 0\):
+\[L = \lim_{x \to 0} \left(\frac{11}{24} + O(x^2)\right) = \frac{11}{24}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Applying L'Hôpital's rule four times confirms the \(x^4\) coefficient ratio: \(\frac{d^4}{dx^4}(e^{x^2} - \cos x - \frac{3}{2}x^2)\big|_{x=0} = 12 - 1 = 11\), divided by \(4! = 24\), giving \(\dfrac{11}{24}\). The final answer is \(\dfrac{11}{24}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{13}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{5}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{7}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{11}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name>
+      <text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_SECTIONB_NUMERICALANSWER_Q11 - Sum of parameter values from adjoint determinant</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A = \begin{pmatrix} 1 &amp; 2 &amp; 1 \\ 2 &amp; 3 &amp; 1 \\ 3 &amp; a &amp; 2 \end{pmatrix}\), where \(a \in \mathbb{R}\). If \(\det\big(\text{adj}(2A)\big) = 2^{12} \cdot 9\), find the sum of all possible real values of \(a\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a \(3 \times 3\) matrix \(A = \begin{pmatrix} 1 &amp; 2 &amp; 1 \\ 2 &amp; 3 &amp; 1 \\ 3 &amp; a &amp; 2 \end{pmatrix}\) with \(a \in \mathbb{R}\) and \(\det\big(\text{adj}(2A)\big) = 2^{12} \cdot 9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(A\) is a square matrix of order \(n = 3\), and \(\det(A)\) may be positive or negative.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) matrix \(M\) and scalar \(k\):
+1. \(\det(kM) = k^n \det(M)\)
+2. \(\det(\text{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\det(A)\) by expanding along the first row:
+\[\det(A) = 1(3 \cdot 2 - 1 \cdot a) - 2(2 \cdot 2 - 1 \cdot 3) + 1(2 \cdot a - 3 \cdot 3)\]
+\[\det(A) = (6 - a) - 2(4 - 3) + (2a - 9) = 6 - a - 2 + 2a - 9 = a - 5\]
+Next, express \(\det\big(\text{adj}(2A)\big)\) in terms of \(\det(A)\) with \(n = 3\):
+\[\det(2A) = 2^3 \det(A) = 8 \det(A)\]
+\[\det\big(\text{adj}(2A)\big) = \big(\det(2A)\big)^{3-1} = (8 \det(A))^2 = 64 (\det(A))^2 = 2^6 (\det(A))^2\]
+Equating this to the given value \(2^{12} \cdot 9\):
+\[2^6 (\det(A))^2 = 2^{12} \cdot 9 \implies (\det(A))^2 = 2^6 \cdot 9 = 64 \cdot 9 = 576\]
+Taking the square root on both sides:
+\[\det(A) = \pm 24\]
+Since \(\det(A) = a - 5\):
+\[a - 5 = 24 \implies a = 29, \qquad \text{or} \qquad a - 5 = -24 \implies a = -19\]
+The sum of all possible real values of \(a\) is:
+\[29 + (-19) = 10\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(a = 29\), \(\det(A) = 24\); for \(a = -19\), \(\det(A) = -24\). In both cases, \(64 \times (\pm 24)^2 = 64 \times 576 = 2^{12} \cdot 9\). The sum of all possible values of \(a\) is \(10\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name>
+      <text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_SECTIONB_NUMERICALANSWER_Q12 - Coefficient of a specific power in binomial expansion</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the coefficient of \(x^7\) in the binomial expansion of \(\left(x^2 + \dfrac{2}{x}\right)^8\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the binomial expression \(\left(x^2 + \dfrac{2}{x}\right)^8\) (\(x \neq 0\)) and asked to find the coefficient of \(x^7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The index \(n = 8\) is a positive integer, and \(r\) is an integer satisfying \(0 \le r \le 8\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The general \((r+1)\)-th term in the binomial expansion of \((a + b)^n\) is:
+\[T_{r+1} = \binom{n}{r} a^{n-r} b^r\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(a = x^2\), \(b = \dfrac{2}{x} = 2x^{-1}\), and \(n = 8\). The general term is:
+\[T_{r+1} = \binom{8}{r} (x^2)^{8-r} (2x^{-1})^r = \binom{8}{r} 2^r x^{16 - 2r - r} = \binom{8}{r} 2^r x^{16 - 3r}\]
+To obtain the term containing \(x^7\), equate the exponent of \(x\) to \(7\):
+\[16 - 3r = 7 \implies 3r = 9 \implies r = 3\]
+Since \(r = 3\) is an integer in \([0, 8]\), the term exists. Substituting \(r = 3\) gives the coefficient:
+\[\text{Coefficient} = \binom{8}{3} 2^3\]
+Compute the values:
+\[\binom{8}{3} = \frac{8 \times 7 \times 6}{3 \times 2 \times 1} = 56\]
+\[2^3 = 8\]
+\[\text{Coefficient} = 56 \times 8 = 448\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the exponent for \(r = 3\): \((x^2)^5 (2/x)^3 = 8 x^{10}/x^3 = 8 x^7\), and \(\binom{8}{3} = 56\), giving \(56 \times 8 = 448\). The final answer is \(448\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>448</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-5-binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_SECTIONB_NUMERICALANSWER_Q13 - Second-order differential identity for algebraic-radical function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x) = \left(x + \sqrt{x^2 + 1}\right)^m\) for \(x \in \mathbb{R}\), where \(m &gt; 0\). If \((x^2 + 1)\dfrac{d^2 y}{dx^2} + x\dfrac{dy}{dx} - 16y = 0\) for all \(x \in \mathbb{R}\), find the value of \(m^2 + 5\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(y(x) = \left(x + \sqrt{x^2 + 1}\right)^m\) with \(m &gt; 0\), satisfying \((x^2 + 1)\dfrac{d^2 y}{dx^2} + x\dfrac{dy}{dx} - 16y = 0\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x^2 + 1 \ge 1 &gt; 0\) and \(x + \sqrt{x^2 + 1} &gt; 0\) for all \(x \in \mathbb{R}\), \(y(x)\) is infinitely differentiable on \(\mathbb{R}\) and \(y(x) &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the chain rule and product rule of differentiation:
+\[\frac{d}{dx}\big([u(x)]^m\big) = m[u(x)]^{m-1} u'(x), \qquad \frac{d}{dx}\left(\sqrt{x^2+1}\right) = \frac{x}{\sqrt{x^2+1}}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiate \(y(x)\) with respect to \(x\):
+\[\frac{dy}{dx} = m\left(x + \sqrt{x^2 + 1}\right)^{m-1} \left(1 + \frac{x}{\sqrt{x^2 + 1}}\right)\]
+Simplify the factor in parentheses:
+\[1 + \frac{x}{\sqrt{x^2 + 1}} = \frac{\sqrt{x^2 + 1} + x}{\sqrt{x^2 + 1}}\]
+Thus:
+\[\frac{dy}{dx} = m\left(x + \sqrt{x^2 + 1}\right)^{m-1} \cdot \frac{x + \sqrt{x^2 + 1}}{\sqrt{x^2 + 1}} = \frac{m\left(x + \sqrt{x^2 + 1}\right)^m}{\sqrt{x^2 + 1}} = \frac{my}{\sqrt{x^2 + 1}}\]
+Multiply both sides by \(\sqrt{x^2 + 1}\) and square both sides:
+\[(x^2 + 1)\left(\frac{dy}{dx}\right)^2 = m^2 y^2\]
+Differentiate both sides with respect to \(x\) using the product rule:
+\[2x\left(\frac{dy}{dx}\right)^2 + (x^2 + 1) \cdot 2\left(\frac{dy}{dx}\right)\frac{d^2y}{dx^2} = 2m^2 y \frac{dy}{dx}\]
+Since \(m &gt; 0\) and \(y &gt; 0\), \(\frac{dy}{dx} = \frac{my}{\sqrt{x^2+1}} \neq 0\) everywhere. Dividing both sides by \(2\dfrac{dy}{dx}\):
+\[(x^2 + 1)\frac{d^2y}{dx^2} + x\frac{dy}{dx} - m^2 y = 0\]
+Comparing this with the given equation \((x^2 + 1)\dfrac{d^2y}{dx^2} + x\dfrac{dy}{dx} - 16y = 0\), we obtain:
+\[m^2 = 16\]
+Therefore:
+\[m^2 + 5 = 16 + 5 = 21\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), \(y(0) = 1\), \(y'(0) = m\), and \(y''(0) = m^2\), so \((0 + 1)y''(0) + 0 - 16y(0) = m^2 - 16 = 0 \implies m^2 = 16\). Hence, \(m^2 + 5 = 21\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>21</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

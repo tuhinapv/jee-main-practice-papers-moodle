@@ -1,0 +1,300 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q01 - Definite integral of trigonometric rational function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^4 x + \cos^4 x} \, dx\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^4 x + \cos^4 x} \, dx\) over the interval \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the open interval \(\left(0, \frac{\pi}{2}\right)\), \(\cos x &amp;gt; 0\) and \(\tan x &amp;gt; 0\), so dividing the numerator and denominator by \(\cos^4 x\) is valid everywhere except at the upper endpoint \(x = \frac{\pi}{2}\), which is handled as an improper limit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use the trigonometric identity \(\frac{\sin x}{\cos x} = \tan x\) and \(\sec^2 x = \frac{1}{\cos^2 x}\), along with the standard integral \(\int \frac{du}{u^2 + 1} = \tan^{-1} u + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the numerator and the denominator by \(\cos^4 x\), we get:&lt;br/&gt;\[I = \int_{0}^{\pi/2} \frac{\tan x \sec^2 x}{\tan^4 x + 1} \, dx\]&lt;br/&gt;Let \(u = \tan^2 x\). Differentiating both sides gives \(du = 2 \tan x \sec^2 x \, dx\), so \(\tan x \sec^2 x \, dx = \frac{1}{2} \, du\).&lt;br/&gt;Changing the limits of integration: when \(x = 0\), \(u = \tan^2(0) = 0\); as \(x \to \frac{\pi}{2}^-\), \(u \to \infty\).&lt;br/&gt;Substituting into the integral:&lt;br/&gt;\[I = \frac{1}{2} \int_{0}^{\infty} \frac{du}{u^2 + 1} = \frac{1}{2} \left[\tan^{-1} u\right]_{0}^{\infty} = \frac{1}{2} \left(\frac{\pi}{2} - 0\right) = \frac{\pi}{4}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is non-negative on \(\left[0, \frac{\pi}{2}\right]\), the integral must be positive. The value \(\frac{\pi}{4}\) is positive and consistent with symmetry around \(x = \frac{\pi}{4}\). Therefore, the value of the definite integral is \(\frac{\pi}{4}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q02 - Definite integral with function-defined upper limit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x) = \int_{1}^{x} \frac{\ln t}{1 + t} \, dt\) for \(x &amp;gt; 0\). What is the value of \(f(e) + f\left(\frac{1}{e}\right)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the function \(f(x) = \int_{1}^{x} \frac{\ln t}{1 + t} \, dt\) defined for all \(x &amp;gt; 0\), and we need to evaluate \(f(e) + f\left(\frac{1}{e}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(t &amp;gt; 0\), the integrand \(\frac{\ln t}{1 + t}\) is continuous, so \(f(x)\) is well-defined and differentiable on \((0, \infty)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use substitution in definite integrals, logarithmic identity \(\ln\left(\frac{1}{u}\right) = -\ln u\), and the standard integral \(\int \frac{\ln t}{t} \, dt = \frac{(\ln t)^2}{2} + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Consider \(f\left(\frac{1}{x}\right) = \int_{1}^{1/x} \frac{\ln t}{1 + t} \, dt\).&lt;br/&gt;Substitute \(t = \frac{1}{u}\), which gives \(dt = -\frac{1}{u^2} \, du\). When \(t = 1\), \(u = 1\); when \(t = \frac{1}{x}\), \(u = x\).&lt;br/&gt;Thus:&lt;br/&gt;\[f\left(\frac{1}{x}\right) = \int_{1}^{x} \frac{\ln(1/u)}{1 + 1/u} \left(-\frac{du}{u^2}\right) = \int_{1}^{x} \frac{-\ln u}{(u + 1)/u} \left(-\frac{du}{u^2}\right) = \int_{1}^{x} \frac{\ln u}{u(u + 1)} \, du\]&lt;br/&gt;Renaming the dummy variable \(u\) to \(t\) and adding \(f(x)\) and \(f\left(\frac{1}{x}\right)\):&lt;br/&gt;\[f(x) + f\left(\frac{1}{x}\right) = \int_{1}^{x} \left(\frac{\ln t}{1 + t} + \frac{\ln t}{t(1 + t)}\right) dt = \int_{1}^{x} \ln t \left(\frac{t + 1}{t(1 + t)}\right) dt = \int_{1}^{x} \frac{\ln t}{t} \, dt\]&lt;br/&gt;Evaluating this integral gives:&lt;br/&gt;\[f(x) + f\left(\frac{1}{x}\right) = \left[\frac{(\ln t)^2}{2}\right]_{1}^{x} = \frac{(\ln x)^2}{2} - 0 = \frac{(\ln x)^2}{2}\]&lt;br/&gt;Setting \(x = e\), we obtain \(\ln e = 1\), so:&lt;br/&gt;\[f(e) + f\left(\frac{1}{e}\right) = \frac{1^2}{2} = \frac{1}{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that for \(t \in (1, e)\), \(\ln t &amp;gt; 0\), so \(f(e) &amp;gt; 0\). For \(t \in (1/e, 1)\), \(\ln t &amp;lt; 0\) and the upper limit is less than \(1\), so \(f(1/e) &amp;gt; 0\) as well. Both terms are positive, and their sum is \(\frac{1}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{e^2}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q03 - Area bounded by piecewise linear curves</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area (in square units) of the closed region bounded by the curves \(y = |x - 1|\) and \(y = 3 - |x|\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the area of the region enclosed by the two curves \(y_1(x) = |x - 1|\) and \(y_2(x) = 3 - |x|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both functions are piecewise linear with breakpoints at \(x = 0\) and \(x = 1\). Area is always non-negative, given by \(\int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right) dx\) between the intersection points \(a\) and \(b\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Definition of absolute value: \(|u| = u\) for \(u \ge 0\) and \(|u| = -u\) for \(u &amp;lt; 0\). The area between two continuous curves \(y_2(x) \ge y_1(x)\) on \([a, b]\) is \(A = \int_{a}^{b} (y_2(x) - y_1(x)) \, dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the points of intersection of \(|x - 1| = 3 - |x|\) by checking the three intervals:&lt;br/&gt;1. For \(x &amp;lt; 0\): \(1 - x = 3 + x \implies 2x = -2 \implies x = -1\), where \(y = 2\).&lt;br/&gt;2. For \(0 \le x &amp;lt; 1\): \(1 - x = 3 - x \implies 1 = 3\), which has no solution (the segments are parallel).&lt;br/&gt;3. For \(x \ge 1\): \(x - 1 = 3 - x \implies 2x = 4 \implies x = 2\), where \(y = 1\).&lt;br/&gt;On the interval \([-1, 2]\), \(3 - |x| \ge |x - 1|\). Breaking the integral at \(x = 0\) and \(x = 1\):&lt;br/&gt;\[A = \int_{-1}^{0} \left((3 + x) - (1 - x)\right) dx + \int_{0}^{1} \left((3 - x) - (1 - x)\right) dx + \int_{1}^{2} \left((3 - x) - (x - 1)\right) dx\]&lt;br/&gt;Evaluating each piece:&lt;br/&gt;\[\int_{-1}^{0} (2 + 2x) \, dx = \left[2x + x^2\right]_{-1}^{0} = 0 - (-2 + 1) = 1\]&lt;br/&gt;\[\int_{0}^{1} 2 \, dx = \left[2x\right]_{0}^{1} = 2\]&lt;br/&gt;\[\int_{1}^{2} (4 - 2x) \, dx = \left[4x - x^2\right]_{1}^{2} = (8 - 4) - (4 - 1) = 4 - 3 = 1\]&lt;br/&gt;Summing these contributions gives \(A = 1 + 2 + 1 = 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The enclosed region is a rectangle (or tilted parallelogram) with vertices \((-1, 2)\), \((0, 3)\), \((2, 1)\), and \((1, 0)\). The side lengths are \(\sqrt{1^2 + 1^2} = \sqrt{2}\) and \(\sqrt{2^2 + (-2)^2} = 2\sqrt{2}\), and the slopes are \(+1\) and \(-1\) (perpendicular). Thus its area is \(\sqrt{2} \times 2\sqrt{2} = 4\). The final answer is \(4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_Q04 - First-order linear differential equation solution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) such that \(y(0) = 1\). What is the value of \(y(1)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) with the initial condition \(y(0) = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 \ge 1 &amp;gt; 0\) for all real \(x\), we can divide the equation by \(1 + x^2\) everywhere without losing solutions or introducing singularities.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The standard form of a first-order linear differential equation is \(\frac{dy}{dx} + p(x)y = q(x)\), whose integrating factor is \(\text{IF} = e^{\int p(x)\,dx}\), and whose general solution is \(y \cdot \text{IF} = \int q(x) \cdot \text{IF} \, dx + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides by \(1 + x^2\):&lt;br/&gt;\[\frac{dy}{dx} + \frac{2x}{1 + x^2} y = \frac{1}{(1 + x^2)^2}\]&lt;br/&gt;Here \(p(x) = \frac{2x}{1 + x^2}\) and \(q(x) = \frac{1}{(1 + x^2)^2}\).&lt;br/&gt;The integrating factor is:&lt;br/&gt;\[\text{IF} = \exp\left(\int \frac{2x}{1 + x^2} \, dx\right) = \exp\left(\ln(1 + x^2)\right) = 1 + x^2\]&lt;br/&gt;Multiplying the standard form by \(\text{IF}\):&lt;br/&gt;\[\frac{d}{dx}\left(y(1 + x^2)\right) = \frac{1}{1 + x^2}\]&lt;br/&gt;Integrating both sides with respect to \(x\):&lt;br/&gt;\[y(1 + x^2) = \int \frac{1}{1 + x^2} \, dx = \tan^{-1} x + C\]&lt;br/&gt;Applying the initial condition \(y(0) = 1\):&lt;br/&gt;\[1(1 + 0^2) = \tan^{-1}(0) + C \implies C = 1\]&lt;br/&gt;Thus, the particular solution is \(y(1 + x^2) = \tan^{-1} x + 1\).&lt;br/&gt;Evaluating at \(x = 1\):&lt;br/&gt;\[y(1)(1 + 1^2) = \tan^{-1}(1) + 1 = \frac{\pi}{4} + 1 \implies 2y(1) = \frac{\pi + 4}{4} \implies y(1) = \frac{\pi + 4}{8}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = \frac{\tan^{-1} x + 1}{1 + x^2}\) confirms that \((1 + x^2)y' + 2xy = \frac{1}{1 + x^2}\) and \(y(0) = 1\). Therefore, \(y(1) = \frac{\pi + 4}{8}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi + 4}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi + 2}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi - 4}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{8}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-9-differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q05 - Euler line relationship of triangle centres</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider a non-equilateral triangle \(ABC\) in the Cartesian plane. Let \(G\), \(H\), and \(O\) denote its centroid, orthocentre, and circumcentre, respectively. Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In any non-equilateral triangle, the circumcentre \(O\), the centroid \(G\), and the orthocentre \(H\) are distinct points that lie on a single straight line known as the Euler line.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;On the Euler line, the centroid \(G\) always lies strictly between the circumcentre \(O\) and the orthocentre \(H\). Specifically, the distance from the orthocentre to the centroid is twice the distance from the centroid to the circumcentre, meaning \(HG = 2\,GO\) (or \(G\) divides \(OH\) internally in the ratio \(1:2\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Checking the other geometric claims: the orthocentre \(H\) lies inside the triangle only for acute-angled triangles (it lies on a vertex for right-angled triangles and outside for obtuse-angled triangles). Furthermore, \(O\) and \(H\) coincide if and only if the triangle is equilateral, not right-angled. Finally, \(G\) divides \(OH\) in the ratio \(1:2\), not \(2:1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the only statement that is always true for every non-equilateral triangle is that \(O\), \(G\), and \(H\) are collinear, with \(G\) lying between \(O\) and \(H\) such that \(HG = 2\,GO\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The centroid \(G\) divides the line segment joining \(O\) and \(H\) internally in the ratio \(2:1\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The orthocentre \(H\) always lies strictly inside the triangle \(ABC\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The circumcentre \(O\) coincides with the orthocentre \(H\) if and only if the triangle \(ABC\) is right-angled.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The points \(O\), \(G\), and \(H\) are collinear, with \(G\) lying between \(O\) and \(H\) such that \(HG = 2\,GO\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q06 - Length of chord intercepted by circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the length of the chord intercepted by the circle \(x^2 + y^2 - 6x + 4y - 12 = 0\) on the straight line \(3x - 4y - 2 = 0\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The equation of the circle is \(x^2 + y^2 - 6x + 4y - 12 = 0\), and the equation of the line is \(3x - 4y - 2 = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A circle in general form \(x^2 + y^2 + 2gx + 2fy + c = 0\) has centre \((-g, -f)\) and radius \(r = \sqrt{g^2 + f^2 - c}\), provided \(g^2 + f^2 - c &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The perpendicular distance \(d\) from a point \((x_0, y_0)\) to the line \(ax + by + c_0 = 0\) is \(d = \frac{|ax_0 + by_0 + c_0|}{\sqrt{a^2 + b^2}}\). If \(d &amp;lt; r\), the length of the intercepted chord is \(L = 2\sqrt{r^2 - d^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the circle equation, \(2g = -6 \implies g = -3\), \(2f = 4 \implies f = 2\), and \(c = -12\).&lt;br/&gt;Thus, the centre of the circle is \(C = (3, -2)\) and its radius is:&lt;br/&gt;\[r = \sqrt{(-3)^2 + 2^2 - (-12)} = \sqrt{9 + 4 + 12} = \sqrt{25} = 5\]&lt;br/&gt;The perpendicular distance \(d\) from the centre \((3, -2)\) to the line \(3x - 4y - 2 = 0\) is:&lt;br/&gt;\[d = \frac{|3(3) - 4(-2) - 2|}{\sqrt{3^2 + (-4)^2}} = \frac{|9 + 8 - 2|}{\sqrt{9 + 16}} = \frac{15}{5} = 3\]&lt;br/&gt;Since \(d = 3 &amp;lt; 5 = r\), the line intersects the circle at two distinct points. The length of the chord is:&lt;br/&gt;\[L = 2\sqrt{r^2 - d^2} = 2\sqrt{5^2 - 3^2} = 2\sqrt{25 - 9} = 2(4) = 8\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The chord length \(8\) is positive and less than the diameter \(2r = 10\), which is geometrically consistent. Thus, the length of the intercepted chord is \(8\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q07 - Area of focal triangle on ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point on the ellipse \(\frac{x^2}{25} + \frac{y^2}{9} = 1\) in the first quadrant, and let \(S_1\) and \(S_2\) be its two foci. If \(\angle S_1 P S_2 = 90^\circ\), find the area of \(\triangle S_1 P S_2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse has equation \(\frac{x^2}{25} + \frac{y^2}{9} = 1\), with foci \(S_1\) and \(S_2\). Point \(P\) lies on the ellipse in the first quadrant such that \(\angle S_1 P S_2 = 90^\circ\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Here \(a^2 = 25\) and \(b^2 = 9\) with \(a &amp;gt; b &amp;gt; 0\), so the major axis lies along the \(x\)-axis with \(a = 5\) and \(b = 3\). Distances \(PS_1\) and \(PS_2\) are positive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an ellipse, the focal distance sum is \(PS_1 + PS_2 = 2a\), and the distance between foci is \(S_1 S_2 = 2c\) where \(c = \sqrt{a^2 - b^2}\). In a right-angled triangle \(\triangle S_1 P S_2\) with \(\angle P = 90^\circ\), Pythagoras' theorem gives \(PS_1^2 + PS_2^2 = S_1 S_2^2\), and the area is \(\frac{1}{2} PS_1 \cdot PS_2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;We have \(a = 5\) and \(b = 3\), so:&lt;br/&gt;\[c = \sqrt{a^2 - b^2} = \sqrt{25 - 9} = 4\]&lt;br/&gt;Thus \(S_1 S_2 = 2c = 8\) and \(PS_1 + PS_2 = 2a = 10\).&lt;br/&gt;Since \(c = 4 &amp;gt; 3 = b\), the circle on \(S_1 S_2\) as diameter (\(x^2 + y^2 = 16\)) intersects the ellipse in all four quadrants, so such a point \(P\) exists in the first quadrant.&lt;br/&gt;By Pythagoras' theorem in \(\triangle S_1 P S_2\):&lt;br/&gt;\[PS_1^2 + PS_2^2 = S_1 S_2^2 = 8^2 = 64\]&lt;br/&gt;Using the algebraic identity \((PS_1 + PS_2)^2 = PS_1^2 + PS_2^2 + 2\,PS_1 \cdot PS_2\):&lt;br/&gt;\[10^2 = 64 + 2\,PS_1 \cdot PS_2 \implies 100 - 64 = 2\,PS_1 \cdot PS_2 \implies PS_1 \cdot PS_2 = 18\]&lt;br/&gt;Therefore, the area of \(\triangle S_1 P S_2\) is:&lt;br/&gt;\[\text{Area} = \frac{1}{2} PS_1 \cdot PS_2 = \frac{1}{2}(18) = 9\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the general formula \(\text{Area}(\triangle S_1 P S_2) = b^2 \tan\left(\frac{\angle S_1 P S_2}{2}\right)\), we obtain \(9 \tan(45^\circ) = 9\), which matches our result. Hence, the area of \(\triangle S_1 P S_2\) is \(9\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(12\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(9\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(18\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(15\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_Q08 - Shortest distance between two skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the shortest distance between the two lines \(\frac{x - 1}{2} = \frac{y - 2}{3} = \frac{z - 3}{4}\) and \(\frac{x - 2}{3} = \frac{y - 4}{4} = \frac{z - 5}{5}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two lines in symmetric Cartesian form:&lt;br/&gt;\(L_1: \frac{x - 1}{2} = \frac{y - 2}{3} = \frac{z - 3}{4}\)&lt;br/&gt;\(L_2: \frac{x - 2}{3} = \frac{y - 4}{4} = \frac{z - 5}{5}\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Distance is a non-negative scalar quantity. We represent \(L_1\) as \(\vec{r} = \vec{a}_1 + \lambda \vec{b}_1\) and \(L_2\) as \(\vec{r} = \vec{a}_2 + \mu \vec{b}_2\) in standard right-handed 3D Cartesian coordinates.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_1 + \lambda \vec{b}_1\) and \(\vec{r} = \vec{a}_2 + \mu \vec{b}_2\) (when \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\)) is:&lt;br/&gt;\[d = \frac{\left|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)\right|}{|\vec{b}_1 \times \vec{b}_2|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the symmetric equations, we identify:&lt;br/&gt;\(\vec{a}_1 = \hat{i} + 2\hat{j} + 3\hat{k}\), \(\vec{b}_1 = 2\hat{i} + 3\hat{j} + 4\hat{k}\)&lt;br/&gt;\(\vec{a}_2 = 2\hat{i} + 4\hat{j} + 5\hat{k}\), \(\vec{b}_2 = 3\hat{i} + 4\hat{j} + 5\hat{k}\)&lt;br/&gt;First, compute \(\vec{a}_2 - \vec{a}_1\):&lt;br/&gt;\[\vec{a}_2 - \vec{a}_1 = (2 - 1)\hat{i} + (4 - 2)\hat{j} + (5 - 3)\hat{k} = \hat{i} + 2\hat{j} + 2\hat{k}\]&lt;br/&gt;Next, compute the cross product \(\vec{b}_1 \times \vec{b}_2\):&lt;br/&gt;\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; 3 &amp;amp; 4 \\ 3 &amp;amp; 4 &amp;amp; 5 \end{vmatrix} = (15 - 16)\hat{i} - (10 - 12)\hat{j} + (8 - 9)\hat{k} = -\hat{i} + 2\hat{j} - \hat{k}\]&lt;br/&gt;The magnitude is \(|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-1)^2 + 2^2 + (-1)^2} = \sqrt{1 + 4 + 1} = \sqrt{6}\).&lt;br/&gt;Now compute the scalar triple product:&lt;br/&gt;\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = (1)(-1) + (2)(2) + (2)(-1) = -1 + 4 - 2 = 1\]&lt;br/&gt;Therefore, the shortest distance is:&lt;br/&gt;\[d = \frac{|1|}{\sqrt{6}} = \frac{1}{\sqrt{6}}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\) and the scalar triple product is non-zero, the lines are genuinely skew (neither parallel nor intersecting), and the shortest distance is \(\frac{1}{\sqrt{6}}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{\sqrt{6}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{2}{\sqrt{6}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{3}{\sqrt{6}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-11-three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_Q09 - Squared magnitude of linear vector combination</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). Suppose the scalar projection of \(\vec{b}\) along \(\vec{a}\) is equal to the scalar projection of \(\vec{c}\) along \(\vec{a}\), and \(\vec{b}\) is perpendicular to \(\vec{c}\). Find the value of \(|2\vec{a} - \vec{b} + \vec{c}|^2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\). The scalar projection of \(\vec{b}\) along \(\vec{a}\) equals that of \(\vec{c}\) along \(\vec{a}\), and \(\vec{b} \perp \vec{c}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(|\vec{a}| = 1 \neq 0\), the scalar projections along \(\vec{a}\) are well-defined. The dot product is commutative and bilinear.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The scalar projection of \(\vec{v}\) along \(\vec{a}\) is \(\frac{\vec{v} \cdot \vec{a}}{|\vec{a}|}\). Two vectors \(\vec{b}\) and \(\vec{c}\) are perpendicular if and only if \(\vec{b} \cdot \vec{c} = 0\). Also, \(|\vec{u}|^2 = \vec{u} \cdot \vec{u}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the equality of scalar projections along \(\vec{a}\):&lt;br/&gt;\[\frac{\vec{b} \cdot \vec{a}}{|\vec{a}|} = \frac{\vec{c} \cdot \vec{a}}{|\vec{a}|} \implies \vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c}\]&lt;br/&gt;From the perpendicularity condition \(\vec{b} \perp \vec{c}\), we have:&lt;br/&gt;\[\vec{b} \cdot \vec{c} = 0\]&lt;br/&gt;Now, expand \(|2\vec{a} - \vec{b} + \vec{c}|^2\):&lt;br/&gt;\[|2\vec{a} - \vec{b} + \vec{c}|^2 = (2\vec{a} - \vec{b} + \vec{c}) \cdot (2\vec{a} - \vec{b} + \vec{c})\]&lt;br/&gt;\[= 4|\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 - 4(\vec{a} \cdot \vec{b}) + 4(\vec{a} \cdot \vec{c}) - 2(\vec{b} \cdot \vec{c})\]&lt;br/&gt;Substituting \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c}\) and \(\vec{b} \cdot \vec{c} = 0\), the cross terms cancel out:&lt;br/&gt;\[-4(\vec{a} \cdot \vec{b}) + 4(\vec{a} \cdot \vec{c}) - 2(0) = 0\]&lt;br/&gt;Thus:&lt;br/&gt;\[|2\vec{a} - \vec{b} + \vec{c}|^2 = 4(1)^2 + (2)^2 + (3)^2 = 4 + 4 + 9 = 17\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can verify existence with a concrete example: let \(\vec{b} = (0, 2, 0)\), \(\vec{c} = (0, 0, 3)\), and \(\vec{a} = \left(\frac{\sqrt{23}}{6}, \frac{1}{2}, \frac{1}{3}\right)\) (note \(|\vec{a}| = 1\) and \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 1\)). Then \(|2\vec{a} - \vec{b} + \vec{c}|^2 = 17\). The final answer is \(17\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>17</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-12-vector-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q10 - Finding missing observations from mean and variance</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of \(5\) observations are \(4\) and \(5.2\), respectively. If three of the observations are \(1\), \(2\), and \(6\), what is the absolute difference between the remaining two observations?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of observations \(n = 5\), mean \(\bar{x} = 4\), variance \(\sigma^2 = 5.2\). Three known observations are \(1, 2, 6\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the two unknown observations be \(x\) and \(y\). We seek \(|x - y| \ge 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Mean: \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\).&lt;br/&gt;Variance: \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - (\bar{x})^2\).&lt;br/&gt;Algebraic identity: \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the mean formula:&lt;br/&gt;\[\frac{1 + 2 + 6 + x + y}{5} = 4 \implies 9 + x + y = 20 \implies x + y = 11\]&lt;br/&gt;From the variance formula:&lt;br/&gt;\[\frac{1^2 + 2^2 + 6^2 + x^2 + y^2}{5} - 4^2 = 5.2 \implies \frac{1 + 4 + 36 + x^2 + y^2}{5} = 21.2\]&lt;br/&gt;Multiplying by \(5\):&lt;br/&gt;\[41 + x^2 + y^2 = 106 \implies x^2 + y^2 = 65\]&lt;br/&gt;Now, using \((x + y)^2 = x^2 + y^2 + 2xy\):&lt;br/&gt;\[11^2 = 65 + 2xy \implies 121 - 65 = 2xy \implies 2xy = 56\]&lt;br/&gt;Therefore:&lt;br/&gt;\[(x - y)^2 = x^2 + y^2 - 2xy = 65 - 56 = 9 \implies |x - y| = 3\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 11\) and \(xy = 28\) gives the two observations as \(4\) and \(7\). The dataset \(\{1, 2, 4, 6, 7\}\) has mean \(\frac{20}{5} = 4\) and variance \(\frac{1 + 4 + 16 + 36 + 49}{5} - 16 = \frac{106}{5} - 16 = 21.2 - 16 = 5.2\). The absolute difference is \(|7 - 4| = 3\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q11 - Conditional probability using Bayes theorem</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Bag I contains \(3\) red and \(4\) black balls, while Bag II contains \(5\) red and \(6\) black balls. One bag is chosen at random and a ball is drawn from it, which is found to be red. What is the probability that it was drawn from Bag II?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Bag I has \(3\) red and \(4\) black balls (total \(7\)). Bag II has \(5\) red and \(6\) black balls (total \(11\)). One bag is selected at random, and one drawn ball is observed to be red.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Choosing a bag at random implies equal prior probabilities for selecting Bag I and Bag II. Let \(E_1\) be the event of choosing Bag I, \(E_2\) be the event of choosing Bag II, and \(R\) be the event of drawing a red ball.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' theorem:&lt;br/&gt;\[P(E_2 \mid R) = \frac{P(E_2) \, P(R \mid E_2)}{P(E_1) \, P(R \mid E_1) + P(E_2) \, P(R \mid E_2)}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;We have:&lt;br/&gt;\[P(E_1) = P(E_2) = \frac{1}{2}\]&lt;br/&gt;\[P(R \mid E_1) = \frac{3}{3 + 4} = \frac{3}{7}, \quad P(R \mid E_2) = \frac{5}{5 + 6} = \frac{5}{11}\]&lt;br/&gt;Substituting into Bayes' theorem:&lt;br/&gt;\[P(E_2 \mid R) = \frac{\frac{1}{2} \cdot \frac{5}{11}}{\frac{1}{2} \cdot \frac{3}{7} + \frac{1}{2} \cdot \frac{5}{11}} = \frac{\frac{5}{11}}{\frac{3}{7} + \frac{5}{11}}\]&lt;br/&gt;Computing the denominator:&lt;br/&gt;\[\frac{3}{7} + \frac{5}{11} = \frac{33 + 35}{77} = \frac{68}{77}\]&lt;br/&gt;Therefore:&lt;br/&gt;\[P(E_2 \mid R) = \frac{5/11}{68/77} = \frac{5}{11} \times \frac{77}{68} = \frac{35}{68}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(\frac{5}{11} \approx 0.4545 &amp;gt; \frac{3}{7} \approx 0.4286\), so Bag II has a slightly higher proportion of red balls, making \(P(E_2 \mid R) = \frac{35}{68} &amp;gt; \frac{1}{2}\), which is intuitively sound. Thus, the required probability is \(\frac{35}{68}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{33}{68}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5}{11}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{35}{77}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{35}{68}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_Q12 - Properties of inverse cosine composition</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding the function \(f(x) = \cos^{-1}(\cos x)\) for real values of \(x\) is correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The principal value branch of the inverse cosine function \(\cos^{-1} y\) has domain \([-1, 1]\) and range \([0, \pi]\). Since \(\cos x \in [-1, 1]\) for all \(x \in \mathbb{R}\), the composite function \(f(x) = \cos^{-1}(\cos x)\) is defined for all real numbers \(x\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Because \(\cos(x + 2\pi) = \cos x\) for all \(x \in \mathbb{R}\), we have \(f(x + 2\pi) = \cos^{-1}(\cos(x + 2\pi)) = \cos^{-1}(\cos x) = f(x)\). Moreover, on \([0, \pi]\), \(f(x) = x\), and on \([\pi, 2\pi]\), \(f(x) = 2\pi - x\), so \(f(x)\) attains every value in \([0, \pi]\) and has fundamental period \(2\pi\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Testing the other properties: \(f(x) = x\) holds only on \([0, \pi]\), not on all of \(\mathbb{R}\). At \(x = \pi\), the left-hand derivative is \(+1\) and the right-hand derivative is \(-1\), so \(f\) is not differentiable at \(x = \pi\). Finally, \(f(-x) = \cos^{-1}(\cos(-x)) = \cos^{-1}(\cos x) = f(x)\), so \(f\) is an even function rather than an odd function.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(f(x) = \cos^{-1}(\cos x)\) is a periodic function with fundamental period \(2\pi\) and range \([0, \pi]\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x) = x\) for all \(x \in \mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is a periodic function with fundamental period \(2\pi\) and range \([0, \pi]\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is differentiable at \(x = \pi\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is an odd function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-14-trigonometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

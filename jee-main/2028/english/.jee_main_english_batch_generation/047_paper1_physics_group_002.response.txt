@@ -1,0 +1,709 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q01 - Current through resistor in two-cell circuit</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;In the DC circuit shown below, two cells of emfs \(\mathcal{E}_1 = 12\text{ V}\) and \(\mathcal{E}_2 = 4\text{ V}\) with internal resistances \(r_1 = 2\ \Omega\) and \(r_2 = 2\ \Omega\), respectively, are connected across an external resistor \(R = 3\ \Omega\) between nodes \(A\) and \(B\) with opposite polarities as indicated.&lt;/p&gt;
+      &lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" style="display:block;margin:10px auto;background:#ffffff;"&gt;
+        &lt;!-- Top branch: Cell E1 and r1 --&gt;
+        &lt;line x1="80" y1="50" x2="170" y2="50" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;!-- Cell E1: positive plate on left (node A side) --&gt;
+        &lt;line x1="170" y1="34" x2="170" y2="66" stroke="#1e293b" stroke-width="2.5"/&gt;
+        &lt;line x1="180" y1="42" x2="180" y2="58" stroke="#1e293b" stroke-width="3.5"/&gt;
+        &lt;text x="160" y="30" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;+&lt;/text&gt;
+        &lt;text x="162" y="24" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;\(\mathcal{E}_1 = 12\text{ V}\)&lt;/text&gt;
+        &lt;line x1="180" y1="50" x2="245" y2="50" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;!-- Resistor r1 --&gt;
+        &lt;polyline points="245,50 252,42 262,58 272,42 282,58 292,42 299,50" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;text x="255" y="30" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;r₁ = 2 Ω&lt;/text&gt;
+        &lt;line x1="299" y1="50" x2="360" y2="50" stroke="#1e293b" stroke-width="2"/&gt;
+
+        &lt;!-- Middle branch: Cell E2 and r2 (opposite polarity: positive plate on right, node B side) --&gt;
+        &lt;line x1="80" y1="120" x2="170" y2="120" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;line x1="170" y1="112" x2="170" y2="128" stroke="#1e293b" stroke-width="3.5"/&gt;
+        &lt;line x1="180" y1="104" x2="180" y2="136" stroke="#1e293b" stroke-width="2.5"/&gt;
+        &lt;text x="184" y="102" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;+&lt;/text&gt;
+        &lt;text x="148" y="96" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;E₂ = 4 V&lt;/text&gt;
+        &lt;line x1="180" y1="120" x2="245" y2="120" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;!-- Resistor r2 --&gt;
+        &lt;polyline points="245,120 252,112 262,128 272,112 282,128 292,112 299,120" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;text x="255" y="100" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;r₂ = 2 Ω&lt;/text&gt;
+        &lt;line x1="299" y1="120" x2="360" y2="120" stroke="#1e293b" stroke-width="2"/&gt;
+
+        &lt;!-- Bottom branch: External resistor R --&gt;
+        &lt;line x1="80" y1="190" x2="185" y2="190" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;polyline points="185,190 193,180 205,200 217,180 229,200 241,180 253,200 261,190" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;text x="198" y="220" font-family="Arial, sans-serif" font-size="13" fill="#1e293b"&gt;R = 3 Ω&lt;/text&gt;
+        &lt;line x1="261" y1="190" x2="360" y2="190" stroke="#1e293b" stroke-width="2"/&gt;
+
+        &lt;!-- Vertical busbars at A and B --&gt;
+        &lt;line x1="80" y1="50" x2="80" y2="190" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;line x1="360" y1="50" x2="360" y2="190" stroke="#1e293b" stroke-width="2"/&gt;
+        &lt;circle cx="80" cy="120" r="4" fill="#1e293b"/&gt;
+        &lt;circle cx="360" cy="120" r="4" fill="#1e293b"/&gt;
+        &lt;text x="58" y="125" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b"&gt;A&lt;/text&gt;
+        &lt;text x="372" y="125" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b"&gt;B&lt;/text&gt;
+      &lt;/svg&gt;&lt;/p&gt;
+      &lt;p&gt;What is the magnitude of the steady electric current flowing through the external resistor \(R\)?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      In the parallel network between nodes \(A\) and \(B\), the top branch contains a cell of emf \(\mathcal{E}_1 = 12\text{ V}\) (positive terminal connected to node \(A\)) and internal resistance \(r_1 = 2\ \Omega\). The middle branch contains a cell of emf \(\mathcal{E}_2 = 4\text{ V}\) (positive terminal connected to node \(B\)) and internal resistance \(r_2 = 2\ \Omega\). The bottom branch contains an external resistor \(R = 3\ \Omega\) connected directly between \(A\) and \(B\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Take node \(B\) as the reference potential (\(V_B = 0\text{ V}\)) and let \(V_A = V\) be the potential at node \(A\). Assume steady-state DC conditions with ideal connecting wires.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      By Kirchhoff's Current Law (KCL) at node \(A\), the algebraic sum of currents leaving node \(A\) through the three parallel branches is zero:
+      \[\sum I_{\text{out}} = 0\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Expressing the current leaving node \(A\) in each branch:
+      &lt;ul&gt;
+        &lt;li&gt;Top branch (potential just right of \(\mathcal{E}_1\) is \(V - 12\)): \(I_1 = \dfrac{V - 12}{r_1} = \dfrac{V - 12}{2}\)&lt;/li&gt;
+        &lt;li&gt;Middle branch (potential just right of \(\mathcal{E}_2\) is \(V + 4\)): \(I_2 = \dfrac{V + 4}{r_2} = \dfrac{V + 4}{2}\)&lt;/li&gt;
+        &lt;li&gt;Bottom branch: \(I_R = \dfrac{V - 0}{R} = \dfrac{V}{3}\)&lt;/li&gt;
+      &lt;/ul&gt;
+      Applying KCL at node \(A\):
+      \[\frac{V - 12}{2} + \frac{V + 4}{2} + \frac{V}{3} = 0\]
+      Multiply the entire equation by \(6\):
+      \[3(V - 12) + 3(V + 4) + 2V = 0\]
+      \[3V - 36 + 3V + 12 + 2V = 0\]
+      \[8V - 24 = 0 \implies V = 3\text{ V}\]
+      Therefore, the current through the external resistor \(R = 3\ \Omega\) is:
+      \[I_R = \frac{V}{R} = \frac{3\text{ V}}{3\ \Omega} = 1.0\text{ A}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      With \(V = 3\text{ V}\), the current supplied by the \(12\text{ V}\) cell is \((12 - 3)/2 = 4.5\text{ A}\), of which \(3.5\text{ A}\) enters the positive terminal of the \(4\text{ V}\) cell (since \((3 + 4)/2 = 3.5\text{ A}\)) and \(1.0\text{ A}\) flows through \(R\). Thus, \(4.5\text{ A} = 3.5\text{ A} + 1.0\text{ A}\), confirming current conservation. The magnitude of the current through \(R\) is \(1.0\text{ A}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.0\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.5\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3.0\text{ A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECB_Q02 - Current in triangular wire network with median</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A uniform conducting wire of total resistance \(36\ \Omega\) is bent in the form of a closed equilateral triangle \(ABC\). Another uniform wire of resistance \(12\ \Omega\) connects vertex \(A\) directly to the midpoint \(D\) of side \(BC\). If an ideal battery of emf \(22\text{ V}\) is connected across vertices \(A\) and \(B\), find the steady current (in \(\text{A}\)) drawn from the battery.&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      The equilateral triangle \(ABC\) has total resistance \(36\ \Omega\), so each side \(AB\), \(BC\), and \(CA\) has resistance \(12\ \Omega\). Point \(D\) is the midpoint of side \(BC\), dividing it into two equal segments \(BD\) and \(DC\) each of resistance \(6\ \Omega\). A wire of resistance \(R_{AD} = 12\ \Omega\) connects \(A\) and \(D\). An ideal battery of emf \(V = 22\text{ V}\) is connected across \(A\) and \(B\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Take the potential at node \(B\) as \(V_B = 0\text{ V}\) and the potential at node \(A\) as \(V_A = V = 22\text{ V}\). Let the potentials at nodes \(C\) and \(D\) be \(V_C\) and \(V_D\), respectively.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Apply Kirchhoff's Current Law (KCL) at nodes \(C\) and \(D\), and Ohm's law \(I = \Delta V / R\) to find the total current drawn from the battery at node \(A\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Applying KCL at node \(C\) (connected to \(A\) via \(12\ \Omega\) and to \(D\) via \(6\ \Omega\)):
+      \[\frac{V_C - V}{12} + \frac{V_C - V_D}{6} = 0\]
+      Multiply by \(12\):
+      \[(V_C - V) + 2(V_C - V_D) = 0 \implies 3V_C - 2V_D = V \quad \text{--- (1)}\]
+      Applying KCL at node \(D\) (connected to \(A\) via \(12\ \Omega\), to \(C\) via \(6\ \Omega\), and to \(B\) via \(6\ \Omega\)):
+      \[\frac{V_D - V}{12} + \frac{V_D - V_C}{6} + \frac{V_D - 0}{6} = 0\]
+      Multiply by \(12\):
+      \[(V_D - V) + 2(V_D - V_C) + 2V_D = 0 \implies -2V_C + 5V_D = V \quad \text{--- (2)}\]
+      Solving equations (1) and (2) simultaneously: multiply (1) by \(2\) and (2) by \(3\) and add:
+      \[(6V_C - 4V_D) + (-6V_C + 15V_D) = 2V + 3V \implies 11V_D = 5V \implies V_D = \frac{5}{11}V\]
+      Substitute \(V_D = \frac{5}{11}V\) into (1):
+      \[3V_C = V + \frac{10}{11}V = \frac{21}{11}V \implies V_C = \frac{7}{11}V\]
+      Now calculate the total current \(I\) leaving node \(A\) (which enters the three branches \(AB\), \(AC\), and \(AD\)):
+      \[I = \frac{V - 0}{12} + \frac{V - V_C}{12} + \frac{V - V_D}{12} = \frac{V}{12}\left(1 + \left(1 - \frac{7}{11}\right) + \left(1 - \frac{5}{11}\right)\right)\]
+      \[I = \frac{V}{12}\left(1 + \frac{4}{11} + \frac{6}{11}\right) = \frac{V}{12} \cdot \frac{21}{11} = \frac{7V}{44}\]
+      Substituting \(V = 22\text{ V}\):
+      \[I = \frac{7 \times 22}{44} = \frac{7}{2} = 3.5\text{ A}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The equivalent resistance across \(AB\) is \(R_{AB} = V/I = 44/7\ \Omega \approx 6.29\ \Omega\), which is less than the single branch \(AB\) (\(12\ \Omega\)) as expected for parallel paths. The current drawn from the battery is \(3.5\text{ A}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.5</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECA_Q03 - Magnetic field at origin due to 3D bent wire</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A long thin wire carrying a steady current \(I\) consists of three segments in three-dimensional space as shown in the figure:&lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;A semi-infinite straight segment along the line \(y = R, z = 0\) from \(x = +\infty\) to the point \((0, R, 0)\).&lt;/li&gt;
+        &lt;li&gt;A semicircular arc of radius \(R\) centered at the origin \(O(0,0,0)\), lying in the \(yz\)-plane (\(x = 0\)) from \((0, R, 0)\) through \((0, 0, R)\) to \((0, -R, 0)\).&lt;/li&gt;
+        &lt;li&gt;A semi-infinite straight segment along the line \(y = -R, z = 0\) from \((0, -R, 0)\) to \(x = +\infty\).&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" style="display:block;margin:10px auto;background:#ffffff;"&gt;
+        &lt;!-- Axes --&gt;
+        &lt;!-- z-axis vertical --&gt;
+        &lt;line x1="160" y1="210" x2="160" y2="25" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/&gt;
+        &lt;polygon points="160,20 156,30 164,30" fill="#94a3b8"/&gt;
+        &lt;text x="166" y="30" font-family="Arial, sans-serif" font-size="13" fill="#475569"&gt;+z&lt;/text&gt;
+        &lt;!-- y-axis slanted down-left to up-right --&gt;
+        &lt;line x1="250" y1="115" x2="70" y2="205" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/&gt;
+        &lt;polygon points="65,207 75,206 71,199" fill="#94a3b8"/&gt;
+        &lt;text x="52" y="216" font-family="Arial, sans-serif" font-size="13" fill="#475569"&gt;+y&lt;/text&gt;
+        &lt;!-- x-axis horizontal right --&gt;
+        &lt;line x1="160" y1="160" x2="395" y2="160" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/&gt;
+        &lt;polygon points="400,160 390,156 390,164" fill="#94a3b8"/&gt;
+        &lt;text x="385" y="178" font-family="Arial, sans-serif" font-size="13" fill="#475569"&gt;+x&lt;/text&gt;
+
+        &lt;!-- Origin O --&gt;
+        &lt;circle cx="160" cy="160" r="3.5" fill="#1e293b"/&gt;
+        &lt;text x="144" y="155" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b"&gt;O&lt;/text&gt;
+
+        &lt;!-- Wire segment 1: from (+inf, R, 0) to (0, R, 0) -&gt; (0, R, 0) is at (100, 190) --&gt;
+        &lt;line x1="360" y1="190" x2="100" y2="190" stroke="#0f172a" stroke-width="2.5"/&gt;
+        &lt;!-- Arrow on segment 1 pointing left --&gt;
+        &lt;polygon points="220,190 232,185 232,195" fill="#0f172a"/&gt;
+        &lt;text x="225" y="208" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0f172a"&gt;I&lt;/text&gt;
+        &lt;text x="68" y="182" font-family="Arial, sans-serif" font-size="12" fill="#334155"&gt;(0, R, 0)&lt;/text&gt;
+
+        &lt;!-- Wire segment 2: semicircular arc in yz-plane from (100, 190) through (160, 80) to (220, 130) --&gt;
+        &lt;path d="M 100 190 Q 145 75 220 130" fill="none" stroke="#0f172a" stroke-width="2.5"/&gt;
+        &lt;!-- Arrow near top of arc --&gt;
+        &lt;polygon points="164,96 152,95 157,104" fill="#0f172a"/&gt;
+        &lt;text x="168" y="88" font-family="Arial, sans-serif" font-size="12" fill="#334155"&gt;(0, 0, R)&lt;/text&gt;
+        &lt;text x="206" y="118" font-family="Arial, sans-serif" font-size="12" fill="#334155"&gt;(0, -R, 0)&lt;/text&gt;
+
+        &lt;!-- Wire segment 3: from (0, -R, 0) at (220, 130) to (+inf, -R, 0) --&gt;
+        &lt;line x1="220" y1="130" x2="380" y2="130" stroke="#0f172a" stroke-width="2.5"/&gt;
+        &lt;!-- Arrow on segment 3 pointing right --&gt;
+        &lt;polygon points="315,130 303,125 303,135" fill="#0f172a"/&gt;
+        &lt;text x="305" y="118" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0f172a"&gt;I&lt;/text&gt;
+      &lt;/svg&gt;&lt;/p&gt;
+      &lt;p&gt;What is the magnitude of the net magnetic field \(\vec{B}\) at the origin \(O\)?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      The wire carries current \(I\) and consists of: (1) a semi-infinite straight wire along \(y = R, z = 0\) from \(x = +\infty\) to \((0, R, 0)\), (2) a semicircular arc of radius \(R\) in the \(yz\)-plane from \((0, R, 0)\) through \((0, 0, R)\) to \((0, -R, 0)\), and (3) a semi-infinite straight wire along \(y = -R, z = 0\) from \((0, -R, 0)\) to \(x = +\infty\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Use the standard right-handed Cartesian coordinate system \((\hat{i}, \hat{j}, \hat{k})\). By the Biot-Savart law, the direction of \(d\vec{B}\) is along \(d\vec{l} \times \vec{r}\), where \(\vec{r}\) points from the current element to the origin \(O\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Magnetic field at a perpendicular distance \(R\) from one end of a semi-infinite straight wire: \(B_{\text{semi}} = \dfrac{\mu_0 I}{4\pi R}\).&lt;br/&gt;
+      2. Magnetic field at the center of a semicircular arc of radius \(R\): \(B_{\text{arc}} = \dfrac{\mu_0 I}{4R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Compute the magnetic field vector at \(O\) from each segment:
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;First straight segment:&lt;/strong&gt; Current flows in the \(-\hat{i}\) direction, and the vector from the nearest point \((0, R, 0)\) to \(O\) is in the \(-\hat{j}\) direction. Since \((-\hat{i}) \times (-\hat{j}) = +\hat{k}\), the field is:
+        \[\vec{B}_1 = \frac{\mu_0 I}{4\pi R}\hat{k}\]&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Semicircular arc:&lt;/strong&gt; Lying in the \(yz\)-plane, the current goes from \(+y\) through \(+z\) to \(-y\). By the right-hand curl rule, curling fingers from \(+\hat{j}\) to \(+\hat{k}\) to \(-\hat{j}\) points the thumb in the \(+\hat{i}\) direction:
+        \[\vec{B}_2 = \frac{\mu_0 I}{4R}\hat{i} = \frac{\mu_0 I}{4\pi R}(\pi \hat{i})\]&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Second straight segment:&lt;/strong&gt; Current flows in the \(+\hat{i}\) direction, and the vector from \((0, -R, 0)\) to \(O\) is in the \(+\hat{j}\) direction. Since \((+\hat{i}) \times (+\hat{j}) = +\hat{k}\), the field is:
+        \[\vec{B}_3 = \frac{\mu_0 I}{4\pi R}\hat{k}\]&lt;/li&gt;
+      &lt;/ul&gt;
+      Summing all three vector contributions:
+      \[\vec{B}_{\text{net}} = \vec{B}_1 + \vec{B}_2 + \vec{B}_3 = \frac{\mu_0 I}{4\pi R}\left(\pi \hat{i} + 2\hat{k}\right)\]
+      Taking the magnitude:
+      \[|\vec{B}_{\text{net}}| = \frac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 2^2} = \frac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 4}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Each term has dimensions of \(\mu_0 I / R\), and since \(\vec{B}_2\) is along \(+\hat{i}\) while \(\vec{B}_1\) and \(\vec{B}_3\) are both along \(+\hat{k}\), they combine orthogonally. The magnitude of the net magnetic field at \(O\) is \(\dfrac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 4}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{4\pi R}(\pi + 2)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{4\pi R}\sqrt{\pi^2 + 4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{4 R}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECA_Q04 - Average power dissipated in series LCR circuit</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A series \(LCR\) circuit consists of a resistor \(R = 40\ \Omega\), an inductor \(L = 0.4\text{ H}\), and a capacitor \(C = 100\ \mu\text{F}\). The circuit is connected across an alternating voltage source of rms voltage \(V_{\text{rms}} = 200\text{ V}\) and angular frequency \(\omega = 200\text{ rad s}^{-1}\). What is the average power dissipated in the circuit?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Resistance \(R = 40\ \Omega\), inductance \(L = 0.4\text{ H}\), capacitance \(C = 100\ \mu\text{F} = 10^{-4}\text{ F}\), rms source voltage \(V_{\text{rms}} = 200\text{ V}\), and angular frequency \(\omega = 200\text{ rad s}^{-1}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume ideal circuit components (zero resistance in the inductor and zero leakage in the capacitor) operating in steady-state sinusoidal AC conditions.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Inductive reactance: \(X_L = \omega L\)&lt;br/&gt;
+      Capacitive reactance: \(X_C = \dfrac{1}{\omega C}\)&lt;br/&gt;
+      Impedance of series \(LCR\) circuit: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)&lt;br/&gt;
+      RMS current: \(I_{\text{rms}} = \dfrac{V_{\text{rms}}}{Z}\)&lt;br/&gt;
+      Average power dissipated: \(P = I_{\text{rms}}^2 R\)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Calculate the inductive and capacitive reactances:
+      \[X_L = (200\text{ rad s}^{-1})(0.4\text{ H}) = 80\ \Omega\]
+      \[X_C = \frac{1}{(200\text{ rad s}^{-1})(10^{-4}\text{ F})} = \frac{1}{0.02} = 50\ \Omega\]
+      Find the total impedance \(Z\):
+      \[Z = \sqrt{40^2 + (80 - 50)^2} = \sqrt{40^2 + 30^2} = \sqrt{1600 + 900} = 50\ \Omega\]
+      Calculate the rms current:
+      \[I_{\text{rms}} = \frac{200\text{ V}}{50\ \Omega} = 4\text{ A}\]
+      Calculate the average power dissipated in the resistor:
+      \[P = I_{\text{rms}}^2 R = (4\text{ A})^2 \times 40\ \Omega = 16 \times 40 = 640\text{ W}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Using the power factor \(\cos\phi = R/Z = 40/50 = 0.8\), we also obtain \(P = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 4 \times 0.8 = 640\text{ W}\). Thus, the average power dissipated is \(640\text{ W}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(640\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(800\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1000\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(480\text{ W}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECB_Q05 - Induced charge in rotating circular coil</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A circular coil of \(50\) turns and radius \(10\text{ cm}\) is placed in a uniform magnetic field of magnitude \(0.4\text{ T}\) oriented perpendicular to the plane of the coil. The coil is rotated through an angle of \(180^\circ\) about one of its diameters in \(0.2\text{ s}\). If the total resistance of the coil is \(4\ \Omega\), calculate the total charge (in \(\text{mC}\)) that flows through the coil during this rotation. (Take \(\pi = 3.14\))&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Number of turns \(N = 50\), radius \(r = 10\text{ cm} = 0.1\text{ m}\), magnetic field \(B = 0.4\text{ T}\), angle of rotation \(\Delta\theta = 180^\circ\) from normal incidence, time taken \(\Delta t = 0.2\text{ s}\), and resistance \(R = 4\ \Omega\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Take the initial orientation of the area vector \(\vec{A}\) to be parallel to \(\vec{B}\) (\(\theta_1 = 0^\circ\)). After a \(180^\circ\) rotation about a diameter, \(\vec{A}\) is antiparallel to \(\vec{B}\) (\(\theta_2 = 180^\circ\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Magnetic flux linkage: \(\Phi = N B A \cos\theta\), where \(A = \pi r^2\).&lt;br/&gt;
+      By Faraday's law, the magnitude of induced emf is \(|\mathcal{E}| = \left|\dfrac{d\Phi}{dt}\right|\), so the total induced charge flowing through resistance \(R\) is:
+      \[q = \int I\,dt = \frac{|\Delta\Phi|}{R}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Calculate the area of the circular coil:
+      \[A = \pi r^2 = \pi (0.1\text{ m})^2 = 0.01\pi\text{ m}^2\]
+      Calculate the initial and final flux linkages:
+      \[\Phi_1 = N B A \cos 0^\circ = 50 \times 0.4 \times 0.01\pi = 0.2\pi\text{ Wb}\]
+      \[\Phi_2 = N B A \cos 180^\circ = -0.2\pi\text{ Wb}\]
+      Magnitude of total change in magnetic flux:
+      \[|\Delta\Phi| = |\Phi_2 - \Phi_1| = |-0.2\pi - 0.2\pi| = 0.4\pi\text{ Wb}\]
+      Total induced charge:
+      \[q = \frac{|\Delta\Phi|}{R} = \frac{0.4\pi\text{ Wb}}{4\ \Omega} = 0.1\pi\text{ C}\]
+      Using \(\pi = 3.14\):
+      \[q = 0.1 \times 3.14\text{ C} = 0.314\text{ C} = 314\text{ mC}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The total charge induced depends only on the net change in magnetic flux and resistance, and is independent of the time interval \(0.2\text{ s}\). The total charge that flows through the coil is \(314\text{ mC}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>314</text>
+      <tolerance>1</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECA_Q06 - Matching electromagnetic waves with applications</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Match the electromagnetic waves in &lt;strong&gt;List-I&lt;/strong&gt; with their characteristic applications in &lt;strong&gt;List-II&lt;/strong&gt;:&lt;/p&gt;
+      &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;
+            &lt;th&gt;List-I (EM Waves)&lt;/th&gt;
+            &lt;th&gt;List-II (Applications)&lt;/th&gt;
+          &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(P) Microwaves&lt;/td&gt;
+            &lt;td&gt;(1) LASIK eye surgery and water purification&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(Q) Infrared waves&lt;/td&gt;
+            &lt;td&gt;(2) Destruction of cancer cells in radiotherapy&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(R) Ultraviolet rays&lt;/td&gt;
+            &lt;td&gt;(3) Radar systems in aircraft navigation&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;(S) Gamma rays&lt;/td&gt;
+            &lt;td&gt;(4) Physical therapy and greenhouse warming&lt;/td&gt;
+          &lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+      &lt;p&gt;Choose the correct option:&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      Different regions of the electromagnetic spectrum have distinct wavelengths, frequencies, and photon energies, which determine their specific technological and medical applications.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Wave Type&lt;/strong&gt;&lt;br/&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Microwaves&lt;/strong&gt; have short wavelengths (millimeters to centimeters) that allow them to be focused into narrow beams without significant diffraction around aircraft, making them ideal for radar systems in aircraft navigation.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Infrared waves&lt;/strong&gt; are readily absorbed by water molecules and most materials, increasing thermal motion; they are widely used in physical therapy (heat lamps) and play a key role in maintaining the Earth's warmth via the greenhouse effect.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Ultraviolet rays&lt;/strong&gt; have high photon energy capable of breaking molecular bonds and killing microorganisms; they are used in water purifiers to kill germs and in high-precision LASIK eye surgery.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Gamma rays&lt;/strong&gt; are the highest-frequency, most penetrating electromagnetic waves of nuclear origin, used in medicine to destroy cancerous cells.&lt;/li&gt;
+      &lt;/ul&gt;&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      The correct mapping pairs microwaves with radar systems in aircraft navigation, infrared waves with physical therapy and greenhouse warming, ultraviolet rays with LASIK eye surgery and water purification, and gamma rays with the destruction of cancer cells in radiotherapy.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(P)-(3), (Q)-(1), (R)-(4), (S)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(P)-(4), (Q)-(3), (R)-(1), (S)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(P)-(3), (Q)-(4), (R)-(2), (S)-(1)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;(P)-(3), (Q)-(4), (R)-(1), (S)-(2)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-15-electromagnetic-waves</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q07 - Final image position for lens and plane mirror system</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;A point object \(O\) is placed on the principal axis of a thin converging lens of focal length \(f = 20\text{ cm}\) at a distance of \(30\text{ cm}\) to the left of the lens. A plane mirror \(M\) is placed \(35\text{ cm}\) to the right of the lens, perpendicular to the principal axis, as shown in the figure.&lt;/p&gt;
+      &lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 180" width="460" height="180" style="display:block;margin:10px auto;background:#ffffff;"&gt;
+        &lt;!-- Principal axis --&gt;
+        &lt;line x1="20" y1="90" x2="430" y2="90" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/&gt;
+        &lt;!-- Object O --&gt;
+        &lt;circle cx="70" cy="90" r="4" fill="#dc2626"/&gt;
+        &lt;text x="64" y="78" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626"&gt;O&lt;/text&gt;
+        &lt;!-- Thin converging lens at x=210 --&gt;
+        &lt;path d="M 210 25 Q 225 90 210 155 Q 195 90 210 25 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/&gt;
+        &lt;line x1="210" y1="25" x2="210" y2="155" stroke="#0284c7" stroke-width="1" stroke-dasharray="3,3"/&gt;
+        &lt;text x="192" y="18" font-family="Arial, sans-serif" font-size="12" fill="#0369a1"&gt;f = 20 cm&lt;/text&gt;
+        &lt;!-- Plane mirror at x=370 --&gt;
+        &lt;line x1="370" y1="30" x2="370" y2="150" stroke="#1e293b" stroke-width="3"/&gt;
+        &lt;!-- Mirror hatching --&gt;
+        &lt;line x1="370" y1="35" x2="378" y2="27" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="50" x2="378" y2="42" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="65" x2="378" y2="57" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="80" x2="378" y2="72" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="95" x2="378" y2="87" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="110" x2="378" y2="102" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="125" x2="378" y2="117" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;line x1="370" y1="140" x2="378" y2="132" stroke="#475569" stroke-width="1.5"/&gt;
+        &lt;text x="364" y="168" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e293b"&gt;M&lt;/text&gt;
+
+        &lt;!-- Dimension lines --&gt;
+        &lt;line x1="70" y1="120" x2="210" y2="120" stroke="#334155" stroke-width="1"/&gt;
+        &lt;polygon points="70,120 77,117 77,123" fill="#334155"/&gt;
+        &lt;polygon points="210,120 203,117 203,123" fill="#334155"/&gt;
+        &lt;text x="122" y="136" font-family="Arial, sans-serif" font-size="12" fill="#334155"&gt;30 cm&lt;/text&gt;
+
+        &lt;line x1="210" y1="120" x2="370" y2="120" stroke="#334155" stroke-width="1"/&gt;
+        &lt;polygon points="210,120 217,117 217,123" fill="#334155"/&gt;
+        &lt;polygon points="370,120 363,117 363,123" fill="#334155"/&gt;
+        &lt;text x="272" y="136" font-family="Arial, sans-serif" font-size="12" fill="#334155"&gt;35 cm&lt;/text&gt;
+      &lt;/svg&gt;&lt;/p&gt;
+      &lt;p&gt;Where is the final image formed by this optical system after light passes through the lens, reflects from the mirror, and passes back through the lens?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Object distance from the converging lens \(u_1 = -30\text{ cm}\), focal length of the lens \(f = +20\text{ cm}\), and distance between the lens and the plane mirror \(d = 35\text{ cm}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Use the standard Cartesian sign convention where distances measured in the direction of incident light are positive. For the first pass (left to right), \(+x\) is to the right. For the second pass through the lens after reflection (right to left), \(+x\) is to the left.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Thin lens formula: \(\dfrac{1}{v} - \dfrac{1}{u} = \dfrac{1}{f}\)&lt;br/&gt;
+      For a plane mirror, the image distance equals the object distance on the opposite side of the reflecting surface.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      &lt;strong&gt;First refraction (through lens, left to right):&lt;/strong&gt;
+      \[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{20} \implies \frac{1}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +60\text{ cm}\]
+      Thus, the rays after the first refraction converge toward a point \(60\text{ cm}\) to the right of the lens, which lies \(60 - 35 = 25\text{ cm}\) behind the plane mirror.&lt;br/&gt;
+      &lt;strong&gt;Reflection at the plane mirror:&lt;/strong&gt;
+      Acting as a virtual object at \(25\text{ cm}\) behind the mirror, the plane mirror reflects the converging rays to form a real image \(I_1\) at \(25\text{ cm}\) in front of the mirror. The distance of \(I_1\) from the lens is:
+      \[35\text{ cm} - 25\text{ cm} = 10\text{ cm}\text{ to the right of the lens}\]
+      &lt;strong&gt;Second refraction (through lens, right to left):&lt;/strong&gt;
+      Now light travels from right to left, so \(I_1\) acts as a real object at \(u_2 = -10\text{ cm}\) in front of the lens (for leftward-moving light), with \(f = +20\text{ cm}\):
+      \[\frac{1}{v_2} - \frac{1}{-10} = \frac{1}{20} \implies \frac{1}{v_2} = \frac{1}{20} - \frac{1}{10} = -\frac{1}{20} \implies v_2 = -20\text{ cm}\]
+      Since \(v_2\) is negative along the leftward direction of propagation, the final image is formed \(20\text{ cm}\) to the right of the lens (behind the lens for the emerging rays).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Because \(I_1\) lies within the focal length (\(10\text{ cm} &amp;lt; 20\text{ cm}\)) of the converging lens, the emerging rays diverge as if originating from a virtual image on the same side as \(I_1\), i.e., \(20\text{ cm}\) to the right of the lens.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(20\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(20\text{ cm}\) to the right of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(60\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\text{ cm}\) to the right of the lens&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q08 - Evaluation of three statements on wave optics</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Consider the following three statements regarding wave optics:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In Young's double-slit experiment, if the entire apparatus is immersed in a transparent liquid of refractive index \(\mu &gt; 1\), the angular fringe width decreases by a factor of \(\mu\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In a single-slit Fraunhofer diffraction pattern, the linear width of the central maximum is independent of the distance between the slit and the screen, whereas the angular width of the central maximum is directly proportional to the wavelength of light used.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; When unpolarized light is incident on a glass-air interface from air at Brewster's angle, the reflected light is completely plane-polarized with its electric field vector oscillating perpendicular to the plane of incidence, and the reflected and refracted rays are mutually perpendicular.&lt;/p&gt;
+      &lt;p&gt;Which of the above statements are correct?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      Wave optics phenomena—interference, diffraction, and polarization—depend on wavelength in the medium, aperture geometry, and boundary conditions at an interface.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Statement&lt;/strong&gt;&lt;br/&gt;
+      &lt;ul&gt;
+        &lt;li&gt;In Young's double-slit experiment, the angular fringe width is \(\theta = \dfrac{\lambda}{d}\). When immersed in a liquid of refractive index \(\mu\), the wavelength becomes \(\lambda' = \dfrac{\lambda}{\mu}\), so the angular fringe width becomes \(\theta' = \dfrac{\lambda}{\mu d} = \dfrac{\theta}{\mu}\), decreasing by a factor of \(\mu\). Thus, the first statement is correct.&lt;/li&gt;
+        &lt;li&gt;In single-slit Fraunhofer diffraction, the linear width of the central maximum on a screen at distance \(D\) from a slit of width \(a\) is \(W = \dfrac{2\lambda D}{a}\), which is directly proportional to \(D\) (not independent of \(D\)). The angular width \(2\theta = \dfrac{2\lambda}{a}\) is independent of \(D\) and directly proportional to \(\lambda\). Because it falsely claims the linear width is independent of screen distance, the second statement is incorrect.&lt;/li&gt;
+        &lt;li&gt;According to Brewster's law, when unpolarized light strikes a dielectric interface at Brewster's angle \(i_B\) (\(\tan i_B = \mu\)), the reflected and refracted rays are mutually perpendicular (\(i_B + r = 90^\circ\)). Consequently, the electric field oscillations in the plane of incidence cannot radiate along the reflected direction, leaving the reflected beam completely plane-polarized perpendicular to the plane of incidence. Thus, the third statement is correct.&lt;/li&gt;
+      &lt;/ul&gt;&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      Only the first and third statements are correct, while the second statement is incorrect.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I and II only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements II and III only&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statements I and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements I, II, and III&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECA_Q09 - Stopping potential for different wavelengths</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;When monochromatic light of wavelength \(\lambda_1 = 310\text{ nm}\) is incident on a photosensitive metal surface, the stopping potential is \(2.5\text{ V}\). What will be the stopping potential when monochromatic light of wavelength \(\lambda_2 = 496\text{ nm}\) is incident on the same metal surface? (Take \(hc = 1240\text{ eV}\cdot\text{nm}\))&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      First wavelength \(\lambda_1 = 310\text{ nm}\), first stopping potential \(V_1 = 2.5\text{ V}\), second wavelength \(\lambda_2 = 496\text{ nm}\), and \(hc = 1240\text{ eV}\cdot\text{nm}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume single-photon absorption on the same clean metal surface so the work function \(\phi_0\) remains constant.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      By Einstein's photoelectric equation:
+      \[eV_s = \frac{hc}{\lambda} - \phi_0\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Calculate the photon energy for \(\lambda_1 = 310\text{ nm}\):
+      \[E_1 = \frac{hc}{\lambda_1} = \frac{1240\text{ eV}\cdot\text{nm}}{310\text{ nm}} = 4.0\text{ eV}\]
+      Using the first stopping potential \(V_1 = 2.5\text{ V}\) (so maximum kinetic energy \(K_{\max,1} = 2.5\text{ eV}\)), find the work function \(\phi_0\):
+      \[\phi_0 = E_1 - eV_1 = 4.0\text{ eV} - 2.5\text{ eV} = 1.5\text{ eV}\]
+      Calculate the photon energy for \(\lambda_2 = 496\text{ nm}\):
+      \[E_2 = \frac{hc}{\lambda_2} = \frac{1240\text{ eV}\cdot\text{nm}}{496\text{ nm}} = 2.5\text{ eV}\]
+      Find the new stopping potential \(V_2\):
+      \[eV_2 = E_2 - \phi_0 = 2.5\text{ eV} - 1.5\text{ eV} = 1.0\text{ eV} \implies V_2 = 1.0\text{ V}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Since \(\lambda_2 &amp;gt; \lambda_1\), the incident photon energy is smaller, and since \(E_2 = 2.5\text{ eV} &amp;gt; \phi_0 = 1.5\text{ eV}\), photoemission still occurs with a smaller stopping potential. The stopping potential is \(1.0\text{ V}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.5\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.5\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.0\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ V}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECA_Q10 - Binding energy per nucleon and nuclear fusion</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Which of the following statements accurately describes the variation of binding energy per nucleon (\(E_{bn}\)) with mass number (\(A\)) and its implication for nuclear stability?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      The binding energy per nucleon (\(E_{bn}\)) measures the average energy required to separate a nucleon from a nucleus and reflects nuclear stability; higher \(E_{bn}\) corresponds to a more tightly bound, more stable nucleus.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Concepts&lt;/strong&gt;&lt;br/&gt;
+      &lt;ul&gt;
+        &lt;li&gt;For very light nuclei (\(A &amp;lt; 10\)), \(E_{bn}\) is relatively small. When two light nuclei fuse to form a heavier nucleus with higher \(E_{bn}\), the total binding energy increases and energy is released.&lt;/li&gt;
+        &lt;li&gt;Medium-mass nuclei (\(30 &amp;lt; A &amp;lt; 170\)) have a nearly constant \(E_{bn}\) around \(8.0\text{ to }8.8\text{ MeV}\) (peaking at \(8.75\text{ MeV}\) for \(A = 56\)), not \(14\text{ MeV}\).&lt;/li&gt;
+        &lt;li&gt;Heavy nuclei (\(A &amp;gt; 200\)) have lower \(E_{bn}\) than medium-mass nuclei due to increasing electrostatic repulsion among protons, which is why they release energy upon undergoing nuclear fission into medium-mass fragments.&lt;/li&gt;
+        &lt;li&gt;Nuclear forces are short-range and exhibit saturation, which explains why \(E_{bn}\) remains roughly constant for intermediate mass numbers rather than growing indefinitely with \(A\).&lt;/li&gt;
+      &lt;/ul&gt;&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      Very light nuclei have relatively low binding energy per nucleon and release energy when they fuse to form a heavier nucleus with higher binding energy per nucleon.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Heavy nuclei (\(A &gt; 200\)) have higher binding energy per nucleon than medium-mass nuclei (\(A \approx 56\)), which is why they undergo nuclear fission.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Very light nuclei (\(A &lt; 10\)) have relatively low binding energy per nucleon and release energy when they fuse to form a heavier nucleus with higher binding energy per nucleon.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The binding energy per nucleon is practically constant for \(30 &lt; A &lt; 170\) and equals approximately \(14\text{ MeV}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Nuclear forces are long-range forces, causing the binding energy per nucleon to increase indefinitely with mass number \(A\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECA_Q11 - Two statements on resonance tube and galvanometer</text></name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Given below are two statements regarding standard physics laboratory experiments:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In a resonance tube experiment to determine the speed of sound in air at room temperature, if \(l_1\) and \(l_2\) are the first and second resonating air column lengths for a given tuning fork, the end correction \(e\) is given by \(e = \dfrac{l_2 - 3l_1}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In the half-deflection method for determining the resistance \(G\) of a galvanometer using a high series resistance \(R\) and a shunt resistance \(S\), the galvanometer resistance is given by \(G = \dfrac{R S}{R - S}\), which reduces to \(G \approx S\) when \(R \gg S\).&lt;/p&gt;
+      &lt;p&gt;In the light of the above statements, choose the correct answer:&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      In a resonance tube closed at one end, standing sound waves form a displacement node at the water surface and an antinode slightly above the open end by the end correction \(e\). In the half-deflection method, a high resistance \(R\) keeps the total circuit current nearly constant when the shunt \(S\) is connected.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Statement&lt;/strong&gt;&lt;br/&gt;
+      &lt;ul&gt;
+        &lt;li&gt;For the first and second resonances in a closed-end resonance tube:
+        \[l_1 + e = \frac{\lambda}{4} \quad \text{and} \quad l_2 + e = \frac{3\lambda}{4}\]
+        Eliminating \(\lambda\) gives \(l_2 + e = 3(l_1 + e) \implies l_2 + e = 3l_1 + 3e \implies e = \dfrac{l_2 - 3l_1}{2}\). Thus, the first statement is correct.&lt;/li&gt;
+        &lt;li&gt;In the half-deflection method, with battery emf \(\mathcal{E}\), initial deflection \(\theta \propto \dfrac{\mathcal{E}}{R + G}\). When shunt \(S\) is connected, the total current is \(\dfrac{\mathcal{E}}{R + \frac{GS}{G+S}}\) and the galvanometer current is halved:
+        \[\frac{\mathcal{E}}{R + \frac{GS}{G+S}} \cdot \frac{S}{G+S} = \frac{1}{2}\frac{\mathcal{E}}{R + G}\]
+        Simplifying gives \(2S(R+G) = R(G+S) + GS \implies 2RS + 2GS = RG + RS + GS \implies RS + GS = RG \implies G(R - S) = RS \implies G = \dfrac{RS}{R - S}\). When \(R \gg S\), \(R - S \approx R\), so \(G \approx S\). Thus, the second statement is also correct.&lt;/li&gt;
+      &lt;/ul&gt;&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      Both statements are correct.&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are true.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are false.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is true, but Statement II is false.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is false, but Statement II is true.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-20-experimental-skills</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

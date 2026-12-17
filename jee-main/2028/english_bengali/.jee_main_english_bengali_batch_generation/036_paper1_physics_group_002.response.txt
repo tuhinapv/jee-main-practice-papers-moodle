@@ -1,0 +1,839 @@
+<quiz>
+  
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECTIONA_Q01 - Current through central resistor in two-loop circuit</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;In the circuit shown below, the two ideal batteries have emfs \(E_1 = 12\text{ V}\) and \(E_2 = 6\text{ V}\) with negligible internal resistances, and the resistors have values \(R_1 = 4\,\Omega\), \(R_2 = 2\,\Omega\), and \(R_3 = 4\,\Omega\). What is the magnitude and direction of the steady current flowing through the central resistor \(R_3\)?&lt;/p&gt;
+      &lt;div style="text-align:center; margin:12px 0;"&gt;
+        &lt;svg viewBox="0 0 420 220" width="420" height="220" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family:Arial, sans-serif;"&gt;
+          &lt;!-- Outer rectangle wires --&gt;
+          &lt;polyline points="60,110 60,40 360,40 360,110" fill="none" stroke="#111111" stroke-width="2"/&gt;
+          &lt;polyline points="60,130 60,190 360,190 360,130" fill="none" stroke="#111111" stroke-width="2"/&gt;
+          &lt;!-- Central branch --&gt;
+          &lt;line x1="210" y1="40" x2="210" y2="85" stroke="#111111" stroke-width="2"/&gt;
+          &lt;line x1="210" y1="145" x2="210" y2="190" stroke="#111111" stroke-width="2"/&gt;
+          &lt;!-- Junction dots --&gt;
+          &lt;circle cx="210" cy="40" r="3.5" fill="#111111"/&gt;
+          &lt;circle cx="210" cy="190" r="3.5" fill="#111111"/&gt;
+          &lt;text x="210" y="28" font-size="13" text-anchor="middle" fill="#111111"&gt;P&lt;/text&gt;
+          &lt;text x="210" y="210" font-size="13" text-anchor="middle" fill="#111111"&gt;Q&lt;/text&gt;
+
+          &lt;!-- Battery E1 on left (long line up = positive) --&gt;
+          &lt;line x1="45" y1="110" x2="75" y2="110" stroke="#111111" stroke-width="2.5"/&gt;
+          &lt;line x1="52" y1="130" x2="68" y2="130" stroke="#111111" stroke-width="4"/&gt;
+          &lt;text x="25" y="124" font-size="13" text-anchor="middle" fill="#111111"&gt;12 V&lt;/text&gt;
+          &lt;text x="40" y="103" font-size="12" fill="#111111"&gt;+&lt;/text&gt;
+          &lt;text x="40" y="144" font-size="12" fill="#111111"&gt;−&lt;/text&gt;
+
+          &lt;!-- Battery E2 on right (long line up = positive) --&gt;
+          &lt;line x1="345" y1="110" x2="375" y2="110" stroke="#111111" stroke-width="2.5"/&gt;
+          &lt;line x1="352" y1="130" x2="368" y2="130" stroke="#111111" stroke-width="4"/&gt;
+          &lt;text x="395" y="124" font-size="13" text-anchor="middle" fill="#111111"&gt;6 V&lt;/text&gt;
+          &lt;text x="380" y="103" font-size="12" fill="#111111"&gt;+&lt;/text&gt;
+          &lt;text x="380" y="144" font-size="12" fill="#111111"&gt;−&lt;/text&gt;
+
+          &lt;!-- Resistor R1 on top-left --&gt;
+          &lt;rect x="105" y="32" width="60" height="16" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="135" y="24" font-size="13" text-anchor="middle" fill="#111111"&gt;R₁ = 4 Ω&lt;/text&gt;
+
+          &lt;!-- Resistor R2 on top-right --&gt;
+          &lt;rect x="255" y="32" width="60" height="16" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="285" y="24" font-size="13" text-anchor="middle" fill="#111111"&gt;R₂ = 2 Ω&lt;/text&gt;
+
+          &lt;!-- Resistor R3 in central branch --&gt;
+          &lt;rect x="202" y="85" width="16" height="60" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="230" y="119" font-size="13" text-anchor="start" fill="#111111"&gt;R₃ = 4 Ω&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;নিচে প্রদর্শিত বর্তনীটিতে দুটি আদর্শ ব্যাটারির তড়িচ্চালক বল যথাক্রমে \(E_1 = 12\text{ V}\) এবং \(E_2 = 6\text{ V}\) (অভ্যন্তরীণ রোধ নগণ্য), এবং রোধগুলির মান \(R_1 = 4\,\Omega\), \(R_2 = 2\,\Omega\) ও \(R_3 = 4\,\Omega\)। কেন্দ্রীয় রোধ \(R_3\)-এর মধ্য দিয়ে প্রবাহিত স্থির তড়িৎপ্রবাহের মান ও অভিমুখ কত?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      From the circuit diagram, the left branch contains an ideal battery \(E_1 = 12\text{ V}\) with its positive terminal connected to the top wire and a resistor \(R_1 = 4\,\Omega\) leading to junction \(P\). The right branch contains an ideal battery \(E_2 = 6\text{ V}\) with its positive terminal connected to the top wire and a resistor \(R_2 = 2\,\Omega\) leading to junction \(P\). The central branch between junctions \(P\) and \(Q\) contains a single resistor \(R_3 = 4\,\Omega\). The negative terminals of both batteries are connected directly to the bottom junction \(Q\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Choose the bottom node \(Q\) as the reference node with electric potential \(V_Q = 0\text{ V}\). Let the electric potential at the upper junction \(P\) be \(V_P\). Using Kirchhoff's Current Law (KCL) at junction \(P\), currents leaving junction \(P\) are taken as positive.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      By Kirchhoff's Current Law (conservation of charge), the algebraic sum of currents leaving junction \(P\) is zero:
+      \[\frac{V_P - E_1}{R_1} + \frac{V_P - E_2}{R_2} + \frac{V_P - V_Q}{R_3} = 0\]
+      The current through the central resistor from \(P\) to \(Q\) (downward) is \(I_3 = \frac{V_P - V_Q}{R_3}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Substitute \(E_1 = 12\text{ V}\), \(E_2 = 6\text{ V}\), \(V_Q = 0\text{ V}\), \(R_1 = 4\,\Omega\), \(R_2 = 2\,\Omega\), and \(R_3 = 4\,\Omega\) into the nodal equation:
+      \[\frac{V_P - 12}{4} + \frac{V_P - 6}{2} + \frac{V_P}{4} = 0\]
+      Multiply the entire equation by \(4\):
+      \[(V_P - 12) + 2(V_P - 6) + V_P = 0\]
+      \[V_P - 12 + 2V_P - 12 + V_P = 0\]
+      \[4V_P = 24 \implies V_P = 6\text{ V}\]
+      Now calculate the current through \(R_3\):
+      \[I_3 = \frac{V_P - 0}{R_3} = \frac{6\text{ V}}{4\,\Omega} = 1.5\text{ A}\]
+      Since \(V_P = 6\text{ V} &amp;gt; V_Q = 0\text{ V}\), the current flows from \(P\) to \(Q\), i.e., downward.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Check KCL at \(P\): current from \(E_1\) is \((12 - 6)/4 = 1.5\text{ A}\) into \(P\); current from \(E_2\) is \((6 - 6)/2 = 0\text{ A}\); current through \(R_3\) is \(1.5\text{ A}\) leaving \(P\). Thus \(1.5\text{ A}\) entering equals \(1.5\text{ A}\) leaving. The current through \(R_3\) is \(1.5\text{ A}\), downward.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      বর্তনী চিত্র অনুযায়ী, বাম শাখায় \(E_1 = 12\text{ V}\) তড়িচ্চালক বলের একটি আদর্শ ব্যাটারির ধনাত্মক প্রান্ত উপরের তারের সাথে যুক্ত এবং \(R_1 = 4\,\Omega\) রোধটি \(P\) সংযোগবিন্দুতে যুক্ত আছে। ডান শাখায় \(E_2 = 6\text{ V}\) ব্যাটারির ধনাত্মক প্রান্ত উপরের তারের সাথে যুক্ত এবং \(R_2 = 2\,\Omega\) রোধটি \(P\) বিন্দুতে যুক্ত আছে। \(P\) এবং \(Q\) বিন্দুর মধ্যবর্তী কেন্দ্রীয় শাখায় \(R_3 = 4\,\Omega\) রোধ যুক্ত আছে এবং উভয় ব্যাটারির ঋণাত্মক প্রান্ত সরাসরি নিচের \(Q\) বিন্দুতে যুক্ত।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      নিচের \(Q\) বিন্দুকে নির্দেশ বিন্দু ধরে এর বিভব \(V_Q = 0\text{ V}\) ধরা হলো। উপরের সংযোগবিন্দু \(P\)-এর বিভব \(V_P\) ধরা হলো। \(P\) বিন্দুতে কার্শফের প্রবাহ সূত্র (KCL) প্রয়োগ করে বিন্দু থেকে নির্গত প্রবাহকে ধনাত্মক ধরা হলো।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      কার্শফের প্রবাহ সূত্র অনুযায়ী, \(P\) বিন্দু থেকে নির্গত সমস্ত তড়িৎপ্রবাহের বীজগাণিতিক সমষ্টি শূন্য:
+      \[\frac{V_P - E_1}{R_1} + \frac{V_P - E_2}{R_2} + \frac{V_P - V_Q}{R_3} = 0\]
+      কেন্দ্রীয় রোধ \(R_3\)-এর মধ্য দিয়ে \(P\) থেকে \(Q\)-এর দিকে (নিচের দিকে) প্রবাহমাত্রা \(I_3 = \frac{V_P - V_Q}{R_3}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      \(E_1 = 12\text{ V}\), \(E_2 = 6\text{ V}\), \(V_Q = 0\text{ V}\), \(R_1 = 4\,\Omega\), \(R_2 = 2\,\Omega\) এবং \(R_3 = 4\,\Omega\) বসিয়ে পাই:
+      \[\frac{V_P - 12}{4} + \frac{V_P - 6}{2} + \frac{V_P}{4} = 0\]
+      উভয় পক্ষকে \(4\) দিয়ে গুণ করে পাই:
+      \[(V_P - 12) + 2(V_P - 6) + V_P = 0\]
+      \[4V_P = 24 \implies V_P = 6\text{ V}\]
+      সুতরাং \(R_3\)-এর মধ্য দিয়ে তড়িৎপ্রবাহ:
+      \[I_3 = \frac{6\text{ V}}{4\,\Omega} = 1.5\text{ A}\]
+      যেহেতু \(V_P = 6\text{ V} &amp;gt; V_Q = 0\text{ V}\), তাই প্রবাহ \(P\) থেকে \(Q\)-এর দিকে অর্থাৎ নিচের দিকে প্রবাহিত হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      \(P\) বিন্দুতে প্রবাহ যাচাই: বাম শাখা থেকে \(P\)-তে প্রবেশ করা প্রবাহ \((12 - 6)/4 = 1.5\text{ A}\), ডান শাখায় \((6 - 6)/2 = 0\text{ A}\), এবং \(R_3\) দিয়ে নির্গত প্রবাহ \(1.5\text{ A}\)। সুতরাং \(R_3\)-এর মধ্য দিয়ে প্রবাহমাত্রা \(1.5\text{ A}\), নিচের দিকে।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.5\text{ A}\), downward (from \(P\) to \(Q\))&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.5\text{ A}\), upward (from \(Q\) to \(P\))&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3.0\text{ A}\), downward (from \(P\) to \(Q\))&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.75\text{ A}\), upward (from \(Q\) to \(P\))&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECTIONA_Q02 - Drift speed of conduction electrons in copper</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A copper wire of uniform cross-sectional area \(A = 1.0 \times 10^{-6}\text{ m}^2\) carries a steady electric current of \(I = 3.2\text{ A}\). Given that the number density of free electrons in copper is \(n = 8.0 \times 10^{28}\text{ m}^{-3}\) and the magnitude of electronic charge is \(e = 1.6 \times 10^{-19}\text{ C}\), what is the drift speed of the conduction electrons in the wire?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;\(A = 1.0 \times 10^{-6}\text{ m}^2\) সুষম প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট একটি তামার তারের মধ্য দিয়ে \(I = 3.2\text{ A}\) স্থির তড়িৎপ্রবাহ চলছে। তামায় মুক্ত ইলেকট্রনের সংখ্যা ঘনত্ব \(n = 8.0 \times 10^{28}\text{ m}^{-3}\) এবং ইলেকট্রনের আধানের মান \(e = 1.6 \times 10^{-19}\text{ C}\) হলে, তারটিতে পরিবাহী ইলেকট্রনগুলির বিচলন বেগ (drift speed) কত?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Cross-sectional area \(A = 1.0 \times 10^{-6}\text{ m}^2\), steady current \(I = 3.2\text{ A}\), free electron number density \(n = 8.0 \times 10^{28}\text{ m}^{-3}\), and electronic charge magnitude \(e = 1.6 \times 10^{-19}\text{ C}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume uniform current density across the wire's cross-section and that all conduction electrons move with an average drift speed \(v_d\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      The relation between electric current and drift speed is:
+      \[I = n e A v_d \implies v_d = \frac{I}{n e A}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Substitute the given values into the formula:
+      \[v_d = \frac{3.2}{(8.0 \times 10^{28}) \times (1.6 \times 10^{-19}) \times (1.0 \times 10^{-6})}\]
+      Calculate the denominator:
+      \[n e A = 8.0 \times 1.6 \times 10^{28 - 19 - 6} = 12.8 \times 10^{3} = 1.28 \times 10^{4}\text{ C/m}\]
+      Now divide:
+      \[v_d = \frac{3.2}{1.28 \times 10^{4}} = 2.5 \times 10^{-4}\text{ m/s} = 0.25\text{ mm/s}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Drift speeds in metallic conductors are typically on the order of \(10^{-4}\text{ m/s}\) (a fraction of a millimeter per second), which confirms physical plausibility. Thus, the drift speed is \(0.25\text{ mm/s}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      প্রস্থচ্ছেদের ক্ষেত্রফল \(A = 1.0 \times 10^{-6}\text{ m}^2\), স্থির তড়িৎপ্রবাহ \(I = 3.2\text{ A}\), মুক্ত ইলেকট্রনের সংখ্যা ঘনত্ব \(n = 8.0 \times 10^{28}\text{ m}^{-3}\) এবং ইলেকট্রনের আধানের মান \(e = 1.6 \times 10^{-19}\text{ C}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      তারের প্রস্থচ্ছেদ জুড়ে প্রবাহ ঘনত্ব সুষম এবং সকল পরিবাহী ইলেকট্রন গড় বিচলন বেগ \(v_d\)-তে গতিশীল বলে ধরা হলো।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      তড়িৎপ্রবাহ ও বিচলন বেগের মধ্যে সম্পর্ক হলো:
+      \[I = n e A v_d \implies v_d = \frac{I}{n e A}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      প্রদত্ত মানগুলি বসিয়ে পাই:
+      \[v_d = \frac{3.2}{(8.0 \times 10^{28}) \times (1.6 \times 10^{-19}) \times (1.0 \times 10^{-6})}\]
+      হর-এর মান নির্ণয়:
+      \[n e A = 8.0 \times 1.6 \times 10^{28 - 19 - 6} = 12.8 \times 10^{3} = 1.28 \times 10^{4}\text{ C/m}\]
+      ভাগ করে পাই:
+      \[v_d = \frac{3.2}{1.28 \times 10^{4}} = 2.5 \times 10^{-4}\text{ m/s} = 0.25\text{ mm/s}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      ধাতব পরিবাহীতে বিচলন বেগের মান সাধারণত \(10^{-4}\text{ m/s}\) ক্রমের হয়, যা ভৌতভাবে যুক্তিসঙ্গত। সুতরাং, বিচলন বেগ হলো \(0.25\text{ mm/s}\)।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.5\text{ mm/s}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.40\text{ mm/s}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(0.25\text{ mm/s}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4.0\text{ mm/s}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECTIONA_Q03 - Axial magnetic field of a circular current coil</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A flat circular coil of radius \(R = 12\text{ cm}\) and \(N = 100\) turns carries a steady electric current \(I\). At a point on the axis of the coil at a distance \(x\) from its center, the magnitude of the magnetic field is \(\frac{1}{27}\) of the magnetic field at the center of the coil. What is the distance \(x\)?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;\(R = 12\text{ cm}\) ব্যাসার্ধ এবং \(N = 100\) পাকবিশিষ্ট একটি সমতল বৃত্তাকার কুণ্ডলীর মধ্য দিয়ে \(I\) স্থির তড়িৎপ্রবাহ চলছে। কুণ্ডলীর অক্ষের ওপর কেন্দ্র থেকে \(x\) দূরত্বে অবস্থিত একটি বিন্দুতে চৌম্বক ক্ষেত্রের মান কুণ্ডলীর কেন্দ্রে চৌম্বক ক্ষেত্রের মানের \(\frac{1}{27}\) অংশ। \(x\)-এর মান কত?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Radius of the circular coil \(R = 12\text{ cm}\), number of turns \(N = 100\), steady current \(I\), and axial magnetic field \(B_{\text{axis}}(x) = \frac{1}{27} B_{\text{center}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume the coil is thin so all \(N\) turns have the same radius \(R\) and lie in a single plane, and \(x &amp;gt; 0\) represents the distance along the axis from the center.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      By the Biot-Savart law, the magnetic field at the center of a circular coil is:
+      \[B_{\text{center}} = \frac{\mu_0 N I}{2R}\]
+      The magnetic field on the axis at a distance \(x\) from the center is:
+      \[B_{\text{axis}}(x) = \frac{\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Take the ratio of the axial magnetic field to the central magnetic field:
+      \[\frac{B_{\text{axis}}(x)}{B_{\text{center}}} = \frac{R^3}{(R^2 + x^2)^{3/2}} = \left(\frac{R^2}{R^2 + x^2}\right)^{3/2}\]
+      Set this equal to \(\frac{1}{27}\):
+      \[\left(\frac{R^2}{R^2 + x^2}\right)^{3/2} = \frac{1}{27} = \left(\frac{1}{9}\right)^{3/2}\]
+      Taking the \(2/3\) power on both sides gives:
+      \[\frac{R^2}{R^2 + x^2} = \frac{1}{9}\]
+      Cross-multiplying:
+      \[9R^2 = R^2 + x^2 \implies x^2 = 8R^2 \implies x = 2\sqrt{2}\,R\]
+      Substitute \(R = 12\text{ cm}\):
+      \[x = 2\sqrt{2} \times 12\text{ cm} = 24\sqrt{2}\text{ cm}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      When \(x = 2\sqrt{2}\,R\), \(R^2 + x^2 = 9R^2\), so \((R^2 + x^2)^{3/2} = 27R^3\), giving \(B_{\text{axis}} = B_{\text{center}}/27\). The distance is \(24\sqrt{2}\text{ cm}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      বৃত্তাকার কুণ্ডলীর ব্যাসার্ধ \(R = 12\text{ cm}\), পাকসংখ্যা \(N = 100\), স্থির তড়িৎপ্রবাহ \(I\), এবং অক্ষের ওপর চৌম্বক ক্ষেত্র \(B_{\text{axis}}(x) = \frac{1}{27} B_{\text{center}}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      কুণ্ডলীটি পাতলা ধরে নিয়ে প্রতিটি পাকের ব্যাসার্ধ \(R\) এবং কেন্দ্র থেকে অক্ষ বরাবর দূরত্ব \(x &amp;gt; 0\) ধরা হলো।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      বায়ো-সাভার্ট সূত্র অনুযায়ী, বৃত্তাকার কুণ্ডলীর কেন্দ্রে চৌম্বক ক্ষেত্র:
+      \[B_{\text{center}} = \frac{\mu_0 N I}{2R}\]
+      কেন্দ্র থেকে অক্ষ বরাবর \(x\) দূরত্বে চৌম্বক ক্ষেত্র:
+      \[B_{\text{axis}}(x) = \frac{\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      অক্ষীয় ও কেন্দ্রীয় চৌম্বক ক্ষেত্রের অনুপাত নিয়ে পাই:
+      \[\frac{B_{\text{axis}}(x)}{B_{\text{center}}} = \left(\frac{R^2}{R^2 + x^2}\right)^{3/2} = \frac{1}{27} = \left(\frac{1}{9}\right)^{3/2}\]
+      উভয় পক্ষের \(2/3\) ঘাত নিয়ে পাই:
+      \[\frac{R^2}{R^2 + x^2} = \frac{1}{9}\]
+      বজ্রগুণন করে পাই:
+      \[9R^2 = R^2 + x^2 \implies x^2 = 8R^2 \implies x = 2\sqrt{2}\,R\]
+      \(R = 12\text{ cm}\) বসিয়ে পাই:
+      \[x = 2\sqrt{2} \times 12\text{ cm} = 24\sqrt{2}\text{ cm}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      \(x = 2\sqrt{2}\,R\) হলে \((R^2 + x^2)^{3/2} = 27R^3\) হয়, যা \(B_{\text{center}}/27\) দেয়। সুতরাং দূরত্ব \(24\sqrt{2}\text{ cm}\)।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(12\sqrt{2}\text{ cm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(24\sqrt{2}\text{ cm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(12\sqrt{3}\text{ cm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(36\text{ cm}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECTIONA_Q04 - Energy density and spectrum of electromagnetic waves</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Given below are two statements:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In a plane electromagnetic wave propagating through vacuum, the instantaneous electric field energy density is equal to the instantaneous magnetic field energy density, and the wave speed is given by \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Among microwaves, infrared waves, ultraviolet rays, and X-rays, microwaves have the shortest wavelength and the highest frequency.&lt;/p&gt;
+      &lt;p&gt;In the light of the above statements, choose the correct answer from the options given below:&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;নিচে দুটি বিবৃতি দেওয়া হলো:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;বিবৃতি I:&lt;/strong&gt; শূন্যস্থানে প্রবাহিত একটি সমতল তড়িৎচুম্বকীয় তরঙ্গের ক্ষেত্রে তাৎক্ষণিক তড়িৎক্ষেত্রের শক্তি ঘনত্ব তাৎক্ষণিক চৌম্বকক্ষেত্রের শক্তি ঘনত্বের সমান হয় এবং তরঙ্গের বেগ \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\) দ্বারা প্রকাশিত হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;বিবৃতি II:&lt;/strong&gt; মাইক্রোওয়েভ, অবলোহিত তরঙ্গ (infrared), অতিবেগুনি রশ্মি (ultraviolet) এবং এক্স-রশ্মির (X-rays) মধ্যে মাইক্রোওয়েভের তরঙ্গদৈর্ঘ্য সবচেয়ে কম এবং কম্পাঙ্ক সবচেয়ে বেশি।&lt;/p&gt;
+      &lt;p&gt;উপরের বিবৃতিগুলির পরিপ্রেক্ষিতে নিচের বিকল্পগুলি থেকে সঠিক উত্তরটি নির্বাচন করো:&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      In a plane electromagnetic wave in vacuum, the electric field \(E\) and magnetic field \(B\) are related by \(E = cB\), where \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\). The instantaneous electric energy density is \(u_E = \frac{1}{2}\varepsilon_0 E^2\) and the instantaneous magnetic energy density is \(u_B = \frac{B^2}{2\mu_0}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the Energy Density Claim&lt;/strong&gt;&lt;br/&gt;
+      Substituting \(E = cB\) and \(c^2 = \frac{1}{\mu_0 \varepsilon_0}\) into \(u_E\):
+      \[u_E = \frac{1}{2}\varepsilon_0 (cB)^2 = \frac{1}{2}\varepsilon_0 \left(\frac{1}{\mu_0 \varepsilon_0}\right) B^2 = \frac{B^2}{2\mu_0} = u_B\]
+      Hence, the claim that the instantaneous electric and magnetic energy densities are equal and the speed is \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\) is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Electromagnetic Spectrum Claim&lt;/strong&gt;&lt;br/&gt;
+      In the electromagnetic spectrum, frequency increases and wavelength decreases in the order: microwaves &amp;lt; infrared waves &amp;lt; ultraviolet rays &amp;lt; X-rays (in terms of frequency). Therefore, among these four regions, microwaves actually have the longest wavelength and the lowest frequency, while X-rays have the shortest wavelength and the highest frequency. Thus, the second claim is incorrect.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      The first statement regarding energy densities and wave speed in vacuum is correct, while the second statement regarding the wavelength and frequency of microwaves is incorrect.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;
+      শূন্যস্থানে প্রবাহিত একটি সমতল তড়িৎচুম্বকীয় তরঙ্গে তড়িৎক্ষেত্র \(E\) এবং চৌম্বকক্ষেত্র \(B\)-এর সম্পর্ক হলো \(E = cB\), যেখানে \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\)। তাৎক্ষণিক তড়িৎ শক্তি ঘনত্ব \(u_E = \frac{1}{2}\varepsilon_0 E^2\) এবং তাৎক্ষণিক চৌম্বক শক্তি ঘনত্ব \(u_B = \frac{B^2}{2\mu_0}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: শক্তি ঘনত্ব সম্পর্কিত দাবির মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      \(u_E\)-তে \(E = cB\) এবং \(c^2 = \frac{1}{\mu_0 \varepsilon_0}\) বসিয়ে পাই:
+      \[u_E = \frac{1}{2}\varepsilon_0 (cB)^2 = \frac{1}{2}\varepsilon_0 \left(\frac{1}{\mu_0 \varepsilon_0}\right) B^2 = \frac{B^2}{2\mu_0} = u_B\]
+      অতএব, তাৎক্ষণিক তড়িৎ ও চৌম্বক শক্তি ঘনত্ব সমান এবং তরঙ্গের বেগ \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\)—এই দাবিটি সঠিক।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: তড়িৎচুম্বকীয় বর্ণালী সম্পর্কিত দাবির মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      তড়িৎচুম্বকীয় বর্ণালীতে কম্পাঙ্ক বৃদ্ধি এবং তরঙ্গদৈর্ঘ্য হ্রাসের ক্রম হলো: মাইক্রোওয়েভ &amp;lt; অবলোহিত তরঙ্গ &amp;lt; অতিবেগুনি রশ্মি &amp;lt; এক্স-রশ্মি। সুতরাং এই চারটির মধ্যে মাইক্রোওয়েভের তরঙ্গদৈর্ঘ্য সবচেয়ে বেশি এবং কম্পাঙ্ক সবচেয়ে কম, আর এক্স-রশ্মির তরঙ্গদৈর্ঘ্য সবচেয়ে কম ও কম্পাঙ্ক সবচেয়ে বেশি। তাই দ্বিতীয় দাবিটি ভুল।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;
+      প্রথম বিবৃতিটি সঠিক, কিন্তু দ্বিতীয় বিবৃতিটি ভুল।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-15-electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECTIONA_Q05 - Final image formed by convex lens and plane mirror</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;As shown in the diagram, a thin converging lens \(L\) of focal length \(f = 20\text{ cm}\) is placed coaxially at a distance \(d = 20\text{ cm}\) in front of a vertical plane mirror \(M\). A point object \(O\) is placed on the principal axis at a distance \(u = 30\text{ cm}\) to the left of the lens. Considering light rays that pass through the lens, reflect from the plane mirror, and pass back through the lens, where is the final image formed?&lt;/p&gt;
+      &lt;div style="text-align:center; margin:12px 0;"&gt;
+        &lt;svg viewBox="0 0 460 190" width="460" height="190" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family:Arial, sans-serif;"&gt;
+          &lt;!-- Principal axis --&gt;
+          &lt;line x1="20" y1="95" x2="430" y2="95" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/&gt;
+          &lt;!-- Object O --&gt;
+          &lt;circle cx="90" cy="95" r="4" fill="#111111"/&gt;
+          &lt;text x="90" y="83" font-size="13" text-anchor="middle" fill="#111111"&gt;O&lt;/text&gt;
+
+          &lt;!-- Thin Convex Lens at x=240 --&gt;
+          &lt;path d="M 240,35 Q 256,95 240,155 Q 224,95 240,35 Z" fill="#e6f2ff" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="240" y="25" font-size="13" text-anchor="middle" fill="#111111"&gt;L (f = 20 cm)&lt;/text&gt;
+
+          &lt;!-- Plane Mirror M at x=340 --&gt;
+          &lt;line x1="340" y1="35" x2="340" y2="155" stroke="#111111" stroke-width="3"/&gt;
+          &lt;!-- Mirror hatching --&gt;
+          &lt;line x1="340" y1="42" x2="348" y2="34" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="57" x2="348" y2="49" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="72" x2="348" y2="64" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="87" x2="348" y2="79" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="102" x2="348" y2="94" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="117" x2="348" y2="109" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="132" x2="348" y2="124" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;line x1="340" y1="147" x2="348" y2="139" stroke="#111111" stroke-width="1.5"/&gt;
+          &lt;text x="355" y="25" font-size="13" text-anchor="middle" fill="#111111"&gt;M&lt;/text&gt;
+
+          &lt;!-- Dimension arrows --&gt;
+          &lt;line x1="90" y1="170" x2="240" y2="170" stroke="#111111" stroke-width="1.2"/&gt;
+          &lt;polygon points="90,170 96,167 96,173" fill="#111111"/&gt;
+          &lt;polygon points="240,170 234,167 234,173" fill="#111111"/&gt;
+          &lt;text x="165" y="185" font-size="12" text-anchor="middle" fill="#111111"&gt;u = 30 cm&lt;/text&gt;
+
+          &lt;line x1="240" y1="170" x2="340" y2="170" stroke="#111111" stroke-width="1.2"/&gt;
+          &lt;polygon points="240,170 246,167 246,173" fill="#111111"/&gt;
+          &lt;polygon points="340,170 334,167 334,173" fill="#111111"/&gt;
+          &lt;text x="290" y="185" font-size="12" text-anchor="middle" fill="#111111"&gt;d = 20 cm&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;চিত্রে প্রদর্শিত অনুযায়ী, \(f = 20\text{ cm}\) ফোকাস দৈর্ঘ্যের একটি পাতলা উত্তল লেন্স \(L\)-কে একটি উল্লম্ব সমতল দর্পণ \(M\)-এর সামনে \(d = 20\text{ cm}\) দূরত্বে সমাক্ষীয়ভাবে রাখা হয়েছে। প্রধান অক্ষের ওপর লেন্সের বাম দিকে \(u = 30\text{ cm}\) দূরত্বে একটি বিন্দু বস্তু \(O\) রাখা আছে। আলোকরশ্মি লেন্সের মধ্য দিয়ে গিয়ে সমতল দর্পণে প্রতিফলিত হয়ে পুনরায় লেন্সের মধ্য দিয়ে ফিরে এলে চূড়ান্ত প্রতিবিম্ব কোথায় গঠিত হবে?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      From the diagram, a converging lens \(L\) of focal length \(f = +20\text{ cm}\) is placed at \(d = 20\text{ cm}\) to the left of a plane mirror \(M\). A point object \(O\) is located on the principal axis at \(30\text{ cm}\) to the left of \(L\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume paraxial rays and a thin lens. Use the Cartesian sign convention in which the direction of light propagation at each optical interaction is taken as positive, with distances measured from the respective optical element (lens or mirror).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Thin lens formula:
+      \[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\]
+      For a plane mirror, the image distance equals the object distance in magnitude, on the opposite side of the mirror.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;First refraction through the lens (light travelling left to right):&lt;/em&gt;&lt;br/&gt;
+      Here \(u_1 = -30\text{ cm}\) and \(f = +20\text{ cm}\):
+      \[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{20} \implies \frac{1}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +60\text{ cm}\]
+      Thus, the lens attempts to form a real image \(I_1\) at \(60\text{ cm}\) to the right of the lens.&lt;br/&gt;
+      &lt;em&gt;Reflection at the plane mirror:&lt;/em&gt;&lt;br/&gt;
+      Since the plane mirror is \(20\text{ cm}\) to the right of the lens, the converging rays are intercepted by the mirror before reaching \(I_1\). The point \(I_1\) lies \(60 - 20 = 40\text{ cm}\) behind the plane mirror and acts as a virtual object for it. The mirror reflects the converging rays to form a real image \(I_2\) at \(40\text{ cm}\) in front of the mirror, which is \(40 - 20 = 20\text{ cm}\) to the left of the lens.&lt;br/&gt;
+      &lt;em&gt;Second refraction through the lens (light travelling right to left):&lt;/em&gt;&lt;br/&gt;
+      Because the reflected rays are converging toward \(I_2\) located \(20\text{ cm}\) past the lens (to its left), \(I_2\) acts as a virtual object at \(u_2 = +20\text{ cm}\) (positive along the reflected light direction), and \(f = +20\text{ cm}\):
+      \[\frac{1}{v_2} - \frac{1}{+20} = \frac{1}{+20} \implies \frac{1}{v_2} = \frac{1}{20} + \frac{1}{20} = \frac{1}{10} \implies v_2 = +10\text{ cm}\]
+      Since \(v_2\) is positive along the direction of the reflected light (right to left), the final real image is formed at \(10\text{ cm}\) to the left of the lens.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Converging rays entering a converging lens converge even more strongly, shifting the focus closer to the lens from \(20\text{ cm}\) to \(10\text{ cm}\) on the left side. Hence, the final image is formed \(10\text{ cm}\) to the left of the lens.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      চিত্র অনুযায়ী, \(f = +20\text{ cm}\) ফোকাস দৈর্ঘ্যের একটি উত্তল লেন্স \(L\)-কে একটি সমতল দর্পণ \(M\)-এর বাম দিকে \(d = 20\text{ cm}\) দূরত্বে রাখা হয়েছে। প্রধান অক্ষের ওপর লেন্সের বাম দিকে \(30\text{ cm}\) দূরত্বে একটি বিন্দু বস্তু \(O\) অবস্থিত।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      উপাক্ষীয় রশ্মি ও পাতলা লেন্স ধরে নেওয়া হলো। কার্তেসীয় চিহ্ন প্রথা অনুযায়ী প্রতিটি ধাপে আলোর গতির অভিমুখকে ধনাত্মক ধরা হলো।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      পাতলা লেন্সের সূত্র:
+      \[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\]
+      সমতল দর্পণের ক্ষেত্রে প্রতিবিম্বের দূরত্ব বস্তু দূরত্বের সমান ও বিপরীত দিকে হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;লেন্সের মধ্য দিয়ে প্রথম প্রতিসরণ (আলো বাম থেকে ডানে যাচ্ছে):&lt;/em&gt;&lt;br/&gt;
+      এখানে \(u_1 = -30\text{ cm}\) এবং \(f = +20\text{ cm}\):
+      \[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{20} \implies \frac{1}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +60\text{ cm}\]
+      অর্থাৎ লেন্সটি ডান দিকে \(60\text{ cm}\) দূরত্বে প্রতিবিম্ব \(I_1\) গঠন করতে চায়।&lt;br/&gt;
+      &lt;em&gt;সমতল দর্পণে প্রতিফলন:&lt;/em&gt;&lt;br/&gt;
+      যেহেতু দর্পণটি লেন্স থেকে \(20\text{ cm}\) ডানে অবস্থিত, তাই \(I_1\) বিন্দুটি দর্পণের \(60 - 20 = 40\text{ cm}\) পিছনে থাকে এবং অসদ বস্তু হিসেবে কাজ করে। দর্পণটি প্রতিফলনের পর দর্পণের \(40\text{ cm}\) সামনে, অর্থাৎ লেন্সের \(40 - 20 = 20\text{ cm}\) বাম দিকে সদ প্রতিবিম্ব \(I_2\) অভিমুখে রশ্মিগুলিকে অভিসারী করে।&lt;br/&gt;
+      &lt;em&gt;লেন্সের মধ্য দিয়ে দ্বিতীয় প্রতিসরণ (আলো ডান থেকে বামে যাচ্ছে):&lt;/em&gt;&lt;br/&gt;
+      প্রতিফলিত রশ্মিগুলি লেন্সের \(20\text{ cm}\) বাম দিকের \(I_2\) বিন্দুর দিকে অভিসারী হওয়ায় \(I_2\) অসদ বস্তু হিসেবে কাজ করে, যার দূরত্ব \(u_2 = +20\text{ cm}\) এবং \(f = +20\text{ cm}\):
+      \[\frac{1}{v_2} - \frac{1}{+20} = \frac{1}{+20} \implies \frac{1}{v_2} = \frac{1}{20} + \frac{1}{20} = \frac{1}{10} \implies v_2 = +10\text{ cm}\]
+      যেহেতু \(v_2\) প্রতিফলিত আলোর দিকে (ডান থেকে বামে) ধনাত্মক, তাই চূড়ান্ত সদ প্রতিবিম্ব লেন্সের \(10\text{ cm}\) বাম দিকে গঠিত হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      উত্তল লেন্সে অভিসারী রশ্মি আপতিত হলে তা আরও বেশি অভিসারী হয়ে \(20\text{ cm}\)-এর বদলে \(10\text{ cm}\) দূরে মিলিত হয়। সুতরাং চূড়ান্ত প্রতিবিম্ব লেন্সের \(10\text{ cm}\) বাম দিকে গঠিত হয়।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(20\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\text{ cm}\) to the right of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(30\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(10\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECTIONA_Q06 - Effect of doubling intensity in photoelectric emission</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Monochromatic light of frequency \(\nu\) (greater than the threshold frequency \(\nu_0\) of the emitter) is incident on a photosensitive metal surface in a photocell, producing a steady photocurrent. If the intensity of the incident light is doubled while keeping its frequency \(\nu\) unchanged, which of the following statements is correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;একটি আলোক-তড়িৎ কোষে প্রাবল্যবিশিষ্ট \(\nu\) কম্পাঙ্কের (যা নিঃসারকের সূচনা কম্পাঙ্ক \(\nu_0\) অপেক্ষা বেশি) একবর্ণী আলো একটি আলোক-সংবেদী ধাতব পৃষ্ঠে আপতিত হয়ে একটি স্থির আলোক-তড়িৎপ্রবাহ সৃষ্টি করে। আপতিত আলোর কম্পাঙ্ক \(\nu\) অপরিবর্তিত রেখে আলোর তীব্রতা (intensity) দ্বিগুণ করা হলে নিচের কোনটি সঠিক?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      According to Einstein's photon picture of light, monochromatic radiation of frequency \(\nu\) consists of photons each carrying energy \(E = h\nu\). The intensity \(I\) of the beam is proportional to the number of photons incident per unit area per unit time.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Maximum Kinetic Energy&lt;/strong&gt;&lt;br/&gt;
+      By Einstein's photoelectric equation, the maximum kinetic energy of emitted photoelectrons is \(K_{\max} = h\nu - \phi_0\), where \(\phi_0 = h\nu_0\) is the work function of the metal. Since \(\nu\) and \(\phi_0\) remain unchanged when only intensity is doubled, \(K_{\max}\) (and hence the stopping potential \(V_s = K_{\max}/e\)) remains unchanged.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application to Saturation Photocurrent&lt;/strong&gt;&lt;br/&gt;
+      Doubling the intensity at constant frequency doubles the number of photons striking the photosensitive plate per second. Because each photon above the threshold frequency has the same probability of ejecting an electron in a one-to-one interaction, the rate of photoelectron emission—and therefore the saturation photocurrent—doubles.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      The maximum kinetic energy of the photoelectrons remains unchanged, while the saturation photocurrent doubles.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;
+      আইনস্টাইনের আলোক-কোয়ান্টাম তত্ত্ব অনুযায়ী, \(\nu\) কম্পাঙ্কের একবর্ণী আলো \(E = h\nu\) শক্তিসম্পন্ন ফোটন কণার সমষ্টি। আলোর তীব্রতা \(I\) প্রতি একক সময়ে প্রতি একক ক্ষেত্রফলে আপতিত ফোটন সংখ্যার সমানুপাতিক।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: সর্বোচ্চ গতিশক্তির মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      আইনস্টাইনের আলোক-তড়িৎ সমীকরণ অনুসারে, নির্গত ফটোইলেকট্রনের সর্বোচ্চ গতিশক্তি \(K_{\max} = h\nu - \phi_0\), যেখানে \(\phi_0 = h\nu_0\) হলো ধাতুটির কার্য-অপেক্ষক। যেহেতু কেবল তীব্রতা দ্বিগুণ করার সময় \(\nu\) ও \(\phi_0\) অপরিবর্তিত থাকে, তাই \(K_{\max}\) (এবং নিবৃত্তি বিভব \(V_s\)) অপরিবর্তিত থাকে।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: সম্পৃক্ত আলোক-তড়িৎপ্রবাহের ওপর প্রভাব&lt;/strong&gt;&lt;br/&gt;
+      কম্পাঙ্ক স্থির রেখে তীব্রতা দ্বিগুণ করলে প্রতি সেকেন্ডে ধাতব পৃষ্ঠে আপতিত ফোটনের সংখ্যা দ্বিগুণ হয়। এক-একটি ফোটন একটি ইলেকট্রনের সাথে ক্রিয়া করে বলে নির্গত ফটোইলেকট্রনের হার দ্বিগুণ হয় এবং ফলে সম্পৃক্ত আলোক-তড়িৎপ্রবাহ দ্বিগুণ হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;
+      ফটোইলেকট্রনের সর্বোচ্চ গতিশক্তি অপরিবর্তিত থাকে, কিন্তু সম্পৃক্ত আলোক-তড়িৎপ্রবাহ দ্বিগুণ হয়।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both the maximum kinetic energy of photoelectrons and the saturation photocurrent double.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The maximum kinetic energy of photoelectrons remains unchanged, while the saturation photocurrent doubles.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The maximum kinetic energy of photoelectrons doubles, while the saturation photocurrent remains unchanged.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The stopping potential doubles, while the work function of the metal halves.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECTIONA_Q07 - Properties of nuclear density, fission, and nuclear force</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Consider the following three statements regarding atomic nuclei:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The nuclear matter density of all stable nuclei is nearly independent of their mass number \(A\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In nuclear fission, a heavy nucleus splits into two lighter nuclei with higher binding energy per nucleon, releasing energy.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; The strong nuclear force between two protons inside a nucleus is purely repulsive at all separations, whereas between a proton and a neutron it is purely attractive.&lt;/p&gt;
+      &lt;p&gt;Which of the above statements are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;পারমাণবিক নিউক্লিয়াস সম্পর্কে নিচের তিনটি বিবৃতি বিবেচনা করো:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;বিবৃতি I:&lt;/strong&gt; সমস্ত স্থায়ী নিউক্লিয়াসের নিউক্লীয় পদার্থের ঘনত্ব তাদের ভর সংখ্যা \(A\)-এর ওপর প্রায় নির্ভরশীল নয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;বিবৃতি II:&lt;/strong&gt; নিউক্লীয় বিভাজনে একটি ভারী নিউক্লিয়াস বিভক্ত হয়ে অপেক্ষাকৃত বেশি নিউক্লিয়ন-প্রতি বন্ধন শক্তিবিশিষ্ট দুটি হালকা নিউক্লিয়াস উৎপন্ন করে এবং শক্তি নির্গত হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;বিবৃতি III:&lt;/strong&gt; নিউক্লিয়াসের অভ্যন্তরে দুটি প্রোটনের মধ্যে সবল নিউক্লীয় বল যেকোনো দূরত্বে কেবল বিকর্ষণধর্মী, কিন্তু একটি প্রোটন ও একটি নিউট্রনের মধ্যে তা কেবল আকর্ষণধর্মী।&lt;/p&gt;
+      &lt;p&gt;উপরের কোন বিবৃতিগুলি সঠিক?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle and Nuclear Density&lt;/strong&gt;&lt;br/&gt;
+      The radius of a nucleus of mass number \(A\) is given empirically by \(R = R_0 A^{1/3}\), where \(R_0 \approx 1.2\text{ fm}\). Since nuclear volume \(V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A\) is directly proportional to \(A\) and nuclear mass is approximately \(A m_p\), the nuclear density \(\rho = \frac{M}{V} \approx \frac{m_p}{\frac{4}{3}\pi R_0^3}\) is nearly constant and independent of \(A\). Thus, the claim regarding nuclear density being independent of mass number is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Nuclear Fission&lt;/strong&gt;&lt;br/&gt;
+      On the binding energy per nucleon curve, heavy nuclei (\(A &amp;gt; 200\)) have lower binding energy per nucleon (\(\sim 7.6\text{ MeV}\)) than medium-mass nuclei around \(A \approx 100\text{–}140\) (\(\sim 8.5\text{ MeV}\)). When a heavy nucleus splits into two medium-mass fragments, the total binding energy increases, and the mass defect is released as energy. Thus, the claim about nuclear fission is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Strong Nuclear Force&lt;/strong&gt;&lt;br/&gt;
+      The strong nuclear force is charge-independent: at separations around \(1\text{–}2\text{ fm}\), it is strongly attractive between \(p\text{–}p\), \(n\text{–}n\), and \(p\text{–}n\) pairs alike (and becomes repulsive for all nucleon pairs only at very short distances below about \(0.8\text{ fm}\)). Therefore, the claim that the nuclear force between two protons is purely repulsive at all separations is incorrect.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      The claims regarding nuclear density and nuclear fission are both correct, while the claim regarding the charge dependence of the strong nuclear force is incorrect.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি ও নিউক্লীয় ঘনত্ব&lt;/strong&gt;&lt;br/&gt;
+      \(A\) ভর সংখ্যার একটি নিউক্লিয়াসের ব্যাসার্ধ \(R = R_0 A^{1/3}\), যেখানে \(R_0 \approx 1.2\text{ fm}\)। নিউক্লিয়াসের আয়তন \(V = \frac{4}{3}\pi R_0^3 A\) সরাসরি \(A\)-এর সমানুপাতিক এবং ভর প্রায় \(A m_p\)। ফলে নিউক্লীয় ঘনত্ব \(\rho = \frac{M}{V}\) প্রায় ধ্রুবক এবং \(A\)-এর ওপর নির্ভরশীল নয়। অতএব, নিউক্লীয় ঘনত্ব সম্পর্কিত দাবিটি সঠিক।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: নিউক্লীয় বিভাজনের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      নিউক্লিয়ন-প্রতি বন্ধন শক্তি লেখচিত্রে ভারী নিউক্লিয়াসের (\(A &amp;gt; 200\)) নিউক্লিয়ন-প্রতি বন্ধন শক্তি (\(\sim 7.6\text{ MeV}\)) মাঝারি ভরের নিউক্লিয়াসের (\(\sim 8.5\text{ MeV}\)) তুলনায় কম। একটি ভারী নিউক্লিয়াস বিভক্ত হয়ে দুটি হালকা/মাঝারি নিউক্লিয়াস তৈরি করলে মোট বন্ধন শক্তি বৃদ্ধি পায় এবং শক্তি নির্গত হয়। অতএব, নিউক্লীয় বিভাজন সম্পর্কিত দাবিটি সঠিক।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: সবল নিউক্লীয় বলের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      সবল নিউক্লীয় বল আধান-নিরপেক্ষ: প্রায় \(1\text{–}2\text{ fm}\) দূরত্বে এটি \(p\text{–}p\), \(n\text{–}n\) এবং \(p\text{–}n\) সকলের মধ্যেই তীব্র আকর্ষণধর্মী (এবং কেবল \(0.8\text{ fm}\)-এর কম দূরত্বে বিকর্ষণধর্মী হয়)। তাই দুটি প্রোটনের মধ্যে নিউক্লীয় বল সর্বদা বিকর্ষণধর্মী—এই দাবিটি ভুল।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;
+      নিউক্লীয় ঘনত্ব এবং নিউক্লীয় বিভাজন সম্পর্কিত প্রথম দুটি বিবৃতি সঠিক, কিন্তু সবল নিউক্লীয় বল সম্পর্কিত তৃতীয় বিবৃতিটি ভুল।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I, Statement II, and Statement III are all correct.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement II and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement III are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch019-unit-19-electronic-devices] JEEMAIN_PHYSICS_SECTIONA_Q08 - Equivalent logic gate of combined NOR and AND gates</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;The logic circuit shown below has two digital inputs \(A\) and \(B\) and a single output \(Y\). Which standard two-input logic gate does this combination represent?&lt;/p&gt;
+      &lt;div style="text-align:center; margin:12px 0;"&gt;
+        &lt;svg viewBox="0 0 440 190" width="440" height="190" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family:Arial, sans-serif;"&gt;
+          &lt;!-- Input lines A and B --&gt;
+          &lt;text x="20" y="55" font-size="14" font-weight="bold" fill="#111111"&gt;A&lt;/text&gt;
+          &lt;text x="20" y="145" font-size="14" font-weight="bold" fill="#111111"&gt;B&lt;/text&gt;
+          &lt;line x1="38" y1="50" x2="150" y2="50" stroke="#111111" stroke-width="2"/&gt;
+          &lt;line x1="38" y1="140" x2="150" y2="140" stroke="#111111" stroke-width="2"/&gt;
+          &lt;!-- Junction dots &amp; cross-connections --&gt;
+          &lt;circle cx="80" cy="50" r="3.5" fill="#111111"/&gt;
+          &lt;polyline points="80,50 80,126 146,126" fill="none" stroke="#111111" stroke-width="2"/&gt;
+          &lt;circle cx="105" cy="140" r="3.5" fill="#111111"/&gt;
+          &lt;polyline points="105,140 105,64 150,64" fill="none" stroke="#111111" stroke-width="2"/&gt;
+
+          &lt;!-- Top Gate: NOR --&gt;
+          &lt;path d="M 144,38 Q 158,57 144,76 Q 182,76 202,57 Q 182,38 144,38 Z" fill="#f9f9f9" stroke="#111111" stroke-width="2"/&gt;
+          &lt;circle cx="207" cy="57" r="4.5" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="172" y="28" font-size="11" text-anchor="middle" fill="#111111"&gt;NOR&lt;/text&gt;
+
+          &lt;!-- Bottom Gate: AND --&gt;
+          &lt;path d="M 146,114 L 176,114 A 19,19 0 0,1 176,152 L 146,152 Z" fill="#f9f9f9" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="172" y="170" font-size="11" text-anchor="middle" fill="#111111"&gt;AND&lt;/text&gt;
+
+          &lt;!-- Connections to final NOR gate --&gt;
+          &lt;polyline points="212,57 255,57 255,88 282,88" fill="none" stroke="#111111" stroke-width="2"/&gt;
+          &lt;polyline points="195,133 255,133 255,102 282,102" fill="none" stroke="#111111" stroke-width="2"/&gt;
+
+          &lt;!-- Final Gate: NOR --&gt;
+          &lt;path d="M 276,76 Q 290,95 276,114 Q 314,114 334,95 Q 314,76 276,76 Z" fill="#f9f9f9" stroke="#111111" stroke-width="2"/&gt;
+          &lt;circle cx="339" cy="95" r="4.5" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="304" y="66" font-size="11" text-anchor="middle" fill="#111111"&gt;NOR&lt;/text&gt;
+
+          &lt;!-- Output Y --&gt;
+          &lt;line x1="344" y1="95" x2="395" y2="95" stroke="#111111" stroke-width="2"/&gt;
+          &lt;text x="405" y="100" font-size="14" font-weight="bold" fill="#111111"&gt;Y&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;নিচে প্রদর্শিত লজিক বর্তনীটিতে দুটি ডিজিটাল ইনপুট \(A\) ও \(B\) এবং একটি আউটপুট \(Y\) রয়েছে। এই সমবায়টি কোন আদর্শ দুই-ইনপুট লজিক গেটের সমতুল্য?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      From the circuit diagram, inputs \(A\) and \(B\) are fed in parallel into a top NOR gate and a bottom AND gate. The outputs of these two gates are then fed as the two inputs to a final NOR gate producing output \(Y\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Standard positive logic convention is used: binary \(1\) represents HIGH and binary \(0\) represents LOW.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      For a two-input NOR gate with inputs \(X_1, X_2\), output is \(\overline{X_1 + X_2}\). For a two-input AND gate, output is \(X_1 \cdot X_2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      The output of the top NOR gate is \(P = \overline{A + B}\).&lt;br/&gt;
+      The output of the bottom AND gate is \(Q = A \cdot B\).&lt;br/&gt;
+      These two signals enter the final NOR gate, giving:
+      \[Y = \overline{P + Q} = \overline{\overline{A + B} + A \cdot B}\]
+      Evaluate \(Y\) for all four input combinations:&lt;br/&gt;
+      - For \(A = 0, B = 0\): \(P = \overline{0 + 0} = 1\), \(Q = 0 \cdot 0 = 0 \implies Y = \overline{1 + 0} = 0\).&lt;br/&gt;
+      - For \(A = 0, B = 1\): \(P = \overline{0 + 1} = 0\), \(Q = 0 \cdot 1 = 0 \implies Y = \overline{0 + 0} = 1\).&lt;br/&gt;
+      - For \(A = 1, B = 0\): \(P = \overline{1 + 0} = 0\), \(Q = 1 \cdot 0 = 0 \implies Y = \overline{0 + 0} = 1\).&lt;br/&gt;
+      - For \(A = 1, B = 1\): \(P = \overline{1 + 1} = 0\), \(Q = 1 \cdot 1 = 1 \implies Y = \overline{0 + 1} = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The output \(Y\) is \(1\) if and only if the two inputs \(A\) and \(B\) are different, which is the defining truth table of an XOR (Exclusive-OR) gate. Hence, the circuit represents an XOR gate.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      বর্তনী চিত্র অনুযায়ী, ইনপুট \(A\) ও \(B\) সমান্তরালে উপরের একটি NOR গেট এবং নিচের একটি AND গেটে প্রবেশ করে। এই দুটি গেটের আউটপুট একটি চূড়ান্ত NOR গেটের ইনপুট হিসেবে যুক্ত হয়ে আউটপুট \(Y\) উৎপন্ন করে।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      প্রচলিত ধনাত্মক লজিক প্রথা অনুযায়ী \(1\) হলো HIGH এবং \(0\) হলো LOW অবস্থা।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      \(X_1, X_2\) ইনপুটবিশিষ্ট NOR গেটের আউটপুট \(\overline{X_1 + X_2}\) এবং AND গেটের আউটপুট \(X_1 \cdot X_2\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      উপরের NOR গেটের আউটপুট \(P = \overline{A + B}\) এবং নিচের AND গেটের আউটপুট \(Q = A \cdot B\)।&lt;br/&gt;
+      চূড়ান্ত NOR গেটের আউটপুট:
+      \[Y = \overline{P + Q} = \overline{\overline{A + B} + A \cdot B}\]
+      সকল চারটি ইনপুট বিন্যাসের জন্য \(Y\)-এর মান:&lt;br/&gt;
+      - \(A = 0, B = 0\) হলে: \(P = 1, Q = 0 \implies Y = \overline{1 + 0} = 0\)।&lt;br/&gt;
+      - \(A = 0, B = 1\) হলে: \(P = 0, Q = 0 \implies Y = \overline{0 + 0} = 1\)।&lt;br/&gt;
+      - \(A = 1, B = 0\) হলে: \(P = 0, Q = 0 \implies Y = \overline{0 + 0} = 1\)।&lt;br/&gt;
+      - \(A = 1, B = 1\) হলে: \(P = 0, Q = 1 \implies Y = \overline{0 + 1} = 0\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      \(A\) ও \(B\) ভিন্ন হলে তবেই \(Y = 1\) হয়, যা XOR গেটের সত্যক সারণি। সুতরাং, বর্তনীটি একটি XOR গেটের সমতুল্য।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;XOR gate&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;XNOR gate&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;NAND gate&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;NOR gate&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-19-electronic-devices</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECTIONA_Q09 - Matching physics experiments with their key parameters</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Match the physics laboratory experiments or instruments in &lt;strong&gt;List I&lt;/strong&gt; with their corresponding key parameter or characteristic in &lt;strong&gt;List II&lt;/strong&gt;:&lt;/p&gt;
+      &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin:10px 0;"&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;&lt;th&gt;List I&lt;/th&gt;&lt;th&gt;List II&lt;/th&gt;&lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;&lt;td&gt;(P) Screw gauge&lt;/td&gt;&lt;td&gt;(1) Reverse breakdown voltage&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;td&gt;(Q) Resonance tube&lt;/td&gt;&lt;td&gt;(2) Resistance and figure of merit of a galvanometer&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;td&gt;(R) Half-deflection method&lt;/td&gt;&lt;td&gt;(3) Pitch and circular scale divisions for wire diameter&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;td&gt;(S) Zener diode characteristic curve&lt;/td&gt;&lt;td&gt;(4) End correction and resonating air column lengths&lt;/td&gt;&lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+      &lt;p&gt;Choose the correct match from the options given below:&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;তালিকা I&lt;/strong&gt;-এর পদার্থবিজ্ঞানের পরীক্ষা বা যন্ত্রগুলিকে &lt;strong&gt;তালিকা II&lt;/strong&gt;-এর সংশ্লিষ্ট মূল রাশি বা বৈশিষ্ট্যের সাথে মেলাও:&lt;/p&gt;
+      &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin:10px 0;"&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;&lt;th&gt;তালিকা I&lt;/th&gt;&lt;th&gt;তালিকা II&lt;/th&gt;&lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;&lt;td&gt;(P) স্ক্রু গেজ (Screw gauge)&lt;/td&gt;&lt;td&gt;(1) বিপরীত ভঙ্গুর বিভব (Reverse breakdown voltage)&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;td&gt;(Q) অনুনাদী নল (Resonance tube)&lt;/td&gt;&lt;td&gt;(2) গ্যালভানোমিটারের রোধ ও দক্ষাঙ্ক (figure of merit)&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;td&gt;(R) অর্ধ-বিক্ষেপ পদ্ধতি (Half-deflection method)&lt;/td&gt;&lt;td&gt;(3) তারের ব্যাস মাপার জন্য পিচ ও বৃত্তাকার স্কেলের ভাগসংখ্যা&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;td&gt;(S) জেনার ডায়োডের বৈশিষ্ট্য লেখচিত্র&lt;/td&gt;&lt;td&gt;(4) প্রান্ত-সংশোধন (end correction) ও অনুনাদী বায়ুস্তম্ভের দৈর্ঘ্য&lt;/td&gt;&lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+      &lt;p&gt;নিচের বিকল্পগুলি থেকে সঠিক মিলটি নির্বাচন করো:&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle for Screw Gauge&lt;/strong&gt;&lt;br/&gt;
+      A screw gauge measures small thicknesses or diameters of thin wires using its linear pitch and the number of divisions on its circular scale to determine its least count.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Resonance Tube&lt;/strong&gt;&lt;br/&gt;
+      In the resonance tube experiment to determine the speed of sound in air at room temperature, the first and second resonating air column lengths are measured to eliminate the end correction.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Half-Deflection Method&lt;/strong&gt;&lt;br/&gt;
+      The half-deflection method is a standard DC circuit experiment used to determine both the internal resistance and the figure of merit of a moving-coil galvanometer.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Evaluation of Zener Diode Characteristic Curve&lt;/strong&gt;&lt;br/&gt;
+      Plotting the current-voltage characteristic curve of a Zener diode in reverse bias reveals the sharp rise in reverse current at the reverse breakdown voltage, which is used for voltage regulation.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      Therefore, the correct pairings are: Screw gauge with pitch and circular scale divisions for wire diameter; Resonance tube with end correction and resonating air column lengths; Half-deflection method with resistance and figure of merit of a galvanometer; and Zener diode characteristic curve with reverse breakdown voltage.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: স্ক্রু গেজের মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;
+      স্ক্রু গেজ যন্ত্রের লঘিষ্ঠ ধ্রুবক নির্ণয় করতে এর রৈখিক পিচ এবং বৃত্তাকার স্কেলের ভাগসংখ্যা ব্যবহৃত হয়, যার সাহায্যে সরু তারের ব্যাস মাপা হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুনাদী নলের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      কক্ষ তাপমাত্রায় বায়ুতে শব্দের বেগ নির্ণয়ের অনুনাদী নল পরীক্ষায় প্রান্ত-সংশোধন দূর করতে প্রথম ও দ্বিতীয় অনুনাদী বায়ুস্তম্ভের দৈর্ঘ্য মাপা হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: অর্ধ-বিক্ষেপ পদ্ধতির মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      অর্ধ-বিক্ষেপ পদ্ধতি হলো চলকুণ্ডলী গ্যালভানোমিটারের রোধ ও দক্ষাঙ্ক (figure of merit) নির্ণয়ের একটি আদর্শ পরীক্ষা।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: জেনার ডায়োডের বৈশিষ্ট্য লেখচিত্রের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;
+      জেনার ডায়োডের বিপরীত বায়াসের \(I\text{–}V\) বৈশিষ্ট্য লেখচিত্র অঙ্কন করে এর বিপরীত ভঙ্গুর বিভব (reverse breakdown voltage) নির্ণয় করা হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;
+      সুতরাং সঠিক মিলগুলি হলো: স্ক্রু গেজের সাথে পিচ ও বৃত্তাকার স্কেলের ভাগসংখ্যা; অনুনাদী নলের সাথে প্রান্ত-সংশোধন ও অনুনাদী বায়ুস্তম্ভের দৈর্ঘ্য; অর্ধ-বিক্ষেপ পদ্ধতির সাথে গ্যালভানোমিটারের রোধ ও দক্ষাঙ্ক; এবং জেনার ডায়োডের বৈশিষ্ট্য লেখচিত্রের সাথে বিপরীত ভঙ্গুর বিভব।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-2, R-4, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-3, R-2, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-4, R-3, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-2, S-1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-20-experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECTIONB_Q10 - Average power dissipated in series LCR AC circuit</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A series \(LCR\) circuit consisting of a resistor \(R = 40\,\Omega\), an inductor \(L = 0.28\text{ H}\), and a capacitor \(C = 100\,\mu\text{F}\) is connected across an AC voltage source of RMS voltage \(V_{\text{rms}} = 200\text{ V}\) and angular frequency \(\omega = 250\text{ rad/s}\). Calculate the average power dissipated in the circuit (in \(\text{W}\)).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;\(R = 40\,\Omega\) রোধ, \(L = 0.28\text{ H}\) আবেশাঙ্ক এবং \(C = 100\,\mu\text{F}\) ধারকত্ববিশিষ্ট একটি শ্রেণি \(LCR\) বর্তনীকে \(V_{\text{rms}} = 200\text{ V}\) এবং \(\omega = 250\text{ rad/s}\) কৌণিক কম্পাঙ্কের একটি পরিবর্তী ভোল্টেজ উৎসের সাথে যুক্ত করা হয়েছে। বর্তনীটিতে ব্যয়িত গড় ক্ষমতা (\(\text{W}\) এককে) নির্ণয় করো।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Resistance \(R = 40\,\Omega\), inductance \(L = 0.28\text{ H}\), capacitance \(C = 100\,\mu\text{F} = 10^{-4}\text{ F}\), RMS source voltage \(V_{\text{rms}} = 200\text{ V}\), and angular frequency \(\omega = 250\text{ rad/s}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume ideal inductor and capacitor with zero internal resistance, so all real power dissipation occurs in the resistor \(R\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Inductive reactance: \(X_L = \omega L\)&lt;br/&gt;
+      Capacitive reactance: \(X_C = \frac{1}{\omega C}\)&lt;br/&gt;
+      Impedance of the series \(LCR\) circuit: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)&lt;br/&gt;
+      RMS current: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\)&lt;br/&gt;
+      Average power dissipated: \(P = I_{\text{rms}}^2 R\)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Calculate the inductive reactance:
+      \[X_L = 250 \times 0.28 = 70\,\Omega\]
+      Calculate the capacitive reactance:
+      \[X_C = \frac{1}{250 \times 10^{-4}} = \frac{10000}{250} = 40\,\Omega\]
+      Calculate the impedance \(Z\):
+      \[Z = \sqrt{40^2 + (70 - 40)^2} = \sqrt{40^2 + 30^2} = \sqrt{1600 + 900} = \sqrt{2500} = 50\,\Omega\]
+      Calculate the RMS current:
+      \[I_{\text{rms}} = \frac{200\text{ V}}{50\,\Omega} = 4\text{ A}\]
+      Calculate the average power dissipated:
+      \[P = (4\text{ A})^2 \times 40\,\Omega = 16 \times 40 = 640\text{ W}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Alternatively, using \(P = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 4 \times \frac{40}{50} = 640\text{ W}\). The average power dissipated in the circuit is \(640\text{ W}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      রোধ \(R = 40\,\Omega\), আবেশাঙ্ক \(L = 0.28\text{ H}\), ধারকত্ব \(C = 100\,\mu\text{F} = 10^{-4}\text{ F}\), উৎসের মূল গড় বর্গ ভোল্টেজ \(V_{\text{rms}} = 200\text{ V}\) এবং কৌণিক কম্পাঙ্ক \(\omega = 250\text{ rad/s}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      আবেশক ও ধারকটি আদর্শ (অভ্যন্তরীণ রোধ শূন্য) বলে ধরা হলো, অর্থাৎ সমস্ত প্রকৃত ক্ষমতা কেবল রোধ \(R\)-এ ব্যয়িত হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      আবেশীয় প্রতিঘাত: \(X_L = \omega L\)&lt;br/&gt;
+      ধারকীয় প্রতিঘাত: \(X_C = \frac{1}{\omega C}\)&lt;br/&gt;
+      শ্রেণি \(LCR\) বর্তনীর প্রতিবন্ধকতা: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)&lt;br/&gt;
+      মূল গড় বর্গ প্রবাহ: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\)&lt;br/&gt;
+      ব্যয়িত গড় ক্ষমতা: \(P = I_{\text{rms}}^2 R\)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      আবেশীয় প্রতিঘাত:
+      \[X_L = 250 \times 0.28 = 70\,\Omega\]
+      ধারকীয় প্রতিঘাত:
+      \[X_C = \frac{1}{250 \times 10^{-4}} = \frac{10000}{250} = 40\,\Omega\]
+      প্রতিবন্ধকতা \(Z\):
+      \[Z = \sqrt{40^2 + (70 - 40)^2} = \sqrt{40^2 + 30^2} = \sqrt{2500} = 50\,\Omega\]
+      মূল গড় বর্গ প্রবাহ:
+      \[I_{\text{rms}} = \frac{200\text{ V}}{50\,\Omega} = 4\text{ A}\]
+      ব্যয়িত গড় ক্ষমতা:
+      \[P = (4\text{ A})^2 \times 40\,\Omega = 16 \times 40 = 640\text{ W}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      বিকল্পভাবে, \(P = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 4 \times \frac{40}{50} = 640\text{ W}\)। সুতরাং বর্তনীতে ব্যয়িত গড় ক্ষমতা \(640\text{ W}\)।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>640</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECTIONB_Q11 - Width of central maximum in single-slit diffraction</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Monochromatic light of wavelength \(\lambda = 600\text{ nm}\) is incident normally on a single slit of width \(a = 0.2\text{ mm}\). The resulting Fraunhofer diffraction pattern is observed on a screen placed at a distance \(D = 1.5\text{ m}\) from the slit. Calculate the linear width of the central maximum on the screen (in \(\text{mm}\)).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;\(\lambda = 600\text{ nm}\) তরঙ্গদৈর্ঘ্যের একবর্ণী আলো \(a = 0.2\text{ mm}\) বেধের একটি একক রেখাছিদ্রের (single slit) ওপর লম্বভাবে আপতিত হয়। রেখাছিদ্র থেকে \(D = 1.5\text{ m}\) দূরত্বে অবস্থিত একটি পর্দায় ফ্রাউনহফার অপবর্তন পট্টি গঠিত হয়। পর্দায় কেন্দ্রীয় চরম পট্টির রৈখিক প্রস্থ (\(\text{mm}\) এককে) নির্ণয় করো।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Wavelength of light \(\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}\), slit width \(a = 0.2\text{ mm} = 2.0 \times 10^{-4}\text{ m}\), and screen distance \(D = 1.5\text{ m}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Assume Fraunhofer diffraction with small diffraction angles (\(\sin\theta \approx \theta\)), so the linear distance from the central axis is \(y \approx D\theta\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      The first minima on either side of the central maximum occur at angular positions \(\theta = \pm \frac{\lambda}{a}\). Therefore, the linear width \(W\) of the central maximum (distance between the two first-order minima) is:
+      \[W = \frac{2\lambda D}{a}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Substitute the given values into the formula:
+      \[W = \frac{2 \times (6.0 \times 10^{-7}\text{ m}) \times (1.5\text{ m})}{2.0 \times 10^{-4}\text{ m}}\]
+      \[W = \frac{1.8 \times 10^{-6}}{2.0 \times 10^{-4}}\text{ m} = 9.0 \times 10^{-3}\text{ m} = 9\text{ mm}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The angular width is \(2\lambda/a = 6.0 \times 10^{-3}\text{ rad}\), which is small enough to justify \(\sin\theta \approx \theta\). Multiplying by \(D = 1.5\text{ m}\) gives \(9\text{ mm}\). Thus, the width of the central maximum is \(9\text{ mm}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;
+      আলোর তরঙ্গদৈর্ঘ্য \(\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}\), রেখাছিদ্রের বেধ \(a = 0.2\text{ mm} = 2.0 \times 10^{-4}\text{ m}\), এবং পর্দার দূরত্ব \(D = 1.5\text{ m}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;
+      ক্ষুদ্র অপবর্তন কোণের (\(\sin\theta \approx \theta\)) জন্য ফ্রাউনহফার অপবর্তন ধরে নেওয়া হলো, যাতে কেন্দ্রীয় অক্ষ থেকে রৈখিক দূরত্ব \(y \approx D\theta\) হয়।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;
+      কেন্দ্রীয় চরম পট্টির উভয় পাশে প্রথম অবম পট্টিগুলি \(\theta = \pm \frac{\lambda}{a}\) কৌণিক অবস্থানে গঠিত হয়। সুতরাং কেন্দ্রীয় চরম পট্টির রৈখিক প্রস্থ:
+      \[W = \frac{2\lambda D}{a}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;
+      প্রদত্ত মানগুলি বসিয়ে পাই:
+      \[W = \frac{2 \times (6.0 \times 10^{-7}\text{ m}) \times (1.5\text{ m})}{2.0 \times 10^{-4}\text{ m}}\]
+      \[W = \frac{1.8 \times 10^{-6}}{2.0 \times 10^{-4}}\text{ m} = 9.0 \times 10^{-3}\text{ m} = 9\text{ mm}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;
+      কৌণিক প্রস্থ \(2\lambda/a = 6.0 \times 10^{-3}\text{ rad}\) যথেষ্ট ক্ষুদ্র হওয়ায় \(\sin\theta \approx \theta\) অনুমানটি বৈধ। \(D = 1.5\text{ m}\) দ্বারা গুণ করে \(9\text{ mm}\) পাওয়া যায়। সুতরাং কেন্দ্রীয় চরম পট্টির প্রস্থ \(9\text{ mm}\)।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

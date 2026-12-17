@@ -1,0 +1,791 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECTIONA_CH012_DIAGRAM_Q01 - Resistance for null deflection in Wheatstone bridge</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the circuit diagram shown below, a Wheatstone bridge \(ABCD\) is connected to a \(10\text{ V}\) ideal battery across terminals \(A\) and \(C\), and a galvanometer \(G\) is connected between terminals \(B\) and \(D\). The resistances in the arms are \(R_{AB} = 4\,\Omega\), \(R_{BC} = 6\,\Omega\), and \(R_{AD} = 6\,\Omega\), while the arm \(DC\) consists of a \(12\,\Omega\) resistor connected in parallel with an unknown resistor \(R\). If the galvanometer shows zero deflection, what is the value of \(R\)?&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg width="420" height="270" viewBox="0 0 420 270" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;"&gt;
+  &lt;style&gt;
+    .wire { stroke:#222222; stroke-width:2; fill:none; }
+    .box { fill:#ffffff; stroke:#222222; stroke-width:2; }
+    .lbl { font-family:Arial, sans-serif; font-size:13px; fill:#111111; }
+    .node { fill:#222222; }
+  &lt;/style&gt;
+  &lt;!-- Bridge Diamond: A(80,120), B(210,35), C(340,120), D(210,205) --&gt;
+  &lt;!-- AB --&gt;
+  &lt;line x1="80" y1="120" x2="128" y2="89" class="wire"/&gt;
+  &lt;rect x="122" y="65" width="46" height="22" transform="rotate(-33 145 76)" class="box"/&gt;
+  &lt;line x1="162" y1="67" x2="210" y2="35" class="wire"/&gt;
+  &lt;text x="115" y="60" class="lbl"&gt;4 &amp;#937;&lt;/text&gt;
+
+  &lt;!-- BC --&gt;
+  &lt;line x1="210" y1="35" x2="258" y2="67" class="wire"/&gt;
+  &lt;rect x="252" y="65" width="46" height="22" transform="rotate(33 275 76)" class="box"/&gt;
+  &lt;line x1="292" y1="89" x2="340" y2="120" class="wire"/&gt;
+  &lt;text x="285" y="60" class="lbl"&gt;6 &amp;#937;&lt;/text&gt;
+
+  &lt;!-- AD --&gt;
+  &lt;line x1="80" y1="120" x2="128" y2="151" class="wire"/&gt;
+  &lt;rect x="122" y="153" width="46" height="22" transform="rotate(33 145 164)" class="box"/&gt;
+  &lt;line x1="162" y1="173" x2="210" y2="205" class="wire"/&gt;
+  &lt;text x="112" y="185" class="lbl"&gt;6 &amp;#937;&lt;/text&gt;
+
+  &lt;!-- DC (Parallel branch: 12 ohm and R) --&gt;
+  &lt;line x1="210" y1="205" x2="238" y2="187" class="wire"/&gt;
+  &lt;line x1="238" y1="187" x2="238" y2="167" class="wire"/&gt;
+  &lt;line x1="238" y1="187" x2="252" y2="204" class="wire"/&gt;
+  &lt;!-- Upper parallel resistor 12 ohm --&gt;
+  &lt;line x1="238" y1="167" x2="255" y2="156" class="wire"/&gt;
+  &lt;rect x="252" y="138" width="42" height="18" transform="rotate(-33 273 147)" class="box"/&gt;
+  &lt;line x1="290" y1="134" x2="310" y2="121" class="wire"/&gt;
+  &lt;text x="242" y="135" class="lbl"&gt;12 &amp;#937;&lt;/text&gt;
+  &lt;!-- Lower parallel resistor R --&gt;
+  &lt;line x1="252" y1="204" x2="269" y2="193" class="wire"/&gt;
+  &lt;rect x="266" y="175" width="42" height="18" transform="rotate(-33 287 184)" class="box"/&gt;
+  &lt;line x1="304" y1="171" x2="322" y2="159" class="wire"/&gt;
+  &lt;line x1="310" y1="121" x2="322" y2="159" class="wire"/&gt;
+  &lt;line x1="316" y1="140" x2="340" y2="120" class="wire"/&gt;
+  &lt;text x="295" y="205" class="lbl"&gt;R&lt;/text&gt;
+
+  &lt;!-- Galvanometer BD --&gt;
+  &lt;line x1="210" y1="35" x2="210" y2="102" class="wire"/&gt;
+  &lt;circle cx="210" cy="120" r="18" class="box"/&gt;
+  &lt;text x="204" y="125" class="lbl" font-weight="bold"&gt;G&lt;/text&gt;
+  &lt;line x1="210" y1="138" x2="210" y2="205" class="wire"/&gt;
+
+  &lt;!-- Battery 10 V across A and C --&gt;
+  &lt;line x1="80" y1="120" x2="40" y2="120" class="wire"/&gt;
+  &lt;line x1="40" y1="120" x2="40" y2="245" class="wire"/&gt;
+  &lt;line x1="40" y1="245" x2="195" y2="245" class="wire"/&gt;
+  &lt;line x1="195" y1="233" x2="195" y2="257" class="wire"/&gt;
+  &lt;line x1="205" y1="239" x2="205" y2="251" stroke="#222222" stroke-width="3"/&gt;
+  &lt;line x1="205" y1="245" x2="380" y2="245" class="wire"/&gt;
+  &lt;line x1="380" y1="245" x2="380" y2="120" class="wire"/&gt;
+  &lt;line x1="380" y1="120" x2="340" y2="120" class="wire"/&gt;
+  &lt;text x="215" y="262" class="lbl"&gt;10 V&lt;/text&gt;
+
+  &lt;!-- Nodes --&gt;
+  &lt;circle cx="80" cy="120" r="3.5" class="node"/&gt;&lt;text x="64" y="114" class="lbl" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;circle cx="210" cy="35" r="3.5" class="node"/&gt;&lt;text x="206" y="24" class="lbl" font-weight="bold"&gt;B&lt;/text&gt;
+  &lt;circle cx="340" cy="120" r="3.5" class="node"/&gt;&lt;text x="348" y="114" class="lbl" font-weight="bold"&gt;C&lt;/text&gt;
+  &lt;circle cx="210" cy="205" r="3.5" class="node"/&gt;&lt;text x="205" y="222" class="lbl" font-weight="bold"&gt;D&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;নিচের চিত্রে প্রদর্শিত বর্তনীতে একটি হুইটস্টোন ব্রিজ \(ABCD\)-কে \(A\) এবং \(C\) প্রান্তের মধ্যে একটি \(10\text{ V}\) আদর্শ ব্যাটারির সাথে যুক্ত করা হয়েছে এবং \(B\) ও \(D\) প্রান্তের মধ্যে একটি গ্যালভানোমিটার \(G\) সংযুক্ত আছে। বাহুগুলোর রোধ হলো \(R_{AB} = 4\,\Omega\), \(R_{BC} = 6\,\Omega\) এবং \(R_{AD} = 6\,\Omega\), যেখানে \(DC\) বাহুতে একটি \(12\,\Omega\) রোধের সাথে সমান্তরাল সমবায়ে একটি অজানা রোধ \(R\) যুক্ত আছে। গ্যালভানোমিটারটি শূন্য বিক্ষেপ দেখালে \(R\)-এর মান কত হবে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the circuit diagram, the resistances in the four arms of the Wheatstone bridge \(ABCD\) are \(R_{AB} = 4\,\Omega\), \(R_{BC} = 6\,\Omega\), \(R_{AD} = 6\,\Omega\), and \(R_{DC}\) formed by \(12\,\Omega\) in parallel with \(R\). The galvanometer \(G\) connected between \(B\) and \(D\) shows zero deflection, and a \(10\text{ V}\) ideal battery is connected across \(A\) and \(C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Zero deflection in the galvanometer implies that no current flows through the branch \(BD\) (\(I_G = 0\)), so potentials at \(B\) and \(D\) are equal (\(V_B = V_D\)), and the bridge is balanced. All connecting wires are assumed to have negligible resistance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a balanced Wheatstone bridge:
+\[\frac{R_{AB}}{R_{BC}} = \frac{R_{AD}}{R_{DC}}\]
+For two resistors \(R_1\) and \(R\) connected in parallel, the equivalent resistance is:
+\[R_{\text{eq}} = \frac{R_1 R}{R_1 + R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting the given arm resistances into the balance condition:
+\[\frac{4\,\Omega}{6\,\Omega} = \frac{6\,\Omega}{R_{DC}}\]
+\[R_{DC} = \frac{6 \times 6}{4}\,\Omega = 9\,\Omega\]
+Since \(R_{DC}\) is the parallel combination of \(12\,\Omega\) and \(R\):
+\[\frac{12 R}{12 + R} = 9\]
+\[12 R = 9(12 + R) = 108 + 9 R\]
+\[3 R = 108 \implies R = 36\,\Omega\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the parallel combination of \(12\,\Omega\) and \(36\,\Omega\): \(\frac{12 \times 36}{12 + 36} = \frac{432}{48} = 9\,\Omega\). The ratio \(\frac{4}{6} = \frac{6}{9} = \frac{2}{3}\) holds exactly, and the units are in ohms. Therefore, the value of the unknown resistance is \(36\,\Omega\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;বর্তনী চিত্র থেকে হুইটস্টোন ব্রিজ \(ABCD\)-এর চারটি বাহুর রোধ হলো \(R_{AB} = 4\,\Omega\), \(R_{BC} = 6\,\Omega\), \(R_{AD} = 6\,\Omega\) এবং \(DC\) বাহুতে \(12\,\Omega\) ও \(R\) সমান্তরাল সমবায়ে যুক্ত আছে। \(B\) ও \(D\) বিন্দুর মধ্যে যুক্ত গ্যালভানোমিটার \(G\) শূন্য বিক্ষেপ দেখায় এবং \(A\) ও \(C\) প্রান্তের মধ্যে একটি \(10\text{ V}\) আদর্শ ব্যাটারি যুক্ত আছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;গ্যালভানোমিটারে শূন্য বিক্ষেপের অর্থ হলো \(BD\) শাখায় কোনো তড়িৎ প্রবাহিত হচ্ছে না (\(I_G = 0\)), অর্থাৎ \(B\) এবং \(D\) বিন্দুর বিভব সমান (\(V_B = V_D\)) এবং ব্রিজটি প্রতিসম বা নিস্পন্দ অবস্থায় (balanced) রয়েছে। সংযোগকারী তারগুলোর রোধ নগণ্য ধরা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;নিস্পন্দ হুইটস্টোন ব্রিজের শর্তানুযায়ী:
+\[\frac{R_{AB}}{R_{BC}} = \frac{R_{AD}}{R_{DC}}\]
+\(R_1\) এবং \(R\) দুটি রোধ সমান্তরাল সমবায়ে যুক্ত থাকলে তুল্য রোধ:
+\[R_{\text{eq}} = \frac{R_1 R}{R_1 + R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;নিস্পন্দ শর্তে প্রদত্ত মানগুলো বসিয়ে পাই:
+\[\frac{4\,\Omega}{6\,\Omega} = \frac{6\,\Omega}{R_{DC}}\]
+\[R_{DC} = \frac{6 \times 6}{4}\,\Omega = 9\,\Omega\]
+যেহেতু \(R_{DC}\) হলো \(12\,\Omega\) এবং \(R\)-এর সমান্তরাল সমবায়:
+\[\frac{12 R}{12 + R} = 9\]
+\[12 R = 9(12 + R) = 108 + 9 R\]
+\[3 R = 108 \implies R = 36\,\Omega\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(12\,\Omega\) এবং \(36\,\Omega\)-এর সমান্তরাল সমবায়ের তুল্য রোধ: \(\frac{12 \times 36}{12 + 36} = \frac{432}{48} = 9\,\Omega\)। ফলে \(\frac{4}{6} = \frac{6}{9} = \frac{2}{3}\) অনুপাতটি সম্পূর্ণভাবে সিদ্ধ হয় এবং এককটি ওহম (\(\Omega\))-এ রয়েছে। সুতরাং, অজানা রোধ \(R\)-এর মান \(36\,\Omega\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(18\,\Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(36\,\Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(27\,\Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(12\,\Omega\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECTIONA_CH012_CALCULATION_Q02 - Current with reversed cell in series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Four identical cells, each of emf \(E = 2.0\text{ V}\) and internal resistance \(r = 0.5\,\Omega\), are connected in series with an external resistor \(R = 6.0\,\Omega\). However, one of the cells is accidentally connected with its polarity reversed. Calculate the magnitude of the current flowing through the external resistor \(R\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;চারটি অভিন্ন তড়িৎকোষ, যাদের প্রতিটির তড়িচ্চালক বল \(E = 2.0\text{ V}\) এবং অভ্যন্তরীণ রোধ \(r = 0.5\,\Omega\), একটি \(R = 6.0\,\Omega\) বহিঃস্থ রোধের সাথে শ্রেণি সমবায়ে যুক্ত করা হয়েছে। তবে ভুলবশত একটি কোষকে বিপরীত মেরুত্বে (polarity) সংযুক্ত করা হয়েছে। বহিঃস্থ রোধ \(R\)-এর মধ্য দিয়ে প্রবাহিত তড়িতের মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total number of identical cells in series \(n = 4\), emf of each cell \(E = 2.0\text{ V}\), internal resistance of each cell \(r = 0.5\,\Omega\), external resistance \(R = 6.0\,\Omega\). One cell is connected with reversed polarity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take the polarity of the three correctly oriented cells as positive. The single reversed cell opposes the emf of the remaining cells, while its internal resistance still adds to the total circuit resistance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n\) identical cells in series with \(k\) cells reversed:
+\[E_{\text{net}} = (n - 2k)E\]
+Total resistance of the series circuit:
+\[R_{\text{total}} = R + n r\]
+By Ohm's law for the complete circuit:
+\[I = \frac{E_{\text{net}}}{R_{\text{total}}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(n = 4\) and \(k = 1\), so the net emf is:
+\[E_{\text{net}} = (4 - 2 \times 1) \times 2.0\text{ V} = 2 \times 2.0\text{ V} = 4.0\text{ V}\]
+The total resistance of the circuit is:
+\[R_{\text{total}} = 6.0\,\Omega + 4 \times 0.5\,\Omega = 6.0\,\Omega + 2.0\,\Omega = 8.0\,\Omega\]
+The current through \(R\) is:
+\[I = \frac{4.0\text{ V}}{8.0\,\Omega} = 0.5\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that the reversed cell cancels the emf of one forward cell, leaving \(2\) effective cells (\(4.0\text{ V}\)), while all \(4\) internal resistances remain in series (\(2.0\,\Omega\)). Dividing \(4.0\text{ V}\) by \(8.0\,\Omega\) yields \(0.5\text{ A}\), which has the correct unit and physical magnitude. Thus, the current is \(0.5\text{ A}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;শ্রেণি সমবায়ে মোট অভিন্ন কোষের সংখ্যা \(n = 4\), প্রতিটি কোষের তড়িচ্চালক বল \(E = 2.0\text{ V}\), প্রতিটি কোষের অভ্যন্তরীণ রোধ \(r = 0.5\,\Omega\), এবং বহিঃস্থ রোধ \(R = 6.0\,\Omega\)। একটি কোষ বিপরীত মেরুত্বে সংযুক্ত রয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সঠিকভাবে যুক্ত তিনটি কোষের মেরুত্বকে ধনাত্মক ধরা হলো। বিপরীতভাবে যুক্ত একটি কোষ বাকি কোষগুলোর তড়িচ্চালক বলকে বাধা দেয়, তবে এর অভ্যন্তরীণ রোধ মোট বর্তনী রোধের সাথে যুক্ত থাকে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(n\)-টি অভিন্ন কোষের শ্রেণি সমবায়ে \(k\)-টি কোষ বিপরীতভাবে যুক্ত থাকলে নিট তড়িচ্চালক বল:
+\[E_{\text{net}} = (n - 2k)E\]
+শ্রেণি বর্তনীর মোট রোধ:
+\[R_{\text{total}} = R + n r\]
+সম্পূর্ণ বর্তনীর জন্য ওহমের সূত্রানুসারে:
+\[I = \frac{E_{\text{net}}}{R_{\text{total}}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;এখানে \(n = 4\) এবং \(k = 1\), তাই নিট তড়িচ্চালক বল:
+\[E_{\text{net}} = (4 - 2 \times 1) \times 2.0\text{ V} = 2 \times 2.0\text{ V} = 4.0\text{ V}\]
+বর্তনীর মোট রোধ:
+\[R_{\text{total}} = 6.0\,\Omega + 4 \times 0.5\,\Omega = 6.0\,\Omega + 2.0\,\Omega = 8.0\,\Omega\]
+\(R\)-এর মধ্য দিয়ে প্রবাহিত তড়িৎপ্রবাহ:
+\[I = \frac{4.0\text{ V}}{8.0\,\Omega} = 0.5\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;বিপরীতমুখী কোষটি একটি সম্মুখমুখী কোষের তড়িচ্চালক বলকে প্রশমিত করে, ফলে কার্যকরভাবে \(2\)-টি কোষ (\(4.0\text{ V}\)) অবশিষ্ট থাকে, কিন্তু \(4\)-টি অভ্যন্তরীণ রোধই শ্রেণিতে যুক্ত থাকে (\(2.0\,\Omega\))। \(4.0\text{ V}\)-কে \(8.0\,\Omega\) দিয়ে ভাগ করলে \(0.5\text{ A}\) পাওয়া যায়, যা সঠিক একক ও ভৌত মান নির্দেশ করে। সুতরাং, প্রবাহিত তড়িতের মান \(0.5\text{ A}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.75\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(0.5\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.25\text{ A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECTIONA_CH013_CALCULATION_Q03 - Helical motion of proton in uniform E and B fields</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A particle of mass \(m\) and positive charge \(+q\) is projected from the origin at \(t = 0\) with an initial velocity \(\vec{v} = v_0 \hat{i} + v_0 \hat{k}\) into a region containing a uniform magnetic field \(\vec{B} = B_0 \hat{k}\) and a uniform electric field \(\vec{E} = E_0 \hat{k}\), where \(v_0, B_0, E_0 &amp;gt; 0\). Neglecting gravity, what is the \(z\)-coordinate of the particle when it crosses the \(z\)-axis for the first time after \(t = 0\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(m\) ভর এবং \(+q\) ধনাত্মক আধানবিশিষ্ট একটি কণাকে \(t = 0\) সময়ে মূলবিন্দু থেকে \(\vec{v} = v_0 \hat{i} + v_0 \hat{k}\) প্রারম্ভিক বেগে এমন একটি অঞ্চলে নিক্ষেপ করা হলো যেখানে একটি সুষম চৌম্বক ক্ষেত্র \(\vec{B} = B_0 \hat{k}\) এবং একটি সুষম তড়িৎ ক্ষেত্র \(\vec{E} = E_0 \hat{k}\) বিদ্যমান (যেখানে \(v_0, B_0, E_0 &amp;gt; 0\))। অভিকর্ষকে উপেক্ষা করে, \(t = 0\)-এর পর কণাটি যখন প্রথমবার \(z\)-অক্ষকে অতিক্রম করবে তখন তার \(z\)-স্থানাঙ্ক কত হবে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of particle \(= m\), charge \(= +q\), initial position at \(t = 0\) is \((0, 0, 0)\), initial velocity \(\vec{v}(0) = v_0 \hat{i} + v_0 \hat{k}\), uniform magnetic field \(\vec{B} = B_0 \hat{k}\), uniform electric field \(\vec{E} = E_0 \hat{k}\). Gravity is neglected.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Use a right-handed Cartesian coordinate system \((x, y, z)\). Because both \(\vec{E}\) and \(\vec{B}\) are directed along the \(+z\)-axis, the motion in the \(x\text{-}y\) plane is governed solely by the magnetic Lorentz force, while the motion along the \(z\)-axis is governed solely by the electric force.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The Lorentz force on the charge is:
+\[\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\]
+In the \(x\text{-}y\) plane, the perpendicular component \(v_\perp = v_0\) causes uniform circular motion with cyclotron time period:
+\[T = \frac{2\pi m}{q B_0}\]
+Along the \(z\)-axis, the acceleration is constant:
+\[a_z = \frac{q E_0}{m}, \quad z(t) = v_z(0) t + \frac{1}{2} a_z t^2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since the particle starts at the origin \((x=0, y=0)\) and executes a closed circle in the \(x\text{-}y\) plane, it returns to \(x = 0, y = 0\) (i.e., crosses the \(z\)-axis) for the first time after one complete revolution at \(t = T\):
+\[t = T = \frac{2\pi m}{q B_0}\]
+Substituting \(v_z(0) = v_0\), \(a_z = \frac{q E_0}{m}\), and \(t = T\) into the \(z\)-displacement equation:
+\[z(T) = v_0 \left(\frac{2\pi m}{q B_0}\right) + \frac{1}{2}\left(\frac{q E_0}{m}\right)\left(\frac{2\pi m}{q B_0}\right)^2\]
+\[z(T) = \frac{2\pi m v_0}{q B_0} + \frac{1}{2} \frac{q E_0}{m} \frac{4\pi^2 m^2}{q^2 B_0^2}\]
+\[z(T) = \frac{2\pi m v_0}{q B_0} + \frac{2\pi^2 m E_0}{q B_0^2} = \frac{2\pi m}{q B_0}\left(v_0 + \frac{\pi E_0}{B_0}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check dimensions: \(\frac{m v_0}{q B_0}\) has dimensions of radius (length), and \(\frac{E_0}{B_0}\) has dimensions of velocity, so both terms have dimensions of length. In the limit \(E_0 \to 0\), \(z(T)\) reduces to \(\frac{2\pi m v_0}{q B_0}\), the standard pitch of a uniform helix. Thus, the \(z\)-coordinate is \(\frac{2\pi m}{q B_0}\left(v_0 + \frac{\pi E_0}{B_0}\right)\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;কণার ভর \(= m\), আধান \(= +q\), \(t = 0\) সময়ে প্রারম্ভিক অবস্থান \((0, 0, 0)\), প্রারম্ভিক বেগ \(\vec{v}(0) = v_0 \hat{i} + v_0 \hat{k}\), সুষম চৌম্বক ক্ষেত্র \(\vec{B} = B_0 \hat{k}\), এবং সুষম তড়িৎ ক্ষেত্র \(\vec{E} = E_0 \hat{k}\)। অভিকর্ষ উপেক্ষা করা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;একটি ডান-হাতি কার্তেসীয় স্থানাঙ্ক ব্যবস্থা \((x, y, z)\) ব্যবহার করা হলো। যেহেতু \(\vec{E}\) এবং \(\vec{B}\) উভয়ই \(+z\)-অক্ষ বরাবর ক্রিয়াশীল, তাই \(x\text{-}y\) তলের গতি কেবল চৌম্বক লরেন্‌ৎস বল দ্বারা নিয়ন্ত্রিত হয় এবং \(z\)-অক্ষ বরাবর গতি কেবল তড়িৎ বল দ্বারা নিয়ন্ত্রিত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;আধানের ওপর ক্রিয়াশীল লরেন্‌ৎস বল:
+\[\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\]
+\(x\text{-}y\) তলে লম্ব উপাংশ \(v_\perp = v_0\) সুষম বৃত্তাকার গতি সৃষ্টি করে যার পর্যায়কাল:
+\[T = \frac{2\pi m}{q B_0}\]
+\(z\)-অক্ষ বরাবর ত্বরণ ধ্রুবক:
+\[a_z = \frac{q E_0}{m}, \quad z(t) = v_z(0) t + \frac{1}{2} a_z t^2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;যেহেতু কণাটি মূলবিন্দু \((x=0, y=0)\) থেকে যাত্রা শুরু করে এবং \(x\text{-}y\) তলে একটি পূর্ণ বৃত্তাকার পথ অতিক্রম করে, তাই এটি প্রথমবার \(x = 0, y = 0\) অবস্থানে (অর্থাৎ \(z\)-অক্ষকে অতিক্রম করে) ফিরে আসে একটি পূর্ণ আবর্তনের পর \(t = T\) সময়ে:
+\[t = T = \frac{2\pi m}{q B_0}\]
+\(z\)-সরণের সমীকরণে \(v_z(0) = v_0\), \(a_z = \frac{q E_0}{m}\) এবং \(t = T\) বসিয়ে পাই:
+\[z(T) = v_0 \left(\frac{2\pi m}{q B_0}\right) + \frac{1}{2}\left(\frac{q E_0}{m}\right)\left(\frac{2\pi m}{q B_0}\right)^2\]
+\[z(T) = \frac{2\pi m v_0}{q B_0} + \frac{1}{2} \frac{q E_0}{m} \frac{4\pi^2 m^2}{q^2 B_0^2}\]
+\[z(T) = \frac{2\pi m v_0}{q B_0} + \frac{2\pi^2 m E_0}{q B_0^2} = \frac{2\pi m}{q B_0}\left(v_0 + \frac{\pi E_0}{B_0}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;মাত্রিক বিশ্লেষণ অনুযায়ী \(\frac{m v_0}{q B_0}\)-এর মাত্রা দৈর্ঘ্যের এবং \(\frac{E_0}{B_0}\)-এর মাত্রা বেগের, তাই উভয় পদের মাত্রাই দৈর্ঘ্যের। \(E_0 \to 0\) সীমায় \(z(T)\) মান \(\frac{2\pi m v_0}{q B_0}\)-তে পরিণত হয়, যা সুষম হেলিক্সের পিচ। সুতরাং, \(z\)-স্থানাঙ্কটি হলো \(\frac{2\pi m}{q B_0}\left(v_0 + \frac{\pi E_0}{B_0}\right)\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{2\pi m}{q B_0}\left(v_0 + \dfrac{\pi E_0}{B_0}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{2\pi m}{q B_0}\left(v_0 + \dfrac{2\pi E_0}{B_0}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi m}{q B_0}\left(v_0 + \dfrac{\pi E_0}{B_0}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{2\pi m}{q B_0}\left(v_0 + \dfrac{E_0}{2B_0}\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECTIONB_CH014_NUMERICAL_Q04 - Average power dissipated in series LCR circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A series \(LCR\) circuit consisting of an inductor \(L = 0.2\text{ H}\), a capacitor \(C = 50\,\mu\text{F}\), and a resistor \(R = 80\,\Omega\) is connected across an AC supply of RMS voltage \(V_{\text{rms}} = 200\text{ V}\) and angular frequency \(\omega = 500\text{ rad s}^{-1}\). Calculate the average power (in \(\text{W}\)) dissipated in the circuit.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(L = 0.2\text{ H}\) আবেশক, \(C = 50\,\mu\text{F}\) ধারক এবং \(R = 80\,\Omega\) রোধক নিয়ে গঠিত একটি শ্রেণি \(LCR\) বর্তনীকে \(V_{\text{rms}} = 200\text{ V}\) RMS ভোল্টেজ এবং \(\omega = 500\text{ rad s}^{-1}\) কৌণিক কম্পাঙ্কের একটি AC উৎসের সাথে যুক্ত করা হয়েছে। বর্তনীতে ব্যয়িত গড় ক্ষমতা (\(\text{W}\) এককে) নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Inductance \(L = 0.2\text{ H}\), capacitance \(C = 50\,\mu\text{F} = 50 \times 10^{-6}\text{ F}\), resistance \(R = 80\,\Omega\), RMS voltage \(V_{\text{rms}} = 200\text{ V}\), angular frequency \(\omega = 500\text{ rad s}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The inductor and capacitor are assumed to be ideal (zero internal resistance), so all active power dissipation occurs exclusively in the resistor \(R\) during steady-state sinusoidal operation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Inductive reactance: \(X_L = \omega L\)&lt;br/&gt;Capacitive reactance: \(X_C = \frac{1}{\omega C}\)&lt;br/&gt;Impedance of the series \(LCR\) circuit: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)&lt;br/&gt;RMS current: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\)&lt;br/&gt;Average power dissipated: \(P_{\text{avg}} = I_{\text{rms}}^2 R = V_{\text{rms}} I_{\text{rms}} \cos\phi\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the reactances:
+\[X_L = 500 \times 0.2 = 100\,\Omega\]
+\[X_C = \frac{1}{500 \times 50 \times 10^{-6}} = \frac{1}{2.5 \times 10^{-2}} = 40\,\Omega\]
+Compute the impedance \(Z\):
+\[Z = \sqrt{80^2 + (100 - 40)^2} = \sqrt{80^2 + 60^2} = \sqrt{6400 + 3600} = \sqrt{10000} = 100\,\Omega\]
+Compute the RMS current:
+\[I_{\text{rms}} = \frac{200\text{ V}}{100\,\Omega} = 2\text{ A}\]
+Compute the average power dissipated:
+\[P_{\text{avg}} = I_{\text{rms}}^2 R = (2\text{ A})^2 \times 80\,\Omega = 4 \times 80 = 320\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, using \(P_{\text{avg}} = \frac{V_{\text{rms}}^2 R}{Z^2} = \frac{200^2 \times 80}{100^2} = 4 \times 80 = 320\text{ W}\). The power factor \(\cos\phi = \frac{R}{Z} = 0.8\) lies between \(0\) and \(1\), and the unit is watts. Thus, the average power dissipated is \(320\text{ W}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আবেশাঙ্ক \(L = 0.2\text{ H}\), ধারকত্ব \(C = 50\,\mu\text{F} = 50 \times 10^{-6}\text{ F}\), রোধ \(R = 80\,\Omega\), RMS ভোল্টেজ \(V_{\text{rms}} = 200\text{ V}\), এবং কৌণিক কম্পাঙ্ক \(\omega = 500\text{ rad s}^{-1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;আবেশক ও ধারককে আদর্শ (শূন্য অভ্যন্তরীণ রোধবিশিষ্ট) ধরা হয়েছে, ফলে স্থিতাবস্থায় (steady-state) সমস্ত কার্যকর ক্ষমতা কেবল রোধক \(R\)-এই ব্যয় হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;আবেশীয় প্রতিঘাত: \(X_L = \omega L\)&lt;br/&gt;ধারকীয় প্রতিঘাত: \(X_C = \frac{1}{\omega C}\)&lt;br/&gt;শ্রেণি \(LCR\) বর্তনীর প্রতিবন্ধকতা (impedance): \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)&lt;br/&gt;RMS প্রবাহ: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\)&lt;br/&gt;ব্যয়িত গড় ক্ষমতা: \(P_{\text{avg}} = I_{\text{rms}}^2 R = V_{\text{rms}} I_{\text{rms}} \cos\phi\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রতিঘাতগুলো নির্ণয় করে পাই:
+\[X_L = 500 \times 0.2 = 100\,\Omega\]
+\[X_C = \frac{1}{500 \times 50 \times 10^{-6}} = \frac{1}{2.5 \times 10^{-2}} = 40\,\Omega\]
+প্রতিবন্ধকতা \(Z\) নির্ণয়:
+\[Z = \sqrt{80^2 + (100 - 40)^2} = \sqrt{80^2 + 60^2} = \sqrt{6400 + 3600} = \sqrt{10000} = 100\,\Omega\]
+RMS প্রবাহ নির্ণয়:
+\[I_{\text{rms}} = \frac{200\text{ V}}{100\,\Omega} = 2\text{ A}\]
+ব্যয়িত গড় ক্ষমতা:
+\[P_{\text{avg}} = I_{\text{rms}}^2 R = (2\text{ A})^2 \times 80\,\Omega = 4 \times 80 = 320\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;বিকল্পভাবে \(P_{\text{avg}} = \frac{V_{\text{rms}}^2 R}{Z^2} = \frac{200^2 \times 80}{100^2} = 320\text{ W}\)। ক্ষমতা গুণক \(\cos\phi = \frac{R}{Z} = 0.8\) যা \(0\) এবং \(1\)-এর মধ্যে অবস্থিত, এবং এককটি ওয়াট (\(\text{W}\))। সুতরাং, ব্যয়িত গড় ক্ষমতা \(320\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>320</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECTIONA_CH015_CONCEPTUAL_Q05 - Propagation direction and phase of EM wave</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A plane electromagnetic wave is propagating in vacuum. At a certain instant and location, the electric field vector \(\vec{E}\) points along the \(+y\)-axis and the magnetic field vector \(\vec{B}\) points along the \(+z\)-axis. Which of the following correctly describes the direction of propagation of the wave and the phase difference between the \(\vec{E}\) and \(\vec{B}\) oscillations?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;একটি সমতল তড়িৎচুম্বকীয় তরঙ্গ শূন্যস্থানে অগ্রসর হচ্ছে। কোনো একটি নির্দিষ্ট মুহূর্তে ও অবস্থানে, তড়িৎ ক্ষেত্র ভেক্টর \(\vec{E}\) ধনাত্মক \(y\)-অক্ষ (\(+y\)-axis) বরাবর এবং চৌম্বক ক্ষেত্র ভেক্টর \(\vec{B}\) ধনাত্মক \(z\)-অক্ষ (\(+z\)-axis) বরাবর ক্রিয়া করছে। তরঙ্গটির গতির দিক এবং \(\vec{E}\) ও \(\vec{B}\) কম্পনের মধ্যে দশা পার্থক্য সম্পর্কে নিচের কোনটি সঠিক?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For a transverse plane electromagnetic wave in vacuum, the electric field vector \(\vec{E}\), the magnetic field vector \(\vec{B}\), and the direction of wave propagation \(\hat{k}\) (given by the Poynting vector \(\vec{S} = \frac{1}{\mu_0}(\vec{E} \times \vec{B})\)) are mutually perpendicular, such that \(\vec{E} \times \vec{B}\) points in the direction of propagation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Taking the cross product of the unit vectors along \(\vec{E}\) (\(\hat{j}\)) and \(\vec{B}\) (\(\hat{k}\)):
+\[\hat{j} \times \hat{k} = +\hat{i}\]
+Therefore, the wave propagates along the \(+x\)-axis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;From Maxwell's equations in free space, for a plane harmonic wave \(E_y = E_0 \sin(kx - \omega t)\) and \(B_z = B_0 \sin(kx - \omega t)\), both \(\vec{E}\) and \(\vec{B}\) reach their maxima and zeroes simultaneously at any point in space and time. Hence, the phase difference between \(\vec{E}\) and \(\vec{B}\) is \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The electromagnetic wave propagates along the \(+x\)-axis, and the electric and magnetic field oscillations have a phase difference of \(0\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;শূন্যস্থানে একটি তির্যক সমতল তড়িৎচুম্বকীয় তরঙ্গের ক্ষেত্রে তড়িৎ ক্ষেত্র ভেক্টর \(\vec{E}\), চৌম্বক ক্ষেত্র ভেক্টর \(\vec{B}\) এবং তরঙ্গের গতির দিক \(\hat{k}\) (পয়েন্টিং ভেক্টর \(\vec{S} = \frac{1}{\mu_0}(\vec{E} \times \vec{B})\) দ্বারা নির্দেশিত) পরস্পরের সাথে লম্বভাবে থাকে, যেখানে \(\vec{E} \times \vec{B}\) তরঙ্গের গতির দিক নির্দেশ করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;\(\vec{E}\) (\(\hat{j}\)) এবং \(\vec{B}\) (\(\hat{k}\)) বরাবর একক ভেক্টরগুলোর ক্রস গুণফল নির্ণয় করে পাই:
+\[\hat{j} \times \hat{k} = +\hat{i}\]
+অতএব, তরঙ্গটি ধনাত্মক \(x\)-অক্ষ (\(+x\)-axis) বরাবর অগ্রসর হচ্ছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;শূন্যস্থানে ম্যাক্সওয়েলের সমীকরণ থেকে একটি সমতল সরল ছন্দিত তরঙ্গের জন্য \(E_y = E_0 \sin(kx - \omega t)\) এবং \(B_z = B_0 \sin(kx - \omega t)\), অর্থাৎ যেকোনো স্থানে ও সময়ে \(\vec{E}\) এবং \(\vec{B}\) একই সাথে সর্বোচ্চ ও শূন্য মানে পৌঁছায়। সুতরাং, \(\vec{E}\) এবং \(\vec{B}\)-এর মধ্যে দশা পার্থক্য \(0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;তড়িৎচুম্বকীয় তরঙ্গটি \(+x\)-অক্ষ বরাবর অগ্রসর হয় এবং তড়িৎ ও চৌম্বক ক্ষেত্রের কম্পনের মধ্যে দশা পার্থক্য \(0\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Along the \(-x\)-axis, with a phase difference of \(\pi/2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Along the \(+x\)-axis, with a phase difference of \(\pi/2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Along the \(-x\)-axis, with a phase difference of \(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Along the \(+x\)-axis, with a phase difference of \(0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECTIONA_CH016_DIAGRAM_Q06 - Total deviation of ray through right-angled prism</text></name>
+    <questiontext format="html"><text>&lt;p&gt;As shown in the diagram, a ray of light is incident normally on the vertical face \(BC\) of a right-angled glass prism \(ABC\) placed in air, where \(\angle B = 90^\circ\), \(\angle A = 30^\circ\), and \(\angle C = 60^\circ\). If the refractive index of the glass is \(\mu = \sqrt{2}\), what is the net angle of deviation of the ray after it emerges from the prism?&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg width="380" height="230" viewBox="0 0 380 230" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;"&gt;
+  &lt;style&gt;
+    .prism { fill:#e8f4fa; stroke:#222222; stroke-width:2; }
+    .ray { stroke:#d92b2b; stroke-width:2.2; fill:none; }
+    .lbl { font-family:Arial, sans-serif; font-size:13px; fill:#111111; }
+  &lt;/style&gt;
+  &lt;!-- Right triangle ABC: B(90,180), C(90,45), A(324,180) --&gt;
+  &lt;!-- tan(30) = 135 / 234 = 0.577 --&gt;
+  &lt;polygon points="90,180 90,45 324,180" class="prism"/&gt;
+  &lt;!-- Right angle mark at B --&gt;
+  &lt;polyline points="90,166 104,166 104,180" fill="none" stroke="#222222" stroke-width="1.5"/&gt;
+  &lt;!-- Normal incidence marker on BC --&gt;
+  &lt;polyline points="90,103 100,103 100,113" fill="none" stroke="#555555" stroke-width="1.2"/&gt;
+
+  &lt;!-- Incident ray horizontal hitting BC at (90,113) --&gt;
+  &lt;line x1="25" y1="113" x2="90" y2="113" class="ray"/&gt;
+  &lt;polygon points="58,109 67,113 58,117" fill="#d92b2b"/&gt;
+  &lt;!-- Ray inside prism to AC: at y=113, x on AC: 90 + (113-45)*sqrt(3) = 90 + 68*1.732 = 207.8 --&gt;
+  &lt;line x1="90" y1="113" x2="208" y2="113" class="ray" stroke-dasharray="5,3"/&gt;
+  &lt;polygon points="145,109 154,113 145,117" fill="#d92b2b"/&gt;
+
+  &lt;!-- Labels --&gt;
+  &lt;text x="73" y="192" class="lbl" font-weight="bold"&gt;B&lt;/text&gt;
+  &lt;text x="73" y="42" class="lbl" font-weight="bold"&gt;C&lt;/text&gt;
+  &lt;text x="330" y="185" class="lbl" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;text x="97" y="75" class="lbl"&gt;60&amp;#176;&lt;/text&gt;
+  &lt;text x="275" y="173" class="lbl"&gt;30&amp;#176;&lt;/text&gt;
+  &lt;text x="135" y="155" class="lbl"&gt;&amp;#956; = &amp;#8730;2&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;চিত্রে প্রদর্শিত অনুযায়ী, বায়ুতে স্থাপিত একটি সমকোণী কাঁচের প্রিজম \(ABC\)-এর উল্লম্ব তল \(BC\)-এর ওপর একটি আলোক রশ্মি লম্বভাবে আপতিত হয়, যেখানে \(\angle B = 90^\circ\), \(\angle A = 30^\circ\) এবং \(\angle C = 60^\circ\)। যদি কাঁচের প্রতিসরাঙ্ক \(\mu = \sqrt{2}\) হয়, তবে প্রিজম থেকে নির্গত হওয়ার পর রশ্মিটির মোট চ্যুতি কোণ (net angle of deviation) কত হবে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Right-angled glass prism \(ABC\) in air (\(\mu_{\text{air}} = 1\)) with \(\angle B = 90^\circ\), \(\angle A = 30^\circ\), \(\angle C = 60^\circ\), and refractive index of glass \(\mu = \sqrt{2}\). The light ray is incident normally on face \(BC\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Treat clockwise deflections of the ray as positive deviation and counter-clockwise deflections as negative deviation. The prism faces are optically flat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Critical angle for the glass-air interface:
+\[\sin i_c = \frac{1}{\mu}\]
+Snell's law at a refracting surface:
+\[\mu_1 \sin i = \mu_2 \sin r\]
+Law of reflection (for total internal reflection): angle of reflection equals angle of incidence, giving a deviation of \(180^\circ - 2i\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the critical angle:
+\[\sin i_c = \frac{1}{\sqrt{2}} \implies i_c = 45^\circ\]
+1. &lt;strong&gt;At face \(BC\):&lt;/strong&gt; The ray is incident normally (\(i = 0^\circ\)), so it enters the prism undeviated (\(\delta_1 = 0^\circ\)) parallel to \(BA\).&lt;br/&gt;
+2. &lt;strong&gt;At face \(AC\):&lt;/strong&gt; Since the ray is parallel to \(BA\) and \(\angle A = 30^\circ\), the ray makes an angle of \(30^\circ\) with face \(AC\). Thus, the angle of incidence with respect to the normal to \(AC\) is:
+\[i_1 = 90^\circ - 30^\circ = 60^\circ\]
+Because \(i_1 = 60^\circ &amp;gt; i_c = 45^\circ\), the ray undergoes total internal reflection at \(AC\). The deviation at \(AC\) is:
+\[\delta_2 = 180^\circ - 2(60^\circ) = 60^\circ\text{ (clockwise)}\]
+3. &lt;strong&gt;At face \(AB\):&lt;/strong&gt; After reflection at \(AC\), the reflected ray makes an angle of \(60^\circ\) with the normal to \(AC\) (pointing downwards towards \(AB\)). Since \(AC\) is inclined at \(30^\circ\) to \(AB\) and the ray makes \(30^\circ\) with \(AC\), the ray makes an angle of \(30^\circ + 30^\circ = 60^\circ\) with \(AB\). Hence, the angle of incidence with the normal to \(AB\) is:
+\[i_2 = 90^\circ - 60^\circ = 30^\circ\]
+Since \(i_2 = 30^\circ &amp;lt; i_c = 45^\circ\), the ray refracts out into air. Applying Snell's law at \(AB\):
+\[\sqrt{2} \sin 30^\circ = 1 \cdot \sin e \implies \sin e = \sqrt{2} \times \frac{1}{2} = \frac{1}{\sqrt{2}} \implies e = 45^\circ\]
+Because the ray bends away from the normal, this refraction produces a counter-clockwise deflection of:
+\[\delta_3 = -(e - i_2) = -(45^\circ - 30^\circ) = -15^\circ\]
+The net deviation is:
+\[\delta_{\text{net}} = \delta_1 + \delta_2 + \delta_3 = 0^\circ + 60^\circ - 15^\circ = 45^\circ\text{ (clockwise)}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Tracing the ray's angle with the horizontal: it enters at \(0^\circ\), reflects to \(-60^\circ\), and refracts away from the vertical normal (\(-90^\circ\)) to \(-45^\circ\). The difference between \(0^\circ\) and \(-45^\circ\) is \(45^\circ\). Thus, the net angle of deviation is \(45^\circ\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;বায়ুতে (\(\mu_{\text{air}} = 1\)) অবস্থিত একটি সমকোণী কাঁচের প্রিজম \(ABC\), যেখানে \(\angle B = 90^\circ\), \(\angle A = 30^\circ\), \(\angle C = 60^\circ\) এবং কাঁচের প্রতিসরাঙ্ক \(\mu = \sqrt{2}\)। আলোক রশ্মি \(BC\) তলের ওপর লম্বভাবে আপতিত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;রশ্মির ঘড়ির কাঁটার দিকে (clockwise) চ্যুতিকে ধনাত্মক এবং ঘড়ির কাঁটার বিপরীত দিকে (counter-clockwise) চ্যুতিকে ঋণাত্মক ধরা হলো। প্রিজমের তলগুলো আলোকীয়ভাবে সমতল।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কাঁচ-বায়ু বিভেদতলের সংকট কোণ:
+\[\sin i_c = \frac{1}{\mu}\]
+প্রতিসরণ তলে স্নেলের সূত্র:
+\[\mu_1 \sin i = \mu_2 \sin r\]
+প্রতিফলনের সূত্র (অভ্যন্তরীণ পূর্ণ প্রতিফলনের জন্য): প্রতিফলন কোণ আপতন কোণের সমান হয়, ফলে চ্যুতি হয় \(180^\circ - 2i\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রথমে সংকট কোণ নির্ণয় করি:
+\[\sin i_c = \frac{1}{\sqrt{2}} \implies i_c = 45^\circ\]
+১. &lt;strong&gt;\(BC\) তলে:&lt;/strong&gt; রশ্মি লম্বভাবে আপতিত হওয়ায় (\(i = 0^\circ\)), এটি কোনো চ্যুতি ছাড়াই (\(\delta_1 = 0^\circ\)) \(BA\)-এর সমান্তরালে প্রিজমে প্রবেশ করে।&lt;br/&gt;
+২. &lt;strong&gt;\(AC\) তলে:&lt;/strong&gt; যেহেতু রশ্মিটি \(BA\)-এর সমান্তরাল এবং \(\angle A = 30^\circ\), তাই রশ্মিটি \(AC\) তলের সাথে \(30^\circ\) কোণ করে। ফলে \(AC\) তলের অভিলম্বের সাথে আপতন কোণ:
+\[i_1 = 90^\circ - 30^\circ = 60^\circ\]
+যেহেতু \(i_1 = 60^\circ &amp;gt; i_c = 45^\circ\), তাই \(AC\) তলে রশ্মিটির অভ্যন্তরীণ পূর্ণ প্রতিফলন ঘটে। এখানে চ্যুতি:
+\[\delta_2 = 180^\circ - 2(60^\circ) = 60^\circ\text{ (ঘড়ির কাঁটার দিকে)}\]
+৩. &lt;strong&gt;\(AB\) তলে:&lt;/strong&gt; প্রতিফলনের পর রশ্মিটি \(AC\) তলের সাথে \(30^\circ\) কোণ করে নিচের দিকে \(AB\) তলের দিকে যায়। যেহেতু \(AC\) এবং \(AB\)-এর মধ্যবর্তী কোণ \(30^\circ\), তাই রশ্মিটি \(AB\) তলের সাথে \(30^\circ + 30^\circ = 60^\circ\) কোণ করে। ফলে \(AB\) তলের অভিলম্বের সাথে আপতন কোণ:
+\[i_2 = 90^\circ - 60^\circ = 30^\circ\]
+যেহেতু \(i_2 = 30^\circ &amp;lt; i_c = 45^\circ\), তাই রশ্মিটি প্রতিসৃত হয়ে বায়ুতে নির্গত হয়। \(AB\) তলে স্নেলের সূত্র প্রয়োগ করে পাই:
+\[\sqrt{2} \sin 30^\circ = 1 \cdot \sin e \implies \sin e = \sqrt{2} \times \frac{1}{2} = \frac{1}{\sqrt{2}} \implies e = 45^\circ\]
+রশ্মিটি অভিলম্ব থেকে দূরে সরে যাওয়ায় এই প্রতিসরণে ঘড়ির কাঁটার বিপরীত দিকে চ্যুতি ঘটে:
+\[\delta_3 = -(e - i_2) = -(45^\circ - 30^\circ) = -15^\circ\]
+সুতরাং মোট চ্যুতি:
+\[\delta_{\text{net}} = \delta_1 + \delta_2 + \delta_3 = 0^\circ + 60^\circ - 15^\circ = 45^\circ\text{ (ঘড়ির কাঁটার দিকে)}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;অনুভূমিকের সাথে রশ্মির কোণ অনুসরণ করলে দেখা যায়: এটি \(0^\circ\) কোণে প্রবেশ করে, প্রতিফলিত হয়ে \(-60^\circ\) কোণে যায় এবং উল্লম্ব অভিলম্ব (\(-90^\circ\)) থেকে দূরে সরে \(-45^\circ\) কোণে নির্গত হয়। \(0^\circ\) এবং \(-45^\circ\)-এর পার্থক্য \(45^\circ\)। অতএব, মোট চ্যুতি কোণ \(45^\circ\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(45^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(60^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(75^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(30^\circ\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECTIONB_CH016_NUMERICAL_Q07 - Thickness of transparent film in YDSE</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a Young's double-slit experiment performed in air using monochromatic light of wavelength \(\lambda = 600\text{ nm}\), a thin transparent sheet of refractive index \(\mu = 1.5\) is placed in front of one of the slits. As a result, the central bright fringe shifts to the position originally occupied by the \(5\text{th}\) bright fringe. Calculate the thickness (in \(\mu\text{m}\)) of the transparent sheet.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;বায়ুতে \(\lambda = 600\text{ nm}\) তরঙ্গদৈর্ঘ্যের একবর্ণী আলো ব্যবহার করে ইয়ং-এর দ্বি-রেখাছিদ্র পরীক্ষায় একটি ছিদ্রের সামনে \(\mu = 1.5\) প্রতিসরাঙ্কের একটি পাতলা স্বচ্ছ পাত স্থাপন করা হলো। এর ফলে কেন্দ্রীয় উজ্জ্বল ঝালরটি (fringe) সরে গিয়ে পূর্বে থাকা \(5\)-তম উজ্জ্বল ঝালরের অবস্থানে চলে আসে। স্বচ্ছ পাতটির বেধ (\(\mu\text{m}\) এককে) নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Wavelength of monochromatic light \(\lambda = 600\text{ nm} = 600 \times 10^{-9}\text{ m}\), refractive index of the transparent sheet \(\mu = 1.5\), fringe shift order \(n = 5\) (central maximum shifts to the position of the \(5\text{th}\) bright fringe).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The experiment is performed in air (\(\mu_{\text{air}} = 1\)), the sheet has uniform thickness \(t\), and the light passes through the sheet nearly normally.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Introducing a thin sheet of thickness \(t\) and refractive index \(\mu\) in the path of one beam introduces an extra optical path difference of:
+\[\Delta x = (\mu - 1)t\]
+For the central maximum to shift to the position originally occupied by the \(n\text{th}\) bright fringe, this extra optical path difference must equal \(n\lambda\):
+\[(\mu - 1)t = n\lambda\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(\mu = 1.5\), \(n = 5\), and \(\lambda = 600\text{ nm}\):
+\[(1.5 - 1)t = 5 \times 600\text{ nm}\]
+\[0.5\,t = 3000\text{ nm}\]
+\[t = \frac{3000\text{ nm}}{0.5} = 6000\text{ nm} = 6\,\mu\text{m}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the optical path difference: \((1.5 - 1) \times 6\,\mu\text{m} = 3\,\mu\text{m} = 3000\text{ nm}\), which divided by \(\lambda = 600\text{ nm}\) gives \(5\) wavelengths, matching the \(5\text{th}\) bright fringe. Thus, the thickness of the sheet is \(6\,\mu\text{m}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;একবর্ণী আলোর তরঙ্গদৈর্ঘ্য \(\lambda = 600\text{ nm} = 600 \times 10^{-9}\text{ m}\), স্বচ্ছ পাতের প্রতিসরাঙ্ক \(\mu = 1.5\), এবং ঝালরের সরণের ক্রম \(n = 5\) (কেন্দ্রীয় উজ্জ্বল ঝালর \(5\)-তম উজ্জ্বল ঝালরের অবস্থানে সরে যায়)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;পরীক্ষাটি বায়ুতে (\(\mu_{\text{air}} = 1\)) সম্পন্ন হয়েছে, পাতটির বেধ \(t\) সুষম, এবং আলোক রশ্মি পাতটির মধ্য দিয়ে প্রায় লম্বভাবে অতিক্রম করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;একটি রশ্মির পথে \(t\) বেধ এবং \(\mu\) প্রতিসরাঙ্কের পাত প্রবেশ করালে অতিরিক্ত আলোকীয় পথ পার্থক্য সৃষ্টি হয়:
+\[\Delta x = (\mu - 1)t\]
+কেন্দ্রীয় উজ্জ্বল ঝালরটি পূর্বের \(n\)-তম উজ্জ্বল ঝালরের অবস্থানে সরে যাওয়ার জন্য এই অতিরিক্ত পথ পার্থক্য \(n\lambda\)-এর সমান হতে হবে:
+\[(\mu - 1)t = n\lambda\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(\mu = 1.5\), \(n = 5\) এবং \(\lambda = 600\text{ nm}\) বসিয়ে পাই:
+\[(1.5 - 1)t = 5 \times 600\text{ nm}\]
+\[0.5\,t = 3000\text{ nm}\]
+\[t = \frac{3000\text{ nm}}{0.5} = 6000\text{ nm} = 6\,\mu\text{m}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;আলোকীয় পথ পার্থক্য যাচাই করে পাই: \((1.5 - 1) \times 6\,\mu\text{m} = 3\,\mu\text{m} = 3000\text{ nm}\), যাকে \(\lambda = 600\text{ nm}\) দিয়ে ভাগ করলে \(5\)-টি তরঙ্গদৈর্ঘ্য পাওয়া যায়। সুতরাং, স্বচ্ছ পাতটির বেধ \(6\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECTIONA_CH017_STATEMENT2_Q08 - de Broglie wavelength of electron and proton</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Given below are two statements regarding the de Broglie wavelength of non-relativistic electrons and protons:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; When an electron and a proton are accelerated from rest through the same potential difference \(V\), the ratio of their de Broglie wavelengths is \(\lambda_e : \lambda_p = \sqrt{m_p} : \sqrt{m_e}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; If an electron and a proton possess the same kinetic energy \(K\), the proton has a larger de Broglie wavelength than the electron.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the most appropriate answer from the options given below.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;অ-আপেক্ষিক (non-relativistic) ইলেকট্রন এবং প্রোটনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য সম্পর্কে নিচে দুটি বিবৃতি দেওয়া হলো:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি I:&lt;/strong&gt; একটি ইলেকট্রন এবং একটি প্রোটনকে স্থির অবস্থা থেকে একই বিভব পার্থক্য \(V\)-এর মধ্য দিয়ে ত্বরান্বিত করা হলে, তাদের ডি ব্রগলি তরঙ্গদৈর্ঘ্যের অনুপাত হয় \(\lambda_e : \lambda_p = \sqrt{m_p} : \sqrt{m_e}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি II:&lt;/strong&gt; যদি একটি ইলেকট্রন এবং একটি প্রোটনের গতিশক্তি \(K\) সমান হয়, তবে প্রোটনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য ইলেকট্রনের চেয়ে বেশি হবে।&lt;/p&gt;
+&lt;p&gt;উপরোক্ত বিবৃতিগুলোর আলোকে নিচের বিকল্পগুলোর মধ্যে থেকে সবচেয়ে উপযুক্ত উত্তরটি নির্বাচন করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to de Broglie's hypothesis, the wavelength associated with a particle of mass \(m\) and momentum \(p\) is \(\lambda = \frac{h}{p}\). For a non-relativistic particle of kinetic energy \(K = \frac{p^2}{2m}\), this becomes \(\lambda = \frac{h}{\sqrt{2mK}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Acceleration Through a Potential Difference&lt;/strong&gt;&lt;br/&gt;When a particle of charge magnitude \(q\) is accelerated from rest through a potential difference \(V\), it acquires kinetic energy \(K = qV\). Since both an electron and a proton have the same charge magnitude \(e\), their de Broglie wavelengths are:
+\[\lambda = \frac{h}{\sqrt{2meV}} \propto \frac{1}{\sqrt{m}}\]
+Therefore, \(\frac{\lambda_e}{\lambda_p} = \sqrt{\frac{m_p}{m_e}}\), which confirms that the first statement regarding acceleration through the same potential difference is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation at Equal Kinetic Energy&lt;/strong&gt;&lt;br/&gt;When an electron and a proton have the same kinetic energy \(K\), the relation \(\lambda = \frac{h}{\sqrt{2mK}}\) shows that \(\lambda\) is inversely proportional to \(\sqrt{m}\). Because the proton is much more massive than the electron (\(m_p &amp;gt; m_e\)), the proton has a smaller de Broglie wavelength than the electron (\(\lambda_p &amp;lt; \lambda_e\)). Thus, the second statement claiming the proton has a larger wavelength is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first statement is correct while the second statement is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;ডি ব্রগলির প্রকল্প অনুসারে, \(m\) ভর এবং \(p\) ভরবেগবিশিষ্ট কোনো কণার সাথে সংশ্লিষ্ট তরঙ্গদৈর্ঘ্য \(\lambda = \frac{h}{p}\)। \(K = \frac{p^2}{2m}\) গতিশক্তিসম্পন্ন অ-আপেক্ষিক কণার ক্ষেত্রে এটি \(\lambda = \frac{h}{\sqrt{2mK}}\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: একই বিভব পার্থক্যে ত্বরণের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;\(q\) মানের আধানবিশিষ্ট একটি কণাকে স্থির অবস্থা থেকে \(V\) বিভব পার্থক্যের মধ্য দিয়ে ত্বরান্বিত করলে এটি \(K = qV\) গতিশক্তি লাভ করে। যেহেতু ইলেকট্রন এবং প্রোটন উভয়ের আধানের মান সমান (\(e\)), তাই তাদের ডি ব্রগলি তরঙ্গদৈর্ঘ্য:
+\[\lambda = \frac{h}{\sqrt{2meV}} \propto \frac{1}{\sqrt{m}}\]
+অতএব, \(\frac{\lambda_e}{\lambda_p} = \sqrt{\frac{m_p}{m_e}}\), যা প্রমাণ করে যে একই বিভব পার্থক্যে ত্বরণের ক্ষেত্রে প্রথম বিবৃতিটি সঠিক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: সমান গতিশক্তির ক্ষেত্রে মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;ইলেকট্রন এবং প্রোটনের গতিশক্তি \(K\) সমান হলে, \(\lambda = \frac{h}{\sqrt{2mK}}\) সমীকরণ থেকে দেখা যায় যে \(\lambda\) কণার ভরের বর্গমূলের (\(\sqrt{m}\)) ব্যস্তানুপাতিক। যেহেতু প্রোটনের ভর ইলেকট্রনের ভরের চেয়ে অনেক বেশি (\(m_p &amp;gt; m_e\)), তাই প্রোটনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য ইলেকট্রনের চেয়ে কম হবে (\(\lambda_p &amp;lt; \lambda_e\))। সুতরাং, প্রোটনের তরঙ্গদৈর্ঘ্য বেশি হওয়ার দাবি করা দ্বিতীয় বিবৃতিটি ভুল।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;প্রথম বিবৃতিটি সঠিক কিন্তু দ্বিতীয় বিবৃতিটি ভুল।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECTIONA_CH018_STATEMENT3_Q09 - Bohr model and hydrogen emission spectrum</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following three statements regarding the Bohr model of the hydrogen atom and its emission spectrum:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The angular momentum of an electron in the \(n\text{th}\) stationary orbit of a hydrogen atom is quantized and equals \(\dfrac{nh}{2\pi}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; The total energy of an electron in the \(n\text{th}\) orbit of a hydrogen atom is negative, and its magnitude equals the kinetic energy of the electron in that orbit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; In the hydrogen emission spectrum, the Lyman series lies in the visible region whereas the Balmer series lies in the ultraviolet region.&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;হাইড্রোজেন পরমাণুর বোর মডেল এবং এর নিঃসরণ বর্ণালী (emission spectrum) সম্পর্কে নিচের তিনটি বিবৃতি বিবেচনা করো:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি I:&lt;/strong&gt; হাইড্রোজেন পরমাণুর \(n\)-তম স্থায়ী কক্ষপথে ইলেকট্রনের কৌণিক ভরবেগ কোয়ান্টায়িত এবং এর মান \(\dfrac{nh}{2\pi}\)-এর সমান।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি II:&lt;/strong&gt; হাইড্রোজেন পরমাণুর \(n\)-তম কক্ষপথে ইলেকট্রনের মোট শক্তি ঋণাত্মক, এবং এর পরম মান ওই কক্ষপথে ইলেকট্রনের গতিশক্তির সমান।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;বিবৃতি III:&lt;/strong&gt; হাইড্রোজেন নিঃসরণ বর্ণালীতে, লাইম্যান (Lyman) শ্রেণি দৃশ্যমান অঞ্চলে অবস্থিত যেখানে বামার (Balmer) শ্রেণি অতিবেগুনি অঞ্চলে অবস্থিত।&lt;/p&gt;
+&lt;p&gt;উপরের কোন বিবৃতিগুলো সঠিক?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Bohr's model of the hydrogen atom quantizes electronic orbits and explains the discrete line spectra observed during electronic transitions between energy levels \(E_n = -\frac{13.6}{n^2}\text{ eV}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Angular Momentum Quantization&lt;/strong&gt;&lt;br/&gt;According to Bohr's second postulate, an electron can revolve only in those stationary orbits for which its orbital angular momentum \(L\) is an integral multiple of \(\frac{h}{2\pi}\):
+\[L = mvr = \frac{nh}{2\pi}, \quad n = 1, 2, 3, \dots\]
+Hence, the statement regarding angular momentum quantization is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Orbital Energy Relations and Spectral Regions&lt;/strong&gt;&lt;br/&gt;For an electron in a circular orbit under Coulomb attraction, kinetic energy is \(K = \frac{e^2}{8\pi\varepsilon_0 r}\) and potential energy is \(U = -\frac{e^2}{4\pi\varepsilon_0 r} = -2K\). Thus, total energy is:
+\[E = K + U = K - 2K = -K\]
+So \(E\) is negative and \(|E| = K\), making the energy relation statement correct.&lt;br/&gt;
+In the hydrogen emission spectrum, transitions ending at \(n_f = 1\) (Lyman series) involve large energy gaps (\(\ge 10.2\text{ eV}\)) and emit photons in the ultraviolet region, whereas transitions ending at \(n_f = 2\) (Balmer series) emit photons primarily in the visible region. Therefore, the statement swapping the spectral regions of the Lyman and Balmer series is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the first and second statements (regarding angular momentum quantization and the relation between total energy and kinetic energy) are correct.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;হাইড্রোজেন পরমাণুর বোর মডেল ইলেকট্রনের কক্ষপথকে কোয়ান্টায়িত করে এবং শক্তিস্তর \(E_n = -\frac{13.6}{n^2}\text{ eV}\)-এর মধ্যে ইলেকট্রনের স্থানান্তরের ফলে সৃষ্ট বিচ্ছিন্ন রেখা বর্ণালী ব্যাখ্যা করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: কৌণিক ভরবেগের কোয়ান্টায়ন মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;বোরের দ্বিতীয় স্বীকার্য অনুসারে, একটি ইলেকট্রন কেবল সেই সমস্ত স্থায়ী কক্ষপথেই আবর্তন করতে পারে যেগুলোতে তার কক্ষীয় কৌণিক ভরবেগ \(L\), \(\frac{h}{2\pi}\)-এর অখণ্ড গুণিতক হয়:
+\[L = mvr = \frac{nh}{2\pi}, \quad n = 1, 2, 3, \dots\]
+সুতরাং, কৌণিক ভরবেগের কোয়ান্টায়ন সংক্রান্ত বিবৃতিটি সঠিক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: কক্ষীয় শক্তি ও বর্ণালী অঞ্চলের মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;কুলম্বীয় আকর্ষণে বৃত্তাকার কক্ষপথে ঘূর্ণায়মান ইলেকট্রনের গতিশক্তি \(K = \frac{e^2}{8\pi\varepsilon_0 r}\) এবং স্থিতিশক্তি \(U = -\frac{e^2}{4\pi\varepsilon_0 r} = -2K\)। অতএব মোট শক্তি:
+\[E = K + U = K - 2K = -K\]
+অর্থাৎ \(E\) ঋণাত্মক এবং \(|E| = K\), যা শক্তির সম্পর্ক সংক্রান্ত বিবৃতিটিকে সঠিক প্রমাণ করে।&lt;br/&gt;
+হাইড্রোজেন নিঃসরণ বর্ণালীতে, \(n_f = 1\) স্তরে সমাপ্ত হওয়া রূপান্তরগুলো (লাইম্যান শ্রেণি) বৃহৎ শক্তির পার্থক্য (\(\ge 10.2\text{ eV}\)) নির্দেশ করে এবং অতিবেগুনি অঞ্চলে ফোটন নিঃসরণ করে; অপরদিকে \(n_f = 2\) স্তরে সমাপ্ত হওয়া রূপান্তরগুলো (বামার শ্রেণি) মূলত দৃশ্যমান অঞ্চলে অবস্থান করে। তাই লাইম্যান ও বামার শ্রেণির অঞ্চল উল্টে দেওয়া বিবৃতিটি ভুল।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;কেবল কৌণিক ভরবেগের কোয়ান্টায়ন এবং মোট শক্তি ও গতিশক্তির সম্পর্ক সংক্রান্ত প্রথম দুটি বিবৃতিই সঠিক।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only I and III are correct&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only I and II are correct&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only II and III are correct&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All I, II, and III are correct&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch019-unit-19-electronic-devices] JEEMAIN_PHYSICS_SECTIONA_CH019_DIAGRAM_Q10 - Equivalent logic gate of combined circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The digital logic circuit shown below takes two binary inputs \(A\) and \(B\) and produces a single output \(Y\). Which single logic gate is this circuit functionally equivalent to?&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg width="430" height="210" viewBox="0 0 430 210" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;"&gt;
+  &lt;style&gt;
+    .line { stroke:#222222; stroke-width:2; fill:none; }
+    .gate { fill:#f8fafc; stroke:#222222; stroke-width:2; }
+    .lbl { font-family:Arial, sans-serif; font-size:14px; fill:#111111; font-weight:bold; }
+    .dot { fill:#222222; }
+  &lt;/style&gt;
+  &lt;!-- Inputs A and B --&gt;
+  &lt;text x="20" y="60" class="lbl"&gt;A&lt;/text&gt;
+  &lt;text x="20" y="155" class="lbl"&gt;B&lt;/text&gt;
+  &lt;line x1="38" y1="55" x2="145" y2="55" class="line"/&gt;
+  &lt;line x1="38" y1="150" x2="148" y2="150" class="line"/&gt;
+
+  &lt;!-- Branching dots --&gt;
+  &lt;circle cx="75" cy="55" r="3.5" class="dot"/&gt;
+  &lt;polyline points="75,55 75,132 148,132" class="line"/&gt;
+
+  &lt;circle cx="95" cy="150" r="3.5" class="dot"/&gt;
+  &lt;polyline points="95,150 95,73 145,73" class="line"/&gt;
+
+  &lt;!-- Top Gate: AND gate --&gt;
+  &lt;path d="M 145,42 L 172,42 A 22,22 0 0 1 172,86 L 145,86 Z" class="gate"/&gt;
+
+  &lt;!-- Bottom Gate: NOR gate --&gt;
+  &lt;path d="M 142,119 Q 156,141 142,163 Q 178,163 196,141 Q 178,119 142,119 Z" class="gate"/&gt;
+  &lt;circle cx="201" cy="141" r="4.5" class="gate"/&gt;
+
+  &lt;!-- Connections to final NOR gate --&gt;
+  &lt;polyline points="194,64 245,64 245,93 278,93" class="line"/&gt;
+  &lt;polyline points="205.5,141 245,141 245,111 278,111" class="line"/&gt;
+
+  &lt;!-- Final Gate: NOR gate --&gt;
+  &lt;path d="M 272,80 Q 286,102 272,124 Q 308,124 326,102 Q 308,80 272,80 Z" class="gate"/&gt;
+  &lt;circle cx="331" cy="102" r="4.5" class="gate"/&gt;
+
+  &lt;!-- Output Y --&gt;
+  &lt;line x1="335.5" y1="102" x2="385" y2="102" class="line"/&gt;
+  &lt;text x="394" y="107" class="lbl"&gt;Y&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;নিচে প্রদর্শিত ডিজিটাল লজিক বর্তনীটি দুটি বাইনারি ইনপুট \(A\) ও \(B\) গ্রহণ করে এবং একটি আউটপুট \(Y\) উৎপন্ন করে। এই বর্তনীটি কার্যগতভাবে কোন একক লজিক গেটের সমতুল্য?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the logic diagram, two binary inputs \(A\) and \(B\) are fed in parallel to an upper AND gate and a lower NOR gate. The outputs of both gates are then fed into a final NOR gate to produce output \(Y\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard positive logic is used, where high voltage represents binary \(1\) and low voltage represents binary \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Boolean expressions for the basic gates:&lt;br/&gt;
+AND gate: \(Y_1 = A \cdot B\)&lt;br/&gt;
+NOR gate: \(Y_2 = \overline{A + B}\)&lt;br/&gt;
+De Morgan's laws: \(\overline{X + Y} = \overline{X} \cdot \overline{Y}\) and \(\overline{X \cdot Y} = \overline{X} + \overline{Y}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The output of the upper AND gate is \(Y_1 = A \cdot B\), and the output of the lower NOR gate is \(Y_2 = \overline{A + B}\).&lt;br/&gt;
+These two intermediate outputs are fed into the final NOR gate, giving:
+\[Y = \overline{Y_1 + Y_2} = \overline{(A \cdot B) + (\overline{A + B})}\]
+Applying De Morgan's law:
+\[Y = \overline{A \cdot B} \cdot \overline{\overline{A + B}} = (\overline{A} + \overline{B}) \cdot (A + B)\]
+Expanding the Boolean product (using \(A \cdot \overline{A} = 0\) and \(B \cdot \overline{B} = 0\)):
+\[Y = \overline{A} \cdot A + \overline{A} \cdot B + \overline{B} \cdot A + \overline{B} \cdot B = \overline{A} B + A \overline{B} = A \oplus B\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the truth table for all four input combinations \((A, B)\):&lt;br/&gt;
+- For \((0, 0)\): \(Y_1 = 0, Y_2 = 1 \implies Y = \overline{0 + 1} = 0\)&lt;br/&gt;
+- For \((0, 1)\): \(Y_1 = 0, Y_2 = 0 \implies Y = \overline{0 + 0} = 1\)&lt;br/&gt;
+- For \((1, 0)\): \(Y_1 = 0, Y_2 = 0 \implies Y = \overline{0 + 0} = 1\)&lt;br/&gt;
+- For \((1, 1)\): \(Y_1 = 1, Y_2 = 0 \implies Y = \overline{1 + 0} = 0\)&lt;br/&gt;
+This output matches the XOR gate. Thus, the circuit is functionally equivalent to an XOR gate.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;লজিক চিত্র অনুযায়ী, দুটি বাইনারি ইনপুট \(A\) এবং \(B\)-কে সমান্তরালে উপরের একটি AND গেট এবং নিচের একটি NOR গেটে পাঠানো হয়েছে। এই দুটি গেটের আউটপুটকে চূড়ান্ত একটি NOR গেটে প্রেরণ করে আউটপুট \(Y\) পাওয়া যায়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;প্রচলিত ধনাত্মক লজিক (positive logic) ব্যবহার করা হয়েছে, যেখানে উচ্চ বিভব বাইনারি \(1\) এবং নিম্ন বিভব বাইনারি \(0\) নির্দেশ করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;মৌলিক গেটগুলোর বুলিয়ান রাশিমালা:&lt;br/&gt;
+AND গেট: \(Y_1 = A \cdot B\)&lt;br/&gt;
+NOR গেট: \(Y_2 = \overline{A + B}\)&lt;br/&gt;
+ডি মর্গ্যানের সূত্র: \(\overline{X + Y} = \overline{X} \cdot \overline{Y}\) এবং \(\overline{X \cdot Y} = \overline{X} + \overline{Y}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;উপরের AND গেটের আউটপুট \(Y_1 = A \cdot B\) এবং নিচের NOR গেটের আউটপুট \(Y_2 = \overline{A + B}\)।&lt;br/&gt;
+এই দুটি আউটপুটকে চূড়ান্ত NOR গেটে দিলে পাওয়া যায়:
+\[Y = \overline{Y_1 + Y_2} = \overline{(A \cdot B) + (\overline{A + B})}\]
+ডি মর্গ্যানের সূত্র প্রয়োগ করে পাই:
+\[Y = \overline{A \cdot B} \cdot \overline{\overline{A + B}} = (\overline{A} + \overline{B}) \cdot (A + B)\]
+বুলিয়ান গুণফল বিস্তৃত করে পাই (যেখানে \(A \cdot \overline{A} = 0\) এবং \(B \cdot \overline{B} = 0\)):
+\[Y = \overline{A} \cdot A + \overline{A} \cdot B + \overline{B} \cdot A + \overline{B} \cdot B = \overline{A} B + A \overline{B} = A \oplus B\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;চারটি ইনপুট সমন্বয়ের \((A, B)\) জন্য সত্য সারণী যাচাই করে পাই:&lt;br/&gt;
+- \((0, 0)\)-এর জন্য: \(Y_1 = 0, Y_2 = 1 \implies Y = \overline{0 + 1} = 0\)&lt;br/&gt;
+- \((0, 1)\)-এর জন্য: \(Y_1 = 0, Y_2 = 0 \implies Y = \overline{0 + 0} = 1\)&lt;br/&gt;
+- \((1, 0)\)-এর জন্য: \(Y_1 = 0, Y_2 = 0 \implies Y = \overline{0 + 0} = 1\)&lt;br/&gt;
+- \((1, 1)\)-এর জন্য: \(Y_1 = 1, Y_2 = 0 \implies Y = \overline{1 + 0} = 0\)&lt;br/&gt;
+এই আউটপুট XOR গেটের সাথে সম্পূর্ণ মিলে যায়। সুতরাং, বর্তনীটি কার্যগতভাবে একটি XOR গেটের সমতুল্য।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;OR gate&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;NAND gate&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;XOR gate&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;XNOR gate&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:electronic-devices</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECTIONA_CH020_MATCHLIST_Q11 - Matching laboratory apparatus with underlying working formulas</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the experimental apparatus or method in &lt;strong&gt;List I&lt;/strong&gt; with its corresponding working relation or characteristic observation in &lt;strong&gt;List II&lt;/strong&gt;:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List I (Apparatus / Method)&lt;/th&gt;
+      &lt;th&gt;List II (Relation / Observation)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) Screw gauge&lt;/td&gt;
+      &lt;td&gt;(1) Galvanometer resistance \(G = \dfrac{RS}{R - S}\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) Half-deflection method&lt;/td&gt;
+      &lt;td&gt;(2) Least count \(= \dfrac{\text{Pitch}}{\text{Number of circular scale divisions}}\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) Capillary rise method&lt;/td&gt;
+      &lt;td&gt;(3) Sharp current increase at reverse breakdown voltage \(V_Z\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) Zener diode characteristics&lt;/td&gt;
+      &lt;td&gt;(4) Surface tension \(T = \dfrac{r h \rho g}{2\cos\theta}\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct match from the options given below.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;তালিকা I&lt;/strong&gt;-এ প্রদত্ত পরীক্ষামূলক যন্ত্র বা পদ্ধতির সাথে &lt;strong&gt;তালিকা II&lt;/strong&gt;-এ প্রদত্ত সংশ্লিষ্ট কার্যকর সম্পর্ক বা বৈশিষ্ট্যমূলক পর্যবেক্ষণটির মিল করো:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;তালিকা I (যন্ত্র / পদ্ধতি)&lt;/th&gt;
+      &lt;th&gt;তালিকা II (সম্পর্ক / পর্যবেক্ষণ)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) স্ক্রু গেজ (Screw gauge)&lt;/td&gt;
+      &lt;td&gt;(1) গ্যালভানোমিটারের রোধ \(G = \dfrac{RS}{R - S}\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) অর্ধ-বিক্ষেপ পদ্ধতি (Half-deflection method)&lt;/td&gt;
+      &lt;td&gt;(2) লঘিষ্ঠ ধ্রুবক \(= \dfrac{\text{পিচ}}{\text{বৃত্তাকার স্কেলের ভাগ সংখ্যা}}\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) কৈশিক উন্নতি পদ্ধতি (Capillary rise method)&lt;/td&gt;
+      &lt;td&gt;(3) বিপরীত ব্রেকডাউন ভোল্টেজ \(V_Z\)-এ প্রবাহের তীব্র বৃদ্ধি&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) জেনার ডায়োডের বৈশিষ্ট্য (Zener diode characteristics)&lt;/td&gt;
+      &lt;td&gt;(4) পৃষ্ঠটান \(T = \dfrac{r h \rho g}{2\cos\theta}\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;নিচের বিকল্পগুলো থেকে সঠিক মিলটি নির্বাচন করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each laboratory experiment relies on a specific instrument resolution formula, circuit relation, or physical characteristic curve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Apparatus and Method&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;Screw gauge (P):&lt;/strong&gt; A micrometer screw gauge advances linearly by one pitch per full rotation of the circular scale. Thus, its least count is given by \(\text{Least count} = \frac{\text{Pitch}}{\text{Number of circular scale divisions}}\), matching (2).&lt;br/&gt;
+- &lt;strong&gt;Half-deflection method (Q):&lt;/strong&gt; In this method, a high series resistance \(R\) gives deflection \(\theta\), and connecting a shunt \(S\) in parallel with the galvanometer halves the deflection to \(\theta/2\). When \(R \gg G\), the galvanometer resistance is \(G = \frac{RS}{R - S}\), matching (1).&lt;br/&gt;
+- &lt;strong&gt;Capillary rise method (R):&lt;/strong&gt; Water rises to a height \(h\) in a capillary tube of radius \(r\) due to surface tension \(T\), balanced by the weight of the liquid column: \(2\pi r T \cos\theta = \pi r^2 h \rho g \implies T = \frac{r h \rho g}{2\cos\theta}\), matching (4).&lt;br/&gt;
+- &lt;strong&gt;Zener diode characteristics (S):&lt;/strong&gt; Under reverse bias, a heavily doped Zener diode conducts a negligible leakage current until the applied voltage reaches the Zener breakdown voltage \(V_Z\), beyond which the reverse current increases sharply while the voltage remains nearly constant, matching (3).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The complete correct mapping is P–2, Q–1, R–4, S–3.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;প্রতিটি পরীক্ষাগার পরীক্ষণ একটি নির্দিষ্ট যন্ত্রের লঘিষ্ঠ ধ্রুবক সূত্র, বর্তনীর সম্পর্ক বা ভৌত বৈশিষ্ট্যমূলক লেখচিত্রের ওপর ভিত্তি করে পরিচালিত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: প্রতিটি যন্ত্র ও পদ্ধতির মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;- &lt;strong&gt;স্ক্রু গেজ (P):&lt;/strong&gt; বৃত্তাকার স্কেলের একটি পূর্ণ আবর্তনে স্ক্রু গেজটি রৈখিকভাবে এক পিচ পরিমাণ অগ্রসর হয়। তাই এর লঘিষ্ঠ ধ্রুবক হলো \(\frac{\text{পিচ}}{\text{বৃত্তাকার স্কেলের ভাগ সংখ্যা}}\), যা (2)-এর সাথে মেলে।&lt;br/&gt;
+- &lt;strong&gt;অর্ধ-বিক্ষেপ পদ্ধতি (Q):&lt;/strong&gt; এই পদ্ধতিতে উচ্চ শ্রেণি রোধ \(R\) দ্বারা \(\theta\) বিক্ষেপ পাওয়া যায় এবং গ্যালভানোমিটারের সাথে সমান্তরালে একটি শান্ট \(S\) যুক্ত করে বিক্ষেপ অর্ধেক (\(\theta/2\)) করা হয়। \(R \gg G\) হলে গ্যালভানোমিটারের রোধ হয় \(G = \frac{RS}{R - S}\), যা (1)-এর সাথে মেলে।&lt;br/&gt;
+- &lt;strong&gt;কৈশিক উন্নতি পদ্ধতি (R):&lt;/strong&gt; \(r\) ব্যাসার্ধের কৈশিক নলে পৃষ্ঠটান \(T\)-এর কারণে জল \(h\) উচ্চতায় ওঠে এবং তরল স্তম্ভের ওজন দ্বারা ভারসাম্য বজায় রাখে: \(2\pi r T \cos\theta = \pi r^2 h \rho g \implies T = \frac{r h \rho g}{2\cos\theta}\), যা (4)-এর সাথে মেলে।&lt;br/&gt;
+- &lt;strong&gt;জেনার ডায়োডের বৈশিষ্ট্য (S):&lt;/strong&gt; বিপরীত বায়াসে একটি অধিক ডোপিংযুক্ত জেনার ডায়োডের মধ্য দিয়ে খুব সামান্য লিকেজ প্রবাহ চলে, যতক্ষণ না প্রযুক্ত ভোল্টেজ ব্রেকডাউন ভোল্টেজ \(V_Z\)-এ পৌঁছায়; এরপর ভোল্টেজ প্রায় স্থির থেকে প্রবাহের তীব্র বৃদ্ধি ঘটে, যা (3)-এর সাথে মেলে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;সঠিক সম্পূর্ণ মিলটি হলো P–2, Q–1, R–4, S–3।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–2, Q–1, R–4, S–3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–2, Q–4, R–1, S–3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–1, Q–2, R–4, S–3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–2, Q–1, R–3, S–4&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

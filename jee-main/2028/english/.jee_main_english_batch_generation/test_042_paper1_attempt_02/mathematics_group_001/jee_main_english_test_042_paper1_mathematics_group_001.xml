@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-main/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q01 - Composition of injective and surjective functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: A \to B\) and \(g: B \to C\) be two functions, and let \(g \circ f: A \to C\) denote their composition defined by \((g \circ f)(x) = g(f(x))\) for all \(x \in A\). Which of the following statements is always true?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: X \to Y\) is one-one (injective) if \(h(x_1) = h(x_2)\) implies \(x_1 = x_2\) for all \(x_1, x_2 \in X\). It is onto (surjective) if for every \(y \in Y\), there exists at least one \(x \in X\) such that \(h(x) = y\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Suppose the composite function \(g \circ f: A \to C\) is one-one. Let \(x_1, x_2 \in A\) be such that \(f(x_1) = f(x_2)\). Applying the function \(g\) to both sides yields \(g(f(x_1)) = g(f(x_2))\), which means \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is one-one, it follows that \(x_1 = x_2\). Therefore, \(f\) must be one-one.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application to Counterexamples&lt;/strong&gt;&lt;br/&gt;To see why the other claims fail in general, consider \(A = \{1\}\), \(B = \{1, 2\}\), \(C = \{1\}\), with \(f(1) = 1\) and \(g(1) = g(2) = 1\). Here \(g \circ f\) is both one-one and onto, and \(f\) is one-one while \(g\) is onto, yet \(g\) is not one-one, \(f\) is not onto, and if we instead take \(B = \{1, 2\}\), \(C = \{1\}\) with \(f(1)=1\) and \(g(1)=g(2)=1\), wait: for \(g\) onto and \(f\) one-one not implying \(g \circ f\) bijective, take \(A = \{1, 2\}\), \(B = \{1, 2\}\), \(C = \{1\}\), \(f(x)=x\), \(g(x)=1\); then \(f\) is one-one and \(g\) is onto, but \(g \circ f\) is not one-one and hence not bijective.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;If \(g \circ f\) is one-one (injective), then \(f\) must be one-one.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;If \(g \circ f\) is onto, then \(f\) must be onto.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;If \(g \circ f\) is one-one, then \(f\) must be one-one.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;If \(g \circ f\) is one-one, then \(g\) must be one-one.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;If \(f\) is one-one and \(g\) is onto, then \(g \circ f\) must be bijective.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:sets-relations-and-functions</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q02 - Subsets with fixed extreme element sum</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(S = \{1, 2, 3, 4, 5, 6\}\). How many subsets \(A\) of \(S\) contain at least \(2\) elements and satisfy the condition that the sum of the smallest element of \(A\) and the largest element of \(A\) is \(7\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the set \(S = \{1, 2, 3, 4, 5, 6\}\). A subset \(A \subseteq S\) must have \(|A| \ge 2\), and if \(m = \min(A)\) and \(M = \max(A)\), then \(m + M = 7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(A\) has at least \(2\) distinct elements, the minimum element and maximum element satisfy \(m &amp;lt; M\) with \(m, M \in S\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any fixed pair \((m, M)\) with \(m &amp;lt; M\), the remaining elements of \(A\) can be chosen arbitrarily from the set \(\{k \in S : m &amp;lt; k &amp;lt; M\}\). If there are \(r\) integers strictly between \(m\) and \(M\), there are \(2^r\) such subsets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;List all pairs \((m, M)\) from \(S\) such that \(m &amp;lt; M\) and \(m + M = 7\):&lt;br/&gt;1. \((m, M) = (1, 6)\): The elements strictly between \(1\) and \(6\) are \(\{2, 3, 4, 5\}\), giving \(r = 4\). The number of subsets is \(2^4 = 16\).&lt;br/&gt;2. \((m, M) = (2, 5)\): The elements strictly between \(2\) and \(5\) are \(\{3, 4\}\), giving \(r = 2\). The number of subsets is \(2^2 = 4\).&lt;br/&gt;3. \((m, M) = (3, 4)\): There are no elements strictly between \(3\) and \(4\), giving \(r = 0\). The number of subsets is \(2^0 = 1\).&lt;br/&gt;Adding the counts for all mutually exclusive cases gives \(16 + 4 + 1 = 21\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each counted subset contains both \(m\) and \(M\), so \(|A| \ge 2\) is automatically satisfied and no subset is double-counted. Thus, the total number of such subsets is \(21\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(19\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(20\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(21\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(24\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:sets-relations-and-functions</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q03 - Principal argument of a complex expression</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(z = \dfrac{(1 + i)^5 (1 - i\sqrt{3})^2}{(\sqrt{3} + i)^4}\), where \(i = \sqrt{-1}\). What is the principal argument of \(z\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the complex number \(z = \dfrac{(1 + i)^5 (1 - i\sqrt{3})^2}{(\sqrt{3} + i)^4}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The principal argument \(\operatorname{Arg}(z)\) lies in the interval \((-\pi, \pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For non-zero complex numbers, \(\arg\left(\frac{z_1^m z_2^n}{z_3^k}\right) = m\arg(z_1) + n\arg(z_2) - k\arg(z_3) \pmod{2\pi}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the principal argument of each base factor:&lt;br/&gt;For \(1 + i\) (first quadrant): \(\operatorname{Arg}(1 + i) = \frac{\pi}{4}\).&lt;br/&gt;For \(1 - i\sqrt{3}\) (fourth quadrant): \(\operatorname{Arg}(1 - i\sqrt{3}) = -\frac{\pi}{3}\).&lt;br/&gt;For \(\sqrt{3} + i\) (first quadrant): \(\operatorname{Arg}(\sqrt{3} + i) = \frac{\pi}{6}\).&lt;br/&gt;Now compute an argument of \(z\):&lt;br/&gt;\[\arg(z) = 5\left(\frac{\pi}{4}\right) + 2\left(-\frac{\pi}{3}\right) - 4\left(\frac{\pi}{6}\right) = \frac{5\pi}{4} - \frac{2\pi}{3} - \frac{2\pi}{3} = \frac{5\pi}{4} - \frac{4\pi}{3} = \frac{15\pi - 16\pi}{12} = -\frac{\pi}{12}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(-\frac{\pi}{12} \in (-\pi, \pi]\), this value is already the principal argument of \(z\). Hence, the principal argument of \(z\) is \(-\frac{\pi}{12}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(-\dfrac{\pi}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(-\dfrac{5\pi}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{7\pi}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:complex-numbers-and-quadratic-equations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q04 - Symmetric functions of quadratic roots</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\alpha\) and \(\beta\) be the roots of the quadratic equation \(x^2 - sx + p = 0\), where \(s, p \in \mathbb{N}\). If \(\alpha^2 + \beta^2 = 13\) and \(\alpha^3 + \beta^3 = 35\), then what is the value of \(s^2 + p^2\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The roots \(\alpha, \beta\) of \(x^2 - sx + p = 0\) satisfy \(\alpha^2 + \beta^2 = 13\) and \(\alpha^3 + \beta^3 = 35\), with \(s, p \in \mathbb{N}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, \(\alpha + \beta = s\) and \(\alpha\beta = p\), where both \(s\) and \(p\) are positive integers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the symmetric identities:&lt;br/&gt;\[\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta = s^2 - 2p,\]&lt;br/&gt;\[\alpha^3 + \beta^3 = (\alpha + \beta)^3 - 3\alpha\beta(\alpha + \beta) = s^3 - 3ps.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the first condition, \(s^2 - 2p = 13\), so \(2p = s^2 - 13\), or \(p = \frac{s^2 - 13}{2}\).&lt;br/&gt;Substitute \(p\) into the second condition:&lt;br/&gt;\[s^3 - 3s\left(\frac{s^2 - 13}{2}\right) = 35 \implies 2s^3 - 3s^3 + 39s = 70 \implies s^3 - 39s + 70 = 0.\]&lt;br/&gt;Testing integer divisors of \(70\), we find \(s = 5\) gives \(125 - 195 + 70 = 0\). Factoring out \((s - 5)\):&lt;br/&gt;\[(s - 5)(s^2 + 5s - 14) = (s - 5)(s + 7)(s - 2) = 0.\]&lt;br/&gt;Thus \(s \in \{5, 2, -7\}\).&lt;br/&gt;For \(s = 2\), \(p = \frac{4 - 13}{2} = -\frac{9}{2} \notin \mathbb{N}\).&lt;br/&gt;For \(s = -7\), \(s \notin \mathbb{N}\).&lt;br/&gt;For \(s = 5\), \(p = \frac{25 - 13}{2} = 6 \in \mathbb{N}\).&lt;br/&gt;Therefore, \(s = 5\) and \(p = 6\), giving \(s^2 + p^2 = 5^2 + 6^2 = 25 + 36 = 61\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(s = 5, p = 6\), the equation is \(x^2 - 5x + 6 = 0\), whose roots are \(2\) and \(3\). Indeed, \(2^2 + 3^2 = 13\) and \(2^3 + 3^3 = 35\). Hence, \(s^2 + p^2 = 61\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(49\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(53\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(58\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(61\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:complex-numbers-and-quadratic-equations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q05 - Properties of symmetric and skew-symmetric matrices</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A\) and \(B\) be two \(3 \times 3\) real matrices such that \(A\) is symmetric and \(B\) is skew-symmetric. Which of the following matrices is necessarily skew-symmetric?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A square matrix \(M\) is symmetric if \(M^T = M\) and skew-symmetric if \(M^T = -M\). Here, \(A^T = A\) and \(B^T = -B\). Also, for any two square matrices of the same order, \((XY)^T = Y^T X^T\) and \((X + Y)^T = X^T + Y^T\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Take the transpose of \(AB + BA\):&lt;br/&gt;\[(AB + BA)^T = (AB)^T + (BA)^T = B^T A^T + A^T B^T = (-B)A + A(-B) = -(AB + BA).\]&lt;br/&gt;Thus \(AB + BA\) is always skew-symmetric.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application to Remaining Expressions&lt;/strong&gt;&lt;br/&gt;Checking the other expressions:&lt;br/&gt;\((AB - BA)^T = B^T A^T - A^T B^T = -BA + AB = AB - BA\) (symmetric).&lt;br/&gt;\((BAB)^T = B^T A^T B^T = (-B)A(-B) = BAB\) (symmetric).&lt;br/&gt;\((A^2 + B^2)^T = (A^T)^2 + (B^T)^2 = A^2 + (-B)^2 = A^2 + B^2\) (symmetric).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The matrix \(AB + BA\) is necessarily skew-symmetric.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(AB + BA\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(AB - BA\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(BAB\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(A^2 + B^2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:matrices-and-determinants</text>
+      </tag>
+      <tag>
+        <text>typology:conceptual-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q06 - Consistency of a system of linear equations</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If the system of linear equations&lt;br/&gt;\[x + 2y + 3z = 6\]&lt;br/&gt;\[2x + 5y + \alpha z = 12\]&lt;br/&gt;\[3x + 7y + (2\alpha - 2)z = \beta\]&lt;br/&gt;has infinitely many solutions, then the value of \(\alpha + \beta\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The given system in \(x, y, z\) has infinitely many solutions, with parameters \(\alpha, \beta \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a system of three linear equations in three variables to have infinitely many solutions, the determinant of the coefficient matrix must be zero (\(\Delta = 0\)) and the augmented matrix must have the same rank as the coefficient matrix.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use row reduction (Gaussian elimination) on the augmented matrix \([A \mid B]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write the augmented matrix and apply \(R_2 \to R_2 - 2R_1\) and \(R_3 \to R_3 - 3R_1\):&lt;br/&gt;\[\begin{bmatrix} 1 &amp;amp; 2 &amp;amp; 3 &amp;amp; 6 \\ 2 &amp;amp; 5 &amp;amp; \alpha &amp;amp; 12 \\ 3 &amp;amp; 7 &amp;amp; 2\alpha - 2 &amp;amp; \beta \end{bmatrix} \sim \begin{bmatrix} 1 &amp;amp; 2 &amp;amp; 3 &amp;amp; 6 \\ 0 &amp;amp; 1 &amp;amp; \alpha - 6 &amp;amp; 0 \\ 0 &amp;amp; 1 &amp;amp; 2\alpha - 11 &amp;amp; \beta - 18 \end{bmatrix}.\]&lt;br/&gt;Now apply \(R_3 \to R_3 - R_2\):&lt;br/&gt;\[\begin{bmatrix} 1 &amp;amp; 2 &amp;amp; 3 &amp;amp; 6 \\ 0 &amp;amp; 1 &amp;amp; \alpha - 6 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; \alpha - 5 &amp;amp; \beta - 18 \end{bmatrix}.\]&lt;br/&gt;For infinitely many solutions, the last row must consist entirely of zeros:&lt;br/&gt;\[\alpha - 5 = 0 \implies \alpha = 5,\]&lt;br/&gt;\[\beta - 18 = 0 \implies \beta = 18.\]&lt;br/&gt;Therefore, \(\alpha + \beta = 5 + 18 = 23\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(\alpha = 5\) and \(\beta = 18\), the third equation is the sum of the first two equations, while the first two equations are independent, confirming infinitely many solutions. Thus, \(\alpha + \beta = 23\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(21\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(23\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(25\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(13\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:matrices-and-determinants</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_Q07 - Committee selection with exclusions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A committee of \(5\) members is to be formed from \(6\) mathematicians and \(4\) physicists such that the committee contains at least \(2\) mathematicians and at least \(2\) physicists. If two particular mathematicians \(M_1\) and \(M_2\) refuse to serve together on the same committee, then the total number of ways to form the committee is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total mathematicians \(= 6\) (including \(M_1, M_2\)), total physicists \(= 4\), committee size \(= 5\). Conditions: at least \(2\) mathematicians, at least \(2\) physicists, and \(M_1, M_2\) cannot both be selected.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All selections are unordered combinations. We use complementary counting: subtract the invalid committees containing both \(M_1\) and \(M_2\) from the total committees satisfying the composition constraints.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of ways to choose \(r\) items from \(n\) distinct items is \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The possible compositions \((M, P)\) with \(M \ge 2\), \(P \ge 2\), and \(M + P = 5\) are \((3, 2)\) and \((2, 3)\).&lt;br/&gt;Total committees without the exclusion:&lt;br/&gt;\[\binom{6}{3}\binom{4}{2} + \binom{6}{2}\binom{4}{3} = (20)(6) + (15)(4) = 120 + 60 = 180.\]&lt;br/&gt;Number of committees containing both \(M_1\) and \(M_2\):&lt;br/&gt;- For \((3, 2)\): choose \(1\) more mathematician from the remaining \(4\) and \(2\) physicists from \(4\): \(\binom{4}{1}\binom{4}{2} = 4 \times 6 = 24\).&lt;br/&gt;- For \((2, 3)\): choose \(0\) more mathematicians from the remaining \(4\) and \(3\) physicists from \(4\): \(\binom{4}{0}\binom{4}{3} = 1 \times 4 = 4\).&lt;br/&gt;Total invalid committees \(= 24 + 4 = 28\).&lt;br/&gt;Valid committees \(= 180 - 28 = 152\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By direct counting: neither \(M_1\) nor \(M_2\) gives \(\binom{4}{3}\binom{4}{2} + \binom{4}{2}\binom{4}{3} = 24 + 24 = 48\), and exactly one of \(M_1, M_2\) gives \(2\left[\binom{4}{2}\binom{4}{2} + \binom{4}{1}\binom{4}{3}\right] = 2(36 + 16) = 104\), summing to \(48 + 104 = 152\). Thus, the total number of ways is \(152\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(128\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(144\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(152\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(180\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:permutations-and-combinations</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_Q08 - Sum of rational terms in binomial expansion</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The sum of all rational terms in the binomial expansion of \(\left(\sqrt{2} + 3^{1/5}\right)^{10}\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the binomial expression \(\left(2^{1/2} + 3^{1/5}\right)^{10}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(2\) and \(3\) are distinct prime numbers, a term of the form \(\binom{10}{r} 2^{(10-r)/2} 3^{r/5}\) is rational if and only if both exponents \(\frac{10-r}{2}\) and \(\frac{r}{5}\) are non-negative integers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The general term in the expansion of \((a + b)^n\) is \(T_{r+1} = \binom{n}{r} a^{n-r} b^r\) for \(r = 0, 1, \dots, n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The general term is:&lt;br/&gt;\[T_{r+1} = \binom{10}{r} \left(2^{1/2}\right)^{10-r} \left(3^{1/5}\right)^r = \binom{10}{r} 2^{(10-r)/2} 3^{r/5}, \quad 0 \le r \le 10.\]&lt;br/&gt;For \(\frac{r}{5}\) to be an integer, \(r\) must be a multiple of \(5\), so \(r \in \{0, 5, 10\}\).&lt;br/&gt;For \(\frac{10 - r}{2}\) to be an integer, \(10 - r\) must be even, which means \(r\) must be even.&lt;br/&gt;Among \(\{0, 5, 10\}\), only \(r = 0\) and \(r = 10\) are even.&lt;br/&gt;- For \(r = 0\): \(T_1 = \binom{10}{0} 2^5 \cdot 3^0 = 1 \times 32 \times 1 = 32\).&lt;br/&gt;- For \(r = 10\): \(T_{11} = \binom{10}{10} 2^0 \cdot 3^2 = 1 \times 1 \times 9 = 9\).&lt;br/&gt;The sum of all rational terms is \(32 + 9 = 41\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(r = 5\), the term is \(\binom{10}{5} 2^{5/2} \cdot 3 = 756\sqrt{2}\), which is irrational. Thus, the sum of all rational terms is \(41\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(32\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(38\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(40\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(41\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:binomial-theorem-and-its-simple-applications</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q09 - Middle term of a three-term geometric progression</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(a, b, c\) are three positive real numbers in geometric progression (G.P.) such that \(a + b + c = 21\) and \(a^2 + b^2 + c^2 = 189\), then the value of \(b\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The positive real numbers \(a, b, c\) are in G.P., with \(a + b + c = 21\) and \(a^2 + b^2 + c^2 = 189\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All three terms are positive, so \(b &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For three terms \(a, b, c\) in G.P., \(b^2 = ac\). Also, \((a + c)^2 = a^2 + c^2 + 2ac\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(a + b + c = 21\), we have \(a + c = 21 - b\). Squaring both sides gives:&lt;br/&gt;\[(a + c)^2 = (21 - b)^2 = 441 - 42b + b^2.\]&lt;br/&gt;On the other hand, using \(a^2 + c^2 = 189 - b^2\) and \(ac = b^2\):&lt;br/&gt;\[(a + c)^2 = a^2 + c^2 + 2ac = (189 - b^2) + 2b^2 = 189 + b^2.\]&lt;br/&gt;Equating the two expressions for \((a + c)^2\):&lt;br/&gt;\[441 - 42b + b^2 = 189 + b^2 \implies 42b = 441 - 189 = 252 \implies b = \frac{252}{42} = 6.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(b = 6\), we get \(a + c = 15\) and \(ac = 36\), which gives \(\{a, c\} = \{3, 12\}\). Then \(3 + 6 + 12 = 21\) and \(3^2 + 6^2 + 12^2 = 9 + 36 + 144 = 189\). Thus, \(b = 6\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(6\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(8\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(9\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:sequence-and-series</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:easy</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q10 - Second-order derivative of a parametric curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A curve is defined parametrically by \(x = t^3 - 3t\) and \(y = t^2 + 2t\) for \(t &amp;gt; 1\). What is the value of \(\dfrac{d^2y}{dx^2}\) at \(t = 2\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(x(t) = t^3 - 3t\) and \(y(t) = t^2 + 2t\) for \(t &amp;gt; 1\), and we need \(\frac{d^2y}{dx^2}\) at \(t = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(t &amp;gt; 1\), \(\frac{dx}{dt} = 3t^2 - 3 &amp;gt; 0\), so \(x(t)\) is strictly increasing and \(\frac{dy}{dx}\) and \(\frac{d^2y}{dx^2}\) are well-defined.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a parametric curve \((x(t), y(t))\):&lt;br/&gt;\[\frac{dy}{dx} = \frac{dy/dt}{dx/dt}, \qquad \frac{d^2y}{dx^2} = \frac{d}{dt}\left(\frac{dy}{dx}\right) \cdot \frac{1}{dx/dt}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the first derivatives with respect to \(t\):&lt;br/&gt;\[\frac{dx}{dt} = 3t^2 - 3 = 3(t - 1)(t + 1), \qquad \frac{dy}{dt} = 2t + 2 = 2(t + 1).\]&lt;br/&gt;Since \(t &amp;gt; 1\), \(t + 1 \ne 0\), so:&lt;br/&gt;\[\frac{dy}{dx} = \frac{2(t + 1)}{3(t - 1)(t + 1)} = \frac{2}{3(t - 1)}.\]&lt;br/&gt;Now differentiate \(\frac{dy}{dx}\) with respect to \(t\):&lt;br/&gt;\[\frac{d}{dt}\left(\frac{dy}{dx}\right) = \frac{d}{dt}\left(\frac{2}{3}(t - 1)^{-1}\right) = -\frac{2}{3(t - 1)^2}.\]&lt;br/&gt;Divide by \(\frac{dx}{dt}\):&lt;br/&gt;\[\frac{d^2y}{dx^2} = \frac{-2}{3(t - 1)^2} \cdot \frac{1}{3(t^2 - 1)}.\]&lt;br/&gt;At \(t = 2\), we have \(t - 1 = 1\) and \(3(t^2 - 1) = 3(4 - 1) = 9\), so:&lt;br/&gt;\[\left.\frac{d^2y}{dx^2}\right|_{t=2} = -\frac{2}{3(1)^2} \cdot \frac{1}{9} = -\frac{2}{27}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking signs, \(\frac{dy}{dx} = \frac{2}{3(t-1)}\) decreases as \(t\) (and hence \(x\)) increases for \(t &amp;gt; 1\), so \(\frac{d^2y}{dx^2}\) must be negative. The value at \(t = 2\) is \(-\frac{2}{27}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(-\dfrac{2}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{2}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(-\dfrac{2}{9}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-25.0000000" format="html">
+      <text>&lt;p&gt;\(-\dfrac{4}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-a-mcq</text>
+      </tag>
+      <tag>
+        <text>chapter:limit-continuity-and-differentiability</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q11 - Sum of an arithmetic progression with G.P. terms</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(a_1, a_2, a_3, \dots\) be an arithmetic progression (A.P.) with first term \(a_1 = 3\) and common difference \(d &amp;gt; 0\). If the terms \(a_1, a_4, a_{10}\) are in geometric progression (G.P.), find the sum of the first \(10\) terms of this A.P.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have an A.P. with \(a_1 = 3\), common difference \(d &amp;gt; 0\), and \(a_1, a_4, a_{10}\) in G.P.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The common difference \(d\) is strictly positive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an A.P., \(a_n = a_1 + (n - 1)d\) and \(S_n = \frac{n}{2}[2a_1 + (n - 1)d]\). For three terms in G.P., the square of the middle term equals the product of the other two.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Express \(a_4\) and \(a_{10}\) in terms of \(d\):&lt;br/&gt;\[a_1 = 3, \qquad a_4 = 3 + 3d, \qquad a_{10} = 3 + 9d.\]&lt;br/&gt;Since \(a_1, a_4, a_{10}\) are in G.P., \(a_4^2 = a_1 a_{10}\):&lt;br/&gt;\[(3 + 3d)^2 = 3(3 + 9d) \implies 9 + 18d + 9d^2 = 9 + 27d \implies 9d^2 - 9d = 0 \implies 9d(d - 1) = 0.\]&lt;br/&gt;Since \(d &amp;gt; 0\), we obtain \(d = 1\).&lt;br/&gt;Now compute the sum of the first \(10\) terms:&lt;br/&gt;\[S_{10} = \frac{10}{2}[2(3) + (10 - 1)(1)] = 5(6 + 9) = 5 \times 15 = 75.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(d = 1\), the terms are \(a_1 = 3, a_4 = 6, a_{10} = 12\), which form a G.P. with common ratio \(2\). The sum of \(3 + 4 + \dots + 12\) is \(\frac{10}{2}(3 + 12) = 75\). Thus, the answer is \(75\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>75</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:sequence-and-series</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q12 - Twice differentiable piecewise function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by&lt;br/&gt;\[f(x) = \begin{cases} a x^2 + b x + 1, &amp;amp; x \le 1 \\ c e^{x - 1} + 2x, &amp;amp; x &amp;gt; 1 \end{cases}\]&lt;br/&gt;where \(a, b, c \in \mathbb{R}\). If \(f\) is twice differentiable at \(x = 1\) (that is, \(f\), \(f'\), and \(f''\) are continuous at \(x = 1\)), find the value of \(a^2 + b^2 + c^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a piecewise function \(f(x)\) such that \(f\), \(f'\), and \(f''\) are continuous at \(x = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Continuity of \(f\), \(f'\), and \(f''\) at \(x = 1\) requires that the left-hand limit, right-hand limit, and function value agree at \(x = 1\) for \(f\), \(f'\), and \(f''\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(x &amp;lt; 1\), \(f'(x) = 2ax + b\) and \(f''(x) = 2a\). For \(x &amp;gt; 1\), \(f'(x) = c e^{x-1} + 2\) and \(f''(x) = c e^{x-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Continuity of \(f\) at \(x = 1\):&lt;br/&gt;\[\lim_{x \to 1^-} f(x) = a + b + 1, \qquad \lim_{x \to 1^+} f(x) = c e^0 + 2 = c + 2.\]&lt;br/&gt;Thus, \(a + b + 1 = c + 2 \implies a + b - c = 1\).&lt;br/&gt;2. Continuity of \(f'\) at \(x = 1\):&lt;br/&gt;\[f'_-(1) = 2a + b, \qquad f'_+(1) = c e^0 + 2 = c + 2.\]&lt;br/&gt;Thus, \(2a + b = c + 2 \implies 2a + b - c = 2\).&lt;br/&gt;Subtracting the first equation from the second gives \(a = 1\).&lt;br/&gt;3. Continuity of \(f''\) at \(x = 1\):&lt;br/&gt;\[f''_-(1) = 2a, \qquad f''_+(1) = c e^0 = c.\]&lt;br/&gt;Since \(a = 1\), we get \(c = 2(1) = 2\).&lt;br/&gt;Substituting \(a = 1\) and \(c = 2\) into \(a + b - c = 1\) gives \(1 + b - 2 = 1 \implies b = 2\).&lt;br/&gt;Therefore, \(a^2 + b^2 + c^2 = 1^2 + 2^2 + 2^2 = 1 + 4 + 4 = 9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \le 1\), \(f(x) = x^2 + 2x + 1\) gives \(f(1) = 4, f'(1) = 4, f''(1) = 2\). For \(x &amp;gt; 1\), \(f(x) = 2e^{x-1} + 2x\) gives right-hand limits \(4, 4, 2\) respectively. Hence, \(a^2 + b^2 + c^2 = 9\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:limit-continuity-and-differentiability</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsnegativenum">
+    <name>
+      <text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q13 - Absolute maximum of a cubic polynomial</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f(x) = x^3 + ax + b\), where \(a, b \in \mathbb{R}\). If the curve \(y = f(x)\) passes through the point \((1, -2)\) and has a local minimum at \(x = 2\), find the absolute maximum value of \(f(x)\) on the closed interval \([-3, 3]\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = x^3 + ax + b\) such that \(f(1) = -2\) and \(f(x)\) has a local minimum at \(x = 2\). We need the absolute maximum value of \(f(x)\) on \([-3, 3]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f(x)\) is a polynomial, it is continuous and differentiable everywhere on \(\mathbb{R}\). Its absolute maximum on \([-3, 3]\) occurs at either a critical point in \((-3, 3)\) or an endpoint \(x = -3, 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;At a local extremum of a differentiable function, \(f'(x) = 0\). By the second derivative test, \(f''(x) &amp;gt; 0\) confirms a local minimum.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiate \(f(x)\): \(f'(x) = 3x^2 + a\) and \(f''(x) = 6x\).&lt;br/&gt;Since \(x = 2\) is a local minimum, \(f'(2) = 0\):&lt;br/&gt;\[3(2)^2 + a = 0 \implies 12 + a = 0 \implies a = -12.\]&lt;br/&gt;Note that \(f''(2) = 12 &amp;gt; 0\), confirming a local minimum at \(x = 2\).&lt;br/&gt;Using \(f(1) = -2\):&lt;br/&gt;\[1^3 + (-12)(1) + b = -2 \implies 1 - 12 + b = -2 \implies b = 9.\]&lt;br/&gt;Thus, \(f(x) = x^3 - 12x + 9\) and \(f'(x) = 3x^2 - 12 = 3(x - 2)(x + 2)\).&lt;br/&gt;The critical points in \((-3, 3)\) are \(x = -2\) and \(x = 2\).&lt;br/&gt;Evaluate \(f(x)\) at the critical points and endpoints:&lt;br/&gt;- \(f(-3) = (-3)^3 - 12(-3) + 9 = -27 + 36 + 9 = 18\).&lt;br/&gt;- \(f(-2) = (-2)^3 - 12(-2) + 9 = -8 + 24 + 9 = 25\).&lt;br/&gt;- \(f(2) = (2)^3 - 12(2) + 9 = 8 - 24 + 9 = -7\).&lt;br/&gt;- \(f(3) = (3)^3 - 12(3) + 9 = 27 - 36 + 9 = 0\).&lt;br/&gt;The largest of these values is \(25\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(f''(-2) = -12 &amp;lt; 0\), \(x = -2\) is a local maximum with value \(25\), and \(f(3) = 0 &amp;lt; 25\), \(f(-3) = 18 &amp;lt; 25\). Therefore, the absolute maximum value of \(f(x)\) on \([-3, 3]\) is \(25\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000">
+      <text>*</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-main</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:mathematics-section-b-numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:limit-continuity-and-differentiability</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

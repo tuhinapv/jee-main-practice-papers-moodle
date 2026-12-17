@@ -1,0 +1,531 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q01 - Current through ammeter in symmetric bridge</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the direct-current circuit shown below, an ideal battery of emf \(18\text{ V}\) (with negligible internal resistance) is connected across a network of resistors. Nodes \(X\) and \(Y\) are connected by an ideal ammeter \(\text{A}\) of negligible resistance.&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250"&gt;
+  &lt;rect x="0" y="0" width="460" height="250" fill="#ffffff"/&gt;
+  &lt;!-- Main outer loop --&gt;
+  &lt;line x1="60" y1="70" x2="110" y2="70" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 2 ohm resistor --&gt;
+  &lt;polyline points="110,70 116,60 126,80 136,60 146,80 156,60 162,70" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="136" y="50" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;2 &amp;#x03A9;&lt;/text&gt;
+  &lt;line x1="162" y1="70" x2="200" y2="70" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Node P --&gt;
+  &lt;circle cx="200" cy="70" r="3.5" fill="#000000"/&gt;
+  &lt;text x="200" y="55" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;P&lt;/text&gt;
+  &lt;!-- Upper branch P to X to Q --&gt;
+  &lt;line x1="200" y1="70" x2="200" y2="35" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="200" y1="35" x2="230" y2="35" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 3 ohm resistor P-X --&gt;
+  &lt;polyline points="230,35 236,25 246,45 256,25 266,45 276,25 282,35" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="256" y="18" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;3 &amp;#x03A9;&lt;/text&gt;
+  &lt;line x1="282" y1="35" x2="310" y2="35" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Node X --&gt;
+  &lt;circle cx="310" cy="35" r="3.5" fill="#000000"/&gt;
+  &lt;text x="310" y="20" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;X&lt;/text&gt;
+  &lt;line x1="310" y1="35" x2="340" y2="35" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 6 ohm resistor X-Q --&gt;
+  &lt;polyline points="340,35 346,25 356,45 366,25 376,45 386,25 392,35" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="366" y="18" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;6 &amp;#x03A9;&lt;/text&gt;
+  &lt;line x1="392" y1="35" x2="420" y2="35" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="420" y1="35" x2="420" y2="105" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Lower branch P to Y to Q --&gt;
+  &lt;line x1="200" y1="70" x2="200" y2="140" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="200" y1="140" x2="230" y2="140" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 6 ohm resistor P-Y --&gt;
+  &lt;polyline points="230,140 236,130 246,150 256,130 266,150 276,130 282,140" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="256" y="168" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;6 &amp;#x03A9;&lt;/text&gt;
+  &lt;line x1="282" y1="140" x2="310" y2="140" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Node Y --&gt;
+  &lt;circle cx="310" cy="140" r="3.5" fill="#000000"/&gt;
+  &lt;text x="310" y="162" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;Y&lt;/text&gt;
+  &lt;line x1="310" y1="140" x2="340" y2="140" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 3 ohm resistor Y-Q --&gt;
+  &lt;polyline points="340,140 346,130 356,150 366,130 376,150 386,130 392,140" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="366" y="168" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;3 &amp;#x03A9;&lt;/text&gt;
+  &lt;line x1="392" y1="140" x2="420" y2="140" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="420" y1="140" x2="420" y2="105" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Node Q --&gt;
+  &lt;circle cx="420" cy="105" r="3.5" fill="#000000"/&gt;
+  &lt;text x="435" y="110" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;Q&lt;/text&gt;
+  &lt;!-- Ammeter between X and Y --&gt;
+  &lt;line x1="310" y1="35" x2="310" y2="72" stroke="#000000" stroke-width="2"/&gt;
+  &lt;circle cx="310" cy="87.5" r="15" fill="#ffffff" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="310" y="92" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000"&gt;A&lt;/text&gt;
+  &lt;line x1="310" y1="103" x2="310" y2="140" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Return path to battery --&gt;
+  &lt;line x1="420" y1="105" x2="420" y2="210" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="420" y1="210" x2="60" y2="210" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="60" y1="210" x2="60" y2="148" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Battery 18 V --&gt;
+  &lt;line x1="44" y1="132" x2="76" y2="132" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;line x1="52" y1="148" x2="68" y2="148" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;text x="30" y="144" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#000000"&gt;18 V&lt;/text&gt;
+  &lt;text x="72" y="124" font-family="Arial, sans-serif" font-size="12" fill="#000000"&gt;+&lt;/text&gt;
+  &lt;line x1="60" y1="132" x2="60" y2="70" stroke="#000000" stroke-width="2"/&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;What is the reading of the ideal ammeter \(\text{A}\) and the direction of current through it?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An ideal battery of emf \(E = 18\text{ V}\) is connected in series with a \(2\,\Omega\) resistor leading to node \(P\). Between nodes \(P\) and \(Q\), the upper path has a \(3\,\Omega\) resistor from \(P\) to \(X\) and a \(6\,\Omega\) resistor from \(X\) to \(Q\). The lower path has a \(6\,\Omega\) resistor from \(P\) to \(Y\) and a \(3\,\Omega\) resistor from \(Y\) to \(Q\). An ideal ammeter \(\text{A}\) connects nodes \(X\) and \(Y\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the battery and ammeter are ideal, the internal resistance of the battery is zero and the resistance of the ammeter is zero. Consequently, nodes \(X\) and \(Y\) are at the same electric potential (\(V_X = V_Y\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For resistors in parallel, \(\dfrac{1}{R_{\text{eq}}} = \dfrac{1}{R_1} + \dfrac{1}{R_2}\). Current divides between two parallel branches in the inverse ratio of their resistances. By Kirchhoff's Current Law (KCL), the algebraic sum of currents at any junction is zero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(V_X = V_Y\), the \(3\,\Omega\) resistor (\(P\) to \(X\)) and \(6\,\Omega\) resistor (\(P\) to \(Y\)) are in parallel between \(P\) and the common node \((XY)\):
+\[R_{P,XY} = \frac{3 \times 6}{3 + 6} = \frac{18}{9} = 2\,\Omega\]
+Similarly, between \((XY)\) and \(Q\), the \(6\,\Omega\) resistor (\(X\) to \(Q\)) and \(3\,\Omega\) resistor (\(Y\) to \(Q\)) are in parallel:
+\[R_{XY,Q} = \frac{6 \times 3}{6 + 3} = 2\,\Omega\]
+Thus, the total resistance between \(P\) and \(Q\) is \(R_{PQ} = 2 + 2 = 4\,\Omega\). Including the \(2\,\Omega\) series resistor, the total circuit resistance is:
+\[R_{\text{total}} = 2 + 4 = 6\,\Omega\]
+The total current drawn from the \(18\text{ V}\) battery is:
+\[I = \frac{E}{R_{\text{total}}} = \frac{18}{6} = 3\text{ A}\]
+At node \(P\), this \(3\text{ A}\) current splits between the \(3\,\Omega\) (\(P\) to \(X\)) and \(6\,\Omega\) (\(P\) to \(Y\)) branches:
+\[I_{PX} = 3 \times \frac{6}{3 + 6} = 2\text{ A}, \qquad I_{PY} = 3 \times \frac{3}{3 + 6} = 1\text{ A}\]
+Between \((XY)\) and \(Q\), the \(3\text{ A}\) current splits between the \(6\,\Omega\) (\(X\) to \(Q\)) and \(3\,\Omega\) (\(Y\) to \(Q\)) branches:
+\[I_{XQ} = 3 \times \frac{3}{6 + 3} = 1\text{ A}, \qquad I_{YQ} = 3 \times \frac{6}{6 + 3} = 2\text{ A}\]
+Applying KCL at node \(X\):
+\[I_{PX} = I_{XQ} + I_{XY} \implies 2\text{ A} = 1\text{ A} + I_{XY} \implies I_{XY} = 1\text{ A}\]
+Thus, a current of \(1\text{ A}\) flows from node \(X\) to node \(Y\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking KCL at node \(Y\): \(I_{PY} + I_{XY} = 1\text{ A} + 1\text{ A} = 2\text{ A} = I_{YQ}\), which is consistent. Therefore, the ammeter reads \(1\text{ A}\) with current flowing from \(X\) to \(Y\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1\text{ A}\) from \(X\) to \(Y\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\text{ A}\) from \(Y\) to \(X\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\text{ A}\) from \(X\) to \(Y\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch012-unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_SECA_Q02 - Effect of temperature on drift velocity and resistivity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A uniform metallic wire of fixed length and cross-sectional area is connected across a constant-voltage DC source. If the temperature of the wire is increased significantly, how do the average relaxation time (\(\tau\)), electrical resistivity (\(\rho\)), and drift velocity (\(v_d\)) of the free electrons change?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In a metallic conductor, free electrons undergo frequent collisions with the positive lattice ions. The average time interval between two successive collisions is the relaxation time \(\tau\). Electrical resistivity \(\rho\) is given by \(\rho = \dfrac{m}{ne^2\tau}\), and the drift velocity under an electric field \(E = \dfrac{V}{L}\) is \(v_d = \dfrac{eE\tau}{m} = \dfrac{eV\tau}{mL}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Temperature Effect&lt;/strong&gt;&lt;br/&gt;When the temperature of the metallic wire increases, the thermal agitation of the lattice ions increases, causing them to vibrate with larger amplitudes. Consequently, free electrons suffer collisions more frequently, which decreases the average relaxation time \(\tau\). Meanwhile, the free-electron number density \(n\) in a metal remains practically constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to Resistivity and Drift Velocity&lt;/strong&gt;&lt;br/&gt;Since \(\rho = \dfrac{m}{ne^2\tau}\) and \(\tau\) decreases while \(n\) is essentially unchanged, the electrical resistivity \(\rho\) increases. Furthermore, because the wire has fixed length \(L\) and is connected across a constant potential difference \(V\), the electric field \(E = \dfrac{V}{L}\) remains constant; hence \(v_d \propto \tau\) decreases.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;With an increase in temperature, the relaxation time \(\tau\) decreases, the resistivity \(\rho\) increases, and the drift velocity \(v_d\) decreases.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\tau\) decreases, \(\rho\) increases, and \(v_d\) decreases&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\tau\) increases, \(\rho\) decreases, and \(v_d\) increases&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\tau\) decreases, \(\rho\) increases, and \(v_d\) increases&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\tau\) increases, \(\rho\) increases, and \(v_d\) decreases&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch012-unit-12-current-electricity</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_SECA_Q03 - Net magnetic field of perpendicular concentric coils</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Two identical circular coils \(A\) and \(B\), each of radius \(R = \pi\text{ cm}\) and having \(N = 10\) turns, are placed concentrically with their planes mutually perpendicular to each other. Coil \(A\) carries a steady current \(I_A = 3\text{ A}\) and coil \(B\) carries a steady current \(I_B = 4\text{ A}\). Taking \(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m A}^{-1}\), what is the magnitude of the net magnetic field at their common centre?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Radius of each coil, \(R = \pi\text{ cm} = \pi \times 10^{-2}\text{ m}\); number of turns in each coil, \(N = 10\); current in coil \(A\), \(I_A = 3\text{ A}\); current in coil \(B\), \(I_B = 4\text{ A}\); permeability of free space, \(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m A}^{-1}\). The planes of the two concentric coils are perpendicular to each other.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The magnetic field at the centre of a circular current-carrying coil is directed perpendicular to the plane of the coil. Since the planes of coils \(A\) and \(B\) are mutually perpendicular, their magnetic field vectors \(\vec{B}_A\) and \(\vec{B}_B\) at the common centre are also mutually perpendicular.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Biot-Savart law, the magnitude of the magnetic field at the centre of a circular coil of \(N\) turns and radius \(R\) carrying current \(I\) is:
+\[B = \frac{\mu_0 N I}{2R}\]
+For two perpendicular vectors, the resultant magnitude is \(B_{\text{net}} = \sqrt{B_A^2 + B_B^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The magnetic field at the centre due to coil \(A\) is:
+\[B_A = \frac{(4\pi \times 10^{-7}) \times 10 \times 3}{2 \times (\pi \times 10^{-2})} = 6 \times 10^{-4}\text{ T} = 0.6\text{ mT}\]
+The magnetic field at the centre due to coil \(B\) is:
+\[B_B = \frac{(4\pi \times 10^{-7}) \times 10 \times 4}{2 \times (\pi \times 10^{-2})} = 8 \times 10^{-4}\text{ T} = 0.8\text{ mT}\]
+Since \(\vec{B}_A \perp \vec{B}_B\), the magnitude of the net magnetic field is:
+\[B_{\text{net}} = \sqrt{(0.6\text{ mT})^2 + (0.8\text{ mT})^2} = \sqrt{0.36 + 0.64}\text{ mT} = 1.0\text{ mT}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units reduce properly to \(\text{T}\) (and \(\text{mT}\)), and the resultant lies between \(\max(B_A, B_B) = 0.8\text{ mT}\) and \(B_A + B_B = 1.4\text{ mT}\). Thus, the magnitude of the net magnetic field at the common centre is \(1.0\text{ mT}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.2\text{ mT}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.4\text{ mT}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.5\text{ mT}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ mT}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch013-unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECA_Q04 - Resonance and component voltages in LCR circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Given below are two statements regarding a series \(LCR\) circuit driven by an alternating voltage source:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; At resonance, the alternating current in the circuit is in phase with the applied voltage and the power factor of the circuit is unity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; At resonance, the individual potential differences across the inductor and across the capacitor are each zero.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the most appropriate answer from the options given below:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In a series \(LCR\) AC circuit, the impedance is \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), the phase angle \(\phi\) between applied voltage and current satisfies \(\tan\phi = \dfrac{X_L - X_C}{R}\), and the power factor is \(\cos\phi = \dfrac{R}{Z}\). Resonance occurs when the inductive reactance equals the capacitive reactance, \(X_L = X_C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Claim&lt;/strong&gt;&lt;br/&gt;At resonance, \(X_L = X_C\), so the net reactance \(X_L - X_C = 0\). Consequently, the impedance reaches its minimum value \(Z = R\), the phase difference \(\phi = 0\), and the power factor \(\cos\phi = 1\). Therefore, the current is in phase with the applied voltage and the power factor is unity, making the first claim true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Claim&lt;/strong&gt;&lt;br/&gt;At resonance, the RMS current is \(I_{\text{rms}} = \dfrac{V_{\text{rms}}}{R}\). The individual RMS voltages across the inductor and capacitor are \(V_L = I_{\text{rms}} X_L\) and \(V_C = I_{\text{rms}} X_C\), neither of which is zero (in fact, each can exceed the applied source voltage when the quality factor \(Q &gt; 1\)). They are equal in magnitude and \(180^\circ\) out of phase, so only their vector sum \(V_L - V_C\) is zero. Therefore, the second claim is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first claim is correct, whereas the second claim is incorrect.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch014-unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_SECB_Q05 - External torque on rotating conducting rod</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A conducting rod of length \(L = 1.0\text{ m}\) and negligible electrical resistance rotates with a constant angular speed \(\omega = 20\text{ rad s}^{-1}\) about one of its ends in a plane perpendicular to a uniform magnetic field \(B = 0.5\text{ T}\). The pivoted end and the free end of the rod are connected through frictionless conducting contacts to an external resistor \(R = 5\,\Omega\). Calculate the magnitude of the external torque (in \(\text{N}\cdot\text{m}\)) required to maintain the constant angular speed of the rod.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Length of the rod, \(L = 1.0\text{ m}\); angular speed, \(\omega = 20\text{ rad s}^{-1}\); uniform magnetic field, \(B = 0.5\text{ T}\); external resistance, \(R = 5\,\Omega\). The rod has negligible resistance and rotates in a plane perpendicular to \(\vec{B}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Friction at the pivot and sliding contacts is neglected. Because the rod rotates at constant angular speed, the net torque on it is zero; hence the mechanical power supplied by the external agent equals the rate of Joule heat dissipation in the resistor \(R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The motional emf induced across a rod of length \(L\) rotating with angular speed \(\omega\) about one end perpendicular to a magnetic field \(B\) is:
+\[\mathcal{E} = \frac{1}{2} B \omega L^2\]
+The electrical power dissipated in the resistor is \(P_{\text{elec}} = \dfrac{\mathcal{E}^2}{R}\), and the mechanical power supplied by an external torque \(\tau\) is \(P_{\text{mech}} = \tau \omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the induced emf across the rod:
+\[\mathcal{E} = \frac{1}{2} \times 0.5 \times 20 \times (1.0)^2 = 5.0\text{ V}\]
+The induced current through the external resistor is:
+\[I = \frac{\mathcal{E}}{R} = \frac{5.0}{5} = 1.0\text{ A}\]
+The electrical power dissipated as heat in the resistor is:
+\[P_{\text{elec}} = I^2 R = (1.0)^2 \times 5 = 5.0\text{ W}\]
+Equating mechanical power to electrical power gives the required external torque:
+\[\tau \omega = P_{\text{elec}} \implies \tau = \frac{5.0}{20} = 0.25\text{ N}\cdot\text{m}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Direct integration of the magnetic torque on an element \(dr\) at distance \(r\), \(d\tau = (I B\, dr)\, r\), gives \(\tau = \dfrac{1}{2} I B L^2 = \dfrac{1}{2} \times 1.0 \times 0.5 \times 1.0^2 = 0.25\text{ N}\cdot\text{m}\), confirming the result. The required external torque is \(0.25\text{ N}\cdot\text{m}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:ch014-unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_SECA_Q06 - Electromagnetic spectrum waves and applications</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match List-I with List-II regarding the electromagnetic spectrum, their production, and their applications:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I (Electromagnetic Wave)&lt;/th&gt;
+      &lt;th&gt;List-II (Production / Application)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(A) Microwaves&lt;/td&gt;
+      &lt;td&gt;(1) Emitted by inner-shell electrons or special lamps; used in LASIK eye surgery and water purifiers&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(B) Infrared waves&lt;/td&gt;
+      &lt;td&gt;(2) Produced by bombarding a metal target with high-energy electrons; used to diagnose bone fractures&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(C) Ultraviolet rays&lt;/td&gt;
+      &lt;td&gt;(3) Generated by klystron or magnetron valves; used in radar systems for aircraft navigation&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(D) X-rays&lt;/td&gt;
+      &lt;td&gt;(4) Produced by hot bodies and vibrating molecules; used in remote switches of household appliances&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct match from the options given below:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Different regions of the electromagnetic spectrum are distinguished by their frequency/wavelength ranges, which determine how they are generated and how they interact with matter.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Wave Type&lt;/strong&gt;&lt;br/&gt;Microwaves have wavelengths from about \(0.1\text{ m}\) to \(1\text{ mm}\) and are generated using special vacuum tubes such as klystrons, magnetrons, and Gunn diodes; their short wavelengths make them ideal for radar systems in aircraft navigation. Infrared waves are produced by hot bodies and molecular vibrations, and are widely used in remote switches for household electronic systems. Ultraviolet rays are produced by special lamps and very hot bodies, and because they can be focused into very narrow beams, they are used in LASIK eye surgery as well as for killing germs in water purifiers. X-rays are produced when high-energy electrons bombard a high-atomic-number metal target, and their high penetrating power through soft tissue makes them useful for imaging bone fractures.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Thus, microwaves correspond to klystron/magnetron valves and radar systems, infrared waves correspond to hot bodies and remote switches, ultraviolet rays correspond to LASIK eye surgery and water purifiers, and X-rays correspond to electron bombardment of a metal target and bone fracture diagnostics.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(A)-(3), (B)-(1), (C)-(4), (D)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(A)-(4), (B)-(3), (C)-(1), (D)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;(A)-(3), (B)-(4), (C)-(1), (D)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(A)-(2), (B)-(4), (C)-(1), (D)-(3)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch015-unit-15-electromagnetic-waves</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECA_Q07 - Image formation by lens and concave mirror</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A point object \(O\) is placed on the principal axis at a distance of \(30\text{ cm}\) to the left of a thin convex lens of focal length \(f_1 = 20\text{ cm}\). A concave mirror of focal length \(f_2 = 10\text{ cm}\) is placed coaxially at a distance of \(75\text{ cm}\) to the right of the lens, as shown in the figure below.&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" width="500" height="200"&gt;
+  &lt;rect x="0" y="0" width="500" height="200" fill="#ffffff"/&gt;
+  &lt;!-- Principal axis --&gt;
+  &lt;line x1="20" y1="100" x2="470" y2="100" stroke="#444444" stroke-width="1.5" stroke-dasharray="5,4"/&gt;
+  &lt;!-- Point object O --&gt;
+  &lt;circle cx="80" cy="100" r="4" fill="#000000"/&gt;
+  &lt;text x="80" y="88" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000"&gt;O&lt;/text&gt;
+  &lt;!-- Thin convex lens at x=180 --&gt;
+  &lt;path d="M 180,35 Q 195,100 180,165 Q 165,100 180,35 Z" fill="#e6f2ff" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="180" y="25" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000"&gt;f&amp;#x2081; = 20 cm&lt;/text&gt;
+  &lt;!-- Concave mirror at x=430 --&gt;
+  &lt;path d="M 422,35 Q 438,100 422,165" fill="none" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;!-- Hatching on back of mirror --&gt;
+  &lt;line x1="425" y1="45" x2="432" y2="40" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="428" y1="65" x2="435" y2="60" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="430" y1="85" x2="437" y2="80" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="430" y1="105" x2="437" y2="100" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="428" y1="125" x2="435" y2="120" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="425" y1="145" x2="432" y2="140" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;text x="425" y="25" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000"&gt;f&amp;#x2082; = 10 cm&lt;/text&gt;
+  &lt;!-- Dimension lines --&gt;
+  &lt;line x1="80" y1="178" x2="180" y2="178" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="80" y1="173" x2="80" y2="183" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="180" y1="173" x2="180" y2="183" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;text x="130" y="194" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000"&gt;30 cm&lt;/text&gt;
+  &lt;line x1="180" y1="178" x2="430" y2="178" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;line x1="430" y1="173" x2="430" y2="183" stroke="#000000" stroke-width="1.2"/&gt;
+  &lt;text x="305" y="194" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000"&gt;75 cm&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;Where is the final image formed after refraction through the lens, reflection from the concave mirror, and a second refraction back through the lens?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A point object \(O\) is \(30\text{ cm}\) to the left of a thin convex lens of focal length \(f_1 = 20\text{ cm}\). A concave mirror of focal length \(f_2 = 10\text{ cm}\) is placed coaxially \(75\text{ cm}\) to the right of the lens.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the paraxial approximation and the Cartesian sign convention, taking the direction of incident light at each optical element as positive and measuring distances from the optical centre of the lens or the pole of the mirror.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Thin lens formula: \(\dfrac{1}{v} - \dfrac{1}{u} = \dfrac{1}{f}\).&lt;br/&gt;Spherical mirror formula: \(\dfrac{1}{v} + \dfrac{1}{u} = \dfrac{1}{f}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;&lt;em&gt;First refraction (light travelling left to right through the lens):&lt;/em&gt;&lt;br/&gt;Here \(u_1 = -30\text{ cm}\) and \(f_1 = +20\text{ cm}\). Applying the thin lens formula:
+\[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{20} \implies \frac{1}{v_1} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \implies v_1 = +60\text{ cm}\]
+Thus, the intermediate image \(I_1\) is formed \(60\text{ cm}\) to the right of the lens.&lt;br/&gt;
+&lt;em&gt;Reflection at the concave mirror (light travelling left to right):&lt;/em&gt;&lt;br/&gt;The distance of \(I_1\) from the mirror is \(75 - 60 = 15\text{ cm}\) in front of it, so \(u_2 = -15\text{ cm}\) and \(f_2 = -10\text{ cm}\). Applying the mirror formula:
+\[\frac{1}{v_2} + \frac{1}{-15} = \frac{1}{-10} \implies \frac{1}{v_2} = -\frac{1}{10} + \frac{1}{15} = -\frac{1}{30} \implies v_2 = -30\text{ cm}\]
+Hence, the image \(I_2\) after reflection is formed \(30\text{ cm}\) in front of the mirror, which is \(75 - 30 = 45\text{ cm}\) to the right of the lens.&lt;br/&gt;
+&lt;em&gt;Second refraction (light now travelling right to left through the lens):&lt;/em&gt;&lt;br/&gt;Taking right-to-left as positive, \(I_2\) lies on the incoming side at \(u_3 = -45\text{ cm}\), with \(f_1 = +20\text{ cm}\):
+\[\frac{1}{v_3} - \frac{1}{-45} = \frac{1}{20} \implies \frac{1}{v_3} = \frac{1}{20} - \frac{1}{45} = \frac{9 - 4}{180} = \frac{5}{180} = \frac{1}{36} \implies v_3 = +36\text{ cm}\]
+Since light is travelling from right to left, \(v_3 = +36\text{ cm}\) means the final image is formed \(36\text{ cm}\) to the left of the lens.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At each stage, the intermediate images are real and lie between the elements as expected for converging optics beyond the focal length. The final image is formed \(36\text{ cm}\) to the left of the lens.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(36\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(30\text{ cm}\) to the left of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(36\text{ cm}\) to the right of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(45\text{ cm}\) to the right of the lens&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch016-unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_SECB_Q08 - Width of central maximum in single-slit diffraction</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Monochromatic light of wavelength \(\lambda = 600\text{ nm}\) is incident normally on a single slit of width \(a = 0.15\text{ mm}\). The diffraction pattern is observed on a screen placed at a distance \(D = 2.0\text{ m}\) from the slit. Find the linear width (in \(\text{mm}\)) of the central diffraction maximum on the screen.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Wavelength of light, \(\lambda = 600\text{ nm} = 600 \times 10^{-9}\text{ m}\); slit width, \(a = 0.15\text{ mm} = 0.15 \times 10^{-3}\text{ m}\); distance to the screen, \(D = 2.0\text{ m}\). Light is incident normally on the slit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\lambda \ll a\), the diffraction angles are small (\(\sin\theta \approx \tan\theta \approx \theta\) in radians). The central maximum extends between the first-order minima on either side of the central axis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For single-slit Fraunhofer diffraction, the first minimum on either side occurs at angle \(\theta_1 = \dfrac{\lambda}{a}\). Therefore, the total angular width of the central maximum is \(2\theta_1 = \dfrac{2\lambda}{a}\), and its linear width on a screen at distance \(D\) is:
+\[W = \frac{2\lambda D}{a}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the given values in SI units:
+\[W = \frac{2 \times (600 \times 10^{-9}\text{ m}) \times 2.0\text{ m}}{0.15 \times 10^{-3}\text{ m}} = \frac{2.4 \times 10^{-6}}{1.5 \times 10^{-4}}\text{ m} = 1.6 \times 10^{-2}\text{ m}\]
+Converting to millimetres:
+\[W = 1.6 \times 10^{-2} \times 10^{3}\text{ mm} = 16\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The linear width is twice the fringe-like scale \(\dfrac{\lambda D}{a} = 8\text{ mm}\), which is physically consistent for single-slit diffraction. The linear width of the central maximum is \(16\text{ mm}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16</text>
+      <tolerance>0.1</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:ch016-unit-16-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_SECA_Q09 - Stopping potential versus frequency graph</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The graph below shows the variation of stopping potential \(V_0\) (in \(\text{V}\)) with the frequency \(\nu\) (in \(10^{14}\text{ Hz}\)) of incident monochromatic radiation for a photosensitive metal surface. Two points on the straight line are marked as \((6.0,\, 0.414)\) and \((10.0,\, 2.070)\).&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280"&gt;
+  &lt;rect x="0" y="0" width="420" height="280" fill="#ffffff"/&gt;
+  &lt;!-- Axes --&gt;
+  &lt;line x1="65" y1="225" x2="390" y2="225" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="65" y1="245" x2="65" y2="25" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Arrowheads --&gt;
+  &lt;polygon points="390,225 382,221 382,229" fill="#000000"/&gt;
+  &lt;polygon points="65,25 61,33 69,33" fill="#000000"/&gt;
+  &lt;!-- Axis labels --&gt;
+  &lt;text x="385" y="246" font-family="Arial, sans-serif" font-size="13" text-anchor="end" fill="#000000"&gt;&amp;#x03BD; (&amp;#x00D7; 10&amp;#x00B9;&amp;#x2074; Hz)&lt;/text&gt;
+  &lt;text x="18" y="45" font-family="Arial, sans-serif" font-size="13" fill="#000000"&gt;V&amp;#x2080; (V)&lt;/text&gt;
+  &lt;!-- Grid / ticks: origin (65, 225). x-scale: 25 px per 1e14 Hz (6.0 -&gt; 215, 10.0 -&gt; 315, 5.0 -&gt; 190). y-scale: 70 px per 1 V (0.414 -&gt; 225 - 29 = 196, 2.070 -&gt; 225 - 145 = 80) --&gt;
+  &lt;!-- Line from x=190 (5.0), y=225 to x=350 (11.4), y=34 --&gt;
+  &lt;line x1="190" y1="225" x2="350" y2="34" stroke="#0055aa" stroke-width="2.5"/&gt;
+  &lt;!-- Dashed projections --&gt;
+  &lt;line x1="215" y1="196" x2="215" y2="225" stroke="#888888" stroke-width="1.2" stroke-dasharray="4,3"/&gt;
+  &lt;line x1="65" y1="196" x2="215" y2="196" stroke="#888888" stroke-width="1.2" stroke-dasharray="4,3"/&gt;
+  &lt;line x1="315" y1="76" x2="315" y2="225" stroke="#888888" stroke-width="1.2" stroke-dasharray="4,3"/&gt;
+  &lt;line x1="65" y1="76" x2="315" y2="76" stroke="#888888" stroke-width="1.2" stroke-dasharray="4,3"/&gt;
+  &lt;!-- Marked points --&gt;
+  &lt;circle cx="215" cy="196" r="4" fill="#cc0000"/&gt;
+  &lt;circle cx="315" cy="76" r="4" fill="#cc0000"/&gt;
+  &lt;!-- Point labels --&gt;
+  &lt;text x="225" y="192" font-family="Arial, sans-serif" font-size="12" fill="#000000"&gt;(6.0, 0.414)&lt;/text&gt;
+  &lt;text x="322" y="72" font-family="Arial, sans-serif" font-size="12" fill="#000000"&gt;(10.0, 2.070)&lt;/text&gt;
+  &lt;!-- Tick labels --&gt;
+  &lt;text x="215" y="242" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000"&gt;6.0&lt;/text&gt;
+  &lt;text x="315" y="242" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000000"&gt;10.0&lt;/text&gt;
+  &lt;text x="58" y="200" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#000000"&gt;0.414&lt;/text&gt;
+  &lt;text x="58" y="80" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#000000"&gt;2.070&lt;/text&gt;
+  &lt;text x="58" y="230" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#000000"&gt;0&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;Based on this graph, what is the work function of the photosensitive metal?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The plot of stopping potential \(V_0\) versus incident frequency \(\nu\) is a straight line passing through \((\nu_1 = 6.0 \times 10^{14}\text{ Hz},\, V_{01} = 0.414\text{ V})\) and \((\nu_2 = 10.0 \times 10^{14}\text{ Hz},\, V_{02} = 2.070\text{ V})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Photoelectric emission follows Einstein's photoelectric equation, where \(V_0\) varies linearly with \(\nu\) for frequencies above the threshold frequency \(\nu_0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Einstein's photoelectric equation in terms of stopping potential is:
+\[eV_0 = h\nu - \phi_0 \implies V_0 = \left(\frac{h}{e}\right)\nu - \frac{\phi_0}{e}\]
+where \(h\) is Planck's constant, \(e\) is the elementary charge, and \(\phi_0\) is the work function of the metal. The slope of the \(V_0\)–\(\nu\) line is \(\dfrac{h}{e}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the slope of the line from the two given points:
+\[\frac{h}{e} = \frac{V_{02} - V_{01}}{\nu_2 - \nu_1} = \frac{2.070 - 0.414}{(10.0 - 6.0) \times 10^{14}} = \frac{1.656}{4.0 \times 10^{14}} = 4.14 \times 10^{-15}\text{ V}\cdot\text{s}\]
+Substituting the point \((6.0 \times 10^{14}\text{ Hz},\, 0.414\text{ V})\) into the equation:
+\[\frac{\phi_0}{e} = \left(\frac{h}{e}\right)\nu_1 - V_{01} = (4.14 \times 10^{-15})(6.0 \times 10^{14}) - 0.414 = 2.484 - 0.414 = 2.07\text{ V}\]
+Therefore, the work function is:
+\[\phi_0 = 2.07\text{ eV}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking with the second point: \((4.14 \times 10^{-15})(10.0 \times 10^{14}) - 2.070 = 4.140 - 2.070 = 2.070\text{ eV}\), which matches. The work function of the metal is \(2.07\text{ eV}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.66\text{ eV}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.48\text{ eV}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4.14\text{ eV}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2.07\text{ eV}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch017-unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_SECA_Q10 - Photon wavelength from Bohr hydrogen transition</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An electron in a hydrogen atom makes a transition from an excited state \(n_2\) to a lower state \(n_1\), emitting a photon. In the initial state \(n_2\), the de Broglie wavelength of the electron is \(4\) times its de Broglie wavelength in the ground state (\(n = 1\)). In the final state \(n_1\), the orbital angular momentum of the electron is \(2\) times its orbital angular momentum in the ground state. Given that the ionization energy of hydrogen is \(13.6\text{ eV}\) and \(hc = 1242\text{ eV}\cdot\text{nm}\), what is the wavelength of the emitted photon (rounded to the nearest integer)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In the initial state \(n_2\), the de Broglie wavelength satisfies \(\lambda_{n_2} = 4\lambda_1\). In the final state \(n_1\), the angular momentum satisfies \(L_{n_1} = 2L_1\). Ionization energy of hydrogen is \(13.6\text{ eV}\), and \(hc = 1242\text{ eV}\cdot\text{nm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use Bohr's model of the hydrogen atom, in which circular orbits are quantized and energy levels are given by \(E_n = -\dfrac{13.6}{n^2}\text{ eV}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Quantization of angular momentum: \(L_n = \dfrac{nh}{2\pi} \propto n\).&lt;br/&gt;2. de Broglie standing-wave condition: \(2\pi r_n = n\lambda_n\), with \(r_n = r_1 n^2\), giving \(\lambda_n = \dfrac{2\pi r_1 n^2}{n} = (2\pi r_1)n = n\lambda_1\).&lt;br/&gt;3. Energy of emitted photon: \(\Delta E = 13.6\left(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2}\right)\text{ eV}\), and \(\lambda_{\text{photon}} = \dfrac{hc}{\Delta E}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the angular momentum condition:
+\[\frac{L_{n_1}}{L_1} = \frac{n_1}{1} = 2 \implies n_1 = 2\]
+From the de Broglie wavelength condition:
+\[\frac{\lambda_{n_2}}{\lambda_1} = \frac{n_2}{1} = 4 \implies n_2 = 4\]
+The energy of the photon emitted during the transition from \(n_2 = 4\) to \(n_1 = 2\) is:
+\[\Delta E = 13.6\left(\frac{1}{2^2} - \frac{1}{4^2}\right) = 13.6\left(\frac{1}{4} - \frac{1}{16}\right) = 13.6 \times \frac{3}{16} = 2.55\text{ eV}\]
+The wavelength of the emitted photon is:
+\[\lambda_{\text{photon}} = \frac{hc}{\Delta E} = \frac{1242\text{ eV}\cdot\text{nm}}{2.55\text{ eV}} \approx 487.06\text{ nm} \approx 487\text{ nm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The transition \(n = 4 \to n = 2\) is the \(\text{H}_\beta\) line of the Balmer series, which lies in the blue-green visible region near \(487\text{ nm}\). Thus, the wavelength of the emitted photon is \(487\text{ nm}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(657\text{ nm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(434\text{ nm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(487\text{ nm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(122\text{ nm}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch018-unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_SECA_Q11 - Screw gauge, resonance tube, and Zener diode</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following three statements regarding standard physics laboratory experiments and instruments:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In a screw gauge, if the zero mark of the circular scale lies below the reference line of the main scale when the studs are brought into contact, the zero error is positive and must be subtracted from the observed reading to obtain the true reading.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In a resonance tube experiment to determine the speed of sound in air at room temperature using a tuning fork of frequency \(f\), if \(l_1\) and \(l_2\) are the first and second resonating lengths of the air column, the speed of sound is given by \(v = 2f(l_2 - l_1)\), which eliminates the end correction.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; A Zener diode is operated in the forward-biased region when used as a DC voltage regulator.&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Standard laboratory measurements rely on accounting for systematic instrumental errors (zero error in a screw gauge, end correction in a resonance tube) and operating semiconductor devices in their intended characteristic regions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Claim&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Screw gauge zero error:&lt;/em&gt; When the studs touch and the zero of the circular scale lies below the reference line, the circular scale reading is already positive before any object is placed between the studs. Hence the zero error is positive, and subtracting it from the observed reading yields the true thickness or diameter. This claim is correct.&lt;br/&gt;
+2. &lt;em&gt;Resonance tube:&lt;/em&gt; Including the end correction \(e\), the first and second resonance conditions are \(l_1 + e = \dfrac{\lambda}{4}\) and \(l_2 + e = \dfrac{3\lambda}{4}\). Subtracting the two equations eliminates \(e\) and gives \(l_2 - l_1 = \dfrac{\lambda}{2}\), so \(v = f\lambda = 2f(l_2 - l_1)\). This claim is correct.&lt;br/&gt;
+3. &lt;em&gt;Zener diode voltage regulator:&lt;/em&gt; A Zener diode maintains a nearly constant voltage across itself only in the reverse breakdown region. In forward bias, it behaves like an ordinary p-n junction diode and is not used for voltage regulation. This claim is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The claims regarding the screw gauge zero error and the resonance tube end-correction elimination are correct, whereas the claim regarding the Zener diode operating region is incorrect.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements I, II, and III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only statements I and II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only statements II and III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only statements I and III are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch020-unit-20-experimental-skills</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,617 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q01 - Definite integral of absolute trigonometric difference</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral \(I = \int_{0}^{\pi} |\sin x - \cos x|\,dx\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(I = \int_{0}^{\pi} |\sin x - \cos x|\,dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi} |\sin x - \cos x|\,dx\) over the interval \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The modulus function \(|\sin x - \cos x|\) changes its sign where \(\sin x = \cos x\). In the interval \([0, \pi]\), this occurs at \(x = \frac{\pi}{4}\). For \(x \in \left[0, \frac{\pi}{4}\right]\), \(\cos x \ge \sin x\), so \(|\sin x - \cos x| = \cos x - \sin x\). For \(x \in \left[\frac{\pi}{4}, \pi\right]\), \(\sin x \ge \cos x\), so \(|\sin x - \cos x| = \sin x - \cos x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the additivity property of definite integrals, \(\int_{a}^{b} f(x)\,dx = \int_{a}^{c} f(x)\,dx + \int_{c}^{b} f(x)\,dx\), along with the standard antiderivatives \(\int \cos x\,dx = \sin x\) and \(\int \sin x\,dx = -\cos x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Splitting the integral at \(x = \frac{\pi}{4}\):
+\[I = \int_{0}^{\pi/4} (\cos x - \sin x)\,dx + \int_{\pi/4}^{\pi} (\sin x - \cos x)\,dx\]
+Evaluating the first integral:
+\[\left[\sin x + \cos x\right]_{0}^{\pi/4} = \left(\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}}\right) - (0 + 1) = \sqrt{2} - 1\]
+Evaluating the second integral:
+\[\left[-\cos x - \sin x\right]_{\pi/4}^{\pi} = (-(-1) - 0) - \left(-\frac{1}{\sqrt{2}} - \frac{1}{\sqrt{2}}\right) = 1 + \sqrt{2}\]
+Adding both parts:
+\[I = (\sqrt{2} - 1) + (1 + \sqrt{2}) = 2\sqrt{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand \(|\sin x - \cos x|\) is non-negative everywhere, the integral must be positive, which \(2\sqrt{2}\) satisfies. Thus, the value of the integral is \(2\sqrt{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;\([0, \pi]\) ব্যবধিতে \(I = \int_{0}^{\pi} |\sin x - \cos x|\,dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;যে বিন্দুতে \(\sin x = \cos x\), সেখানে \(|\sin x - \cos x|\) পরম মান অপেক্ষকটি চিহ্ন পরিবর্তন করে। \([0, \pi]\) ব্যবধিতে এই বিন্দুটি হলো \(x = \frac{\pi}{4}\)। \(x \in \left[0, \frac{\pi}{4}\right]\)-এর জন্য \(\cos x \ge \sin x\), তাই \(|\sin x - \cos x| = \cos x - \sin x\)। আবার \(x \in \left[\frac{\pi}{4}, \pi\right]\)-এর জন্য \(\sin x \ge \cos x\), তাই \(|\sin x - \cos x| = \sin x - \cos x\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;নির্দিষ্ট সমাকলের যোগের ধর্ম \(\int_{a}^{b} f(x)\,dx = \int_{a}^{c} f(x)\,dx + \int_{c}^{b} f(x)\,dx\) এবং আদর্শ সমাকল \(\int \cos x\,dx = \sin x\) ও \(\int \sin x\,dx = -\cos x\) ব্যবহার করা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;\(x = \frac{\pi}{4}\) বিন্দুতে সমাকলটিকে ভেঙে পাই:
+\[I = \int_{0}^{\pi/4} (\cos x - \sin x)\,dx + \int_{\pi/4}^{\pi} (\sin x - \cos x)\,dx\]
+প্রথম সমাকলটির মান:
+\[\left[\sin x + \cos x\right]_{0}^{\pi/4} = \left(\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}}\right) - (0 + 1) = \sqrt{2} - 1\]
+দ্বিতীয় সমাকলটির মান:
+\[\left[-\cos x - \sin x\right]_{\pi/4}^{\pi} = (1 - 0) - \left(-\frac{1}{\sqrt{2}} - \frac{1}{\sqrt{2}}\right) = 1 + \sqrt{2}\]
+উভয় অংশ যোগ করে পাই:
+\[I = (\sqrt{2} - 1) + (1 + \sqrt{2}) = 2\sqrt{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু সমাকল্যটি সর্বত্র অঋণাত্মক, তাই সমাকলটির মান ধনাত্মক হওয়া উচিত, যা \(2\sqrt{2}\) মেনে চলে। অতএব, নির্ণেয় সমাকলটির মান \(2\sqrt{2}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{2} - 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q02 - Definite integral using King property and substitution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the open interval \(\left(0, \frac{\pi}{2}\right)\), \(\cos x \neq 0\), allowing division of the numerator and denominator by \(\cos^4 x\) during substitution.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the definite integral property \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\), along with \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\), \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\), and \(\int \frac{dt}{1 + t^2} = \tan^{-1} t\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the property \(x \to \frac{\pi}{2} - x\):
+\[I = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right) \cos x \sin x}{\cos^4 x + \sin^4 x}\,dx\]
+Adding this to the original expression for \(I\):
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\]
+Dividing numerator and denominator by \(\cos^4 x\):
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\tan x \sec^2 x}{\tan^4 x + 1}\,dx\]
+Substitute \(t = \tan^2 x\), so \(dt = 2\tan x \sec^2 x\,dx\). When \(x = 0\), \(t = 0\); as \(x \to \frac{\pi}{2}^-\), \(t \to \infty\):
+\[2I = \frac{\pi}{4} \int_{0}^{\infty} \frac{dt}{t^2 + 1} = \frac{\pi}{4} \left[\tan^{-1} t\right]_{0}^{\infty} = \frac{\pi}{4} \cdot \frac{\pi}{2} = \frac{\pi^2}{8}\]
+Therefore,
+\[I = \frac{\pi^2}{16}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is non-negative on \(\left[0, \frac{\pi}{2}\right]\), the result \(\frac{\pi^2}{16} &gt; 0\) is consistent. Thus, the value of the integral is \(\frac{\pi^2}{16}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;\(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;\(\left(0, \frac{\pi}{2}\right)\) মুক্ত ব্যবধিতে \(\cos x \neq 0\), তাই প্রতিস্থাপনের সময় লব ও হরকে \(\cos^4 x\) দিয়ে ভাগ করা যায়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;নির্দিষ্ট সমাকলের ধর্ম \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\), \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\), \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\) এবং \(\int \frac{dt}{1 + t^2} = \tan^{-1} t\) সূত্রগুলি ব্যবহার করা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;\(x \to \frac{\pi}{2} - x\) ধর্মটি প্রয়োগ করে পাই:
+\[I = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right) \cos x \sin x}{\cos^4 x + \sin^4 x}\,dx\]
+মূল সমাকলের সাথে এটি যোগ করে পাই:
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^4 x + \cos^4 x}\,dx\]
+লব ও হরকে \(\cos^4 x\) দিয়ে ভাগ করে পাই:
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\tan x \sec^2 x}{\tan^4 x + 1}\,dx\]
+ধরি \(t = \tan^2 x\), ফলে \(dt = 2\tan x \sec^2 x\,dx\)। যখন \(x = 0\), তখন \(t = 0\); এবং যখন \(x \to \frac{\pi}{2}^-\), তখন \(t \to \infty\):
+\[2I = \frac{\pi}{4} \int_{0}^{\infty} \frac{dt}{t^2 + 1} = \frac{\pi}{4} \left[\tan^{-1} t\right]_{0}^{\infty} = \frac{\pi}{4} \cdot \frac{\pi}{2} = \frac{\pi^2}{8}\]
+অতএব,
+\[I = \frac{\pi^2}{16}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(\left[0, \frac{\pi}{2}\right]\) ব্যবধিতে সমাকল্যটি অঋণাত্মক, তাই \(\frac{\pi^2}{16} &gt; 0\) উত্তরটি সঙ্গতিপূর্ণ। সুতরাং, সমাকলটির মান \(\frac{\pi^2}{16}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^2}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^2}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^2}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi^2}{32}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_Q03 - Definite integral involving logarithmic and rational functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral \(I = \int_{0}^{1} \frac{\ln(1 + x)}{1 + x^2}\,dx\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(I = \int_{0}^{1} \frac{\ln(1 + x)}{1 + x^2}\,dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{0}^{1} \frac{\ln(1 + x)}{1 + x^2}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x \in [0, 1]\), \(1 + x &gt; 0\) and \(1 + x^2 &gt; 0\), so the integrand is continuous and non-negative on \([0, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use trigonometric substitution \(x = \tan\theta\), the definite integral property \(\int_{0}^{a} f(\theta)\,d\theta = \int_{0}^{a} f(a - \theta)\,d\theta\), the identity \(\tan\left(\frac{\pi}{4} - \theta\right) = \frac{1 - \tan\theta}{1 + \tan\theta}\), and the logarithmic property \(\ln\left(\frac{A}{B}\right) = \ln A - \ln B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(x = \tan\theta\), so \(dx = \sec^2\theta\,d\theta\). When \(x = 0\), \(\theta = 0\); when \(x = 1\), \(\theta = \frac{\pi}{4}\):
+\[I = \int_{0}^{\pi/4} \frac{\ln(1 + \tan\theta)}{1 + \tan^2\theta}\sec^2\theta\,d\theta = \int_{0}^{\pi/4} \ln(1 + \tan\theta)\,d\theta\]
+Replacing \(\theta\) with \(\frac{\pi}{4} - \theta\):
+\[I = \int_{0}^{\pi/4} \ln\left(1 + \tan\left(\frac{\pi}{4} - \theta\right)\right)\,d\theta = \int_{0}^{\pi/4} \ln\left(1 + \frac{1 - \tan\theta}{1 + \tan\theta}\right)\,d\theta\]
+Simplifying inside the logarithm:
+\[I = \int_{0}^{\pi/4} \ln\left(\frac{2}{1 + \tan\theta}\right)\,d\theta = \int_{0}^{\pi/4} \ln 2\,d\theta - \int_{0}^{\pi/4} \ln(1 + \tan\theta)\,d\theta\]
+\[I = \frac{\pi}{4}\ln 2 - I\]
+\[2I = \frac{\pi}{4}\ln 2 \implies I = \frac{\pi}{8}\ln 2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand lies between \(0\) and \(\ln 2\) on \([0, 1]\), the value \(\frac{\pi}{8}\ln 2 \approx 0.272\) is reasonable. Thus, the value of the integral is \(\frac{\pi}{8}\ln 2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;প্রদত্ত নির্দিষ্ট সমাকলটি হলো \(I = \int_{0}^{1} \frac{\ln(1 + x)}{1 + x^2}\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;\(x \in [0, 1]\)-এর জন্য \(1 + x &gt; 0\) এবং \(1 + x^2 &gt; 0\), ফলে সমাকল্যটি \([0, 1]\) ব্যবধিতে সন্তত এবং অঋণাত্মক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;ত্রিকোণমিতিক প্রতিস্থাপন \(x = \tan\theta\), নির্দিষ্ট সমাকলের ধর্ম \(\int_{0}^{a} f(\theta)\,d\theta = \int_{0}^{a} f(a - \theta)\,d\theta\), অভেদ \(\tan\left(\frac{\pi}{4} - \theta\right) = \frac{1 - \tan\theta}{1 + \tan\theta}\) এবং লগারিদমের ধর্ম \(\ln\left(\frac{A}{B}\right) = \ln A - \ln B\) ব্যবহার করা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;ধরি \(x = \tan\theta\), ফলে \(dx = \sec^2\theta\,d\theta\)। যখন \(x = 0\), \(\theta = 0\) এবং যখন \(x = 1\), \(\theta = \frac{\pi}{4}\):
+\[I = \int_{0}^{\pi/4} \frac{\ln(1 + \tan\theta)}{1 + \tan^2\theta}\sec^2\theta\,d\theta = \int_{0}^{\pi/4} \ln(1 + \tan\theta)\,d\theta\]
+\(\theta\)-এর স্থানে \(\frac{\pi}{4} - \theta\) বসিয়ে পাই:
+\[I = \int_{0}^{\pi/4} \ln\left(1 + \tan\left(\frac{\pi}{4} - \theta\right)\right)\,d\theta = \int_{0}^{\pi/4} \ln\left(1 + \frac{1 - \tan\theta}{1 + \tan\theta}\right)\,d\theta\]
+লগারিদমের ভেতরের অংশটি সরল করে পাই:
+\[I = \int_{0}^{\pi/4} \ln\left(\frac{2}{1 + \tan\theta}\right)\,d\theta = \int_{0}^{\pi/4} \ln 2\,d\theta - \int_{0}^{\pi/4} \ln(1 + \tan\theta)\,d\theta\]
+\[I = \frac{\pi}{4}\ln 2 - I\]
+\[2I = \frac{\pi}{4}\ln 2 \implies I = \frac{\pi}{8}\ln 2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\([0, 1]\) ব্যবধিতে সমাকল্যটির মান \(0\) এবং \(\ln 2\)-এর মধ্যে থাকায় \(\frac{\pi}{8}\ln 2 \approx 0.272\) মানটি যুক্তিসঙ্গত। অতএব, নির্ণেয় সমাকলটির মান \(\frac{\pi}{8}\ln 2\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{8}\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{4}\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{2}\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{16}\ln 2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_Q04 - Particular solution of first-order linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) satisfying \(y(1) = 0\). Find the value of \(y(\sqrt{3})\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) অবকল সমীকরণটির একটি সমাধান \(y = y(x)\), যা \(y(1) = 0\) শর্তটি সিদ্ধ করে। তবে \(y(\sqrt{3})\)-এর মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) with the initial condition \(y(1) = 0\), and we need to find \(y(\sqrt{3})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\), we can safely divide the entire equation by \(1 + x^2\) without introducing singularities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\). Also, \(\int \frac{dx}{1 + x^2} = \tan^{-1} x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing by \(1 + x^2\):
+\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{1}{(1 + x^2)^2}\]
+The integrating factor is:
+\[\text{IF} = e^{\int \frac{2x}{1 + x^2}\,dx} = e^{\ln(1 + x^2)} = 1 + x^2\]
+Multiplying the standard form by \(\text{IF} = 1 + x^2\) and integrating:
+\[y(1 + x^2) = \int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\]
+Using the initial condition \(y(1) = 0\):
+\[0 \cdot (1 + 1^2) = \tan^{-1}(1) + C \implies C = -\frac{\pi}{4}\]
+Thus, the particular solution is:
+\[y(1 + x^2) = \tan^{-1} x - \frac{\pi}{4}\]
+Substituting \(x = \sqrt{3}\):
+\[y(\sqrt{3})(1 + 3) = \tan^{-1}(\sqrt{3}) - \frac{\pi}{4} = \frac{\pi}{3} - \frac{\pi}{4} = \frac{\pi}{12}\]
+\[4y(\sqrt{3}) = \frac{\pi}{12} \implies y(\sqrt{3}) = \frac{\pi}{48}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the initial condition at \(x = 1\) gives \(y(1) = \frac{\pi/4 - \pi/4}{2} = 0\). Hence, \(y(\sqrt{3}) = \frac{\pi}{48}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;প্রদত্ত প্রথম ক্রমের অবকল সমীকরণটি হলো \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) এবং প্রদত্ত শর্ত \(y(1) = 0\)। আমাদের \(y(\sqrt{3})\)-এর মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;সকল \(x \in \mathbb{R}\)-এর জন্য \(1 + x^2 \ge 1 &gt; 0\), তাই সমীকরণটিকে \(1 + x^2\) দ্বারা ভাগ করা নিরাপদ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\frac{dy}{dx} + P(x)y = Q(x)\) আকারের রৈখিক অবকল সমীকরণের সমাকল গুণক \(\text{IF} = e^{\int P(x)\,dx}\) এবং সাধারণ সমাধান \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\)। এছাড়া, \(\int \frac{dx}{1 + x^2} = \tan^{-1} x\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;সমীকরণটিকে \(1 + x^2\) দ্বারা ভাগ করে পাই:
+\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{1}{(1 + x^2)^2}\]
+সমাকল গুণকটি হলো:
+\[\text{IF} = e^{\int \frac{2x}{1 + x^2}\,dx} = e^{\ln(1 + x^2)} = 1 + x^2\]
+উভয় পক্ষকে \(\text{IF} = 1 + x^2\) দ্বারা গুণ ও সমাকলন করে পাই:
+\[y(1 + x^2) = \int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\]
+\(y(1) = 0\) শর্তটি বসিয়ে পাই:
+\[0 \cdot (1 + 1^2) = \tan^{-1}(1) + C \implies C = -\frac{\pi}{4}\]
+সুতরাং বিশেষ সমাধানটি হলো:
+\[y(1 + x^2) = \tan^{-1} x - \frac{\pi}{4}\]
+এখন \(x = \sqrt{3}\) বসিয়ে পাই:
+\[y(\sqrt{3})(1 + 3) = \tan^{-1}(\sqrt{3}) - \frac{\pi}{4} = \frac{\pi}{3} - \frac{\pi}{4} = \frac{\pi}{12}\]
+\[4y(\sqrt{3}) = \frac{\pi}{12} \implies y(\sqrt{3}) = \frac{\pi}{48}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(x = 1\) বসালে \(y(1) = \frac{\pi/4 - \pi/4}{2} = 0\) পাওয়া যায়। অতএব, নির্ণেয় মান \(y(\sqrt{3}) = \frac{\pi}{48}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{12}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{24}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{36}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{48}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-9-differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q05 - Orthocentre coinciding with a triangle vertex</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a triangle \(ABC\), the orthocentre \(H\) coincides with the vertex \(A\). Which of the following statements is necessarily true about \(\triangle ABC\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;একটি ত্রিভুজ \(ABC\)-এর লম্ববিন্দু \(H\) শীর্ষবিন্দু \(A\)-এর সাথে সমাপতিত হয়। \(\triangle ABC\) সম্পর্কে নিচের কোন বিবৃতিটি অবশ্যই সত্য?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The orthocentre of a triangle is the point of concurrency of its three altitudes, where each altitude is the perpendicular dropped from a vertex to the line containing the opposite side.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;If the orthocentre \(H\) coincides with vertex \(A\), then the altitude from vertex \(B\) to side \(AC\) must pass through \(A\), and the altitude from vertex \(C\) to side \(AB\) must also pass through \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since the altitude from \(B\) to \(AC\) is the segment \(BA\) itself, we have \(BA \perp AC\). Equivalently, \(\angle BAC = 90^\circ\). The triangle does not need to be isosceles or equilateral, and its circumcentre lies at the midpoint of the hypotenuse \(BC\), not at \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(\triangle ABC\) is necessarily right-angled at \(A\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মূল ধারণা&lt;/strong&gt;&lt;br/&gt;একটি ত্রিভুজের লম্ববিন্দু হলো ত্রিভুজটির তিনটি উচ্চতার (altitudes) ছেদবিন্দু, যেখানে প্রতিটি উচ্চতা হলো কোনো শীর্ষবিন্দু থেকে তার বিপরীত বাহুর ওপর অঙ্কিত লম্ব।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;যদি লম্ববিন্দু \(H\) শীর্ষবিন্দু \(A\)-এর সাথে সমাপতিত হয়, তবে \(B\) শীর্ষবিন্দু থেকে \(AC\) বাহুর ওপর অঙ্কিত লম্বটি \(A\) বিন্দু দিয়ে যাবে এবং \(C\) শীর্ষবিন্দু থেকে \(AB\) বাহুর ওপর অঙ্কিত লম্বটিও \(A\) বিন্দু দিয়ে যাবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;যেহেতু \(B\) থেকে \(AC\)-এর ওপর লম্বটি \(BA\) রেখাংশ নিজেই, তাই \(BA \perp AC\) অর্থাৎ \(\angle BAC = 90^\circ\)। ত্রিভুজটি সমদ্বিবাহু বা সমবাহু হওয়ার কোনো প্রয়োজন নেই এবং এর পরিকেন্দ্র অতিভুজ \(BC\)-এর মধ্যবিন্দুতে অবস্থিত হয়, \(A\) বিন্দুতে নয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;অতএব, \(\triangle ABC\) অবশ্যই \(A\) বিন্দুতে সমকোণী।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\triangle ABC\) is an equilateral triangle.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\triangle ABC\) is right-angled at \(A\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\triangle ABC\) is isosceles with \(AB = AC\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The circumcentre of \(\triangle ABC\) also coincides with \(A\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q06 - Eccentricity of an ellipse given foci and point</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &gt; b &gt; 0\)) has its foci at \((\pm 4, 0)\) and passes through the point \(\left(3, \frac{12}{5}\right)\). Find the eccentricity of the ellipse.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &gt; b &gt; 0\)) উপবৃত্তটির নাভিদ্বয় \((\pm 4, 0)\) বিন্দুতে অবস্থিত এবং এটি \(\left(3, \frac{12}{5}\right)\) বিন্দুগামী। উপবৃত্তটির উৎকেন্দ্রতা নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse has standard equation \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b &gt; 0\), foci at \((\pm 4, 0)\), and passes through \(\left(3, \frac{12}{5}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a &gt; b\), the major axis lies along the \(x\)-axis, and the eccentricity \(e\) satisfies \(0 &lt; e &lt; 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a horizontal ellipse, the foci are \((\pm ae, 0)\) and \(b^2 = a^2(1 - e^2) = a^2 - (ae)^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the coordinates of the foci, \(ae = 4\), so \(b^2 = a^2 - 16\).
+Substituting the point \(\left(3, \frac{12}{5}\right)\) into the ellipse equation:
+\[\frac{9}{a^2} + \frac{144/25}{a^2 - 16} = 1\]
+Multiplying through by \(25a^2(a^2 - 16)\):
+\[225(a^2 - 16) + 144a^2 = 25a^2(a^2 - 16)\]
+\[25a^4 - 400a^2 - 369a^2 + 3600 = 0\]
+\[25a^4 - 769a^2 + 3600 = 0\]
+Factoring the quadratic in \(a^2\):
+\[(a^2 - 25)(25a^2 - 144) = 0\]
+This gives \(a^2 = 25\) or \(a^2 = \frac{144}{25}\). Since \(b^2 = a^2 - 16 &gt; 0\), we must have \(a^2 &gt; 16\), so \(a^2 = 25\) and \(a = 5\).
+Therefore, the eccentricity is:
+\[e = \frac{ae}{a} = \frac{4}{5}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(a = 5\) and \(b = 3\), \(\frac{9}{25} + \frac{144/25}{9} = \frac{9}{25} + \frac{16}{25} = 1\), and \(e = \frac{4}{5} \in (0, 1)\). Thus, the eccentricity is \(\frac{4}{5}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;উপবৃত্তটির আদর্শ সমীকরণ \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &gt; b &gt; 0\)), নাভিদ্বয় \((\pm 4, 0)\) এবং এটি \(\left(3, \frac{12}{5}\right)\) বিন্দু দিয়ে যায়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;যেহেতু \(a &gt; b\), তাই পরাক্ষটি \(x\)-অক্ষ বরাবর অবস্থিত এবং উৎকেন্দ্রতা \(e\) অবশ্যই \(0 &lt; e &lt; 1\) শর্তটি মেনে চলে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;অনুভূমিক উপবৃত্তের নাভিদ্বয় \((\pm ae, 0)\) এবং \(b^2 = a^2(1 - e^2) = a^2 - (ae)^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;নাভির স্থানাঙ্ক থেকে পাই \(ae = 4\), অর্থাৎ \(b^2 = a^2 - 16\)।
+উপবৃত্তের সমীকরণে \(\left(3, \frac{12}{5}\right)\) বিন্দুটি বসিয়ে পাই:
+\[\frac{9}{a^2} + \frac{144/25}{a^2 - 16} = 1\]
+উভয় পক্ষকে \(25a^2(a^2 - 16)\) দ্বারা গুণ করে পাই:
+\[225(a^2 - 16) + 144a^2 = 25a^2(a^2 - 16)\]
+\[25a^4 - 769a^2 + 3600 = 0\]
+উৎপাদকে বিশ্লেষণ করে পাই:
+\[(a^2 - 25)(25a^2 - 144) = 0\]
+এখান থেকে \(a^2 = 25\) অথবা \(a^2 = \frac{144}{25}\)। যেহেতু \(b^2 = a^2 - 16 &gt; 0\), তাই \(a^2 &gt; 16\) হতে হবে, অর্থাৎ \(a^2 = 25\) বা \(a = 5\)।
+সুতরাং উৎকেন্দ্রতা:
+\[e = \frac{ae}{a} = \frac{4}{5}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(a = 5\) ও \(b = 3\) হলে \(\frac{9}{25} + \frac{16}{25} = 1\) সিদ্ধ হয় এবং \(e = \frac{4}{5} \in (0, 1)\)। অতএব, নির্ণেয় উৎকেন্দ্রতা \(\frac{4}{5}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{4}{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{3}{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{2}{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{4}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_Q07 - Distance between orthocentre and circumcentre of a triangle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The sides of a triangle \(ABC\) are formed by the lines \(y = 0\), \(2x - y = 0\), and \(x + y = 6\). Find the square of the distance between the orthocentre and the circumcentre of \(\triangle ABC\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;একটি ত্রিভুজ \(ABC\)-এর বাহু তিনটি \(y = 0\), \(2x - y = 0\) এবং \(x + y = 6\) সরলরেখা দ্বারা গঠিত। \(\triangle ABC\)-এর লম্ববিন্দু ও পরিকেন্দ্রের মধ্যবর্তী দূরত্বের বর্গ নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The three lines forming the sides of \(\triangle ABC\) are \(y = 0\), \(2x - y = 0\), and \(x + y = 6\). We must find \(OH^2\), where \(O\) is the circumcentre and \(H\) is the orthocentre.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use standard Cartesian coordinates in the plane. The three lines are non-parallel and non-concurrent, forming a non-degenerate triangle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Circumcentre \(O(h, k)\) satisfies \(OA^2 = OB^2 = OC^2\).&lt;br/&gt;2. Orthocentre \(H\) is the intersection of the altitudes.&lt;br/&gt;3. Distance formula: \(d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Finding the vertices by solving the lines pairwise:
+- Intersection of \(y = 0\) and \(2x - y = 0\) gives \(A(0, 0)\).
+- Intersection of \(y = 0\) and \(x + y = 6\) gives \(B(6, 0)\).
+- Intersection of \(2x - y = 0\) and \(x + y = 6\) gives \(3x = 6 \implies x = 2, y = 4\), so \(C(2, 4)\).
+Finding the circumcentre \(O(h, k)\):
+From \(OA^2 = OB^2\):
+\[h^2 + k^2 = (h - 6)^2 + k^2 \implies 12h = 36 \implies h = 3\]
+From \(OA^2 = OC^2\):
+\[h^2 + k^2 = (h - 2)^2 + (k - 4)^2 \implies 4h + 8k = 20 \implies h + 2k = 5\]
+Substituting \(h = 3\) gives \(3 + 2k = 5 \implies k = 1\), so \(O = (3, 1)\).
+Finding the orthocentre \(H(x_H, y_H)\):
+The altitude from \(C(2, 4)\) to \(AB\) (\(y = 0\)) is the vertical line \(x = 2\), so \(x_H = 2\).
+The slope of \(AC\) is \(\frac{4 - 0}{2 - 0} = 2\), so the altitude from \(B(6, 0)\) to \(AC\) has slope \(-\frac{1}{2}\):
+\[y - 0 = -\frac{1}{2}(x - 6)\]
+Setting \(x = 2\) gives \(y_H = -\frac{1}{2}(2 - 6) = 2\), so \(H = (2, 2)\).
+Computing the square of the distance \(OH\):
+\[OH^2 = (3 - 2)^2 + (1 - 2)^2 = 1 + 1 = 2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can verify using the Euler line property \(G = \frac{H + 2O}{3}\): \(\left(\frac{2 + 6}{3}, \frac{2 + 2}{3}\right) = \left(\frac{8}{3}, \frac{4}{3}\right)\), which matches the centroid of \(A(0,0), B(6,0), C(2,4)\). Thus, the square of the distance is \(2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;\(\triangle ABC\)-এর বাহু তিনটি হলো \(y = 0\), \(2x - y = 0\) এবং \(x + y = 6\)। পরিকেন্দ্র \(O\) ও লম্ববিন্দু \(H\)-এর মধ্যবর্তী দূরত্বের বর্গ \(OH^2\) নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;সমতলে প্রচলিত কার্তেসীয় স্থানাঙ্ক ব্যবস্থা ব্যবহার করা হয়েছে। রেখা তিনটি সমান্তরাল বা সমবিন্দু নয়, তাই তারা একটি ত্রিভুজ গঠন করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. পরিকেন্দ্র \(O(h, k)\)-এর জন্য \(OA^2 = OB^2 = OC^2\)।&lt;br/&gt;২. লম্ববিন্দু \(H\) হলো উচ্চতাগুলির ছেদবিন্দু।&lt;br/&gt;৩. দূরত্বের সূত্র: \(d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;রেখাগুলি জোড়ায় জোড়ায় সমাধান করে শীর্ষবিন্দুগুলি নির্ণয় করি:
+- \(y = 0\) এবং \(2x - y = 0\)-এর ছেদবিন্দু \(A(0, 0)\)।
+- \(y = 0\) এবং \(x + y = 6\)-এর ছেদবিন্দু \(B(6, 0)\)।
+- \(2x - y = 0\) এবং \(x + y = 6\)-এর ছেদবিন্দু \(C(2, 4)\)।
+পরিকেন্দ্র \(O(h, k)\) নির্ণয়:
+\(OA^2 = OB^2\) থেকে পাই:
+\[h^2 + k^2 = (h - 6)^2 + k^2 \implies 12h = 36 \implies h = 3\]
+\(OA^2 = OC^2\) থেকে পাই:
+\[h^2 + k^2 = (h - 2)^2 + (k - 4)^2 \implies 4h + 8k = 20 \implies h + 2k = 5\]
+\(h = 3\) বসিয়ে পাই \(k = 1\), অর্থাৎ \(O = (3, 1)\)।
+লম্ববিন্দু \(H(x_H, y_H)\) নির্ণয়:
+\(C(2, 4)\) থেকে \(AB\) (\(y = 0\))-এর ওপর লম্ব হলো \(x = 2\), তাই \(x_H = 2\)।
+\(AC\)-এর নতি \(\frac{4 - 0}{2 - 0} = 2\), ফলে \(B(6, 0)\) থেকে \(AC\)-এর ওপর লম্বের নতি \(-\frac{1}{2}\) এবং সমীকরণ:
+\[y = -\frac{1}{2}(x - 6)\]
+\(x = 2\) বসিয়ে পাই \(y_H = 2\), অর্থাৎ \(H = (2, 2)\)।
+দূরত্বের বর্গ \(OH^2\):
+\[OH^2 = (3 - 2)^2 + (1 - 2)^2 = 1 + 1 = 2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;অয়লার রেখার ধর্ম \(G = \frac{H + 2O}{3}\) অনুযায়ী \(\left(\frac{2 + 6}{3}, \frac{2 + 2}{3}\right) = \left(\frac{8}{3}, \frac{4}{3}\right)\), যা ত্রিভুজটির ভরকেন্দ্রের সাথে মিলে যায়। অতএব, নির্ণেয় দূরত্বের বর্গ \(2\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_Q08 - Square of shortest distance between two skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the square of the shortest distance between the two skew lines \(\frac{x - 1}{2} = \frac{y - 2}{3} = \frac{z - 3}{4}\) and \(\frac{x - 1}{3} = \frac{y - 4}{4} = \frac{z - 1}{5}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\frac{x - 1}{2} = \frac{y - 2}{3} = \frac{z - 3}{4}\) এবং \(\frac{x - 1}{3} = \frac{y - 4}{4} = \frac{z - 1}{5}\) বিষম রেখা দুটির মধ্যে ন্যূনতম দূরত্বের বর্গ নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(\vec{a}_1 = \hat{i} + 2\hat{j} + 3\hat{k}\) with direction vector \(\vec{b}_1 = 2\hat{i} + 3\hat{j} + 4\hat{k}\).
+Line \(L_2\) passes through \(\vec{a}_2 = \hat{i} + 4\hat{j} + \hat{k}\) with direction vector \(\vec{b}_2 = 3\hat{i} + 4\hat{j} + 5\hat{k}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use a standard right-handed 3D Cartesian coordinate system. Since \(\vec{b}_1\) and \(\vec{b}_2\) are not proportional, the lines are not parallel.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_1 + \lambda\vec{b}_1\) and \(\vec{r} = \vec{a}_2 + \mu\vec{b}_2\) is given by:
+\[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{a}_2 - \vec{a}_1\):
+\[\vec{a}_2 - \vec{a}_1 = (1 - 1)\hat{i} + (4 - 2)\hat{j} + (1 - 3)\hat{k} = 2\hat{j} - 2\hat{k}\]
+Next, compute \(\vec{b}_1 \times \vec{b}_2\):
+\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 3 &amp; 4 \\ 3 &amp; 4 &amp; 5 \end{vmatrix} = (15 - 16)\hat{i} - (10 - 12)\hat{j} + (8 - 9)\hat{k} = -\hat{i} + 2\hat{j} - \hat{k}\]
+Its magnitude is:
+\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-1)^2 + 2^2 + (-1)^2} = \sqrt{6}\]
+The scalar triple product is:
+\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = 0(-1) + 2(2) + (-2)(-1) = 4 + 2 = 6\]
+Thus, the shortest distance is:
+\[d = \frac{|6|}{\sqrt{6}} = \sqrt{6}\]
+Squaring both sides gives \(d^2 = 6\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the scalar triple product is non-zero, the lines are indeed skew, and \(d^2 = 6 &gt; 0\). Thus, the square of the shortest distance is \(6\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;প্রথম রেখা \(L_1\) বিন্দু \(\vec{a}_1 = \hat{i} + 2\hat{j} + 3\hat{k}\) দিয়ে যায় এবং এর দিক ভেক্টর \(\vec{b}_1 = 2\hat{i} + 3\hat{j} + 4\hat{k}\)।
+দ্বিতীয় রেখা \(L_2\) বিন্দু \(\vec{a}_2 = \hat{i} + 4\hat{j} + \hat{k}\) দিয়ে যায় এবং এর দিক ভেক্টর \(\vec{b}_2 = 3\hat{i} + 4\hat{j} + 5\hat{k}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;প্রচলিত ডান-হাতি ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থা ব্যবহার করা হয়েছে। যেহেতু \(\vec{b}_1\) ও \(\vec{b}_2\) সমানুপাতিক নয়, তাই রেখা দুটি সমান্তরাল নয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\vec{r} = \vec{a}_1 + \lambda\vec{b}_1\) এবং \(\vec{r} = \vec{a}_2 + \mu\vec{b}_2\) বিষম রেখা দুটির মধ্যে ন্যূনতম দূরত্ব \(d\)-এর সূত্র:
+\[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;প্রথমে \(\vec{a}_2 - \vec{a}_1\) নির্ণয় করি:
+\[\vec{a}_2 - \vec{a}_1 = (1 - 1)\hat{i} + (4 - 2)\hat{j} + (1 - 3)\hat{k} = 2\hat{j} - 2\hat{k}\]
+এরপর \(\vec{b}_1 \times \vec{b}_2\) নির্ণয় করি:
+\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 3 &amp; 4 \\ 3 &amp; 4 &amp; 5 \end{vmatrix} = (15 - 16)\hat{i} - (10 - 12)\hat{j} + (8 - 9)\hat{k} = -\hat{i} + 2\hat{j} - \hat{k}\]
+এর মান:
+\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-1)^2 + 2^2 + (-1)^2} = \sqrt{6}\]
+স্কেলার ত্রিগুণফল:
+\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = 0(-1) + 2(2) + (-2)(-1) = 4 + 2 = 6\]
+সুতরাং ন্যূনতম দূরত্ব:
+\[d = \frac{|6|}{\sqrt{6}} = \sqrt{6}\]
+উভয় দিকে বর্গ করে পাই \(d^2 = 6\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;স্কেলার ত্রিগুণফল অশূন্য হওয়ায় রেখা দুটি প্রকৃতই বিষম রেখা এবং \(d^2 = 6 &gt; 0\)। অতএব, নির্ণেয় ন্যূনতম দূরত্বের বর্গ \(6\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-11-three-dimensional-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_Q09 - Vector cross and dot product magnitude evaluation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(\vec{a} \cdot \vec{b} = 4\). Find the value of \(|\vec{a} \times \vec{b}|^2 + |\vec{a} - 2\vec{b}|^2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(\vec{a}\) এবং \(\vec{b}\) দুটি ভেক্টর যেখানে \(|\vec{a}| = 2\), \(|\vec{b}| = 3\) এবং \(\vec{a} \cdot \vec{b} = 4\)। তবে \(|\vec{a} \times \vec{b}|^2 + |\vec{a} - 2\vec{b}|^2\)-এর মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(\vec{a} \cdot \vec{b} = 4\). We need to evaluate \(|\vec{a} \times \vec{b}|^2 + |\vec{a} - 2\vec{b}|^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Notice that \(|\vec{a} \cdot \vec{b}| = 4 \le |\vec{a}||\vec{b}| = 6\), so the vectors satisfy the Cauchy–Schwarz inequality and exist in 3D space.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;br/&gt;2. Expansion of squared norm: \(|\vec{a} - 2\vec{b}|^2 = (\vec{a} - 2\vec{b}) \cdot (\vec{a} - 2\vec{b}) = |\vec{a}|^2 + 4|\vec{b}|^2 - 4(\vec{a} \cdot \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using Lagrange's identity:
+\[|\vec{a} \times \vec{b}|^2 = (2)^2(3)^2 - (4)^2 = 4 \times 9 - 16 = 36 - 16 = 20\]
+Expanding \(|\vec{a} - 2\vec{b}|^2\):
+\[|\vec{a} - 2\vec{b}|^2 = (2)^2 + 4(3)^2 - 4(4) = 4 + 36 - 16 = 24\]
+Adding the two values:
+\[|\vec{a} \times \vec{b}|^2 + |\vec{a} - 2\vec{b}|^2 = 20 + 24 = 44\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both terms are non-negative squares of vector magnitudes, and their sum is \(44\). Thus, the required value is \(44\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;প্রদত্ত তথ্য হলো \(|\vec{a}| = 2\), \(|\vec{b}| = 3\) এবং \(\vec{a} \cdot \vec{b} = 4\)। আমাদের \(|\vec{a} \times \vec{b}|^2 + |\vec{a} - 2\vec{b}|^2\)-এর মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;লক্ষ্য করি \(|\vec{a} \cdot \vec{b}| = 4 \le |\vec{a}||\vec{b}| = 6\), অর্থাৎ ভেক্টর দুটি কশি-শোয়ার্জ অসমতা মেনে চলে এবং ত্রিমাত্রিক দেশে অবস্থিত।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. ল্যাগ্রাঞ্জের অভেদ: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\)।&lt;br/&gt;২. ভেক্টরের মানের বর্গের বিস্তার: \(|\vec{a} - 2\vec{b}|^2 = |\vec{a}|^2 + 4|\vec{b}|^2 - 4(\vec{a} \cdot \vec{b})\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;ল্যাগ্রাঞ্জের অভেদ ব্যবহার করে পাই:
+\[|\vec{a} \times \vec{b}|^2 = (2)^2(3)^2 - (4)^2 = 4 \times 9 - 16 = 36 - 16 = 20\]
+\(|\vec{a} - 2\vec{b}|^2\)-এর মান নির্ণয় করে পাই:
+\[|\vec{a} - 2\vec{b}|^2 = (2)^2 + 4(3)^2 - 4(4) = 4 + 36 - 16 = 24\]
+মান দুটি যোগ করে পাই:
+\[|\vec{a} \times \vec{b}|^2 + |\vec{a} - 2\vec{b}|^2 = 20 + 24 = 44\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;উভয় পদই ভেক্টরের মানের বর্গ হওয়ায় অঋণাত্মক এবং এদের যোগফল \(44\)। অতএব, নির্ণেয় মান \(44\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(36\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(40\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(44\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(52\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q10 - Finding missing observations from mean and variance</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of \(5\) observations are \(4\) and \(5.2\) respectively. If three of these observations are \(1\), \(2\), and \(6\), find the absolute difference between the remaining two observations.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(5\)-টি পর্যবেক্ষণের গড় ও ভেদমান যথাক্রমে \(4\) এবং \(5.2\)। যদি এদের মধ্যে তিনটি পর্যবেক্ষণ \(1\), \(2\) এবং \(6\) হয়, তবে বাকি দুটি পর্যবেক্ষণের মধ্যে পরম পার্থক্য নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of observations \(n = 5\), mean \(\bar{x} = 4\), variance \(\sigma^2 = 5.2\). Three observations are \(1, 2, 6\). Let the remaining two observations be \(x\) and \(y\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The variance is defined as the population variance of the \(5\) observations, \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - \bar{x}^2\). We need \(|x - y|\), which is non-negative.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\).&lt;br/&gt;2. \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - \bar{x}^2\).&lt;br/&gt;3. Algebraic identity: \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the mean:
+\[\frac{1 + 2 + 6 + x + y}{5} = 4 \implies 9 + x + y = 20 \implies x + y = 11\]
+From the variance:
+\[\frac{1^2 + 2^2 + 6^2 + x^2 + y^2}{5} - 4^2 = 5.2\]
+\[\frac{41 + x^2 + y^2}{5} = 21.2 \implies 41 + x^2 + y^2 = 106 \implies x^2 + y^2 = 65\]
+Using the algebraic identity:
+\[(x - y)^2 = 2(x^2 + y^2) - (x + y)^2 = 2(65) - (11)^2 = 130 - 121 = 9\]
+Taking the positive square root:
+\[|x - y| = 3\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 11\) and \(|x - y| = 3\) gives the observations \(4\) and \(7\). Their mean is \(\frac{1+2+6+4+7}{5} = 4\) and variance is \(\frac{1+4+36+16+49}{5} - 16 = \frac{106}{5} - 16 = 5.2\). Thus, the absolute difference is \(3\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;পর্যবেক্ষণের সংখ্যা \(n = 5\), গড় \(\bar{x} = 4\), ভেদমান \(\sigma^2 = 5.2\)। তিনটি পর্যবেক্ষণ হলো \(1, 2, 6\)। ধরি বাকি দুটি পর্যবেক্ষণ \(x\) ও \(y\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;ভেদমানের সূত্র \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - \bar{x}^2\) ব্যবহার করা হয়েছে এবং নির্ণেয় মান \(|x - y|\) সর্বদা অঋণাত্মক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. \(\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i\)।&lt;br/&gt;২. \(\sigma^2 = \frac{1}{n}\sum_{i=1}^{n} x_i^2 - \bar{x}^2\)।&lt;br/&gt;৩. বীজগাণিতিক অভেদ: \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;গড়ের সূত্র থেকে পাই:
+\[\frac{1 + 2 + 6 + x + y}{5} = 4 \implies 9 + x + y = 20 \implies x + y = 11\]
+ভেদমানের সূত্র থেকে পাই:
+\[\frac{1^2 + 2^2 + 6^2 + x^2 + y^2}{5} - 4^2 = 5.2\]
+\[\frac{41 + x^2 + y^2}{5} = 21.2 \implies 41 + x^2 + y^2 = 106 \implies x^2 + y^2 = 65\]
+বীজগাণিতিক অভেদ ব্যবহার করে পাই:
+\[(x - y)^2 = 2(x^2 + y^2) - (x + y)^2 = 2(65) - (11)^2 = 130 - 121 = 9\]
+ধনাত্মক বর্গমূল নিয়ে পাই:
+\[|x - y| = 3\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(x + y = 11\) এবং \(|x - y| = 3\) সমাধান করলে পর্যবেক্ষণ দুটি হয় \(4\) ও \(7\), যাদের গড় \(4\) এবং ভেদমান \(5.2\)। অতএব, নির্ণেয় পরম পার্থক্য \(3\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_Q11 - Conditional probability using Bayes theorem with two bags</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Bag I contains \(3\) red and \(4\) black balls, while Bag II contains \(5\) red and \(6\) black balls. One ball is drawn at random from one of the bags and it is found to be red. Find the probability that it was drawn from Bag II.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;প্রথম থলিতে \(3\)-টি লাল ও \(4\)-টি কালো বল এবং দ্বিতীয় থলিতে \(5\)-টি লাল ও \(6\)-টি কালো বল আছে। যেকোনো একটি থলি থেকে যথেচ্ছভাবে একটি বল তোলা হলো এবং দেখা গেল সেটি লাল। বলটি দ্বিতীয় থলি থেকে তোলা হয়েছিল তার সম্ভাবনা নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Bag I has \(3\) red and \(4\) black balls (total \(7\)). Bag II has \(5\) red and \(6\) black balls (total \(11\)). A bag is chosen at random, and a drawn ball is observed to be red.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(E_1\) be the event of choosing Bag I, \(E_2\) be the event of choosing Bag II, and \(R\) be the event of drawing a red ball. Choosing a bag at random means \(P(E_1) = P(E_2) = \frac{1}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' theorem:
+\[P(E_2 \mid R) = \frac{P(E_2)\,P(R \mid E_2)}{P(E_1)\,P(R \mid E_1) + P(E_2)\,P(R \mid E_2)}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The conditional probabilities of drawing a red ball are:
+\[P(R \mid E_1) = \frac{3}{7}, \quad P(R \mid E_2) = \frac{5}{11}\]
+Substituting into Bayes' theorem:
+\[P(E_2 \mid R) = \frac{\frac{1}{2} \cdot \frac{5}{11}}{\frac{1}{2} \cdot \frac{3}{7} + \frac{1}{2} \cdot \frac{5}{11}} = \frac{\frac{5}{11}}{\frac{3}{7} + \frac{5}{11}}\]
+Simplifying the denominator:
+\[\frac{3}{7} + \frac{5}{11} = \frac{33 + 35}{77} = \frac{68}{77}\]
+Therefore:
+\[P(E_2 \mid R) = \frac{5}{11} \times \frac{77}{68} = \frac{35}{68}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\frac{5}{11} \approx 0.455 &gt; \frac{3}{7} \approx 0.429\), Bag II has a slightly higher proportion of red balls, so \(P(E_2 \mid R) = \frac{35}{68} &gt; \frac{1}{2}\) is consistent. Thus, the required probability is \(\frac{35}{68}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;প্রথম থলিতে \(3\)-টি লাল ও \(4\)-টি কালো (মোট \(7\)-টি) বল এবং দ্বিতীয় থলিতে \(5\)-টি লাল ও \(6\)-টি কালো (মোট \(11\)-টি) বল আছে। যথেচ্ছভাবে একটি থলি নির্বাচন করে তা থেকে তোলা বলটি লাল পাওয়া গেছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান এবং চিহ্নের নিয়ম&lt;/strong&gt;&lt;br/&gt;ধরি \(E_1\) হলো প্রথম থলি নির্বাচনের ঘটনা, \(E_2\) হলো দ্বিতীয় থলি নির্বাচনের ঘটনা এবং \(R\) হলো লাল বল তোলার ঘটনা। যথেচ্ছ নির্বাচনের অর্থ \(P(E_1) = P(E_2) = \frac{1}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;বেইজের উপপাদ্য অনুযায়ী:
+\[P(E_2 \mid R) = \frac{P(E_2)\,P(R \mid E_2)}{P(E_1)\,P(R \mid E_1) + P(E_2)\,P(R \mid E_2)}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে গণনা&lt;/strong&gt;&lt;br/&gt;লাল বল তোলার শর্তসাপেক্ষ সম্ভাবনাগুলি হলো:
+\[P(R \mid E_1) = \frac{3}{7}, \quad P(R \mid E_2) = \frac{5}{11}\]
+বেইজের উপপাদ্যে মান বসিয়ে পাই:
+\[P(E_2 \mid R) = \frac{\frac{1}{2} \cdot \frac{5}{11}}{\frac{1}{2} \cdot \frac{3}{7} + \frac{1}{2} \cdot \frac{5}{11}} = \frac{\frac{5}{11}}{\frac{3}{7} + \frac{5}{11}}\]
+হরটি সরল করে পাই:
+\[\frac{3}{7} + \frac{5}{11} = \frac{33 + 35}{77} = \frac{68}{77}\]
+সুতরাং:
+\[P(E_2 \mid R) = \frac{5}{11} \times \frac{77}{68} = \frac{35}{68}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(\frac{5}{11} &gt; \frac{3}{7}\), তাই দ্বিতীয় থলিতে লাল বলের অনুপাত সামান্য বেশি এবং \(P(E_2 \mid R) = \frac{35}{68} &gt; \frac{1}{2}\) যুক্তিসঙ্গত। অতএব, নির্ণেয় সম্ভাবনা \(\frac{35}{68}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{33}{68}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{35}{68}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5}{11}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{3}{7}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_Q12 - Principal value behaviour of inverse sine of sine</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f(x) = \sin^{-1}(\sin x)\) defined for all \(x \in \mathbb{R}\). Which of the following statements accurately describes the behaviour of \(f(x)\) on the open interval \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;সকল \(x \in \mathbb{R}\)-এর জন্য সংজ্ঞায়িত \(f(x) = \sin^{-1}(\sin x)\) অপেক্ষকটি বিবেচনা করো। \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) মুক্ত ব্যবধিতে \(f(x)\)-এর আচরণ নিচের কোন বিবৃতিটি সঠিকভাবে বর্ণনা করে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The principal value range of \(\sin^{-1} u\) is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Therefore, \(\sin^{-1}(\sin x) = y\) if and only if \(\sin y = \sin x\) and \(y \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For \(x \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), we have \(-\frac{3\pi}{2} &lt; -x &lt; -\frac{\pi}{2}\), so adding \(\pi\) gives \(-\frac{\pi}{2} &lt; \pi - x &lt; \frac{\pi}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since \(\sin(\pi - x) = \sin x\) and \(\pi - x\) lies strictly inside the principal value branch \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), we obtain \(f(x) = \pi - x\) on \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\). Because the slope of \(\pi - x\) is \(-1 &lt; 0\), the function is strictly decreasing on this interval.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Hence, on the interval \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), \(f(x)\) is strictly decreasing and equals \(\pi - x\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মূল ধারণা&lt;/strong&gt;&lt;br/&gt;\(\sin^{-1} u\) অপেক্ষকটির মুখ্য মানের পাল্লা হলো \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)। সুতরাং, \(\sin^{-1}(\sin x) = y\) হবে যদি ও কেবল যদি \(\sin y = \sin x\) এবং \(y \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;যখন \(x \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), তখন \(-\frac{3\pi}{2} &lt; -x &lt; -\frac{\pi}{2}\), ফলে \(\pi\) যোগ করে পাই \(-\frac{\pi}{2} &lt; \pi - x &lt; \frac{\pi}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;যেহেতু \(\sin(\pi - x) = \sin x\) এবং \(\pi - x\) মানটি মুখ্য শাখা \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)-এর মধ্যে অবস্থিত, তাই \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) ব্যবধিতে \(f(x) = \pi - x\)। যেহেতু \(\pi - x\)-এর নতি \(-1 &lt; 0\), তাই এই ব্যবধিতে অপেক্ষকটি যথার্থ ক্ষয়িষ্ণু (strictly decreasing)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;অতএব, \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) ব্যবধিতে \(f(x)\) যথার্থ ক্ষয়িষ্ণু এবং এর মান \(\pi - x\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is strictly decreasing and equals \(\pi - x\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is strictly increasing and equals \(x - \pi\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is strictly increasing and equals \(x\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f(x)\) is constant and equals \(\frac{\pi}{2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-14-trigonometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,300 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q01 - Definite integral of rational trigonometric function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{\sin^{2} x}{\sin x + \cos x}\,dx\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{\sin^{2} x}{\sin x + \cos x}\,dx\) over the interval \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left[0, \frac{\pi}{2}\right]\), both \(\sin x \ge 0\) and \(\cos x \ge 0\), and they are never simultaneously zero, so \(\sin x + \cos x &gt; 0\) everywhere on \(\left[0, \frac{\pi}{2}\right]\). Hence, the integrand is continuous and bounded on the interval.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the definite integral reflection property: \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\), the Pythagorean identity \(\sin^{2} x + \cos^{2} x = 1\), the trigonometric sum identity \(\sin x + \cos x = \sqrt{2}\cos\left(x - \frac{\pi}{4}\right)\), and the standard integral \(\int \sec u\,du = \ln|\sec u + \tan u| + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the reflection property with \(a = \frac{\pi}{2}\):\[I = \int_{0}^{\pi/2} \frac{\sin^{2}\left(\frac{\pi}{2} - x\right)}{\sin\left(\frac{\pi}{2} - x\right) + \cos\left(\frac{\pi}{2} - x\right)}\,dx = \int_{0}^{\pi/2} \frac{\cos^{2} x}{\cos x + \sin x}\,dx\]Adding the two expressions for \(I\):\[2I = \int_{0}^{\pi/2} \frac{\sin^{2} x + \cos^{2} x}{\sin x + \cos x}\,dx = \int_{0}^{\pi/2} \frac{1}{\sin x + \cos x}\,dx\]Rewriting the denominator using \(\sin x + \cos x = \sqrt{2}\cos\left(x - \frac{\pi}{4}\right)\):\[2I = \frac{1}{\sqrt{2}} \int_{0}^{\pi/2} \sec\left(x - \frac{\pi}{4}\right)\,dx\]Integrating with respect to \(x\):\[2I = \frac{1}{\sqrt{2}} \left[ \ln\left|\sec\left(x - \frac{\pi}{4}\right) + \tan\left(x - \frac{\pi}{4}\right)\right| \right]_{0}^{\pi/2}\]Evaluating at the limits \(x = \frac{\pi}{2}\) and \(x = 0\):\[2I = \frac{1}{\sqrt{2}} \left( \ln\left|\sec\frac{\pi}{4} + \tan\frac{\pi}{4}\right| - \ln\left|\sec\left(-\frac{\pi}{4}\right) + \tan\left(-\frac{\pi}{4}\right)\right| \right)\]\[2I = \frac{1}{\sqrt{2}} \left( \ln(\sqrt{2} + 1) - \ln(\sqrt{2} - 1) \right) = \frac{1}{\sqrt{2}} \ln\left(\frac{\sqrt{2} + 1}{\sqrt{2} - 1}\right)\]Rationalizing the argument of the logarithm: \(\frac{\sqrt{2} + 1}{\sqrt{2} - 1} = \frac{(\sqrt{2} + 1)^2}{2 - 1} = (\sqrt{2} + 1)^2\). Thus:\[2I = \frac{1}{\sqrt{2}} \ln\left((\sqrt{2} + 1)^2\right) = \sqrt{2}\ln(\sqrt{2} + 1)\]Dividing by \(2\) gives \(I = \frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is positive on \((0, \pi/2]\), \(I &gt; 0\), and indeed \(\frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1) &gt; 0\). The value of the definite integral is \(\frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\sqrt{2}\ln(\sqrt{2}+1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{2\sqrt{2}}\ln(\sqrt{2}+1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{\sqrt{2}}\ln(\sqrt{2}+1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{\sqrt{2}}\ln(\sqrt{2}-1)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q02 - Parity property of definite integral function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a continuous function satisfying \(f(x) + f(-x) = 0\) for all \(x \in \mathbb{R}\). Define the function \(g(x) = \int_{0}^{x} f(t)\,dt\) for all \(x \in \mathbb{R}\). Which of the following statements is always true regarding \(g(x)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The given functional relation \(f(x) + f(-x) = 0\) implies \(f(-x) = -f(x)\) for all \(x \in \mathbb{R}\), meaning \(f\) is an odd continuous function. By the Fundamental Theorem of Calculus, \(g(x) = \int_{0}^{x} f(t)\,dt\) is differentiable on \(\mathbb{R}\) with \(g'(x) = f(x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;To test the parity of \(g(x)\), evaluate \(g(-x)\) using the substitution \(t = -u\) (so \(dt = -du\)): when \(t = 0\), \(u = 0\), and when \(t = -x\), \(u = x\). Thus:\[g(-x) = \int_{0}^{-x} f(t)\,dt = \int_{0}^{x} f(-u)(-du) = \int_{0}^{x} (-f(u))(-du) = \int_{0}^{x} f(u)\,du = g(x)\]Hence, \(g(x)\) is an even function on \(\mathbb{R}\). Furthermore, evaluating at \(x = 0\) gives \(g(0) = \int_{0}^{0} f(t)\,dt = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Counterexamples rule out the other possibilities: taking \(f(t) = \sin t\) shows \(g(x) = 1 - \cos x\) is not strictly increasing on \(\mathbb{R}\); taking \(f(t) = t\) shows \(g(x) = \frac{x^{2}}{2}\) is not periodic; and \(g(x)\) is even rather than odd (unless \(f\) is identically zero).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(g(x)\) is always an even function on \(\mathbb{R}\) and satisfies \(g(0) = 0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an odd function and \(g'(0) = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is an even function and \(g(0) = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is strictly increasing on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(g(x)\) is a periodic function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch009-unit-9-differential-equations] JEEMAIN_MATHEMATICS_SECTIONA_Q03 - Particular solution of first-order linear ODE</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \((1 + x^{2})\frac{dy}{dx} + 2xy = \cos x\) satisfying the initial condition \(y(0) = 1\). What is the value of \(y\left(\frac{\pi}{2}\right)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((1 + x^{2})\frac{dy}{dx} + 2xy = \cos x\) with the initial condition \(y(0) = 1\), and we need to find \(y\left(\frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^{2} &gt; 0\) for all \(x \in \mathbb{R}\), we can divide by \(1 + x^{2}\) without losing any points in the domain, or directly recognize the left-hand side as an exact derivative.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the solution satisfies \(\frac{d}{dx}(y \cdot \text{IF}) = Q(x) \cdot \text{IF}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the equation in standard linear form:\[\frac{dy}{dx} + \frac{2x}{1 + x^{2}}y = \frac{\cos x}{1 + x^{2}}\]The integrating factor is:\[\text{IF} = e^{\int \frac{2x}{1 + x^{2}}\,dx} = e^{\ln(1 + x^{2})} = 1 + x^{2}\]Multiplying the standard form by \(1 + x^{2}\) yields the exact derivative:\[\frac{d}{dx}\left((1 + x^{2})y\right) = \cos x\]Integrating both sides with respect to \(x\):\[(1 + x^{2})y = \int \cos x\,dx = \sin x + C\]Applying the initial condition \(y(0) = 1\):\[(1 + 0^{2})(1) = \sin 0 + C \implies C = 1\]Thus, the particular solution is:\[y(x) = \frac{\sin x + 1}{1 + x^{2}}\]Evaluating at \(x = \frac{\pi}{2}\):\[y\left(\frac{\pi}{2}\right) = \frac{\sin\left(\frac{\pi}{2}\right) + 1}{1 + \left(\frac{\pi}{2}\right)^{2}} = \frac{1 + 1}{1 + \frac{\pi^{2}}{4}} = \frac{2}{\frac{4 + \pi^{2}}{4}} = \frac{8}{4 + \pi^{2}}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = \frac{\sin x + 1}{1 + x^{2}}\) gives \((1 + x^{2})y' + 2xy = \cos x\), and at \(x = 0\), \(y(0) = \frac{0 + 1}{1} = 1\), confirming the solution. Therefore, \(y\left(\frac{\pi}{2}\right) = \frac{8}{4 + \pi^{2}}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{4}{4 + \pi^{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{8}{\pi^{2} - 4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{4}{\pi^{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{8}{4 + \pi^{2}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-9-differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q04 - Third side of triangle given orthocentre</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The equations of two sides of a triangle are \(x - y + 2 = 0\) and \(2x + y - 8 = 0\). If the orthocentre of the triangle is at \((1, 1)\), what is the equation of the third side?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Two sides of a triangle \(\triangle ABC\) are given by \(L_{1}: x - y + 2 = 0\) (side \(AB\)) and \(L_{2}: 2x + y - 8 = 0\) (side \(AC\)), and the orthocentre is \(H = (1, 1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use standard Cartesian coordinates where perpendicular non-vertical lines satisfy \(m_{1} m_{2} = -1\). The orthocentre \(H\) is the point of concurrence of the three altitudes of \(\triangle ABC\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The altitude from vertex \(B\) to side \(AC\) passes through \(H\) and is perpendicular to \(AC\). Similarly, the altitude from \(A\) to \(BC\) passes through \(H\) and is perpendicular to \(BC\). The point-slope form of a line through \((x_{1}, y_{1})\) with slope \(m\) is \(y - y_{1} = m(x - x_{1})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find vertex \(A\) as the intersection of \(x - y + 2 = 0\) and \(2x + y - 8 = 0\). Adding the two equations gives \(3x - 6 = 0 \implies x = 2\), and substituting back yields \(y = 4\). Thus, \(A = (2, 4)\).&lt;br/&gt;The slope of \(AH\) (connecting \(A(2, 4)\) and \(H(1, 1)\)) is:\[m_{AH} = \frac{4 - 1}{2 - 1} = 3\]Since \(AH\) is perpendicular to the third side \(BC\), the slope of \(BC\) is \(m_{BC} = -\frac{1}{3}\).&lt;br/&gt;Next, find vertex \(B\), which lies on \(AB\) (\(x - y + 2 = 0\)) and on the altitude \(BH\) perpendicular to \(AC\) (\(2x + y - 8 = 0\)). The slope of \(AC\) is \(-2\), so the slope of \(BH\) is \(\frac{1}{2}\). The equation of \(BH\) passing through \(H(1, 1)\) is:\[y - 1 = \frac{1}{2}(x - 1) \implies x - 2y + 1 = 0\]Solving \(x - y + 2 = 0\) and \(x - 2y + 1 = 0\) simultaneously: subtracting the second equation from the first gives \(y + 1 = 0 \implies y = -1\), and then \(x = y - 2 = -3\). Thus, \(B = (-3, -1)\).&lt;br/&gt;Finally, the equation of side \(BC\) passing through \(B(-3, -1)\) with slope \(-\frac{1}{3}\) is:\[y + 1 = -\frac{1}{3}(x + 3) \implies 3y + 3 = -x - 3 \implies x + 3y + 6 = 0\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a verification, the altitude \(CH\) perpendicular to \(AB\) (slope \(1\)) has slope \(-1\) through \((1, 1)\), giving \(x + y = 2\). Intersecting with \(AC\) (\(2x + y = 8\)) gives \(C = (6, -4)\), which satisfies \(6 + 3(-4) + 6 = 0\). Thus, the equation of the third side is \(x + 3y + 6 = 0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(x + 3y + 6 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(x - 3y + 6 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3x + y - 6 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(x + 3y - 6 = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch008-unit-8-integral-calculus] JEEMAIN_MATHEMATICS_SECTIONA_Q05 - Definite integral of logarithmic rational function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What is the value of the definite integral \(I = \int_{0}^{1} \frac{\ln(1 + x)}{1 + x^{2}}\,dx\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{1} \frac{\ln(1 + x)}{1 + x^{2}}\,dx\) over the interval \([0, 1]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On \([0, 1]\), \(1 + x \ge 1 &gt; 0\) and \(1 + x^{2} \ge 1 &gt; 0\), so the integrand is continuous and non-negative on the interval.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the trigonometric substitution \(x = \tan\theta\), the definite integral reflection property \(\int_{0}^{a} f(\theta)\,d\theta = \int_{0}^{a} f(a - \theta)\,d\theta\), the tangent difference formula \(\tan\left(\frac{\pi}{4} - \theta\right) = \frac{1 - \tan\theta}{1 + \tan\theta}\), and the logarithm quotient rule \(\ln\left(\frac{A}{B}\right) = \ln A - \ln B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(x = \tan\theta\), so \(dx = \sec^{2}\theta\,d\theta\) and \(1 + x^{2} = \sec^{2}\theta\). When \(x = 0\), \(\theta = 0\); when \(x = 1\), \(\theta = \frac{\pi}{4}\). Thus:\[I = \int_{0}^{\pi/4} \frac{\ln(1 + \tan\theta)}{\sec^{2}\theta}\sec^{2}\theta\,d\theta = \int_{0}^{\pi/4} \ln(1 + \tan\theta)\,d\theta\]Applying the reflection property with \(a = \frac{\pi}{4}\):\[I = \int_{0}^{\pi/4} \ln\left(1 + \tan\left(\frac{\pi}{4} - \theta\right)\right)\,d\theta\]Using \(\tan\left(\frac{\pi}{4} - \theta\right) = \frac{1 - \tan\theta}{1 + \tan\theta}\):\[1 + \tan\left(\frac{\pi}{4} - \theta\right) = 1 + \frac{1 - \tan\theta}{1 + \tan\theta} = \frac{2}{1 + \tan\theta}\]Substituting this back into the integral:\[I = \int_{0}^{\pi/4} \ln\left(\frac{2}{1 + \tan\theta}\right)\,d\theta = \int_{0}^{\pi/4} \left(\ln 2 - \ln(1 + \tan\theta)\right)\,d\theta = \frac{\pi}{4}\ln 2 - I\]Adding \(I\) to both sides gives \(2I = \frac{\pi}{4}\ln 2\), hence:\[I = \frac{\pi}{8}\ln 2\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([0, 1]\), \(0 \le \frac{\ln(1 + x)}{1 + x^{2}} \le \ln 2\), so \(0 &lt; I &lt; \ln 2 \approx 0.693\), and \(\frac{\pi}{8}\ln 2 \approx 0.272\) lies within this bound. The value of the integral is \(\frac{\pi}{8}\ln 2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{4}\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{8}\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{16}\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi}{2}\ln 2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-8-integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q06 - Intersection of ellipse and circle on foci</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An ellipse \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) (\(a &gt; b &gt; 0\)) has eccentricity \(e = \frac{\sqrt{3}}{2}\). A circle is drawn with the line segment joining the two foci of the ellipse as its diameter. If the area of the rectangle formed by the four points of intersection of this circle and the ellipse is \(8\sqrt{2}\) square units, what is the length of the major axis of the ellipse?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse \(\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = 1\) (\(a &gt; b &gt; 0\)) has eccentricity \(e = \frac{\sqrt{3}}{2}\). A circle has the segment joining the foci \((\pm ae, 0)\) as its diameter, and the rectangle formed by their four intersection points has area \(8\sqrt{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both curves are symmetric about the \(x\)-axis and \(y\)-axis, so if \((x_{0}, y_{0})\) is an intersection point in the first quadrant (\(x_{0} &gt; 0, y_{0} &gt; 0\)), the four intersection points are \((\pm x_{0}, \pm y_{0})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an ellipse with \(a &gt; b\), \(b^{2} = a^{2}(1 - e^{2})\). A circle with centre at the origin and radius \(r = ae\) has equation \(x^{2} + y^{2} = a^{2}e^{2}\). The area of the inscribed rectangle with vertices \((\pm x_{0}, \pm y_{0})\) is \(4x_{0}y_{0}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(e = \frac{\sqrt{3}}{2}\), we find \(b^{2}\):\[b^{2} = a^{2}\left(1 - \frac{3}{4}\right) = \frac{a^{2}}{4}\]Thus, the ellipse equation becomes \(\frac{x^{2}}{a^{2}} + \frac{4y^{2}}{a^{2}} = 1\), or \(x^{2} + 4y^{2} = a^{2}\).&lt;br/&gt;The circle with diameter joining \(\left(\pm\frac{\sqrt{3}}{2}a, 0\right)\) has centre \((0, 0)\) and radius \(r = \frac{\sqrt{3}}{2}a\), so its equation is:\[x^{2} + y^{2} = \frac{3}{4}a^{2}\]Subtracting the circle equation from \(x^{2} + 4y^{2} = a^{2}\):\[3y_{0}^{2} = a^{2} - \frac{3}{4}a^{2} = \frac{a^{2}}{4} \implies y_{0}^{2} = \frac{a^{2}}{12} \implies y_{0} = \frac{a}{2\sqrt{3}}\]Substituting \(y_{0}^{2} = \frac{a^{2}}{12}\) into the circle equation:\[x_{0}^{2} = \frac{3}{4}a^{2} - \frac{a^{2}}{12} = \frac{8}{12}a^{2} = \frac{2}{3}a^{2} \implies x_{0} = a\sqrt{\frac{2}{3}}\]The area of the rectangle is:\[4x_{0}y_{0} = 4\left(a\sqrt{\frac{2}{3}}\right)\left(\frac{a}{2\sqrt{3}}\right) = \frac{2\sqrt{2}}{3}a^{2}\]Setting this equal to \(8\sqrt{2}\):\[\frac{2\sqrt{2}}{3}a^{2} = 8\sqrt{2} \implies a^{2} = 12 \implies a = 2\sqrt{3}\]The length of the major axis is \(2a = 4\sqrt{3}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(a = 2\sqrt{3}\), \(b = \sqrt{3}\), \(ae = 3\), so \(b &lt; ae &lt; a\), confirming four distinct intersection points. The length of the major axis is \(4\sqrt{3}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(4\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-unit-10-coordinate-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q07 - Relative position and common tangents of circles</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider two circles \(C_{1}\) and \(C_{2}\) in the Cartesian plane with centres \(O_{1}\) and \(O_{2}\) and radii \(r_{1}\) and \(r_{2}\), respectively, where \(r_{1} &gt; r_{2}\). If the distance \(d\) between their centres satisfies \(d = r_{1} - r_{2}\), which of the following statements accurately describes their relative position and the number of common tangents?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The relative position of two circles with radii \(r_{1} &gt; r_{2}\) and centre-to-centre distance \(d\) is determined by comparing \(d\) with \(r_{1} + r_{2}\) and \(r_{1} - r_{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;When \(d = r_{1} - r_{2}\), the distance from \(O_{1}\) to the point \(P\) lying on the ray \(\overrightarrow{O_{1}O_{2}}\) at distance \(r_{2}\) beyond \(O_{2}\) is \(d + r_{2} = (r_{1} - r_{2}) + r_{2} = r_{1}\). Thus, \(P\) lies on both circles, and the line through \(P\) perpendicular to \(O_{1}O_{2}\) is tangent to both circles. Every other point of \(C_{2}\) has distance from \(O_{1}\) strictly less than \(d + r_{2} = r_{1}\) by the triangle inequality, so \(C_{2}\) lies inside \(C_{1}\) and meets it at the single point \(P\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Because the circles touch internally at a single point \(P\), no transverse common tangent exists (any line separating the centres cannot be tangent to the outer circle while staying outside the inner circle), and only the single direct common tangent at \(P\) exists.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the two circles touch internally and admit exactly one common tangent.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;They touch externally and have exactly three common tangents.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;One circle lies completely inside the other without touching, and they have no common tangents.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;They intersect at two distinct points and have exactly two common tangents.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;They touch internally and have exactly one common tangent.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-10-coordinate-geometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch011-unit-11-three-dimensional-geometry] JEEMAIN_MATHEMATICS_SECTIONA_Q08 - Shortest distance between two skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What is the shortest distance between the two skew lines \(\vec{r} = (\hat{i} + 2\hat{j} + 3\hat{k}) + \lambda(\hat{i} - \hat{j} + \hat{k})\) and \(\vec{r} = (2\hat{i} + 4\hat{j} + 5\hat{k}) + \mu(2\hat{i} + \hat{j} - \hat{k})\), where \(\lambda, \mu \in \mathbb{R}\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line 1 passes through \(\vec{a}_{1} = \hat{i} + 2\hat{j} + 3\hat{k}\) with direction vector \(\vec{b}_{1} = \hat{i} - \hat{j} + \hat{k}\). Line 2 passes through \(\vec{a}_{2} = 2\hat{i} + 4\hat{j} + 5\hat{k}\) with direction vector \(\vec{b}_{2} = 2\hat{i} + \hat{j} - \hat{k}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed Cartesian basis \(\{\hat{i}, \hat{j}, \hat{k}\}\). Since \(\vec{b}_{1}\) and \(\vec{b}_{2}\) are not parallel, the shortest distance is the length of the common perpendicular between the two lines.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_{1} + \lambda\vec{b}_{1}\) and \(\vec{r} = \vec{a}_{2} + \mu\vec{b}_{2}\) is given by:\[d = \frac{\left|(\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2})\right|}{|\vec{b}_{1} \times \vec{b}_{2}|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{a}_{2} - \vec{a}_{1}\):\[\vec{a}_{2} - \vec{a}_{1} = (2 - 1)\hat{i} + (4 - 2)\hat{j} + (5 - 3)\hat{k} = \hat{i} + 2\hat{j} + 2\hat{k}\]Next, compute the cross product \(\vec{b}_{1} \times \vec{b}_{2}\):\[\vec{b}_{1} \times \vec{b}_{2} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; -1 &amp; 1 \\ 2 &amp; 1 &amp; -1 \end{vmatrix} = \hat{i}((-1)(-1) - (1)(1)) - \hat{j}((1)(-1) - (1)(2)) + \hat{k}((1)(1) - (-1)(2))\]\[\vec{b}_{1} \times \vec{b}_{2} = 0\hat{i} + 3\hat{j} + 3\hat{k}\]Its magnitude is:\[|\vec{b}_{1} \times \vec{b}_{2}| = \sqrt{0^{2} + 3^{2} + 3^{2}} = \sqrt{18} = 3\sqrt{2}\]Now compute the scalar triple product:\[(\vec{a}_{2} - \vec{a}_{1}) \cdot (\vec{b}_{1} \times \vec{b}_{2}) = (1)(0) + (2)(3) + (2)(3) = 12\]Therefore, the shortest distance is:\[d = \frac{|12|}{3\sqrt{2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the scalar triple product is non-zero (\(12 \ne 0\)), the lines are indeed skew and non-intersecting, and the distance \(2\sqrt{2}\) is positive. Thus, the shortest distance is \(2\sqrt{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3\sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-11-three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-vector-algebra] JEEMAIN_MATHEMATICS_SECTIONA_Q09 - Area of parallelogram given vector diagonals</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors such that \(|\vec{a}| = 3\), \(|\vec{b}| = 2\), and the angle between them is \(\frac{\pi}{3}\). What is the area of the parallelogram whose diagonals are \(\vec{d}_{1} = 2\vec{a} + \vec{b}\) and \(\vec{d}_{2} = \vec{a} - 3\vec{b}\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 3\), \(|\vec{b}| = 2\), the angle \(\theta = \frac{\pi}{3}\) between \(\vec{a}\) and \(\vec{b}\), and diagonals \(\vec{d}_{1} = 2\vec{a} + \vec{b}\) and \(\vec{d}_{2} = \vec{a} - 3\vec{b}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The vectors \(\vec{a}\) and \(\vec{b}\) are non-collinear since \(\sin\frac{\pi}{3} \ne 0\), so \(\vec{d}_{1}\) and \(\vec{d}_{2}\) are linearly independent and span a non-degenerate parallelogram.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area of a parallelogram with vector diagonals \(\vec{d}_{1}\) and \(\vec{d}_{2}\) is \(\text{Area} = \frac{1}{2}|\vec{d}_{1} \times \vec{d}_{2}|\). The vector cross product is bilinear, anti-commutative (\(\vec{b} \times \vec{a} = -\vec{a} \times \vec{b}\)), satisfies \(\vec{u} \times \vec{u} = \vec{0}\), and has magnitude \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the cross product \(\vec{d}_{1} \times \vec{d}_{2}\):\[\vec{d}_{1} \times \vec{d}_{2} = (2\vec{a} + \vec{b}) \times (\vec{a} - 3\vec{b})\]\[= 2(\vec{a} \times \vec{a}) - 6(\vec{a} \times \vec{b}) + (\vec{b} \times \vec{a}) - 3(\vec{b} \times \vec{b})\]Since \(\vec{a} \times \vec{a} = \vec{b} \times \vec{b} = \vec{0}\) and \(\vec{b} \times \vec{a} = -\vec{a} \times \vec{b}\):\[\vec{d}_{1} \times \vec{d}_{2} = -6(\vec{a} \times \vec{b}) - (\vec{a} \times \vec{b}) = -7(\vec{a} \times \vec{b})\]Taking the magnitude:\[|\vec{d}_{1} \times \vec{d}_{2}| = 7|\vec{a} \times \vec{b}| = 7|\vec{a}||\vec{b}|\sin\frac{\pi}{3} = 7(3)(2)\left(\frac{\sqrt{3}}{2}\right) = 21\sqrt{3}\]Therefore, the area of the parallelogram is:\[\text{Area} = \frac{1}{2}|\vec{d}_{1} \times \vec{d}_{2}| = \frac{21\sqrt{3}}{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Expressing the adjacent sides \(\vec{p} = \frac{\vec{d}_{1} + \vec{d}_{2}}{2} = \frac{3}{2}\vec{a} - \vec{b}\) and \(\vec{q} = \frac{\vec{d}_{1} - \vec{d}_{2}}{2} = \frac{1}{2}\vec{a} + 2\vec{b}\) gives \(|\vec{p} \times \vec{q}| = \left|3 + \frac{1}{2}\right||\vec{a} \times \vec{b}| = \frac{7}{2}(3\sqrt{3}) = \frac{21\sqrt{3}}{2}\), confirming theresult. Therefore, the area of the parallelogram is \(\frac{21\sqrt{3}}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(21\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{7\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{21\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{15\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONA_Q10 - Conditional probability of integer roots of quadratic</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A fair six-sided die is rolled twice, and the outcomes of the first and second rolls are denoted by \(b\) and \(c\), respectively. Given that the quadratic equation \(x^{2} + bx + c = 0\) has real roots, what is the probability that both roots of the equation are integers?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The parameters \(b\) and \(c\) are independent outcomes of rolling a fair six-sided die, so \(b, c \in \{1, 2, 3, 4, 5, 6\}\) with \(36\) equally likely ordered pairs \((b, c)\). Let \(E\) be the event that \(x^{2} + bx + c = 0\) has real roots, and let \(F\) be the event that both roots are integers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All \(36\) pairs \((b, c)\) have equal probability \(\frac{1}{36}\). Since \(F \subseteq E\), the conditional probability is \(P(F \mid E) = \frac{n(F)}{n(E)}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A quadratic equation \(x^{2} + bx + c = 0\) with integer coefficients has real roots if and only if its discriminant \(\Delta = b^{2} - 4c \ge 0\). By the quadratic formula, \(x = \frac{-b \pm \sqrt{\Delta}}{2}\), so both roots are integers if and only if \(\Delta = k^{2}\) is a non-negative perfect square \(k^{2}\) (\(k \ge 0\)) with the same parity as \(b\) (so that \(-b \pm k\) is even). Since \(\Delta = b^{2} - 4c \equiv b^{2} \equiv b \pmod{2}\), whenever \(\Delta = k^{2}\) is a perfect square, \(k\) automatically has the same parity as \(b\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;We count the pairs \((b, c)\) with \(b^{2} - 4c \ge 0\) for each \(b \in \{1, 2, 3, 4, 5, 6\}\):&lt;br/&gt;- For \(b = 1\): \(1 - 4c \ge 0\) has \(0\) solutions.&lt;br/&gt;- For \(b = 2\): \(4 - 4c \ge 0 \implies c \le 1\), giving \(1\) pair: \((2, 1)\) with \(\Delta = 0 = 0^{2}\).&lt;br/&gt;- For \(b = 3\): \(9 - 4c \ge 0 \implies c \le 2\), giving \(2\) pairs: \((3, 1)\) with \(\Delta = 5\), and \((3, 2)\) with \(\Delta = 1 = 1^{2}\).&lt;br/&gt;- For \(b = 4\): \(16 - 4c \ge 0 \implies c \le 4\), giving \(4\) pairs: \((4, 1)\) with \(\Delta = 12\), \((4, 2)\) with \(\Delta = 8\), \((4, 3)\) with \(\Delta = 4 = 2^{2}\), and \((4, 4)\) with \(\Delta = 0 = 0^{2}\).&lt;br/&gt;- For \(b = 5\): \(25 - 4c \ge 0 \implies c \le 6\), giving \(6\) pairs: \((5, 1)\) with \(\Delta = 21\), \((5, 2)\) with \(\Delta = 17\), \((5, 3)\) with \(\Delta = 13\), \((5, 4)\) with \(\Delta = 9 = 3^{2}\), \((5, 5)\) with \(\Delta = 5\), and \((5, 6)\) with \(\Delta = 1 = 1^{2}\).&lt;br/&gt;- For \(b = 6\): \(36 - 4c \ge 0 \implies c \le 6\), giving \(6\) pairs: \((6, 1)\) with \(\Delta = 32\), \((6, 2)\) with \(\Delta = 28\), \((6, 3)\) with \(\Delta = 24\), \((6, 4)\) with \(\Delta = 20\), \((6, 5)\) with \(\Delta = 16 = 4^{2}\), and \((6, 6)\) with \(\Delta = 12\).&lt;br/&gt;Summing the counts for \(E\): \(n(E) = 0 + 1 + 2 + 4 + 6 + 6 = 19\).&lt;br/&gt;Counting the pairs in \(F\) where \(\Delta\) is a perfect square: \((2, 1), (3, 2), (4, 3), (4, 4), (5, 4), (5, 6), (6, 5)\), so \(n(F) = 7\).&lt;br/&gt;Therefore, the conditional probability is:\[P(F \mid E) = \frac{7}{19}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each of the \(7\) pairs yields integer roots: \((-1, -1)\), \((-1, -2)\), \((-1, -3)\), \((-2, -2)\), \((-1, -4)\), \((-2, -3)\), and \((-1, -5)\), respectively. Thus, the required probability is \(\frac{7}{19}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{36}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{19}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{6}{19}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{8}{19}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch013-unit-13-statistics-and-probability] JEEMAIN_MATHEMATICS_SECTIONB_Q11 - Absolute difference from mean and variance</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of five observations are \(6\) and \(8\), respectively. If three of the observations are \(3\), \(5\), and \(7\), what is the absolute difference between the remaining two observations?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;There are \(n = 5\) observations with mean \(\bar{x} = 6\) and variance \(\sigma^{2} = 8\). Three of the observations are \(3\), \(5\), and \(7\). Let the remaining two observations be \(a\) and \(b\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The variance is the population variance of the five given observations, defined as the mean of the squared deviations from the arithmetic mean \(\bar{x}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n\) observations \(x_{1}, x_{2}, \ldots, x_{n}\):\[\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_{i}, \qquad \sigma^{2} = \frac{1}{n}\sum_{i=1}^{n} (x_{i} - \bar{x})^{2}\]We also use the algebraic identity \((a - b)^{2} = 2\left[(a - 6)^{2} + (b - 6)^{2}\right] - \left[(a - 6) + (b - 6)\right]^{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the mean formula:\[\frac{3 + 5 + 7 + a + b}{5} = 6 \implies 15 + a + b = 30 \implies a + b = 15\]Let \(u = a - 6\) and \(v = b - 6\). Then:\[u + v = (a + b) - 12 = 15 - 12 = 3\]Using the variance formula with \(\bar{x} = 6\):\[\frac{(3 - 6)^{2} + (5 - 6)^{2} + (7 - 6)^{2} + u^{2} + v^{2}}{5} = 8\]\[9 + 1 + 1 + u^{2} + v^{2} = 40 \implies u^{2} + v^{2} = 29\]Now compute \((a - b)^{2} = (u - v)^{2}\) using \((u - v)^{2} + (u + v)^{2} = 2(u^{2} + v^{2})\):\[(u - v)^{2} = 2(29) - 3^{2} = 58 - 9 = 49\]Taking the non-negative square root gives \(|a - b| = |u - v| = 7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(u + v = 3\) and \(u - v = 7\) gives \(u = 5, v = -2\), so the two observations are \(11\) and \(4\). Their mean is \(\frac{3 + 5 + 7 + 4 + 11}{5} = 6\) and their variance is \(\frac{9 + 1 + 1 + 4 + 25}{5} = 8\). Thus, the absolute difference between the remaining two observations is \(7\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-13-statistics-and-probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-trigonometry] JEEMAIN_MATHEMATICS_SECTIONB_Q12 - Simultaneous trigonometric equations solution count</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the number of real values of \(x \in [0, 2\pi]\) that satisfy both of the following trigonometric equations simultaneously:\[\sin x + \sin 3x + \sin 5x = 0\]\[\cos x + \cos 3x + \cos 5x = 0\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to find the number of real values of \(x\) in the closed interval \([0, 2\pi]\) satisfying both \(\sin x + \sin 3x + \sin 5x = 0\) and \(\cos x + \cos 3x + \cos 5x = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both equations must hold at the same value of \(x \in [0, 2\pi]\). Note that for any real number \(\theta\), \(\sin\theta\) and \(\cos\theta\) cannot vanish simultaneously because \(\sin^{2}\theta + \cos^{2}\theta = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the sum-to-product trigonometric identities:\[\sin A + \sin B = 2\sin\left(\frac{A + B}{2}\right)\cos\left(\frac{A - B}{2}\right)\]\[\cos A + \cos B = 2\cos\left(\frac{A + B}{2}\right)\cos\left(\frac{A - B}{2}\right)\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Grouping the first and third terms in the sine equation:\[(\sin 5x + \sin x) + \sin 3x = 2\sin 3x \cos 2x + \sin 3x = \sin 3x (2\cos 2x + 1) = 0\]Grouping the first and third terms in the cosine equation:\[(\cos 5x + \cos x) + \cos 3x = 2\cos 3x \cos 2x + \cos 3x = \cos 3x (2\cos 2x + 1) = 0\]If \(2\cos 2x + 1 \ne 0\), then both \(\sin 3x = 0\) and \(\cos 3x = 0\) would have to hold simultaneously, which is impossible since \(\sin^{2} 3x + \cos^{2} 3x = 1\).&lt;br/&gt;Therefore, both equations hold simultaneously if and only if:\[2\cos 2x + 1 = 0 \iff \cos 2x = -\frac{1}{2}\]Since \(x \in [0, 2\pi]\), we have \(2x \in [0, 4\pi]\). The solutions to \(\cos\theta = -\frac{1}{2}\) in \([0, 4\pi]\) are:\[2x \in \left\{\frac{2\pi}{3}, \frac{4\pi}{3}, \frac{8\pi}{3}, \frac{10\pi}{3}\right\}\]Dividing by \(2\) gives four distinct values in \([0, 2\pi]\):\[x \in \left\{\frac{\pi}{3}, \frac{2\pi}{3}, \frac{4\pi}{3}, \frac{5\pi}{3}\right\}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x = \frac{\pi}{3}\), \(\sin\frac{\pi}{3} + \sin\pi + \sin\frac{5\pi}{3} = \frac{\sqrt{3}}{2} + 0 - \frac{\sqrt{3}}{2} = 0\) and \(\cos\frac{\pi}{3} + \cos\pi + \cos\frac{5\pi}{3} = \frac{1}{2} - 1 + \frac{1}{2} = 0\). By symmetry and periodicity, all four values satisfy both equations. Thus, the number of real solutions in \([0, 2\pi]\) is \(4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:mathematics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-14-trigonometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

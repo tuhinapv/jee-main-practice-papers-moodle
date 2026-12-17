@@ -1,0 +1,737 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_UNIT12_Q01 - Current through central resistor in bridge</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In the electrical network shown below, four resistors of resistances \(R_1 = 2\ \Omega\), \(R_2 = 4\ \Omega\), \(R_3 = 4\ \Omega\), and \(R_4 = 2\ \Omega\) form a bridge between nodes \(A\), \(B\), \(C\), and \(D\), with a central resistor \(R_5 = 2\ \Omega\) connected between \(B\) and \(D\). An ideal \(14\text{ V}\) battery is connected across nodes \(A\) and \(C\). What is the magnitude of the steady current flowing through the central resistor \(R_5\)?&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260"&gt;
+  &lt;rect x="0" y="0" width="420" height="260" fill="#ffffff"/&gt;
+  &lt;!-- Outer bridge diamond --&gt;
+  &lt;line x1="80" y1="110" x2="210" y2="30" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="210" y1="30" x2="340" y2="110" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="80" y1="110" x2="210" y2="190" stroke="#111" stroke-width="2"/&gt;
+  &lt;line x1="210" y1="190" x2="340" y2="110" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Central vertical branch BD --&gt;
+  &lt;line x1="210" y1="30" x2="210" y2="190" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Battery connection --&gt;
+  &lt;polyline points="80,110 40,110 40,230 195,230" fill="none" stroke="#111" stroke-width="2"/&gt;
+  &lt;polyline points="215,230 380,230 380,110 340,110" fill="none" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Battery symbol at bottom --&gt;
+  &lt;line x1="195" y1="215" x2="195" y2="245" stroke="#111" stroke-width="2.5"/&gt;
+  &lt;line x1="215" y1="222" x2="215" y2="238" stroke="#111" stroke-width="4"/&gt;
+  &lt;!-- Resistor boxes on branches --&gt;
+  &lt;rect x="122" y="55" width="44" height="22" transform="rotate(-31.6 144 66)" fill="#fff" stroke="#111" stroke-width="2"/&gt;
+  &lt;rect x="254" y="55" width="44" height="22" transform="rotate(31.6 276 66)" fill="#fff" stroke="#111" stroke-width="2"/&gt;
+  &lt;rect x="122" y="143" width="44" height="22" transform="rotate(31.6 144 154)" fill="#fff" stroke="#111" stroke-width="2"/&gt;
+  &lt;rect x="254" y="143" width="44" height="22" transform="rotate(-31.6 276 154)" fill="#fff" stroke="#111" stroke-width="2"/&gt;
+  &lt;rect x="199" y="88" width="22" height="44" fill="#fff" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Nodes --&gt;
+  &lt;circle cx="80" cy="110" r="4" fill="#111"/&gt;
+  &lt;circle cx="210" cy="30" r="4" fill="#111"/&gt;
+  &lt;circle cx="340" cy="110" r="4" fill="#111"/&gt;
+  &lt;circle cx="210" cy="190" r="4" fill="#111"/&gt;
+  &lt;!-- Labels --&gt;
+  &lt;text x="64" y="102" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111"&gt;A&lt;/text&gt;
+  &lt;text x="206" y="18" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111"&gt;B&lt;/text&gt;
+  &lt;text x="348" y="102" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111"&gt;C&lt;/text&gt;
+  &lt;text x="206" y="210" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111"&gt;D&lt;/text&gt;
+  &lt;text x="115" y="48" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;2 Ω&lt;/text&gt;
+  &lt;text x="280" y="48" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;4 Ω&lt;/text&gt;
+  &lt;text x="112" y="176" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;4 Ω&lt;/text&gt;
+  &lt;text x="280" y="176" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;2 Ω&lt;/text&gt;
+  &lt;text x="228" y="115" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;2 Ω&lt;/text&gt;
+  &lt;text x="180" y="254" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;14 V (+ on left)&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;नीचे दिखाए गए विद्युत परिपथ में, \(R_1 = 2\ \Omega\), \(R_2 = 4\ \Omega\), \(R_3 = 4\ \Omega\), और \(R_4 = 2\ \Omega\) प्रतिरोध वाले चार प्रतिरोधक नोड्स \(A\), \(B\), \(C\), और \(D\) के बीच एक सेतु बनाते हैं, जिसमें \(B\) और \(D\) के बीच एक केंद्रीय प्रतिरोधक \(R_5 = 2\ \Omega\) जुड़ा है। नोड्स \(A\) और \(C\) के सिरों पर एक आदर्श \(14\text{ V}\) की बैटरी जुड़ी है। केंद्रीय प्रतिरोधक \(R_5\) से प्रवाहित होने वाली स्थायी धारा का परिमाण क्या है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have a bridge network between terminals \(A\) and \(C\) with branch resistances \(R_{AB} = 2\ \Omega\), \(R_{BC} = 4\ \Omega\), \(R_{AD} = 4\ \Omega\), \(R_{DC} = 2\ \Omega\), and central bridge resistance \(R_{BD} = 2\ \Omega\). An ideal source of emf \(V = 14\text{ V}\) is connected across \(A\) (positive) and \(C\) (negative).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the electric potential at node \(C\) be \(V_C = 0\text{ V}\), so the potential at node \(A\) is \(V_A = 14\text{ V}\). Let \(V_B\) and \(V_D\) be the potentials at nodes \(B\) and \(D\), respectively. Current leaving a node is taken as positive in Kirchhoff's Current Law (KCL).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law at any junction, \(\sum I_{\text{out}} = 0\). By Ohm's law, the current from node \(i\) to node \(j\) through resistance \(R_{ij}\) is \(\frac{V_i - V_j}{R_{ij}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Notice the diagonal symmetry of the bridge: \(R_{AB} = R_{DC} = 2\ \Omega\) and \(R_{AD} = R_{BC} = 4\ \Omega\). By symmetry, \(V_A - V_B = V_D - V_C\), which gives \(14 - V_B = V_D \implies V_D = 14 - V_B\).&lt;br/&gt;Applying KCL at node \(B\):
+\[\frac{V_B - 14}{2} + \frac{V_B - 0}{4} + \frac{V_B - V_D}{2} = 0\]
+Substitute \(V_D = 14 - V_B\) so that \(V_B - V_D = 2V_B - 14\):
+\[\frac{V_B - 14}{2} + \frac{V_B}{4} + \frac{2V_B - 14}{2} = 0\]
+Multiplying the entire equation by \(4\):
+\[2(V_B - 14) + V_B + 2(2V_B - 14) = 0\]
+\[2V_B - 28 + V_B + 4V_B - 28 = 0 \implies 7V_B = 56 \implies V_B = 8\text{ V}\]
+Therefore, \(V_D = 14 - 8 = 6\text{ V}\).&lt;br/&gt;The current through the central resistor \(R_5 = 2\ \Omega\) from \(B\) to \(D\) is:
+\[I_5 = \frac{V_B - V_D}{R_5} = \frac{8 - 6}{2} = 1.0\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking KCL at node \(B\): current entering from \(A\) is \(\frac{14 - 8}{2} = 3\text{ A}\), current leaving to \(C\) is \(\frac{8 - 0}{4} = 2\text{ A}\), and current leaving to \(D\) is \(1\text{ A}\), satisfying \(3 = 2 + 1\). Thus, the magnitude of the steady current through the central resistor is \(1.0\text{ A}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;टर्मिनल \(A\) और \(C\) के बीच एक सेतु परिपथ है जिसमें शाखा प्रतिरोध \(R_{AB} = 2\ \Omega\), \(R_{BC} = 4\ \Omega\), \(R_{AD} = 4\ \Omega\), \(R_{DC} = 2\ \Omega\), और केंद्रीय सेतु प्रतिरोध \(R_{BD} = 2\ \Omega\) हैं। \(A\) (धनात्मक) और \(C\) (ऋणात्मक) के बीच \(V = 14\text{ V}\) का एक आदर्श स्रोत जुड़ा है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए नोड \(C\) पर विद्युत विभव \(V_C = 0\text{ V}\) है, जिससे नोड \(A\) पर विभव \(V_A = 14\text{ V}\) होगा। मान लीजिए नोड \(B\) और \(D\) पर विभव क्रमशः \(V_B\) और \(V_D\) हैं। किरचॉफ के धारा नियम (KCL) में नोड से बाहर जाने वाली धारा को धनात्मक लिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;किरचॉफ के धारा नियम के अनुसार किसी भी संधि पर \(\sum I_{\text{out}} = 0\) होता है। ओम के नियम से, प्रतिरोध \(R_{ij}\) से होकर नोड \(i\) से नोड \(j\) तक जाने वाली धारा \(\frac{V_i - V_j}{R_{ij}}\) होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सेतु की विकर्ण सममिति पर ध्यान दें: \(R_{AB} = R_{DC} = 2\ \Omega\) और \(R_{AD} = R_{BC} = 4\ \Omega\)। सममिति से, \(V_A - V_B = V_D - V_C\), जिससे \(14 - V_B = V_D \implies V_D = 14 - V_B\) प्राप्त होता है।&lt;br/&gt;नोड \(B\) पर KCL लागू करने पर:
+\[\frac{V_B - 14}{2} + \frac{V_B - 0}{4} + \frac{V_B - V_D}{2} = 0\]
+\(V_D = 14 - V_B\) रखने पर \(V_B - V_D = 2V_B - 14\) होगा:
+\[\frac{V_B - 14}{2} + \frac{V_B}{4} + \frac{2V_B - 14}{2} = 0\]
+पूरे समीकरण को \(4\) से गुणा करने पर:
+\[2(V_B - 14) + V_B + 2(2V_B - 14) = 0\]
+\[2V_B - 28 + V_B + 4V_B - 28 = 0 \implies 7V_B = 56 \implies V_B = 8\text{ V}\]
+अतः, \(V_D = 14 - 8 = 6\text{ V}\)।&lt;br/&gt;केंद्रीय प्रतिरोधक \(R_5 = 2\ \Omega\) से \(B\) से \(D\) की ओर प्रवाहित धारा:
+\[I_5 = \frac{V_B - V_D}{R_5} = \frac{8 - 6}{2} = 1.0\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;नोड \(B\) पर KCL की जाँच करने पर: \(A\) से आने वाली धारा \(\frac{14 - 8}{2} = 3\text{ A}\), \(C\) की ओर जाने वाली धारा \(\frac{8 - 0}{4} = 2\text{ A}\), और \(D\) की ओर जाने वाली धारा \(1\text{ A}\) है, जो \(3 = 2 + 1\) को संतुष्ट करती है। अतः केंद्रीय प्रतिरोधक से प्रवाहित स्थायी धारा का परिमाण \(1.0\text{ A}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.5\text{ A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.0\text{ A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_UNIT12_Q02 - Shift in null point of metre bridge</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a metre bridge experiment, an unknown resistance \(X\) is connected in the left gap and a known resistance \(Y = 15\ \Omega\) is connected in the right gap. The null point is obtained at a distance of \(40\text{ cm}\) from the left end of the wire. If a \(10\ \Omega\) resistor is now connected in parallel with \(Y\), what is the shift in the position of the null point?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक मीटर सेतु प्रयोग में, बाएँ रिक्त स्थान में एक अज्ञात प्रतिरोध \(X\) तथा दाएँ रिक्त स्थान में एक ज्ञात प्रतिरोध \(Y = 15\ \Omega\) जोड़ा जाता है। तार के बाएँ सिरे से \(40\text{ cm}\) की दूरी पर शून्य विक्षेप बिंदु प्राप्त होता है। यदि अब \(Y\) के साथ समानांतर क्रम में एक \(10\ \Omega\) का प्रतिरोधक जोड़ दिया जाए, तो शून्य विक्षेप बिंदु की स्थिति में कितना विस्थापन होगा?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Left-gap resistance \(= X\), initial right-gap resistance \(Y = 15\ \Omega\), initial balancing length from the left end \(l_1 = 40\text{ cm}\), total length of the metre bridge wire \(L = 100\text{ cm}\), and shunt resistance connected in parallel with \(Y\) is \(R_p = 10\ \Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The metre bridge wire has uniform cross-sectional area and uniform resistivity, so resistance is directly proportional to length. End resistances at the copper strips are negligible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;At the null point of a metre bridge (balanced Wheatstone bridge condition):
+\[\frac{X}{Y} = \frac{l}{100 - l}\]
+For two resistors \(Y\) and \(R_p\) in parallel, the equivalent resistance is:
+\[Y' = \frac{Y R_p}{Y + R_p}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the initial balance condition:
+\[\frac{X}{15} = \frac{40}{100 - 40} = \frac{40}{60} = \frac{2}{3} \implies X = \frac{2}{3} \times 15 = 10\ \Omega\]
+When \(10\ \Omega\) is connected in parallel with \(Y = 15\ \Omega\), the new right-gap resistance becomes:
+\[Y' = \frac{15 \times 10}{15 + 10} = \frac{150}{25} = 6\ \Omega\]
+Let the new balancing length from the left end be \(l_2\). Applying the balance condition again:
+\[\frac{X}{Y'} = \frac{l_2}{100 - l_2} \implies \frac{10}{6} = \frac{l_2}{100 - l_2}\]
+\[\frac{5}{3} = \frac{l_2}{100 - l_2} \implies 500 - 5l_2 = 3l_2 \implies 8l_2 = 500 \implies l_2 = 62.5\text{ cm}\]
+The shift in the null point is:
+\[\Delta l = l_2 - l_1 = 62.5\text{ cm} - 40\text{ cm} = 22.5\text{ cm}\]
+Since \(l_2 &gt; l_1\), the null point shifts towards the right.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Decreasing the right-gap resistance increases the ratio \(X/Y'\), which requires a larger left-side length \(l_2\), confirming a rightward shift. Thus, the null point shifts by \(22.5\text{ cm}\) to the right.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;बाएँ रिक्त स्थान का प्रतिरोध \(= X\), दाएँ रिक्त स्थान का प्रारंभिक प्रतिरोध \(Y = 15\ \Omega\), बाएँ सिरे से प्रारंभिक संतुलन लंबाई \(l_1 = 40\text{ cm}\), मीटर सेतु के तार की कुल लंबाई \(L = 100\text{ cm}\), तथा \(Y\) के साथ समानांतर क्रम में जोड़ा गया प्रतिरोध \(R_p = 10\ \Omega\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मीटर सेतु के तार का अनुप्रस्थ काट क्षेत्रफल और प्रतिरोधकता एकसमान हैं, इसलिए प्रतिरोध लंबाई के अनुक्रमानुपाती है। तांबे की पत्तियों पर सिरे के प्रतिरोध नगण्य हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मीटर सेतु के शून्य विक्षेप बिंदु (संतुलित व्हीटस्टोन सेतु की स्थिति) पर:
+\[\frac{X}{Y} = \frac{l}{100 - l}\]
+समानांतर क्रम में जुड़े दो प्रतिरोधकों \(Y\) और \(R_p\) का तुल्य प्रतिरोध:
+\[Y' = \frac{Y R_p}{Y + R_p}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;प्रारंभिक संतुलन स्थिति से:
+\[\frac{X}{15} = \frac{40}{100 - 40} = \frac{40}{60} = \frac{2}{3} \implies X = \frac{2}{3} \times 15 = 10\ \Omega\]
+जब \(Y = 15\ \Omega\) के साथ समानांतर में \(10\ \Omega\) जोड़ा जाता है, तो दाएँ रिक्त स्थान का नया प्रतिरोध:
+\[Y' = \frac{15 \times 10}{15 + 10} = \frac{150}{25} = 6\ \Omega\]
+मान लीजिए बाएँ सिरे से नई संतुलन लंबाई \(l_2\) है। पुनः संतुलन शर्त लागू करने पर:
+\[\frac{X}{Y'} = \frac{l_2}{100 - l_2} \implies \frac{10}{6} = \frac{l_2}{100 - l_2}\]
+\[\frac{5}{3} = \frac{l_2}{100 - l_2} \implies 500 - 5l_2 = 3l_2 \implies 8l_2 = 500 \implies l_2 = 62.5\text{ cm}\]
+शून्य विक्षेप बिंदु में विस्थापन:
+\[\Delta l = l_2 - l_1 = 62.5\text{ cm} - 40\text{ cm} = 22.5\text{ cm}\]
+चूँकि \(l_2 &gt; l_1\), शून्य विक्षेप बिंदु दाईं ओर विस्थापित होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;दाएँ रिक्त स्थान का प्रतिरोध घटने से अनुपात \(X/Y'\) बढ़ता है, जिसके लिए बाईं ओर अधिक लंबाई \(l_2\) की आवश्यकता होती है, जो दाईं ओर विस्थापन की पुष्टि करता है। अतः शून्य विक्षेप बिंदु \(22.5\text{ cm}\) दाईं ओर विस्थापित होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(22.5\text{ cm}\) to the right&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(22.5\text{ cm}\) to the left&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(17.5\text{ cm}\) to the right&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(25.0\text{ cm}\) to the left&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_UNIT13_Q03 - Magnetic force on rectangular current loop</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;As shown in the figure, an infinitely long straight wire carries a steady current \(I_1 = 10\text{ A}\) vertically upward. A rectangular conducting loop \(PQRS\) of width \(a = 5\text{ cm}\) and length \(b = 20\text{ cm}\) lies in the same plane and carries a clockwise current \(I_2 = 5\text{ A}\). The side \(PQ\) of length \(b\) is parallel to the straight wire at a perpendicular distance \(d = 5\text{ cm}\) from it. What is the net magnetic force acting on the loop \(PQRS\)? (Take \(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m A}^{-1}\))&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240" width="380" height="240"&gt;
+  &lt;rect x="0" y="0" width="380" height="240" fill="#ffffff"/&gt;
+  &lt;!-- Long straight wire --&gt;
+  &lt;line x1="80" y1="20" x2="80" y2="220" stroke="#111" stroke-width="2.5"/&gt;
+  &lt;polygon points="80,45 75,57 85,57" fill="#111"/&gt;
+  &lt;text x="50" y="55" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;I₁ = 10 A&lt;/text&gt;
+  &lt;!-- Rectangular loop PQRS --&gt;
+  &lt;rect x="170" y="50" width="90" height="140" fill="none" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Clockwise current arrows on loop --&gt;
+  &lt;polygon points="170,115 165,126 175,126" fill="#111"/&gt;
+  &lt;polygon points="260,125 255,114 265,114" fill="#111"/&gt;
+  &lt;polygon points="220,50 209,45 209,55" fill="#111"/&gt;
+  &lt;polygon points="210,190 221,185 221,195" fill="#111"/&gt;
+  &lt;!-- Corner labels --&gt;
+  &lt;text x="155" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111"&gt;P&lt;/text&gt;
+  &lt;text x="155" y="48" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111"&gt;Q&lt;/text&gt;
+  &lt;text x="266" y="48" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111"&gt;R&lt;/text&gt;
+  &lt;text x="266" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111"&gt;S&lt;/text&gt;
+  &lt;text x="274" y="124" font-family="Arial, sans-serif" font-size="13" fill="#111"&gt;I₂ = 5 A&lt;/text&gt;
+  &lt;!-- Dimension lines --&gt;
+  &lt;line x1="80" y1="160" x2="170" y2="160" stroke="#555" stroke-width="1" stroke-dasharray="4,3"/&gt;
+  &lt;text x="108" y="154" font-family="Arial, sans-serif" font-size="12" fill="#333"&gt;d = 5 cm&lt;/text&gt;
+  &lt;line x1="170" y1="212" x2="260" y2="212" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="170" y1="206" x2="170" y2="218" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="260" y1="206" x2="260" y2="218" stroke="#555" stroke-width="1"/&gt;
+  &lt;text x="195" y="228" font-family="Arial, sans-serif" font-size="12" fill="#333"&gt;a = 5 cm&lt;/text&gt;
+  &lt;line x1="325" y1="50" x2="325" y2="190" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="319" y1="50" x2="331" y2="50" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="319" y1="190" x2="331" y2="190" stroke="#555" stroke-width="1"/&gt;
+  &lt;text x="333" y="124" font-family="Arial, sans-serif" font-size="12" fill="#333"&gt;b = 20 cm&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;जैसा कि चित्र में दिखाया गया है, एक अनंत लंबाई का सीधा तार ऊर्ध्वाधर ऊपर की ओर \(I_1 = 10\text{ A}\) की स्थायी धारा वहन करता है। चौड़ाई \(a = 5\text{ cm}\) और लंबाई \(b = 20\text{ cm}\) का एक आयताकार चालक पाश (लूप) \(PQRS\) उसी तल में स्थित है और इसमें दक्षिणावर्त (clockwise) दिशा में \(I_2 = 5\text{ A}\) धारा प्रवाहित हो रही है। लंबाई \(b\) की भुजा \(PQ\) सीधे तार के समानांतर उससे \(d = 5\text{ cm}\) की लंबवत दूरी पर है। पाश \(PQRS\) पर लगने वाला कुल चुंबकीय बल कितना है? (\(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m A}^{-1}\) लें)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An infinitely long straight wire carries current \(I_1 = 10\text{ A}\) vertically upward. A rectangular loop \(PQRS\) of width \(a = 5\text{ cm} = 0.05\text{ m}\) and length \(b = 20\text{ cm} = 0.20\text{ m}\) carries a clockwise current \(I_2 = 5\text{ A}\). Side \(PQ\) is parallel to the wire at a distance \(d = 5\text{ cm} = 0.05\text{ m}\), and side \(RS\) is parallel to the wire at a distance \(d + a = 10\text{ cm} = 0.10\text{ m}\). \(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m A}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The straight wire and the rectangular loop are coplanar. By the right-hand thumb rule, the magnetic field due to \(I_1\) in the region of the loop is directed into the plane of the page. Parallel currents attract and antiparallel currents repel.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The magnetic force per unit length between two long parallel wires carrying currents \(I_1\) and \(I_2\) separated by distance \(r\) is \(\frac{F}{l} = \frac{\mu_0 I_1 I_2}{2\pi r}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The currents in the horizontal sides \(QR\) and \(SP\) are in opposite directions and pass through identical magnetic field distributions, so the vertical forces on \(QR\) and \(SP\) are equal in magnitude and opposite in direction, cancelling each other.&lt;br/&gt;For side \(PQ\), the current \(I_2\) flows upward (parallel to \(I_1\)), so the force is attractive (towards the straight wire):
+\[F_{PQ} = \frac{\mu_0 I_1 I_2 b}{2\pi d} = \frac{(4\pi \times 10^{-7}) \times 10 \times 5 \times 0.20}{2\pi \times 0.05} = \frac{2 \times 10^{-7} \times 10}{0.05} = 4.0 \times 10^{-5}\text{ N}\]
+For side \(RS\), the current \(I_2\) flows downward (antiparallel to \(I_1\)), so the force is repulsive (away from the straight wire):
+\[F_{RS} = \frac{\mu_0 I_1 I_2 b}{2\pi (d + a)} = \frac{(4\pi \times 10^{-7}) \times 10 \times 5 \times 0.20}{2\pi \times 0.10} = \frac{2 \times 10^{-7} \times 10}{0.10} = 2.0 \times 10^{-5}\text{ N}\]
+The net magnetic force on the loop is:
+\[F_{\text{net}} = F_{PQ} - F_{RS} = 4.0 \times 10^{-5}\text{ N} - 2.0 \times 10^{-5}\text{ N} = 2.0 \times 10^{-5}\text{ N}\]
+directed towards the straight wire.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(PQ\) is closer to the wire than \(RS\), the attractive force dominates, resulting in a net force of \(2.0 \times 10^{-5}\text{ N}\) towards the wire.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;एक अनंत लंबाई के सीधे तार में ऊर्ध्वाधर ऊपर की ओर \(I_1 = 10\text{ A}\) धारा प्रवाहित हो रही है। चौड़ाई \(a = 5\text{ cm} = 0.05\text{ m}\) और लंबाई \(b = 20\text{ cm} = 0.20\text{ m}\) का एक आयताकार लूप \(PQRS\) दक्षिणावर्त दिशा में \(I_2 = 5\text{ A}\) धारा वहन करता है। भुजा \(PQ\) तार के समानांतर \(d = 5\text{ cm} = 0.05\text{ m}\) दूरी पर है, तथा भुजा \(RS\) तार से \(d + a = 10\text{ cm} = 0.10\text{ m}\) दूरी पर है। \(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m A}^{-1}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सीधा तार और आयताकार लूप एक ही तल में हैं। दाएँ हाथ के अंगूठे के नियम से, लूप के क्षेत्र में \(I_1\) के कारण चुंबकीय क्षेत्र पृष्ठ के तल के अंदर की ओर है। समानांतर धाराएँ परस्पर आकर्षित करती हैं और प्रतिसमानांतर धाराएँ प्रतिकर्षित करती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(r\) दूरी पर स्थित दो लंबे समानांतर तारों, जिनमें \(I_1\) और \(I_2\) धाराएँ प्रवाहित हो रही हैं, के बीच प्रति एकांक लंबाई चुंबकीय बल \(\frac{F}{l} = \frac{\mu_0 I_1 I_2}{2\pi r}\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;क्षैतिज भुजाओं \(QR\) और \(SP\) में धाराएँ विपरीत दिशाओं में हैं और वे समान चुंबकीय क्षेत्र वितरण से गुजरती हैं, अतः \(QR\) और \(SP\) पर लगने वाले ऊर्ध्वाधर बल परिमाण में बराबर और दिशा में विपरीत होकर एक-दूसरे को निरस्त कर देते हैं।&lt;br/&gt;भुजा \(PQ\) के लिए, धारा \(I_2\) ऊपर की ओर (\(I_1\) के समानांतर) है, अतः बल आकर्षण का (सीधे तार की ओर) है:
+\[F_{PQ} = \frac{\mu_0 I_1 I_2 b}{2\pi d} = \frac{(4\pi \times 10^{-7}) \times 10 \times 5 \times 0.20}{2\pi \times 0.05} = \frac{2 \times 10^{-7} \times 10}{0.05} = 4.0 \times 10^{-5}\text{ N}\]
+भुजा \(RS\) के लिए, धारा \(I_2\) नीचे की ओर (\(I_1\) के प्रतिसमानांतर) है, अतः बल प्रतिकर्षण का (सीधे तार से दूर) है:
+\[F_{RS} = \frac{\mu_0 I_1 I_2 b}{2\pi (d + a)} = \frac{(4\pi \times 10^{-7}) \times 10 \times 5 \times 0.20}{2\pi \times 0.10} = \frac{2 \times 10^{-7} \times 10}{0.10} = 2.0 \times 10^{-5}\text{ N}\]
+लूप पर लगने वाला कुल चुंबकीय बल:
+\[F_{\text{net}} = F_{PQ} - F_{RS} = 4.0 \times 10^{-5}\text{ N} - 2.0 \times 10^{-5}\text{ N} = 2.0 \times 10^{-5}\text{ N}\]
+जिसकी दिशा सीधे तार की ओर है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(PQ\) तार के अधिक निकट है, आकर्षण बल प्रभावी रहता है, जिससे तार की ओर \(2.0 \times 10^{-5}\text{ N}\) का कुल बल प्राप्त होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2.0 \times 10^{-5}\text{ N}\) towards the straight wire&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.0 \times 10^{-5}\text{ N}\) away from the straight wire&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4.0 \times 10^{-5}\text{ N}\) towards the straight wire&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6.0 \times 10^{-5}\text{ N}\) away from the straight wire&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_UNIT14_Q04 - Average power dissipated in LR AC circuit</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An inductive coil having self-inductance \(L = 0.4\text{ H}\) and internal resistance \(R = 30\ \Omega\) is connected across an alternating voltage source of RMS voltage \(V_{\text{rms}} = 200\text{ V}\) and angular frequency \(\omega = 100\text{ rad s}^{-1}\). What is the average power dissipated in the coil?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;स्व-प्रेरकत्व \(L = 0.4\text{ H}\) और आंतरिक प्रतिरोध \(R = 30\ \Omega\) वाली एक प्रेरक कुंडली को \(V_{\text{rms}} = 200\text{ V}\) के वर्ग माध्य मूल (RMS) वोल्टता और \(\omega = 100\text{ rad s}^{-1}\) की कोणीय आवृत्ति वाले एक प्रत्यावर्ती वोल्टता स्रोत के सिरों से जोड़ा जाता है। कुंडली में क्षय होने वाली औसत शक्ति कितनी है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Self-inductance \(L = 0.4\text{ H}\), resistance \(R = 30\ \Omega\), RMS voltage \(V_{\text{rms}} = 200\text{ V}\), and angular frequency \(\omega = 100\text{ rad s}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The coil behaves as a series \(R\text{-}L\) circuit. All power is dissipated solely in the resistive part \(R\), as an ideal inductance consumes zero average power over a complete cycle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Inductive reactance: \(X_L = \omega L\)&lt;br/&gt;Impedance of the series \(R\text{-}L\) circuit: \(Z = \sqrt{R^2 + X_L^2}\)&lt;br/&gt;RMS current: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\)&lt;br/&gt;Average power dissipated: \(P_{\text{avg}} = I_{\text{rms}}^2 R\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, calculate the inductive reactance:
+\[X_L = \omega L = 100 \times 0.4 = 40\ \Omega\]
+Next, compute the impedance of the coil:
+\[Z = \sqrt{30^2 + 40^2} = \sqrt{900 + 1600} = \sqrt{2500} = 50\ \Omega\]
+Now find the RMS current flowing through the coil:
+\[I_{\text{rms}} = \frac{200}{50} = 4\text{ A}\]
+Finally, calculate the average power dissipated:
+\[P_{\text{avg}} = I_{\text{rms}}^2 R = 4^2 \times 30 = 16 \times 30 = 480\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, using \(P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 4 \times \frac{30}{50} = 480\text{ W}\). Thus, the average power dissipated in the coil is \(480\text{ W}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;स्व-प्रेरकत्व \(L = 0.4\text{ H}\), प्रतिरोध \(R = 30\ \Omega\), RMS वोल्टता \(V_{\text{rms}} = 200\text{ V}\), तथा कोणीय आवृत्ति \(\omega = 100\text{ rad s}^{-1}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;कुंडली एक श्रेणी \(R\text{-}L\) परिपथ की भाँति व्यवहार करती है। संपूर्ण शक्ति केवल प्रतिरोधक भाग \(R\) में क्षय होती है, क्योंकि एक आदर्श प्रेरकत्व पूर्ण चक्र में शून्य औसत शक्ति व्यय करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;प्रेरणिक प्रतिघात: \(X_L = \omega L\)&lt;br/&gt;श्रेणी \(R\text{-}L\) परिपथ की प्रतिबाधा: \(Z = \sqrt{R^2 + X_L^2}\)&lt;br/&gt;RMS धारा: \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\)&lt;br/&gt;क्षय होने वाली औसत शक्ति: \(P_{\text{avg}} = I_{\text{rms}}^2 R\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम प्रेरणिक प्रतिघात की गणना करें:
+\[X_L = \omega L = 100 \times 0.4 = 40\ \Omega\]
+अब कुंडली की प्रतिबाधा ज्ञात करें:
+\[Z = \sqrt{30^2 + 40^2} = \sqrt{900 + 1600} = \sqrt{2500} = 50\ \Omega\]
+अब कुंडली से प्रवाहित RMS धारा:
+\[I_{\text{rms}} = \frac{200}{50} = 4\text{ A}\]
+अंततः क्षय होने वाली औसत शक्ति:
+\[P_{\text{avg}} = I_{\text{rms}}^2 R = 4^2 \times 30 = 16 \times 30 = 480\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;वैकल्पिक रूप से, \(P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 4 \times \frac{30}{50} = 480\text{ W}\)। अतः कुंडली में क्षय होने वाली औसत शक्ति \(480\text{ W}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(320\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(640\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(480\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(800\text{ W}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_UNIT14_Q05 - Thermal energy dissipated in square loop</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A square conducting loop of side \(1.0\text{ m}\) and total resistance \(R = 3\ \Omega\) is placed in a region of spatially uniform, time-varying magnetic field \(\vec{B}(t)\). The plane of the loop makes a fixed angle of \(30^\circ\) with the direction of \(\vec{B}(t)\). If the magnitude of the magnetic field varies with time \(t\) (in seconds) as \(B(t) = 6t^2\text{ T}\), calculate the total thermal energy (in \(\text{J}\)) dissipated in the loop during the time interval from \(t = 0\) to \(t = 2\text{ s}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;भुजा \(1.0\text{ m}\) और कुल प्रतिरोध \(R = 3\ \Omega\) वाला एक वर्गाकार चालक लूप स्थानिक रूप से एकसमान, समय-परिवर्ती चुंबकीय क्षेत्र \(\vec{B}(t)\) के क्षेत्र में रखा गया है। लूप का तल \(\vec{B}(t)\) की दिशा के साथ \(30^\circ\) का एक निश्चित कोण बनाता है। यदि चुंबकीय क्षेत्र का परिमाण समय \(t\) (सेकंड में) के साथ \(B(t) = 6t^2\text{ T}\) के अनुसार बदलता है, तो \(t = 0\) से \(t = 2\text{ s}\) के समय अंतराल के दौरान लूप में क्षय हुई कुल ऊष्मीय ऊर्जा (\(\text{J}\) में) की गणना करें।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Area of the square loop \(A = (1.0\text{ m})^2 = 1.0\text{ m}^2\), resistance \(R = 3\ \Omega\), angle between the plane of the loop and the magnetic field \(\alpha = 30^\circ\), time-varying magnetic field \(B(t) = 6t^2\text{ T}\), and time interval from \(t_1 = 0\) to \(t_2 = 2\text{ s}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Self-inductance of the loop is negligible compared to its resistance. The angle between the area vector (normal to the plane of the loop) and \(\vec{B}\) is \(\theta = 90^\circ - 30^\circ = 60^\circ\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Magnetic flux: \(\Phi(t) = B(t) A \cos\theta\)&lt;br/&gt;Magnitude of induced emf (Faraday's law): \(|\mathcal{E}(t)| = \left|\frac{d\Phi}{dt}\right|\)&lt;br/&gt;Total thermal energy dissipated: \(H = \int_{t_1}^{t_2} \frac{[\mathcal{E}(t)]^2}{R}\,dt\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the magnetic flux through the loop at time \(t\):
+\[\Phi(t) = (6t^2)(1.0)\cos 60^\circ = 6t^2 \times 0.5 = 3t^2\text{ Wb}\]
+Differentiate \(\Phi(t)\) with respect to \(t\) to obtain the magnitude of the induced emf:
+\[|\mathcal{E}(t)| = \frac{d}{dt}(3t^2) = 6t\text{ V}\]
+The instantaneous power dissipated as Joule heat is:
+\[P(t) = \frac{[\mathcal{E}(t)]^2}{R} = \frac{(6t)^2}{3} = \frac{36t^2}{3} = 12t^2\text{ W}\]
+Integrate \(P(t)\) from \(t = 0\) to \(t = 2\text{ s}\) to find the total thermal energy dissipated:
+\[H = \int_0^2 12t^2\,dt = \left[4t^3\right]_0^2 = 4(2)^3 - 0 = 32\text{ J}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Units check: \([\text{V}^2/\Omega]\cdot\text{s} = \text{W}\cdot\text{s} = \text{J}\). The total thermal energy dissipated in the loop is \(32\text{ J}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;वर्गाकार लूप का क्षेत्रफल \(A = (1.0\text{ m})^2 = 1.0\text{ m}^2\), प्रतिरोध \(R = 3\ \Omega\), लूप के तल और चुंबकीय क्षेत्र के बीच का कोण \(\alpha = 30^\circ\), समय-परिवर्ती चुंबकीय क्षेत्र \(B(t) = 6t^2\text{ T}\), तथा समय अंतराल \(t_1 = 0\) से \(t_2 = 2\text{ s}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;लूप का स्व-प्रेरकत्व इसके प्रतिरोध की तुलना में नगण्य है। क्षेत्रफल सदिश (लूप के तल के अभिलंब) और \(\vec{B}\) के बीच का कोण \(\theta = 90^\circ - 30^\circ = 60^\circ\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;चुंबकीय फ्लक्स: \(\Phi(t) = B(t) A \cos\theta\)&lt;br/&gt;प्रेरित विद्युत वाहक बल का परिमाण (फैराडे का नियम): \(|\mathcal{E}(t)| = \left|\frac{d\Phi}{dt}\right|\)&lt;br/&gt;क्षय हुई कुल ऊष्मीय ऊर्जा: \(H = \int_{t_1}^{t_2} \frac{[\mathcal{E}(t)]^2}{R}\,dt\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;समय \(t\) पर लूप से गुजरने वाले चुंबकीय फ्लक्स की गणना करें:
+\[\Phi(t) = (6t^2)(1.0)\cos 60^\circ = 6t^2 \times 0.5 = 3t^2\text{ Wb}\]
+प्रेरित विद्युत वाहक बल का परिमाण प्राप्त करने के लिए \(\Phi(t)\) का \(t\) के सापेक्ष अवकलन करें:
+\[|\mathcal{E}(t)| = \frac{d}{dt}(3t^2) = 6t\text{ V}\]
+जूल ऊष्मा के रूप में क्षय तात्क्षणिक शक्ति:
+\[P(t) = \frac{[\mathcal{E}(t)]^2}{R} = \frac{(6t)^2}{3} = \frac{36t^2}{3} = 12t^2\text{ W}\]
+क्षय हुई कुल ऊष्मीय ऊर्जा ज्ञात करने के लिए \(t = 0\) से \(t = 2\text{ s}\) तक \(P(t)\) का समाकलन करें:
+\[H = \int_0^2 12t^2\,dt = \left[4t^3\right]_0^2 = 4(2)^3 - 0 = 32\text{ J}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;मात्रक जाँच: \([\text{V}^2/\Omega]\cdot\text{s} = \text{W}\cdot\text{s} = \text{J}\)। अतः लूप में क्षय हुई कुल ऊष्मीय ऊर्जा \(32\text{ J}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>32</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_UNIT16_Q06 - Refractive index of liquid using lens-mirror setup</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;As shown in the figure, a thin equiconvex glass lens (\(\mu_g = 1.5\)) of focal length \(20\text{ cm}\) in air is placed horizontally on a plane mirror. A small point object \(O\) on the vertical principal axis coincides with its own inverted real image when placed at a height \(h_1 = 20\text{ cm}\) above the lens. A transparent liquid of refractive index \(\mu_l\) is then poured into the space between the lens and the mirror. To make the image coincide with the object again, the object has to be raised by \(10\text{ cm}\) to a new height \(h_2 = 30\text{ cm}\). What is the refractive index \(\mu_l\) of the liquid?&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" width="360" height="230"&gt;
+  &lt;rect x="0" y="0" width="360" height="230" fill="#ffffff"/&gt;
+  &lt;!-- Principal axis --&gt;
+  &lt;line x1="180" y1="15" x2="180" y2="205" stroke="#777" stroke-width="1" stroke-dasharray="4,3"/&gt;
+  &lt;!-- Plane mirror --&gt;
+  &lt;line x1="80" y1="195" x2="280" y2="195" stroke="#111" stroke-width="2.5"/&gt;
+  &lt;!-- Mirror hatch lines --&gt;
+  &lt;line x1="90" y1="195" x2="82" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="110" y1="195" x2="102" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="130" y1="195" x2="122" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="150" y1="195" x2="142" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="170" y1="195" x2="162" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="190" y1="195" x2="182" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="210" y1="195" x2="202" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="230" y1="195" x2="222" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="250" y1="195" x2="242" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;line x1="270" y1="195" x2="262" y2="204" stroke="#555" stroke-width="1"/&gt;
+  &lt;!-- Liquid layer under lens --&gt;
+  &lt;path d="M 110,175 Q 180,198 250,175 L 250,195 L 110,195 Z" fill="#d9ecff" stroke="none"/&gt;
+  &lt;!-- Equiconvex lens --&gt;
+  &lt;path d="M 110,175 Q 180,152 250,175 Q 180,198 110,175 Z" fill="#eef6ff" stroke="#111" stroke-width="2"/&gt;
+  &lt;!-- Object O --&gt;
+  &lt;circle cx="180" cy="45" r="4" fill="#111"/&gt;
+  &lt;text x="190" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111"&gt;O&lt;/text&gt;
+  &lt;!-- Height dimension --&gt;
+  &lt;line x1="65" y1="45" x2="65" y2="175" stroke="#333" stroke-width="1"/&gt;
+  &lt;line x1="59" y1="45" x2="71" y2="45" stroke="#333" stroke-width="1"/&gt;
+  &lt;line x1="59" y1="175" x2="71" y2="175" stroke="#333" stroke-width="1"/&gt;
+  &lt;text x="20" y="114" font-family="Arial, sans-serif" font-size="12" fill="#333"&gt;h₁ / h₂&lt;/text&gt;
+  &lt;!-- Labels --&gt;
+  &lt;text x="256" y="172" font-family="Arial, sans-serif" font-size="12" fill="#111"&gt;Glass lens (μg = 1.5)&lt;/text&gt;
+  &lt;text x="256" y="189" font-family="Arial, sans-serif" font-size="12" fill="#111"&gt;Liquid (μl)&lt;/text&gt;
+  &lt;text x="145" y="220" font-family="Arial, sans-serif" font-size="12" fill="#111"&gt;Plane mirror&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;जैसा कि चित्र में दिखाया गया है, वायु में \(20\text{ cm}\) फोकस दूरी वाला एक पतला समोत्तल काँच का लेंस (\(\mu_g = 1.5\)) एक समतल दर्पण पर क्षैतिज रूप से रखा गया है। ऊर्ध्वाधर मुख्य अक्ष पर स्थित एक छोटा बिंदु बिंब \(O\) लेंस के ऊपर \(h_1 = 20\text{ cm}\) की ऊँचाई पर रखने पर अपने ही उल्टे वास्तविक प्रतिबिंब के संपाती होता है। इसके बाद लेंस और दर्पण के बीच के स्थान में \(\mu_l\) अपवर्तनांक का एक पारदर्शी द्रव भर दिया जाता है। प्रतिबिंब को पुनः बिंब के संपाती करने के लिए बिंब को \(10\text{ cm}\) ऊपर उठाकर नई ऊँचाई \(h_2 = 30\text{ cm}\) पर रखना पड़ता है। द्रव का अपवर्तनांक \(\mu_l\) कितना है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Refractive index of the equiconvex glass lens \(\mu_g = 1.5\), focal length of the glass lens in air \(f_g = 20\text{ cm}\). Initial coincidence height \(h_1 = 20\text{ cm}\). After filling the space between the lens and the plane mirror with a liquid of refractive index \(\mu_l\), the new coincidence height is \(h_2 = 30\text{ cm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both the glass lens and the liquid lens are thin and in contact. For an image to coincide with the object after reflection from a plane mirror, rays must strike the plane mirror normally, meaning the object is located at the focal point of the lens system above the mirror. Standard Cartesian sign convention is used.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Lens Maker's formula: \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\)&lt;br/&gt;Equivalent focal length of two thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the equiconvex glass lens with radii of curvature \(R_1 = +R\) and \(R_2 = -R\):
+\[\frac{1}{f_g} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = (1.5 - 1)\left(\frac{2}{R}\right) = \frac{1}{R}\]
+Since \(f_g = 20\text{ cm}\), we obtain \(R = 20\text{ cm}\).&lt;br/&gt;When the liquid fills the gap between the lower surface of the glass lens and the flat mirror, it forms a plano-concave liquid lens with \(R_1' = -R = -20\text{ cm}\) and \(R_2' = \infty\). Its focal length \(f_l\) is:
+\[\frac{1}{f_l} = (\mu_l - 1)\left(\frac{1}{-20} - \frac{1}{\infty}\right) = -\frac{\mu_l - 1}{20}\]
+With the liquid present, the new effective focal length of the combination is \(F = h_2 = 30\text{ cm}\). Using the combination formula:
+\[\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l} \implies \frac{1}{30} = \frac{1}{20} - \frac{\mu_l - 1}{20}\]
+Rearranging for \(\frac{\mu_l - 1}{20}\):
+\[\frac{\mu_l - 1}{20} = \frac{1}{20} - \frac{1}{30} = \frac{3 - 2}{60} = \frac{1}{60}\]
+\[\mu_l - 1 = \frac{20}{60} = \frac{1}{3} \implies \mu_l = 1 + \frac{1}{3} = \frac{4}{3}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\mu_l = \frac{4}{3} &gt; 1\), the plano-concave liquid lens is diverging (\(f_l &lt; 0\)), which increases the net focal length from \(20\text{ cm}\) to \(30\text{ cm}\), consistent with raising the object. Thus, the refractive index of the liquid is \(\frac{4}{3}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;समोत्तल काँच के लेंस का अपवर्तनांक \(\mu_g = 1.5\), वायु में काँच के लेंस की फोकस दूरी \(f_g = 20\text{ cm}\)। प्रारंभिक संपाती ऊँचाई \(h_1 = 20\text{ cm}\)। लेंस और समतल दर्पण के बीच \(\mu_l\) अपवर्तनांक का द्रव भरने के बाद, नई संपाती ऊँचाई \(h_2 = 30\text{ cm}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;काँच का लेंस और द्रव लेंस दोनों पतले हैं और संपर्क में हैं। समतल दर्पण से परावर्तन के बाद प्रतिबिंब को बिंब के संपाती होने के लिए, किरणों को समतल दर्पण पर अभिलंबवत आपतित होना चाहिए, जिसका अर्थ है कि बिंब दर्पण के ऊपर लेंस निकाय के फोकस बिंदु पर स्थित है। मानक कार्तीय चिह्न परिपाटी का उपयोग किया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;लेंस निर्माता सूत्र: \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\)&lt;br/&gt;संपर्क में रखे दो पतले लेंसों की तुल्य फोकस दूरी: \(\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;वक्रता त्रिज्याओं \(R_1 = +R\) और \(R_2 = -R\) वाले समोत्तल काँच के लेंस के लिए:
+\[\frac{1}{f_g} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = (1.5 - 1)\left(\frac{2}{R}\right) = \frac{1}{R}\]
+चूँकि \(f_g = 20\text{ cm}\), हमें \(R = 20\text{ cm}\) प्राप्त होता है।&lt;br/&gt;जब द्रव काँच के लेंस की निचली सतह और समतल दर्पण के बीच के रिक्त स्थान को भरता है, तो यह \(R_1' = -R = -20\text{ cm}\) और \(R_2' = \infty\) वाला एक समतलावतल द्रव लेंस बनाता है। इसकी फोकस दूरी \(f_l\):
+\[\frac{1}{f_l} = (\mu_l - 1)\left(\frac{1}{-20} - \frac{1}{\infty}\right) = -\frac{\mu_l - 1}{20}\]
+द्रव की उपस्थिति में, संयोजन की नई प्रभावी फोकस दूरी \(F = h_2 = 30\text{ cm}\) है। संयोजन सूत्र का उपयोग करने पर:
+\[\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_l} \implies \frac{1}{30} = \frac{1}{20} - \frac{\mu_l - 1}{20}\]
+\(\frac{\mu_l - 1}{20}\) के लिए पुनर्व्यवस्थित करने पर:
+\[\frac{\mu_l - 1}{20} = \frac{1}{20} - \frac{1}{30} = \frac{3 - 2}{60} = \frac{1}{60}\]
+\[\mu_l - 1 = \frac{20}{60} = \frac{1}{3} \implies \mu_l = 1 + \frac{1}{3} = \frac{4}{3}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(\mu_l = \frac{4}{3} &gt; 1\), समतलावतल द्रव लेंस अपसारी (\(f_l &lt; 0\)) है, जो कुल फोकस दूरी को \(20\text{ cm}\) से बढ़ाकर \(30\text{ cm}\) कर देता है, जो बिंब को ऊपर उठाने के अनुरूप है। अतः द्रव का अपवर्तनांक \(\frac{4}{3}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{5}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{3}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{4}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_UNIT16_Q07 - Intensity at center in YDSE with thin film</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a Young's double-slit experiment using monochromatic light of wavelength \(\lambda = 600\text{ nm}\) and two identical narrow slits, the maximum intensity on the screen is \(I_{\max}\). A thin transparent sheet of refractive index \(\mu = 1.5\) and thickness \(t = 0.2\ \mu\text{m}\) is placed in front of one of the slits. What percentage of the maximum intensity \(I_{\max}\) is observed at the geometric center of the screen?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;तरंगदैर्घ्य \(\lambda = 600\text{ nm}\) के एकवर्णी प्रकाश और दो समरूप संकीर्ण झिर्रियों का उपयोग करते हुए यंग के द्वि-झिर्री प्रयोग में, पर्दे पर अधिकतम तीव्रता \(I_{\max}\) है। किसी एक झिर्री के सामने अपवर्तनांक \(\mu = 1.5\) और मोटाई \(t = 0.2\ \mu\text{m}\) की एक पतली पारदर्शी शीट रखी जाती है। पर्दे के ज्यामितीय केंद्र पर अधिकतम तीव्रता \(I_{\max}\) का कितना प्रतिशत प्रेक्षित होता है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Wavelength of light \(\lambda = 600\text{ nm}\), refractive index of the sheet \(\mu = 1.5\), thickness of the sheet \(t = 0.2\ \mu\text{m} = 200\text{ nm}\), and maximum intensity on the screen \(= I_{\max}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both slits are identical and illuminated coherently with equal amplitude, so the interference intensity depends purely on the phase difference \(\Delta\phi\) between the two waves arriving at the geometric center of the screen. Absorption by the thin sheet is neglected.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Optical path difference introduced by the transparent sheet: \(\Delta x = (\mu - 1)t\)&lt;br/&gt;Corresponding phase difference: \(\Delta\phi = \frac{2\pi}{\lambda}\Delta x\)&lt;br/&gt;Resultant intensity for two identical coherent sources: \(I = I_{\max} \cos^2\left(\frac{\Delta\phi}{2}\right)\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the optical path difference at the geometric center of the screen:
+\[\Delta x = (\mu - 1)t = (1.5 - 1) \times 200\text{ nm} = 0.5 \times 200\text{ nm} = 100\text{ nm}\]
+Convert this path difference into phase difference:
+\[\Delta\phi = \frac{2\pi}{600\text{ nm}} \times 100\text{ nm} = \frac{\pi}{3}\text{ rad}\]
+Substitute \(\Delta\phi\) into the interference intensity equation:
+\[I = I_{\max} \cos^2\left(\frac{\pi/3}{2}\right) = I_{\max} \cos^2\left(\frac{\pi}{6}\right) = I_{\max} \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{4} I_{\max} = 0.75\,I_{\max}\]
+Expressed as a percentage of \(I_{\max}\):
+\[\frac{I}{I_{\max}} \times 100\% = 0.75 \times 100\% = 75\%\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the path difference is \(\lambda/6\), the phase difference is \(60^\circ\), and \(\cos^2(30^\circ) = 0.75\). Hence, \(75\%\) of the maximum intensity is observed at the geometric center of the screen.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रकाश की तरंगदैर्घ्य \(\lambda = 600\text{ nm}\), शीट का अपवर्तनांक \(\mu = 1.5\), शीट की मोटाई \(t = 0.2\ \mu\text{m} = 200\text{ nm}\), तथा पर्दे पर अधिकतम तीव्रता \(= I_{\max}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दोनों झिर्रियाँ समरूप हैं और समान आयाम के साथ कला-संबद्ध रूप से प्रकाशित हैं, अतः व्यतिकरण तीव्रता केवल पर्दे के ज्यामितीय केंद्र पर पहुँचने वाली दोनों तरंगों के बीच के कलांतर \(\Delta\phi\) पर निर्भर करती है। पतली शीट द्वारा अवशोषण नगण्य माना गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;पारदर्शी शीट द्वारा उत्पन्न प्रकाशीय पथांतर: \(\Delta x = (\mu - 1)t\)&lt;br/&gt;संगत कलांतर: \(\Delta\phi = \frac{2\pi}{\lambda}\Delta x\)&lt;br/&gt;दो समरूप कला-संबद्ध स्रोतों के लिए परिणामी तीव्रता: \(I = I_{\max} \cos^2\left(\frac{\Delta\phi}{2}\right)\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;पर्दे के ज्यामितीय केंद्र पर प्रकाशीय पथांतर की गणना करें:
+\[\Delta x = (\mu - 1)t = (1.5 - 1) \times 200\text{ nm} = 0.5 \times 200\text{ nm} = 100\text{ nm}\]
+इस पथांतर को कलांतर में परिवर्तित करें:
+\[\Delta\phi = \frac{2\pi}{600\text{ nm}} \times 100\text{ nm} = \frac{\pi}{3}\text{ rad}\]
+व्यतिकरण तीव्रता के समीकरण में \(\Delta\phi\) का मान रखने पर:
+\[I = I_{\max} \cos^2\left(\frac{\pi/3}{2}\right) = I_{\max} \cos^2\left(\frac{\pi}{6}\right) = I_{\max} \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{4} I_{\max} = 0.75\,I_{\max}\]
+\(I_{\max}\) के प्रतिशत के रूप में व्यक्त करने पर:
+\[\frac{I}{I_{\max}} \times 100\% = 0.75 \times 100\% = 75\%\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि पथांतर \(\lambda/6\) है, कलांतर \(60^\circ\) है, और \(\cos^2(30^\circ) = 0.75\) है। अतः पर्दे के ज्यामितीय केंद्र पर अधिकतम तीव्रता का \(75\%\) प्रेक्षित होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>75</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_UNIT17_Q08 - Effect of intensity on photoelectric emission</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a photoelectric effect experiment, monochromatic light of frequency \(\nu\) (greater than the threshold frequency \(\nu_0\)) is incident on a clean photosensitive metal surface. If the intensity of the incident light is doubled while keeping its frequency constant, how do the saturation photocurrent and the maximum kinetic energy of the emitted photoelectrons change?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक प्रकाश-विद्युत प्रभाव प्रयोग में, आवृत्ति \(\nu\) (देहली आवृत्ति \(\nu_0\) से अधिक) का एकवर्णी प्रकाश एक स्वच्छ प्रकाश-संवेदी धातु की सतह पर आपतित होता है। यदि आपतित प्रकाश की आवृत्ति को नियत रखते हुए उसकी तीव्रता को दोगुना कर दिया जाए, तो संतृप्त प्रकाश-विद्युत धारा और उत्सर्जित प्रकाश-इलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा किस प्रकार परिवर्तित होती हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Einstein's quantum theory of light, monochromatic radiation of frequency \(\nu\) consists of photons each carrying energy \(E = h\nu\). The intensity of light is proportional to the number of photons incident per unit area per unit time.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Saturation Photocurrent&lt;/strong&gt;&lt;br/&gt;When the intensity of incident light is doubled at a fixed frequency, the number of photons striking the metal surface per second doubles. Assuming constant quantum efficiency, the number of photoelectrons emitted per second doubles, which doubles the saturation photocurrent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Maximum Kinetic Energy&lt;/strong&gt;&lt;br/&gt;By Einstein's photoelectric equation, \(K_{\max} = h\nu - \phi_0\), where \(\phi_0 = h\nu_0\) is the work function of the metal. Since both the frequency \(\nu\) and the work function \(\phi_0\) remain unchanged, the energy transferred to each photoelectron is unchanged, so \(K_{\max}\) remains constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Doubling the intensity at constant frequency doubles the saturation photocurrent while leaving the maximum kinetic energy of the photoelectrons unchanged.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;आइंस्टीन के प्रकाश के क्वांटम सिद्धांत के अनुसार, आवृत्ति \(\nu\) के एकवर्णी विकिरण में फोटॉन होते हैं जिनमें से प्रत्येक की ऊर्जा \(E = h\nu\) होती है। प्रकाश की तीव्रता प्रति एकांक क्षेत्रफल प्रति एकांक समय में आपतित होने वाले फोटॉनों की संख्या के अनुक्रमानुपाती होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: संतृप्त प्रकाश-विद्युत धारा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;जब किसी निश्चित आवृत्ति पर आपतित प्रकाश की तीव्रता को दोगुना किया जाता है, तो प्रति सेकंड धातु की सतह से टकराने वाले फोटॉनों की संख्या दोगुनी हो जाती है। नियत क्वांटम दक्षता मानते हुए, प्रति सेकंड उत्सर्जित होने वाले प्रकाश-इलेक्ट्रॉनों की संख्या दोगुनी हो जाती है, जिससे संतृप्त प्रकाश-विद्युत धारा दोगुनी हो जाती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अधिकतम गतिज ऊर्जा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;आइंस्टीन के प्रकाश-विद्युत समीकरण के अनुसार, \(K_{\max} = h\nu - \phi_0\), जहाँ \(\phi_0 = h\nu_0\) धातु का कार्य फलन है। चूँकि आवृत्ति \(\nu\) और कार्य फलन \(\phi_0\) दोनों अपरिवर्तित रहते हैं, प्रत्येक प्रकाश-इलेक्ट्रॉन को स्थानांतरित ऊर्जा अपरिवर्तित रहती है, अतः \(K_{\max}\) नियत रहता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;नियत आवृत्ति पर तीव्रता को दोगुना करने से संतृप्त प्रकाश-विद्युत धारा दोगुनी हो जाती है जबकि प्रकाश-इलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा अपरिवर्तित रहती है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both saturation photocurrent and maximum kinetic energy double.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Saturation photocurrent doubles, while maximum kinetic energy remains unchanged.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Saturation photocurrent remains unchanged, while maximum kinetic energy doubles.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Saturation photocurrent doubles, while maximum kinetic energy increases by a factor of \(\sqrt{2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_UNIT18_Q09 - Statements on Bohr model of hydrogen atom</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Given below are two statements regarding the Bohr model of the hydrogen atom:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The angular momentum of an electron in the \(n^{\text{th}}\) stationary orbit is quantized and is equal to \(\frac{nh}{2\pi}\), where \(n\) is a positive integer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; As an electron transitions from a lower stationary orbit to a higher stationary orbit, its kinetic energy decreases while its electrostatic potential energy increases (becomes less negative).&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct option:&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;हाइड्रोजन परमाणु के बोहर मॉडल के संबंध में नीचे दो कथन दिए गए हैं:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; \(n\)-वीं स्थायी कक्षा में इलेक्ट्रॉन का कोणीय संवेग क्वांटीकृत होता है और \(\frac{nh}{2\pi}\) के बराबर होता है, जहाँ \(n\) एक धनात्मक पूर्णांक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; जब कोई इलेक्ट्रॉन निम्न स्थायी कक्षा से उच्च स्थायी कक्षा में संक्रमण करता है, तो उसकी गतिज ऊर्जा घटती है जबकि उसकी स्थिरवैद्युत स्थितिज ऊर्जा बढ़ती है (कम ऋणात्मक होती है)।&lt;/p&gt;
+&lt;p&gt;उपरोक्त कथनों के आलोक में सही विकल्प चुनें:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In the Bohr model of the hydrogen atom, stable orbits satisfy the angular momentum quantization condition, and the electron's kinetic and potential energies depend on the principal quantum number \(n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Statement&lt;/strong&gt;&lt;br/&gt;According to Bohr's second postulate, an electron can revolve only in those stationary orbits for which its orbital angular momentum \(L = mvr\) is an integral multiple of \(\frac{h}{2\pi}\), i.e., \(L = \frac{nh}{2\pi}\) for \(n = 1, 2, 3, \dots\). Hence, the first statement is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Statement&lt;/strong&gt;&lt;br/&gt;In the \(n^{\text{th}}\) orbit of hydrogen, the kinetic energy is \(K_n = +\frac{13.6}{n^2}\text{ eV}\) and the electrostatic potential energy is \(U_n = -\frac{27.2}{n^2}\text{ eV}\). When the electron moves to a higher orbit (\(n\) increases), \(\frac{1}{n^2}\) decreases; therefore, \(K_n\) decreases, while \(U_n\) becomes less negative (algebraically increases). Hence, the second statement is also correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Both statements are physically accurate descriptions of the Bohr model of the hydrogen atom.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;हाइड्रोजन परमाणु के बोहर मॉडल में, स्थायी कक्षाएँ कोणीय संवेग के क्वांटीकरण की शर्त को संतुष्ट करती हैं, तथा इलेक्ट्रॉन की गतिज और स्थितिज ऊर्जाएँ मुख्य क्वांटम संख्या \(n\) पर निर्भर करती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रथम कथन का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;बोहर की द्वितीय अभिधारणा के अनुसार, इलेक्ट्रॉन केवल उन्हीं स्थायी कक्षाओं में परिक्रमा कर सकता है जिनके लिए उसका कक्षीय कोणीय संवेग \(L = mvr\), \(\frac{h}{2\pi}\) का पूर्णांक गुणज होता है, अर्थात् \(n = 1, 2, 3, \dots\) के लिए \(L = \frac{nh}{2\pi}\)। अतः प्रथम कथन सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: द्वितीय कथन का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;हाइड्रोजन की \(n\)-वीं कक्षा में, गतिज ऊर्जा \(K_n = +\frac{13.6}{n^2}\text{ eV}\) और स्थिरवैद्युत स्थितिज ऊर्जा \(U_n = -\frac{27.2}{n^2}\text{ eV}\) होती है। जब इलेक्ट्रॉन उच्च कक्षा में जाता है (\(n\) बढ़ता है), तो \(\frac{1}{n^2}\) घटता है; इसलिए \(K_n\) घटती है, जबकि \(U_n\) कम ऋणात्मक होती है (बीजगणितीय रूप से बढ़ती है)। अतः द्वितीय कथन भी सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;दोनों कथन हाइड्रोजन परमाणु के बोहर मॉडल के भौतिक रूप से सटीक विवरण हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch019-unit-19-electronic-devices] JEEMAIN_PHYSICS_UNIT19_Q10 - Statements on optoelectronic diodes and logic gates</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Read the following three statements regarding semiconductor devices and logic gates:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; A photodiode is operated under reverse bias because the fractional change in minority carrier reverse current upon illumination is much easier to observe than the fractional change in majority carrier forward current.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; A light-emitting diode (LED) is fabricated from a heavily doped \(p\text{-}n\) junction and is operated under forward bias to emit light via electron-hole recombination.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; A two-input NOR gate can be formed by connecting the output of an OR gate to the input of a NOT gate, and its output is HIGH (logic \(1\)) if and only if both inputs are HIGH (logic \(1\)).&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;अर्धचालक युक्तियों और लॉजिक गेटों के संबंध में निम्नलिखित तीन कथनों को पढ़ें:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; फोटोडायोड को पश्च अभिनति (reverse bias) में प्रचालित किया जाता है क्योंकि प्रदीपन पर अल्पसंख्यक वाहक पश्च धारा में भिन्नात्मक परिवर्तन को बहुसंख्यक वाहक अग्र धारा में भिन्नात्मक परिवर्तन की तुलना में देखना बहुत आसान होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; एक प्रकाश उत्सर्जक डायोड (LED) को अत्यधिक अपमिश्रित \(p\text{-}n\) संधि से बनाया जाता है और इलेक्ट्रॉन-होल पुनर्संयोजन के माध्यम से प्रकाश उत्सर्जित करने के लिए इसे अग्र अभिनति (forward bias) में प्रचालित किया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन III:&lt;/strong&gt; एक दो-निवेशी NOR गेट को OR गेट के निर्गम को NOT गेट के निवेश से जोड़कर बनाया जा सकता है, और इसका निर्गम HIGH (तर्क \(1\)) तभी और केवल तभी होता है जब दोनों निवेश HIGH (तर्क \(1\)) हों।&lt;/p&gt;
+&lt;p&gt;उपरोक्त में से कौन-से कथन सही हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Optoelectronic \(p\text{-}n\) junction devices (photodiodes and LEDs) require specific biasing modes depending on whether they detect or emit photons, while digital logic gates obey Boolean algebra.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Statement&lt;/strong&gt;&lt;br/&gt;In a photodiode, incident photons generate electron-hole pairs. Under reverse bias, the dark current is very small (microamperes, due to minority carriers), so the photocurrent produces a large fractional change in the reverse current. Thus, the first statement is correct.&lt;br/&gt;An LED is a heavily doped \(p\text{-}n\) junction operated under forward bias. Minority carriers injected across the junction recombine with majority carriers near the junction, releasing energy as photons. Thus, the second statement is correct.&lt;br/&gt;For a NOR gate (\(Y = \overline{A + B}\)), the output is \(\overline{0 + 0} = 1\) (HIGH) if and only if all inputs are LOW (\(0\)). When both inputs are HIGH (\(1\)), the output is \(\overline{1 + 1} = 0\) (LOW). Thus, the third statement is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the statements concerning the photodiode and the LED are correct, whereas the truth-table description of the NOR gate is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;प्रकाश-इलेक्ट्रॉनिक \(p\text{-}n\) संधि युक्तियों (फोटोडायोड और LED) को फोटॉन संसूचन या उत्सर्जन के आधार पर विशिष्ट अभिनति की आवश्यकता होती है, जबकि डिजिटल लॉजिक गेट बूलियन बीजगणित का पालन करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक कथन का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;फोटोडायोड में आपतित फोटॉन इलेक्ट्रॉन-होल युग्म उत्पन्न करते हैं। पश्च अभिनति में अदीप्त धारा (अल्पसंख्यक वाहकों के कारण) बहुत कम (माइक्रोएम्पियर में) होती है, इसलिए प्रकाश धारा से पश्च धारा में बड़ा भिन्नात्मक परिवर्तन उत्पन्न होता है। अतः पहला कथन सही है।&lt;br/&gt;LED एक अत्यधिक अपमिश्रित \(p\text{-}n\) संधि है जिसे अग्र अभिनति में प्रचालित किया जाता है। संधि के आर-पार अंतःक्षेपित अल्पसंख्यक वाहक संधि के निकट बहुसंख्यक वाहकों के साथ पुनर्संयोजित होकर फोटॉन के रूप में ऊर्जा मुक्त करते हैं। अतः दूसरा कथन सही है।&lt;br/&gt;NOR गेट (\(Y = \overline{A + B}\)) के लिए, निर्गम \(\overline{0 + 0} = 1\) (HIGH) तभी और केवल तभी होता है जब सभी निवेश LOW (\(0\)) हों। जब दोनों निवेश HIGH (\(1\)) होते हैं, तो निर्गम \(\overline{1 + 1} = 0\) (LOW) होता है। अतः तीसरा कथन गलत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;केवल फोटोडायोड और LED से संबंधित कथन सही हैं, जबकि NOR गेट की सत्यता सारणी का विवरण गलत है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statements I and II only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements II and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements I, II, and III&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-19-electronic-devices</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_UNIT20_Q11 - Matching laboratory instruments and experiments</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Match the physics apparatus/method given in List I with the corresponding quantity or measurement in List II:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;max-width:640px;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List I (Apparatus / Method)&lt;/th&gt;
+      &lt;th&gt;List II (Quantity / Measurement)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) Screw gauge&lt;/td&gt;
+      &lt;td&gt;(1) Refractive index of a glass slab using apparent depth&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) Travelling microscope&lt;/td&gt;
+      &lt;td&gt;(2) Mass of a given object by principle of moments&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) Method of mixtures&lt;/td&gt;
+      &lt;td&gt;(3) Thickness of a thin metallic sheet or diameter of a thin wire&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) Metre scale&lt;/td&gt;
+      &lt;td&gt;(4) Specific heat capacity of a given solid or liquid&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct match from the options given below:&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;सूची I में दिए गए भौतिकी उपकरण/विधि को सूची II में दी गई संगत राशि या माप से सुमेलित कीजिए:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;max-width:640px;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;सूची I (उपकरण / विधि)&lt;/th&gt;
+      &lt;th&gt;सूची II (राशि / माप)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) स्क्रू गेज (पेंचमापी)&lt;/td&gt;
+      &lt;td&gt;(1) आभासी गहराई का उपयोग करके काँच के गुटके का अपवर्तनांक&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) चल सूक्ष्मदर्शी (ट्रैवलिंग माइक्रोस्कोप)&lt;/td&gt;
+      &lt;td&gt;(2) आघूर्ण के सिद्धांत द्वारा किसी दिए गए पिंड का द्रव्यमान&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) मिश्रण की विधि&lt;/td&gt;
+      &lt;td&gt;(3) पतली धातु की चादर की मोटाई या पतले तार का व्यास&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) मीटर पैमाना&lt;/td&gt;
+      &lt;td&gt;(4) किसी दिए गए ठोस या द्रव की विशिष्ट ऊष्मा धारिता&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;नीचे दिए गए विकल्पों में से सही मिलान चुनिए:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each standard Class 11/12 laboratory apparatus or method is designed to measure a specific physical quantity with appropriate precision.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Match&lt;/strong&gt;&lt;br/&gt;1. A screw gauge (micrometer) has a high precision (typically \(0.01\text{ mm}\)) and is used to measure the thickness of a thin sheet or the diameter of a thin wire.&lt;br/&gt;2. A travelling microscope is focused sequentially on a mark without the glass slab, with the glass slab, and on the upper surface of the slab to measure real and apparent depths, thereby determining the refractive index of the glass slab.&lt;br/&gt;3. The method of mixtures (calorimetry) equates heat lost by a hot body to heat gained by a calorimeter and liquid to determine the specific heat capacity of a solid or liquid.&lt;br/&gt;4. A metre scale balanced at a knife-edge fulcrum uses the principle of moments (\(\sum \tau = 0\)) to determine the unknown mass of an object by balancing it against a known mass.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correct pairings are: Screw gauge \(\rightarrow\) Thickness of a thin metallic sheet or diameter of a thin wire; Travelling microscope \(\rightarrow\) Refractive index of a glass slab using apparent depth; Method of mixtures \(\rightarrow\) Specific heat capacity of a given solid or liquid; Metre scale \(\rightarrow\) Mass of a given object by principle of moments.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;प्रत्येक मानक कक्षा 11/12 प्रयोगशाला उपकरण या विधि को उपयुक्त यथार्थता के साथ एक विशिष्ट भौतिक राशि को मापने के लिए अभिकल्पित किया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक मिलान का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;1. स्क्रू गेज (पेंचमापी) की अल्पतमांक उच्च (सामान्यतः \(0.01\text{ mm}\)) होती है और इसका उपयोग पतली चादर की मोटाई या पतले तार का व्यास मापने के लिए किया जाता है।&lt;br/&gt;2. चल सूक्ष्मदर्शी को क्रमशः काँच के गुटके के बिना निशान पर, काँच के गुटके के साथ, तथा गुटके की ऊपरी सतह पर फोकस करके वास्तविक और आभासी गहराई मापी जाती है, जिससे काँच के गुटके का अपवर्तनांक ज्ञात होता है।&lt;br/&gt;3. मिश्रण की विधि (कैलोरीमिति) में किसी ठोस या द्रव की विशिष्ट ऊष्मा धारिता ज्ञात करने के लिए गर्म पिंड द्वारा खोई गई ऊष्मा को कैलोरीमीटर और द्रव द्वारा प्राप्त ऊष्मा के बराबर किया जाता है।&lt;br/&gt;4. आलंब पर संतुलित मीटर पैमाने में ज्ञात द्रव्यमान के साथ संतुलन बनाकर आघूर्ण के सिद्धांत (\(\sum \tau = 0\)) द्वारा किसी पिंड का अज्ञात द्रव्यमान ज्ञात किया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;सही मिलान हैं: स्क्रू गेज \(\rightarrow\) पतली धातु की चादर की मोटाई या पतले तार का व्यास; चल सूक्ष्मदर्शी \(\rightarrow\) आभासी गहराई का उपयोग करके काँच के गुटके का अपवर्तनांक; मिश्रण की विधि \(\rightarrow\) किसी दिए गए ठोस या द्रव की विशिष्ट ऊष्मा धारिता; मीटर पैमाना \(\rightarrow\) आघूर्ण के सिद्धांत द्वारा किसी दिए गए पिंड का द्रव्यमान।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-1, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-4, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-1, Q-3, R-4, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-2, S-3&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-20-experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

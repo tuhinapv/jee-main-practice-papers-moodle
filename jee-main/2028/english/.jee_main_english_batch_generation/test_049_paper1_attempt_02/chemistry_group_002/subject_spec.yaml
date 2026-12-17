@@ -1,0 +1,119 @@
+schema_version: '1.0'
+exam_name: JEE Main
+paper_title: Paper 1 - B.E./B.Tech. - Chemistry - Group 2
+duration_minutes: 180
+difficulty_mix: easy:0.2,medium:0.5,hard:0.3
+chapter_generation:
+  enabled: true
+  max_questions_per_request: 15
+total_marks: 40.0
+paper_instructions:
+- Each subject has 20 Section A single-correct MCQs and 5 Section B numerical-answer
+  questions.
+- Award 4 marks for a correct answer and deduct 1 mark for an incorrect answer in
+  both sections.
+instruction_profile:
+  exam:
+    name: JEE Main
+    paper_name: Paper 1 - B.E./B.Tech. - Chemistry
+    duration_minutes: 180
+    total_marks: 40.0
+  global_instructions:
+  - Award 4 marks for a correct answer, deduct 1 mark for an incorrect answer, and
+    award 0 for an unanswered question.
+  - Numerical-answer questions must require an entered numeric value, not selection
+    from options.
+  - Generate exactly 10 questions for Chemistry using only the chapter quotas specified
+    in the user request.
+  generation_policy:
+    question_count_mode: exact
+    require_standalone_questions: true
+    require_solution: true
+    randomize_options: true
+    vary_correct_option_position: true
+    allow_question_type_substitution: false
+  calibration:
+    style:
+    - concept-focused
+    - multi-step where appropriate
+    - syllabus-bound
+    calculation_level: moderate
+    avoid:
+    - trivial recall
+    - ambiguous wording
+    - out-of-syllabus concepts
+  sections:
+  - id: chemistry_section_a
+    name: Chemistry Section A - MCQ
+    subject: Chemistry
+    question_count: 8
+    question_types:
+    - type: conceptual-mcq
+      count: 4
+    - type: calculation-mcq
+      count: 3
+    - type: statement-based-2
+      count: 1
+    scoring:
+      mode: single-choice
+      correct: 4
+      incorrect: -1
+      unanswered: 0
+  - id: chemistry_section_b
+    name: Chemistry Section B - Numerical Value
+    subject: Chemistry
+    question_count: 2
+    question_types:
+    - type: numerical-answer
+      count: 2
+    scoring:
+      mode: numerical
+      correct: 4
+      incorrect: -1
+      unanswered: 0
+sections:
+- id: chemistry_section_a
+  name: Chemistry Section A - MCQ
+  subject: Chemistry
+  question_count: 8
+  question_types:
+  - type: conceptual-mcq
+    count: 4
+  - type: calculation-mcq
+    count: 3
+  - type: statement-based-2
+    count: 1
+  scoring:
+    mode: single-choice
+    correct: 4
+    incorrect: -1
+    unanswered: 0
+- id: chemistry_section_b
+  name: Chemistry Section B - Numerical Value
+  subject: Chemistry
+  question_count: 2
+  question_types:
+  - type: numerical-answer
+    count: 2
+  scoring:
+    mode: numerical
+    correct: 4
+    incorrect: -1
+    unanswered: 0
+subjects:
+- name: Chemistry
+  total_questions: 10
+  default_grade: 4
+  syllabus_file: group_syllabus.md
+question_types:
+  mode: exact
+  types:
+  - type: conceptual-mcq
+    count: 4
+  - type: calculation-mcq
+    count: 3
+  - type: statement-based-2
+    count: 1
+  - type: numerical-answer
+    count: 2
+total_questions: 10

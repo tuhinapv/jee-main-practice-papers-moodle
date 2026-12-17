@@ -1,0 +1,692 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_CURRENTELECTRICITY_MCQ_Q01 - Current through middle resistor in multi-loop circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the DC circuit shown below, two ideal cells of EMFs \(12\text{ V}\) and \(6\text{ V}\) are connected with three resistors of resistances \(3\ \Omega\), \(2\ \Omega\), and \(6\ \Omega\). What is the magnitude and direction of the current flowing through the middle \(2\ \Omega\) resistor?&lt;/p&gt;
+&lt;div style="text-align:center; margin:12px 0;"&gt;
+&lt;svg width="420" height="240" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:13px;"&gt;
+  &lt;rect x="0" y="0" width="420" height="240" fill="#ffffff"/&gt;
+  &lt;!-- Top and bottom rails --&gt;
+  &lt;line x1="70" y1="40" x2="350" y2="40" stroke="#000000" stroke-width="2"/&gt;
+  &lt;line x1="70" y1="200" x2="350" y2="200" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Nodes A and B --&gt;
+  &lt;circle cx="210" cy="40" r="4" fill="#000000"/&gt;
+  &lt;text x="210" y="26" text-anchor="middle" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;circle cx="210" cy="200" r="4" fill="#000000"/&gt;
+  &lt;text x="210" y="222" text-anchor="middle" font-weight="bold"&gt;B&lt;/text&gt;
+  &lt;!-- Left branch: 3 ohm resistor and 12 V cell (+ at top) --&gt;
+  &lt;line x1="70" y1="40" x2="70" y2="65" stroke="#000000" stroke-width="2"/&gt;
+  &lt;polyline points="70,65 62,70 78,76 62,82 78,88 62,94 78,100 70,105" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="48" y="88" text-anchor="end"&gt;3 &amp;#937;&lt;/text&gt;
+  &lt;line x1="70" y1="105" x2="70" y2="135" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 12V cell (+ top, - bottom) --&gt;
+  &lt;line x1="54" y1="135" x2="86" y2="135" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;line x1="62" y1="147" x2="78" y2="147" stroke="#000000" stroke-width="3.5"/&gt;
+  &lt;text x="46" y="145" text-anchor="end"&gt;12 V&lt;/text&gt;
+  &lt;text x="92" y="135" font-size="11"&gt;+&lt;/text&gt;
+  &lt;text x="92" y="153" font-size="11"&gt;-&lt;/text&gt;
+  &lt;line x1="70" y1="147" x2="70" y2="200" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Middle branch: 2 ohm resistor --&gt;
+  &lt;line x1="210" y1="40" x2="210" y2="95" stroke="#000000" stroke-width="2"/&gt;
+  &lt;polyline points="210,95 202,100 218,106 202,112 218,118 202,124 218,130 210,135" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="226" y="120" text-anchor="start"&gt;2 &amp;#937;&lt;/text&gt;
+  &lt;line x1="210" y1="135" x2="210" y2="200" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- Right branch: 6 ohm resistor and 6 V cell (- at top, + at bottom) --&gt;
+  &lt;line x1="350" y1="40" x2="350" y2="65" stroke="#000000" stroke-width="2"/&gt;
+  &lt;polyline points="350,65 342,70 358,76 342,82 358,88 342,94 358,100 350,105" fill="none" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="366" y="88" text-anchor="start"&gt;6 &amp;#937;&lt;/text&gt;
+  &lt;line x1="350" y1="105" x2="350" y2="135" stroke="#000000" stroke-width="2"/&gt;
+  &lt;!-- 6V cell (- top, + bottom) --&gt;
+  &lt;line x1="342" y1="135" x2="358" y2="135" stroke="#000000" stroke-width="3.5"/&gt;
+  &lt;line x1="334" y1="147" x2="366" y2="147" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;text x="374" y="145" text-anchor="start"&gt;6 V&lt;/text&gt;
+  &lt;text x="324" y="137" font-size="11"&gt;-&lt;/text&gt;
+  &lt;text x="324" y="153" font-size="11"&gt;+&lt;/text&gt;
+  &lt;line x1="350" y1="147" x2="350" y2="200" stroke="#000000" stroke-width="2"/&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;नीचे दिखाए गए DC परिपथ में, \(12\text{ V}\) और \(6\text{ V}\) विद्युत वाहक बल (EMF) वाले दो आदर्श सेल \(3\ \Omega\), \(2\ \Omega\) और \(6\ \Omega\) के तीन प्रतिरोधकों के साथ जुड़े हैं। बीच वाले \(2\ \Omega\) प्रतिरोधक से प्रवाहित होने वाली धारा का परिमाण और दिशा क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In the given three-branch parallel network between nodes \(A\) (top) and \(B\) (bottom): the left branch contains a \(12\text{ V}\) cell (positive terminal towards \(A\)) in series with a \(3\ \Omega\) resistor; the middle branch contains a \(2\ \Omega\) resistor; and the right branch contains a \(6\text{ V}\) cell (negative terminal towards \(A\), positive terminal towards \(B\)) in series with a \(6\ \Omega\) resistor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Choose node \(B\) as the zero-potential reference (\(V_B = 0\text{ V}\)) and let the potential at node \(A\) be \(V_A\). Currents leaving node \(A\) are taken as positive when applying Kirchhoff's Current Law (KCL).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law at node \(A\), the algebraic sum of currents leaving node \(A\) through the three branches is zero:
+\[I_1 + I_2 + I_3 = 0\]
+Using Ohm's law for each branch, \(I = \frac{\Delta V}{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Writing the currents leaving node \(A\):
+\[\frac{V_A - 12}{3} + \frac{V_A - 0}{2} + \frac{V_A - (-6)}{6} = 0\]
+Multiply the entire equation by \(6\):
+\[2(V_A - 12) + 3V_A + (V_A + 6) = 0\]
+\[2V_A - 24 + 3V_A + V_A + 6 = 0\]
+\[6V_A - 18 = 0 \implies V_A = 3\text{ V}\]
+Since \(V_A = 3\text{ V} &gt; V_B = 0\text{ V}\), the current through the middle \(2\ \Omega\) resistor flows from \(A\) to \(B\) with magnitude:
+\[I_2 = \frac{V_A - V_B}{2\ \Omega} = \frac{3\text{ V}}{2\ \Omega} = 1.5\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking KCL with \(V_A = 3\text{ V}\): \(I_1 = \frac{3-12}{3} = -3\text{ A}\) (i.e., \(3\text{ A}\) enters \(A\) from the left branch), \(I_2 = 1.5\text{ A}\) (leaves \(A\) downwards), and \(I_3 = \frac{3+6}{6} = 1.5\text{ A}\) (leaves \(A\) to the right branch). Total current entering equals total current leaving (\(3\text{ A} = 1.5\text{ A} + 1.5\text{ A}\)). Thus, the current through the \(2\ \Omega\) resistor is \(1.5\text{ A}\) from \(A\) to \(B\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;नोड \(A\) (ऊपर) और \(B\) (नीचे) के बीच दिए गए तीन-शाखा समानांतर परिपथ में: बाईं शाखा में \(3\ \Omega\) प्रतिरोधक के साथ श्रेणीक्रम में \(12\text{ V}\) का सेल (धनात्मक सिरा \(A\) की ओर) है; मध्य शाखा में \(2\ \Omega\) का प्रतिरोधक है; और दाईं शाखा में \(6\ \Omega\) प्रतिरोधक के साथ श्रेणीक्रम में \(6\text{ V}\) का सेल (ऋणात्मक सिरा \(A\) की ओर, धनात्मक सिरा \(B\) की ओर) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;नोड \(B\) को शून्य विभव संदर्भ (\(V_B = 0\text{ V}\)) मानें और नोड \(A\) का विभव \(V_A\) लें। किरचॉफ के धारा नियम (KCL) को लागू करते समय नोड \(A\) से बाहर जाने वाली धाराओं को धनात्मक माना जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;नोड \(A\) पर किरचॉफ के धारा नियम के अनुसार, तीनों शाखाओं से होकर नोड \(A\) से बाहर जाने वाली धाराओं का बीजीय योग शून्य होता है:
+\[I_1 + I_2 + I_3 = 0\]
+प्रत्येक शाखा के लिए ओम के नियम से, \(I = \frac{\Delta V}{R}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;नोड \(A\) से बाहर जाने वाली धाराएँ लिखने पर:
+\[\frac{V_A - 12}{3} + \frac{V_A - 0}{2} + \frac{V_A - (-6)}{6} = 0\]
+पूरे समीकरण को \(6\) से गुणा करने पर:
+\[2(V_A - 12) + 3V_A + (V_A + 6) = 0\]
+\[2V_A - 24 + 3V_A + V_A + 6 = 0\]
+\[6V_A - 18 = 0 \implies V_A = 3\text{ V}\]
+चूँकि \(V_A = 3\text{ V} &gt; V_B = 0\text{ V}\), मध्य \(2\ \Omega\) प्रतिरोधक से धारा \(A\) से \(B\) की ओर प्रवाहित होती है और इसका परिमाण है:
+\[I_2 = \frac{V_A - V_B}{2\ \Omega} = \frac{3\text{ V}}{2\ \Omega} = 1.5\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(V_A = 3\text{ V}\) के साथ KCL की जाँच: \(I_1 = \frac{3-12}{3} = -3\text{ A}\) (अर्थात बाईं शाखा से \(3\text{ A}\) नोड \(A\) में प्रवेश करती है), \(I_2 = 1.5\text{ A}\) (नीचे की ओर निकलती है), और \(I_3 = \frac{3+6}{6} = 1.5\text{ A}\) (दाईं ओर निकलती है)। प्रवेश करने वाली कुल धारा निकलने वाली कुल धारा के बराबर है (\(3\text{ A} = 1.5\text{ A} + 1.5\text{ A}\))। अतः, \(2\ \Omega\) प्रतिरोधक से धारा \(1.5\text{ A}\), \(A\) से \(B\) की ओर है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.5\text{ A}\) from \(B\) to \(A\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.5\text{ A}\) from \(A\) to \(B\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.5\text{ A}\) from \(A\) to \(B\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ A}\) from \(B\) to \(A\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_CURRENTELECTRICITY_MCQ_Q02 - Resistance of platinum coil at 100 degrees Celsius</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A platinum resistance coil has a resistance of \(40.0\ \Omega\) at \(0^\circ\text{C}\) and \(46.4\ \Omega\) at \(40^\circ\text{C}\). Assuming the temperature coefficient of resistance of platinum remains constant over this temperature range, what is the resistance of the coil at \(100^\circ\text{C}\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक प्लैटिनम प्रतिरोध कुंडली का प्रतिरोध \(0^\circ\text{C}\) पर \(40.0\ \Omega\) और \(40^\circ\text{C}\) पर \(46.4\ \Omega\) है। यह मानते हुए कि इस ताप परास में प्लैटिनम का प्रतिरोध ताप गुणांक नियत रहता है, \(100^\circ\text{C}\) पर कुंडली का प्रतिरोध क्या होगा?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Resistance at \(T_0 = 0^\circ\text{C}\) is \(R_0 = 40.0\ \Omega\). Resistance at \(T_1 = 40^\circ\text{C}\) is \(R_1 = 46.4\ \Omega\). Target temperature is \(T_2 = 100^\circ\text{C}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The temperature coefficient of resistance \(\alpha\) is constant over the range \(0^\circ\text{C}\) to \(100^\circ\text{C}\), and \(0^\circ\text{C}\) is taken as the reference temperature.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The linear temperature dependence of resistance is given by:
+\[R_T = R_0(1 + \alpha T)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(R_0 = 40.0\ \Omega\), \(R_1 = 46.4\ \Omega\), and \(T_1 = 40^\circ\text{C}\):
+\[46.4 = 40.0(1 + 40\alpha)\]
+\[1 + 40\alpha = \frac{46.4}{40.0} = 1.16\]
+\[40\alpha = 0.16 \implies \alpha = 0.004\ ^\circ\text{C}^{-1}\]
+Now calculate the resistance at \(T_2 = 100^\circ\text{C}\):
+\[R_{100} = 40.0(1 + 0.004 \times 100) = 40.0(1 + 0.4) = 56.0\ \Omega\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since resistance increases by \(6.4\ \Omega\) for a \(40^\circ\text{C}\) rise, the rate is \(0.16\ \Omega/^\circ\text{C}\). For a \(100^\circ\text{C}\) rise, the increase is \(16.0\ \Omega\), giving \(40.0 + 16.0 = 56.0\ \Omega\). Thus, the resistance at \(100^\circ\text{C}\) is \(56.0\ \Omega\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;\(T_0 = 0^\circ\text{C}\) पर प्रतिरोध \(R_0 = 40.0\ \Omega\) है। \(T_1 = 40^\circ\text{C}\) पर प्रतिरोध \(R_1 = 46.4\ \Omega\) है। लक्ष्य तापमान \(T_2 = 100^\circ\text{C}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(0^\circ\text{C}\) से \(100^\circ\text{C}\) की परास में प्रतिरोध ताप गुणांक \(\alpha\) नियत है, तथा \(0^\circ\text{C}\) को संदर्भ तापमान लिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;प्रतिरोध की रैखिक ताप निर्भरता इस प्रकार दी जाती है:
+\[R_T = R_0(1 + \alpha T)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(R_0 = 40.0\ \Omega\), \(R_1 = 46.4\ \Omega\), और \(T_1 = 40^\circ\text{C}\) रखने पर:
+\[46.4 = 40.0(1 + 40\alpha)\]
+\[1 + 40\alpha = \frac{46.4}{40.0} = 1.16\]
+\[40\alpha = 0.16 \implies \alpha = 0.004\ ^\circ\text{C}^{-1}\]
+अब \(T_2 = 100^\circ\text{C}\) पर प्रतिरोध की गणना करने पर:
+\[R_{100} = 40.0(1 + 0.004 \times 100) = 40.0(1 + 0.4) = 56.0\ \Omega\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(40^\circ\text{C}\) की वृद्धि के लिए प्रतिरोध \(6.4\ \Omega\) बढ़ता है, इसलिए दर \(0.16\ \Omega/^\circ\text{C}\) है। \(100^\circ\text{C}\) की वृद्धि के लिए कुल वृद्धि \(16.0\ \Omega\) होगी, जिससे \(40.0 + 16.0 = 56.0\ \Omega\) प्राप्त होता है। अतः, \(100^\circ\text{C}\) पर प्रतिरोध \(56.0\ \Omega\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(52.8\ \Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(54.4\ \Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(56.0\ \Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(60.0\ \Omega\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-12-current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_MAGNETICEFFECTS_MCQ_Q03 - Magnetic field at centre of arc and chord loop</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A closed conducting loop carrying a steady clockwise current \(I\) consists of a circular arc of radius \(R\) subtending an angle of \(270^\circ\) at its centre \(O\), and a straight chord \(AB\) connecting the two ends of the arc, as shown in the figure. What is the magnitude of the net magnetic field at the centre \(O\)?&lt;/p&gt;
+&lt;div style="text-align:center; margin:12px 0;"&gt;
+&lt;svg width="260" height="240" viewBox="0 0 260 240" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:13px;"&gt;
+  &lt;rect x="0" y="0" width="260" height="240" fill="#ffffff"/&gt;
+  &lt;!-- Circle centre O at (130, 120), R = 75 --&gt;
+  &lt;!-- A at angle -45 deg (bottom-right: 130+53, 120+53 = 183, 173), B at angle -135 deg (bottom-left: 130-53, 120+53 = 77, 173) --&gt;
+  &lt;!-- Wait: SVG y goes down. Let's put A at top-right (183, 67) and B at bottom-right (183, 173) so 270 deg arc is on the left/top/bottom? --&gt;
+  &lt;!-- Better: Put chord at bottom-right? Let's put A at (77, 173) and B at (183, 173) so chord AB is horizontal at bottom, and 270 deg arc goes clockwise from B? Wait: clockwise from A(77,173) through top to B(183,173) is 270 deg! --&gt;
+  &lt;!-- Let's check: from (77,173) going up-left-top-right to (183,173) is 270 deg clockwise! Then chord from B(183,173) to A(77,173) goes left (also clockwise around O). --&gt;
+  &lt;path d="M 77 173 A 75 75 0 1 1 183 173" fill="none" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;line x1="183" y1="173" x2="77" y2="173" stroke="#000000" stroke-width="2.5"/&gt;
+  &lt;!-- Dashed radii to O --&gt;
+  &lt;line x1="130" y1="120" x2="77" y2="173" stroke="#666666" stroke-width="1.2" stroke-dasharray="4,4"/&gt;
+  &lt;line x1="130" y1="120" x2="183" y2="173" stroke="#666666" stroke-width="1.2" stroke-dasharray="4,4"/&gt;
+  &lt;!-- 90 deg angle marker at O --&gt;
+  &lt;path d="M 120 130 L 130 140 L 140 130" fill="none" stroke="#666666" stroke-width="1.2"/&gt;
+  &lt;text x="130" y="155" text-anchor="middle" font-size="11" fill="#333333"&gt;90&amp;#176;&lt;/text&gt;
+  &lt;!-- Centre O --&gt;
+  &lt;circle cx="130" cy="120" r="3" fill="#000000"/&gt;
+  &lt;text x="130" y="110" text-anchor="middle" font-weight="bold"&gt;O&lt;/text&gt;
+  &lt;!-- Labels A, B, R, I --&gt;
+  &lt;text x="64" y="180" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;text x="188" y="180" font-weight="bold"&gt;B&lt;/text&gt;
+  &lt;text x="92" y="143" font-style="italic"&gt;R&lt;/text&gt;
+  &lt;!-- Current arrow on top of arc (going right) --&gt;
+  &lt;polygon points="136,45 126,40 126,50" fill="#000000"/&gt;
+  &lt;text x="130" y="34" text-anchor="middle" font-style="italic"&gt;I&lt;/text&gt;
+  &lt;!-- Current arrow on chord (going left) --&gt;
+  &lt;polygon points="124,173 134,168 134,178" fill="#000000"/&gt;
+  &lt;text x="130" y="192" text-anchor="middle" font-style="italic"&gt;I&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;दक्षिणावर्त दिशा में एक स्थायी धारा \(I\) ले जाने वाला एक बंद चालक लूप \(R\) त्रिज्या के एक वृत्ताकार चाप से बना है जो अपने केंद्र \(O\) पर \(270^\circ\) का कोण अंतरित करता है, तथा चाप के दोनों सिरों को जोड़ने वाली एक सीधी जीवा \(AB\) से बना है, जैसा कि चित्र में दिखाया गया है। केंद्र \(O\) पर कुल चुंबकीय क्षेत्र का परिमाण क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A closed loop carries a steady clockwise current \(I\). It consists of a circular arc of radius \(R\) subtending an angle \(\theta = 270^\circ = \frac{3\pi}{2}\text{ rad}\) at the centre \(O\), and a straight chord \(AB\) joining the ends of the arc. The chord subtends the remaining angle \(360^\circ - 270^\circ = 90^\circ\) at \(O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By the right-hand thumb rule, since the current circulates clockwise around \(O\) along both the circular arc and the straight chord \(AB\), both segments produce magnetic fields directed into the plane of the page at \(O\). Hence, their magnitudes add directly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The magnetic field at the centre of a circular arc of radius \(R\) subtending angle \(\theta\) is:
+\[B_{\text{arc}} = \frac{\mu_0 I \theta}{4\pi R}\]
+The magnetic field due to a straight current-carrying segment at a perpendicular distance \(d\), whose ends subtend angles \(\alpha\) and \(\beta\) with the perpendicular, is:
+\[B_{\text{straight}} = \frac{\mu_0 I}{4\pi d}(\sin\alpha + \sin\beta)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the \(270^\circ\) circular arc (\(\theta = \frac{3\pi}{2}\)):
+\[B_{\text{arc}} = \frac{\mu_0 I}{4\pi R}\left(\frac{3\pi}{2}\right) = \frac{3\mu_0 I}{8R}\]
+For the straight chord \(AB\), triangle \(OAB\) is an isosceles right-angled triangle with \(OA = OB = R\) and \(\angle AOB = 90^\circ\). The perpendicular distance from \(O\) to \(AB\) is:
+\[d = R\cos 45^\circ = \frac{R}{\sqrt{2}}\]
+The angles subtended at \(O\) on either side of the perpendicular bisector are \(\alpha = \beta = 45^\circ\). Therefore:
+\[B_{\text{chord}} = \frac{\mu_0 I}{4\pi (R/\sqrt{2})}(\sin 45^\circ + \sin 45^\circ) = \frac{\mu_0 I \sqrt{2}}{4\pi R}\left(\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}}\right) = \frac{\mu_0 I}{2\pi R}\]
+Adding both contributions (both into the page):
+\[B_{\text{net}} = B_{\text{arc}} + B_{\text{chord}} = \frac{3\mu_0 I}{8R} + \frac{\mu_0 I}{2\pi R} = \frac{\mu_0 I}{R}\left(\frac{3}{8} + \frac{1}{2\pi}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both terms have dimensions of \(\frac{\mu_0 I}{R}\) and point in the same direction (into the page). Thus, the magnitude of the net magnetic field at \(O\) is \(\frac{\mu_0 I}{R}\left(\frac{3}{8} + \frac{1}{2\pi}\right)\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;एक बंद लूप में दक्षिणावर्त दिशा में स्थायी धारा \(I\) प्रवाहित हो रही है। यह \(R\) त्रिज्या के एक वृत्ताकार चाप से बना है जो केंद्र \(O\) पर \(\theta = 270^\circ = \frac{3\pi}{2}\text{ rad}\) का कोण अंतरित करता है, तथा चाप के सिरों को जोड़ने वाली एक सीधी जीवा \(AB\) से बना है। जीवा \(O\) पर शेष \(360^\circ - 270^\circ = 90^\circ\) का कोण अंतरित करती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दाएँ हाथ के अंगूठे के नियम से, चूँकि धारा वृत्ताकार चाप और सीधी जीवा \(AB\) दोनों के अनुदिश \(O\) के चारों ओर दक्षिणावर्त घूमती है, इसलिए दोनों भाग \(O\) पर कागज के तल के भीतर की ओर चुंबकीय क्षेत्र उत्पन्न करते हैं। अतः उनके परिमाण सीधे जुड़ जाते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(R\) त्रिज्या और \(\theta\) कोण वाले वृत्ताकार चाप के केंद्र पर चुंबकीय क्षेत्र:
+\[B_{\text{arc}} = \frac{\mu_0 I \theta}{4\pi R}\]
+एक सीधे धारावाही खंड के कारण लंबवत दूरी \(d\) पर चुंबकीय क्षेत्र, जिसके सिरे लंब के साथ \(\alpha\) और \(\beta\) कोण बनाते हैं:
+\[B_{\text{straight}} = \frac{\mu_0 I}{4\pi d}(\sin\alpha + \sin\beta)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(270^\circ\) वृत्ताकार चाप (\(\theta = \frac{3\pi}{2}\)) के लिए:
+\[B_{\text{arc}} = \frac{\mu_0 I}{4\pi R}\left(\frac{3\pi}{2}\right) = \frac{3\mu_0 I}{8R}\]
+सीधी जीवा \(AB\) के लिए, त्रिभुज \(OAB\) एक समद्विबाहु समकोण त्रिभुज है जिसमें \(OA = OB = R\) और \(\angle AOB = 90^\circ\) है। \(O\) से \(AB\) की लंबवत दूरी है:
+\[d = R\cos 45^\circ = \frac{R}{\sqrt{2}}\]
+लंब समद्विभाजक के दोनों ओर \(O\) पर अंतरित कोण \(\alpha = \beta = 45^\circ\) हैं। अतः:
+\[B_{\text{chord}} = \frac{\mu_0 I}{4\pi (R/\sqrt{2})}(\sin 45^\circ + \sin 45^\circ) = \frac{\mu_0 I \sqrt{2}}{4\pi R}\left(\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}}\right) = \frac{\mu_0 I}{2\pi R}\]
+दोनों योगदानों को जोड़ने पर (दोनों तल के भीतर की ओर):
+\[B_{\text{net}} = B_{\text{arc}} + B_{\text{chord}} = \frac{3\mu_0 I}{8R} + \frac{\mu_0 I}{2\pi R} = \frac{\mu_0 I}{R}\left(\frac{3}{8} + \frac{1}{2\pi}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;दोनों पदों की विमा \(\frac{\mu_0 I}{R}\) के समान है और दोनों एक ही दिशा (कागज के भीतर) में हैं। अतः, \(O\) पर कुल चुंबकीय क्षेत्र का परिमाण \(\frac{\mu_0 I}{R}\left(\frac{3}{8} + \frac{1}{2\pi}\right)\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{R}\left(\dfrac{3}{8} - \dfrac{1}{2\pi}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{R}\left(\dfrac{3}{8} + \dfrac{1}{4\pi}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{R}\left(\dfrac{3}{4} + \dfrac{1}{2\pi}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\mu_0 I}{R}\left(\dfrac{3}{8} + \dfrac{1}{2\pi}\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_EMIAC_MCQ_Q04 - Thermal power dissipated by rotating conducting rod</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A metallic rod of length \(1.0\text{ m}\) and negligible resistance rotates in a horizontal plane about one of its ends with a constant angular velocity of \(40\text{ rad s}^{-1}\) in a uniform vertical magnetic field of \(0.5\text{ T}\). A \(5\ \Omega\) resistor is connected between the pivot and a conducting circular rim in continuous sliding contact with the free end of the rod. What is the thermal power dissipated in the resistor?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(1.0\text{ m}\) लंबाई और नगण्य प्रतिरोध की एक धातु की छड़ अपने एक सिरे के परितः एक क्षैतिज तल में \(0.5\text{ T}\) के एकसमान ऊर्ध्वाधर चुंबकीय क्षेत्र में \(40\text{ rad s}^{-1}\) के नियत कोणीय वेग से घूम रही है। धुरी (pivot) और छड़ के मुक्त सिरे के साथ निरंतर सर्पी संपर्क में स्थित एक चालक वृत्ताकार रिम के बीच एक \(5\ \Omega\) का प्रतिरोधक जुड़ा है। प्रतिरोधक में क्षय होने वाली ऊष्मीय शक्ति कितनी है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Length of the metallic rod, \(L = 1.0\text{ m}\); angular velocity, \(\omega = 40\text{ rad s}^{-1}\); uniform vertical magnetic field, \(B = 0.5\text{ T}\); external resistance, \(R = 5\ \Omega\). The rod has negligible internal resistance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The magnetic field is perpendicular to the plane of rotation of the rod, and the sliding contact at the rim is frictionless with zero contact resistance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The motional EMF induced between the centre (pivot) and the free end of a conducting rod rotating perpendicular to a uniform magnetic field is:
+\[\varepsilon = \frac{1}{2} B \omega L^2\]
+The thermal power dissipated in the external resistor \(R\) is:
+\[P = \frac{\varepsilon^2}{R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the induced EMF:
+\[\varepsilon = \frac{1}{2} \times 0.5\text{ T} \times 40\text{ rad s}^{-1} \times (1.0\text{ m})^2 = 10\text{ V}\]
+Next, compute the thermal power dissipated in the \(5\ \Omega\) resistor:
+\[P = \frac{(10\text{ V})^2}{5\ \Omega} = \frac{100}{5} = 20\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units of \(\frac{1}{2}B\omega L^2\) are \(\text{T}\cdot\text{s}^{-1}\cdot\text{m}^2 = \text{Wb s}^{-1} = \text{V}\), and \(\text{V}^2/\Omega = \text{W}\). Thus, the thermal power dissipated in the resistor is \(20\text{ W}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;धातु की छड़ की लंबाई, \(L = 1.0\text{ m}\); कोणीय वेग, \(\omega = 40\text{ rad s}^{-1}\); एकसमान ऊर्ध्वाधर चुंबकीय क्षेत्र, \(B = 0.5\text{ T}\); बाह्य प्रतिरोध, \(R = 5\ \Omega\)। छड़ का आंतरिक प्रतिरोध नगण्य है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चुंबकीय क्षेत्र छड़ के घूर्णन तल के लंबवत है, और रिम पर सर्पी संपर्क घर्षण रहित तथा शून्य संपर्क प्रतिरोध वाला है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;एकसमान चुंबकीय क्षेत्र के लंबवत घूमती हुई चालक छड़ के केंद्र (धुरी) और मुक्त सिरे के बीच प्रेरित गतिक विद्युत वाहक बल (EMF):
+\[\varepsilon = \frac{1}{2} B \omega L^2\]
+बाह्य प्रतिरोधक \(R\) में क्षय होने वाली ऊष्मीय शक्ति:
+\[P = \frac{\varepsilon^2}{R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, प्रेरित EMF की गणना करने पर:
+\[\varepsilon = \frac{1}{2} \times 0.5\text{ T} \times 40\text{ rad s}^{-1} \times (1.0\text{ m})^2 = 10\text{ V}\]
+अब, \(5\ \Omega\) प्रतिरोधक में क्षय होने वाली ऊष्मीय शक्ति की गणना करने पर:
+\[P = \frac{(10\text{ V})^2}{5\ \Omega} = \frac{100}{5} = 20\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\frac{1}{2}B\omega L^2\) की इकाई \(\text{T}\cdot\text{s}^{-1}\cdot\text{m}^2 = \text{Wb s}^{-1} = \text{V}\) है, और \(\text{V}^2/\Omega = \text{W}\) है। अतः, प्रतिरोधक में क्षय होने वाली ऊष्मीय शक्ति \(20\text{ W}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(20\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(40\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(80\text{ W}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_EMIAC_NUM_Q05 - Average power dissipated in series LCR circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A series \(LCR\) circuit containing an ideal inductor of inductance \(L = \frac{1.6}{\pi}\text{ H}\), a capacitor of capacitance \(C = \frac{100}{\pi}\ \mu\text{F}\), and a resistor \(R\) is connected to an AC source of RMS voltage \(250\text{ V}\) and frequency \(50\text{ Hz}\). When the capacitor is short-circuited, the power factor of the resulting \(LR\) circuit becomes \(\frac{1}{\sqrt{5}}\). Find the average power (in \(\text{W}\)) dissipated in the original \(LCR\) circuit.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक श्रेणी \(LCR\) परिपथ, जिसमें प्रेरकत्व \(L = \frac{1.6}{\pi}\text{ H}\) का एक आदर्श प्रेरक, धारिता \(C = \frac{100}{\pi}\ \mu\text{F}\) का एक संधारित्र और एक प्रतिरोधक \(R\) शामिल हैं, को \(250\text{ V}\) RMS वोल्टता और \(50\text{ Hz}\) आवृत्ति के एक AC स्रोत से जोड़ा गया है। जब संधारित्र को लघुपथित (short-circuited) कर दिया जाता है, तो परिणामी \(LR\) परिपथ का शक्ति गुणांक \(\frac{1}{\sqrt{5}}\) हो जाता है। मूल \(LCR\) परिपथ में क्षय होने वाली औसत शक्ति (\(\text{W}\) में) ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Inductance \(L = \frac{1.6}{\pi}\text{ H}\), capacitance \(C = \frac{100}{\pi}\ \mu\text{F} = \frac{10^{-4}}{\pi}\text{ F}\), RMS voltage \(V_{\text{rms}} = 250\text{ V}\), frequency \(f = 50\text{ Hz}\). When \(C\) is short-circuited, the power factor of the \(LR\) circuit is \(\cos\phi' = \frac{1}{\sqrt{5}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The inductor and capacitor are ideal (zero internal resistance), and steady-state sinusoidal AC conditions apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Inductive reactance \(X_L = 2\pi f L\), capacitive reactance \(X_C = \frac{1}{2\pi f C}\). For the \(LR\) circuit, \(\cos\phi' = \frac{R}{\sqrt{R^2 + X_L^2}}\). For the series \(LCR\) circuit, impedance \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), RMS current \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\), and average power \(P = I_{\text{rms}}^2 R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the reactances at \(f = 50\text{ Hz}\):
+\[X_L = 2\pi(50)\left(\frac{1.6}{\pi}\right) = 160\ \Omega\]
+\[X_C = \frac{1}{2\pi(50)\left(\frac{10^{-4}}{\pi}\right)} = \frac{1}{10^{-2}} = 100\ \Omega\]
+From the short-circuited \(LR\) condition:
+\[\cos\phi' = \frac{R}{\sqrt{R^2 + X_L^2}} = \frac{1}{\sqrt{5}} \implies R^2 + X_L^2 = 5R^2 \implies 4R^2 = X_L^2\]
+\[2R = X_L = 160\ \Omega \implies R = 80\ \Omega\]
+Now find the impedance of the original \(LCR\) circuit:
+\[Z = \sqrt{R^2 + (X_L - X_C)^2} = \sqrt{80^2 + (160 - 100)^2} = \sqrt{6400 + 3600} = 100\ \Omega\]
+Compute the RMS current and average power:
+\[I_{\text{rms}} = \frac{250\text{ V}}{100\ \Omega} = 2.5\text{ A}\]
+\[P = I_{\text{rms}}^2 R = (2.5)^2 \times 80 = 6.25 \times 80 = 500\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, \(P = \frac{V_{\text{rms}}^2 R}{Z^2} = \frac{250^2 \times 80}{100^2} = 6.25 \times 80 = 500\text{ W}\). Thus, the average power dissipated is \(500\text{ W}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रेरकत्व \(L = \frac{1.6}{\pi}\text{ H}\), धारिता \(C = \frac{100}{\pi}\ \mu\text{F} = \frac{10^{-4}}{\pi}\text{ F}\), RMS वोल्टता \(V_{\text{rms}} = 250\text{ V}\), आवृत्ति \(f = 50\text{ Hz}\)। जब \(C\) को लघुपथित किया जाता है, तो \(LR\) परिपथ का शक्ति गुणांक \(\cos\phi' = \frac{1}{\sqrt{5}}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;प्रेरक और संधारित्र आदर्श हैं (शून्य आंतरिक प्रतिरोध), तथा स्थायी ज्यावक्रीय (sinusoidal) AC स्थितियाँ लागू होती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;प्रेरणिक प्रतिघात \(X_L = 2\pi f L\), धारितीय प्रतिघात \(X_C = \frac{1}{2\pi f C}\)। \(LR\) परिपथ के लिए, \(\cos\phi' = \frac{R}{\sqrt{R^2 + X_L^2}}\)। श्रेणी \(LCR\) परिपथ के लिए, प्रतिबाधा \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), RMS धारा \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\), तथा औसत शक्ति \(P = I_{\text{rms}}^2 R\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(f = 50\text{ Hz}\) पर प्रतिघातों की गणना करने पर:
+\[X_L = 2\pi(50)\left(\frac{1.6}{\pi}\right) = 160\ \Omega\]
+\[X_C = \frac{1}{2\pi(50)\left(\frac{10^{-4}}{\pi}\right)} = \frac{1}{10^{-2}} = 100\ \Omega\]
+लघुपथित \(LR\) स्थिति से:
+\[\cos\phi' = \frac{R}{\sqrt{R^2 + X_L^2}} = \frac{1}{\sqrt{5}} \implies R^2 + X_L^2 = 5R^2 \implies 4R^2 = X_L^2\]
+\[2R = X_L = 160\ \Omega \implies R = 80\ \Omega\]
+अब मूल \(LCR\) परिपथ की प्रतिबाधा ज्ञात करने पर:
+\[Z = \sqrt{R^2 + (X_L - X_C)^2} = \sqrt{80^2 + (160 - 100)^2} = \sqrt{6400 + 3600} = 100\ \Omega\]
+RMS धारा और औसत शक्ति की गणना:
+\[I_{\text{rms}} = \frac{250\text{ V}}{100\ \Omega} = 2.5\text{ A}\]
+\[P = I_{\text{rms}}^2 R = (2.5)^2 \times 80 = 6.25 \times 80 = 500\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;वैकल्पिक रूप से, \(P = \frac{V_{\text{rms}}^2 R}{Z^2} = \frac{250^2 \times 80}{100^2} = 6.25 \times 80 = 500\text{ W}\)। अतः, क्षय होने वाली औसत शक्ति \(500\text{ W}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>500</text>
+      <tolerance>1</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_OPTICS_MCQ_Q06 - Angle of deviation through 30-degree prism</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A monochromatic ray of light is incident normally on face \(AB\) of a glass prism \(ABC\) of refracting angle \(A = 30^\circ\) and refractive index \(\mu = \sqrt{2}\), placed in air (\(\mu_{\text{air}} = 1\)), as shown in the figure. What is the angle of deviation \(\delta\) of the emergent ray from the direction of the incident ray?&lt;/p&gt;
+&lt;div style="text-align:center; margin:12px 0;"&gt;
+&lt;svg width="340" height="220" viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:13px;"&gt;
+  &lt;rect x="0" y="0" width="340" height="220" fill="#ffffff"/&gt;
+  &lt;!-- Prism ABC: A at (130, 35), B at (130, 185), C at (217, 185) -&gt; angle A = 30 deg, AB vertical --&gt;
+  &lt;polygon points="130,35 130,185 217,185" fill="#e8f4fc" stroke="#000000" stroke-width="2"/&gt;
+  &lt;text x="128" y="26" text-anchor="middle" font-weight="bold"&gt;A&lt;/text&gt;
+  &lt;text x="118" y="196" font-weight="bold"&gt;B&lt;/text&gt;
+  &lt;text x="222" y="196" font-weight="bold"&gt;C&lt;/text&gt;
+  &lt;text x="142" y="72" font-size="11"&gt;30&amp;#176;&lt;/text&gt;
+  &lt;text x="165" y="165" font-size="12"&gt;&amp;#956; = &amp;#8730;2&lt;/text&gt;
+  &lt;!-- Incident ray horizontal at y = 115 --&gt;
+  &lt;line x1="40" y1="115" x2="130" y2="115" stroke="#d9381e" stroke-width="2"/&gt;
+  &lt;polygon points="95,115 86,111 86,119" fill="#d9381e"/&gt;
+  &lt;!-- Ray inside prism to AC: AC goes from (130,35) to (217,185), slope = 150/87. At y=115, dy=80, dx = 80*87/150 = 46.4, so x = 176.4 --&gt;
+  &lt;line x1="130" y1="115" x2="176.4" y2="115" stroke="#d9381e" stroke-width="2"/&gt;
+  &lt;!-- Normal at AC at (176.4, 115): normal vector is (150, -87) normalized -&gt; angle -30 deg from +x --&gt;
+  &lt;line x1="142" y1="135" x2="211" y2="95" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,3"/&gt;
+  &lt;!-- Emergent ray at 45 deg below normal (which is at -30 deg, so emergent is at +15 deg below horizontal) --&gt;
+  &lt;line x1="176.4" y1="115" x2="273" y2="141" stroke="#d9381e" stroke-width="2"/&gt;
+  &lt;polygon points="240,132 230,126 232,134" fill="#d9381e"/&gt;
+  &lt;!-- Dashed extension of incident ray --&gt;
+  &lt;line x1="176.4" y1="115" x2="275" y2="115" stroke="#999999" stroke-width="1.2" stroke-dasharray="4,4"/&gt;
+  &lt;!-- Deviation angle delta --&gt;
+  &lt;path d="M 225 115 A 48 48 0 0 1 223 127" fill="none" stroke="#000000" stroke-width="1.5"/&gt;
+  &lt;text x="234" y="112" font-style="italic"&gt;&amp;#948;&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक एकवर्णी प्रकाश किरण वायु (\(\mu_{\text{air}} = 1\)) में रखे काँच के प्रिज्म \(ABC\) (अपवर्तक कोण \(A = 30^\circ\) तथा अपवर्तनांक \(\mu = \sqrt{2}\)) के फलक \(AB\) पर अभिलंबवत आपतित होती है, जैसा कि चित्र में दिखाया गया है। निर्गत किरण का आपतित किरण की दिशा से विचलन कोण \(\delta\) कितना है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Refracting angle of the prism, \(A = 30^\circ\); refractive index of prism material, \(\mu = \sqrt{2}\); refractive index of surrounding air, \(\mu_{\text{air}} = 1\); angle of incidence on the first face \(AB\), \(i_1 = 0^\circ\) (normal incidence).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The ray enters face \(AB\) without deviation and strikes face \(AC\) from inside the prism. Angles are measured with respect to the surface normal at each interface.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Snell's law at face \(AC\): \(\mu \sin i_2 = \mu_{\text{air}} \sin e\).
+Prism geometry relation: \(r_1 + r_2 = A\) (where \(r_2 = i_2\) is the angle of incidence on the second face).
+Angle of deviation: \(\delta = i_1 + e - A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since the ray is incident normally on face \(AB\), \(i_1 = 0^\circ \implies r_1 = 0^\circ\).
+Using the prism angle relation:
+\[i_2 = A - r_1 = 30^\circ - 0^\circ = 30^\circ\]
+Applying Snell's law at face \(AC\):
+\[\sqrt{2} \sin 30^\circ = 1 \cdot \sin e\]
+\[\sin e = \sqrt{2} \times \frac{1}{2} = \frac{1}{\sqrt{2}} \implies e = 45^\circ\]
+The angle of deviation is:
+\[\delta = i_1 + e - A = 0^\circ + 45^\circ - 30^\circ = 15^\circ\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The critical angle for the glass-air interface is \(\theta_c = \sin^{-1}(1/\sqrt{2}) = 45^\circ\). Since \(i_2 = 30^\circ &lt; 45^\circ\), the ray emerges into air rather than undergoing total internal reflection. Thus, the angle of deviation is \(15^\circ\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रिज्म का अपवर्तक कोण, \(A = 30^\circ\); प्रिज्म के पदार्थ का अपवर्तनांक, \(\mu = \sqrt{2}\); आसपास की वायु का अपवर्तनांक, \(\mu_{\text{air}} = 1\); पहले फलक \(AB\) पर आपतन कोण, \(i_1 = 0^\circ\) (अभिलंबवत आपतन)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;किरण बिना विचलित हुए फलक \(AB\) में प्रवेश करती है और प्रिज्म के भीतर से फलक \(AC\) से टकराती है। प्रत्येक अंतरापृष्ठ पर कोण अभिलंब के सापेक्ष मापे जाते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;फलक \(AC\) पर स्नेल का नियम: \(\mu \sin i_2 = \mu_{\text{air}} \sin e\)।
+प्रिज्म ज्यामिति संबंध: \(r_1 + r_2 = A\) (जहाँ \(r_2 = i_2\) दूसरे फलक पर आपतन कोण है)।
+विचलन कोण: \(\delta = i_1 + e - A\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;चूँकि किरण फलक \(AB\) पर अभिलंबवत आपतित होती है, \(i_1 = 0^\circ \implies r_1 = 0^\circ\)।
+प्रिज्म कोण संबंध का उपयोग करने पर:
+\[i_2 = A - r_1 = 30^\circ - 0^\circ = 30^\circ\]
+फलक \(AC\) पर स्नेल का नियम लगाने पर:
+\[\sqrt{2} \sin 30^\circ = 1 \cdot \sin e\]
+\[\sin e = \sqrt{2} \times \frac{1}{2} = \frac{1}{\sqrt{2}} \implies e = 45^\circ\]
+विचलन कोण है:
+\[\delta = i_1 + e - A = 0^\circ + 45^\circ - 30^\circ = 15^\circ\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;काँच-वायु अंतरापृष्ठ के लिए क्रांतिक कोण \(\theta_c = \sin^{-1}(1/\sqrt{2}) = 45^\circ\) है। चूँकि \(i_2 = 30^\circ &lt; 45^\circ\), किरण पूर्ण आंतरिक परावर्तन के बजाय वायु में निर्गत होती है। अतः, विचलन कोण \(15^\circ\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(30^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(15^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(45^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(60^\circ\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_OPTICS_NUM_Q07 - Bichromatic YDSE bright fringe coincidence in liquid</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A Young's double-slit experiment setup with slit separation \(d = 0.2\text{ mm}\) and screen distance \(D = 1.0\text{ m}\) is completely immersed in a transparent liquid of refractive index \(\mu = 1.5\). The slits are illuminated simultaneously by two wavelengths (measured in air) \(\lambda_1 = 600\text{ nm}\) and \(\lambda_2 = 450\text{ nm}\). Find the minimum non-zero distance (in \(\text{mm}\)) from the central maximum where the bright fringes of both wavelengths coincide.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;यंग के द्वि-झिरी प्रयोग की एक व्यवस्था, जिसमें झिरियों के बीच की दूरी \(d = 0.2\text{ mm}\) और पर्दे की दूरी \(D = 1.0\text{ m}\) है, को \(\mu = 1.5\) अपवर्तनांक वाले एक पारदर्शी द्रव में पूर्णतः डुबो दिया गया है। झिरियों को एक साथ दो तरंगदैर्घ्यों (वायु में मापित) \(\lambda_1 = 600\text{ nm}\) और \(\lambda_2 = 450\text{ nm}\) से प्रदीप्त किया जाता है। केंद्रीय उच्चिष्ठ से वह न्यूनतम शून्येतर दूरी (\(\text{mm}\) में) ज्ञात कीजिए जहाँ दोनों तरंगदैर्घ्यों की दीप्त फ्रिंजें संपाती होती हैं।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Slit separation \(d = 0.2\text{ mm} = 2 \times 10^{-4}\text{ m}\); screen distance \(D = 1.0\text{ m}\); refractive index of liquid \(\mu = 1.5\); wavelengths in air \(\lambda_1 = 600\text{ nm}\) and \(\lambda_2 = 450\text{ nm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The standard small-angle paraxial approximation (\(d \ll D\)) holds, and the medium is homogeneous and non-dispersive at the given refractive index \(\mu = 1.5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In a medium of refractive index \(\mu\), the wavelength becomes \(\lambda' = \frac{\lambda}{\mu}\).
+The position of the \(n\)-th bright fringe from the central maximum is \(y = \frac{n \lambda' D}{d}\).
+For coincidence of bright fringes of the two wavelengths: \(n_1 \lambda_1' = n_2 \lambda_2'\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the wavelengths inside the liquid:
+\[\lambda_1' = \frac{600\text{ nm}}{1.5} = 400\text{ nm}, \quad \lambda_2' = \frac{450\text{ nm}}{1.5} = 300\text{ nm}\]
+For the bright fringes to coincide at the same position \(y\):
+\[n_1 \lambda_1' = n_2 \lambda_2' \implies \frac{n_1}{n_2} = \frac{\lambda_2'}{\lambda_1'} = \frac{300}{400} = \frac{3}{4}\]
+The smallest positive integers satisfying this ratio are \(n_1 = 3\) and \(n_2 = 4\).
+Substitute \(n_1 = 3\) into the fringe position formula:
+\[y = \frac{3 \times (400 \times 10^{-9}\text{ m}) \times 1.0\text{ m}}{2 \times 10^{-4}\text{ m}} = \frac{1.2 \times 10^{-6}}{2 \times 10^{-4}} = 6 \times 10^{-3}\text{ m} = 6\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking with \(n_2 = 4\): \(y = \frac{4 \times 300 \times 10^{-9} \times 1.0}{2 \times 10^{-4}} = 6 \times 10^{-3}\text{ m} = 6\text{ mm}\). Thus, the minimum non-zero distance is \(6\text{ mm}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;झिरियों के बीच की दूरी \(d = 0.2\text{ mm} = 2 \times 10^{-4}\text{ m}\); पर्दे की दूरी \(D = 1.0\text{ m}\); द्रव का अपवर्तनांक \(\mu = 1.5\); वायु में तरंगदैर्घ्य \(\lambda_1 = 600\text{ nm}\) और \(\lambda_2 = 450\text{ nm}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मानक लघु-कोण उपाक्षीय सन्निकटन (\(d \ll D\)) लागू होता है, और दिए गए अपवर्तनांक \(\mu = 1.5\) पर माध्यम समांगी है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(\mu\) अपवर्तनांक वाले माध्यम में तरंगदैर्घ्य \(\lambda' = \frac{\lambda}{\mu}\) हो जाती है।
+केंद्रीय उच्चिष्ठ से \(n\)-वीं दीप्त फ्रिंज की स्थिति \(y = \frac{n \lambda' D}{d}\) होती है।
+दोनों तरंगदैर्घ्यों की दीप्त फ्रिंजों के संपाती होने के लिए: \(n_1 \lambda_1' = n_2 \lambda_2'\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;द्रव के भीतर तरंगदैर्घ्य की गणना करने पर:
+\[\lambda_1' = \frac{600\text{ nm}}{1.5} = 400\text{ nm}, \quad \lambda_2' = \frac{450\text{ nm}}{1.5} = 300\text{ nm}\]
+एक ही स्थिति \(y\) पर दीप्त फ्रिंजों के संपाती होने के लिए:
+\[n_1 \lambda_1' = n_2 \lambda_2' \implies \frac{n_1}{n_2} = \frac{\lambda_2'}{\lambda_1'} = \frac{300}{400} = \frac{3}{4}\]
+इस अनुपात को संतुष्ट करने वाले सबसे छोटे धनात्मक पूर्णांक \(n_1 = 3\) और \(n_2 = 4\) हैं।
+फ्रिंज स्थिति के सूत्र में \(n_1 = 3\) रखने पर:
+\[y = \frac{3 \times (400 \times 10^{-9}\text{ m}) \times 1.0\text{ m}}{2 \times 10^{-4}\text{ m}} = \frac{1.2 \times 10^{-6}}{2 \times 10^{-4}} = 6 \times 10^{-3}\text{ m} = 6\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(n_2 = 4\) से जाँच करने पर: \(y = \frac{4 \times 300 \times 10^{-9} \times 1.0}{2 \times 10^{-4}} = 6 \times 10^{-3}\text{ m} = 6\text{ mm}\)। अतः, न्यूनतम शून्येतर दूरी \(6\text{ mm}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0.1</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:unit-16-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_DUALNATURE_MCQ_Q08 - Two statements on de Broglie wavelength of particles</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Given below are two statements regarding matter waves:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The de Broglie wavelength of a non-relativistic particle of mass \(m\) and kinetic energy \(K\) is given by \(\lambda = \dfrac{h}{\sqrt{2mK}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; If an electron and a proton are accelerated from rest through the same potential difference \(V\), the de Broglie wavelength of the proton will be greater than that of the electron.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct answer from the options given below.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;द्रव्य तरंगों के संबंध में नीचे दो कथन दिए गए हैं:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; \(m\) द्रव्यमान और \(K\) गतिज ऊर्जा वाले एक अन-आपेक्षिकीय (non-relativistic) कण की डी-ब्रोग्ली तरंगदैर्घ्य \(\lambda = \dfrac{h}{\sqrt{2mK}}\) द्वारा दी जाती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; यदि एक इलेक्ट्रॉन और एक प्रोटॉन को विरामावस्था से समान विभवांतर \(V\) से त्वरित किया जाए, तो प्रोटॉन की डी-ब्रोग्ली तरंगदैर्घ्य इलेक्ट्रॉन की तुलना में अधिक होगी।&lt;/p&gt;
+&lt;p&gt;उपरोक्त कथनों के आलोक में, नीचे दिए गए विकल्पों में से सही उत्तर चुनिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to de Broglie's hypothesis, a particle of momentum \(p\) is associated with a matter wave of wavelength \(\lambda = \frac{h}{p}\), where \(h\) is Planck's constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of First Claim&lt;/strong&gt;&lt;br/&gt;For a non-relativistic particle of mass \(m\) and kinetic energy \(K\), the linear momentum is \(p = \sqrt{2mK}\). Substituting this into the de Broglie relation gives \(\lambda = \frac{h}{\sqrt{2mK}}\). Therefore, the first claim is physically valid.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Second Claim&lt;/strong&gt;&lt;br/&gt;When a particle of charge \(q\) and mass \(m\) is accelerated from rest through a potential difference \(V\), its kinetic energy is \(K = qV\). Hence, its de Broglie wavelength is \(\lambda = \frac{h}{\sqrt{2mqV}}\). Since an electron and a proton have the same magnitude of charge (\(|q| = e\)) and experience the same accelerating potential \(V\), \(\lambda \propto \frac{1}{\sqrt{m}}\). Because the mass of a proton is much larger than that of an electron (\(m_p \gg m_e\)), the proton has a much smaller de Broglie wavelength than the electron. Therefore, the second claim is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first claim is correct, while the second claim is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;डी-ब्रोग्ली की परिकल्पना के अनुसार, \(p\) संवेग वाले कण से संबद्ध द्रव्य तरंग की तरंगदैर्घ्य \(\lambda = \frac{h}{p}\) होती है, जहाँ \(h\) प्लांक नियतांक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रथम दावे का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;\(m\) द्रव्यमान और \(K\) गतिज ऊर्जा वाले एक अन-आपेक्षिकीय कण के लिए रैखिक संवेग \(p = \sqrt{2mK}\) होता है। इसे डी-ब्रोग्ली संबंध में रखने पर \(\lambda = \frac{h}{\sqrt{2mK}}\) प्राप्त होता है। अतः, पहला दावा भौतिक रूप से सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: द्वितीय दावे का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;जब \(q\) आवेश और \(m\) द्रव्यमान के कण को विरामावस्था से \(V\) विभवांतर से त्वरित किया जाता है, तो उसकी गतिज ऊर्जा \(K = qV\) होती है। अतः उसकी डी-ब्रोग्ली तरंगदैर्घ्य \(\lambda = \frac{h}{\sqrt{2mqV}}\) होती है। चूँकि इलेक्ट्रॉन और प्रोटॉन पर आवेश का परिमाण समान (\(|q| = e\)) है और वे समान त्वरक विभव \(V\) का अनुभव करते हैं, इसलिए \(\lambda \propto \frac{1}{\sqrt{m}}\)। चूँकि प्रोटॉन का द्रव्यमान इलेक्ट्रॉन के द्रव्यमान से बहुत अधिक होता है (\(m_p \gg m_e\)), इसलिए प्रोटॉन की डी-ब्रोग्ली तरंगदैर्घ्य इलेक्ट्रॉन की तुलना में बहुत कम होती है। अतः, दूसरा दावा असत्य है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;पहला दावा सही है, जबकि दूसरा दावा गलत है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_ATOMSNUCLEI_MCQ_Q09 - Energy changes during Bohr orbit transition in hydrogen</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the Bohr model of the hydrogen atom, as an electron makes a transition from a higher stationary orbit to a lower stationary orbit (closer to the nucleus), how do its kinetic energy (\(K\)), electrostatic potential energy (\(U\)), and total energy (\(E\)) change?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;हाइड्रोजन परमाणु के बोर मॉडल में, जब कोई इलेक्ट्रॉन उच्च स्थायी कक्षा से निम्न स्थायी कक्षा (नाभिक के अधिक निकट) में संक्रमण करता है, तो उसकी गतिज ऊर्जा (\(K\)), स्थिरवैद्युत स्थितिज ऊर्जा (\(U\)) और कुल ऊर्जा (\(E\)) में किस प्रकार परिवर्तन होता है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In the Bohr model of the hydrogen atom, an electron in the \(n\)-th stationary orbit has radius \(r_n \propto n^2\) and speed \(v_n \propto \frac{1}{n}\). Its energies are related by the virial theorem for an inverse-square Coulomb force: \(K = -E\) and \(U = 2E\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Specifically, in the \(n\)-th orbit:
+\[K_n = +\frac{13.6}{n^2}\text{ eV}, \quad U_n = -\frac{27.2}{n^2}\text{ eV}, \quad E_n = -\frac{13.6}{n^2}\text{ eV}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;When the electron transitions from a higher orbit to a lower orbit, the principal quantum number \(n\) decreases, so \(\frac{1}{n^2}\) increases. As a result, the positive kinetic energy \(K_n\) becomes larger (increases). Meanwhile, both the potential energy \(U_n\) and the total energy \(E_n\) become more negative, meaning both \(U\) and \(E\) decrease.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Kinetic energy increases, while both potential energy and total energy decrease.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;हाइड्रोजन परमाणु के बोर मॉडल में, \(n\)-वीं स्थायी कक्षा में इलेक्ट्रॉन की त्रिज्या \(r_n \propto n^2\) और चाल \(v_n \propto \frac{1}{n}\) होती है। व्युत्क्रम-वर्ग कूलॉम बल के लिए इसकी ऊर्जाएँ \(K = -E\) और \(U = 2E\) द्वारा संबंधित होती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मूल्यांकन&lt;/strong&gt;&lt;br/&gt;विशेष रूप से, \(n\)-वीं कक्षा में:
+\[K_n = +\frac{13.6}{n^2}\text{ eV}, \quad U_n = -\frac{27.2}{n^2}\text{ eV}, \quad E_n = -\frac{13.6}{n^2}\text{ eV}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अनुप्रयोग&lt;/strong&gt;&lt;br/&gt;जब इलेक्ट्रॉन उच्च कक्षा से निम्न कक्षा में संक्रमण करता है, तो मुख्य क्वांटम संख्या \(n\) घटती है, इसलिए \(\frac{1}{n^2}\) बढ़ता है। परिणामस्वरूप, धनात्मक गतिज ऊर्जा \(K_n\) का मान बढ़ जाता है। वहीं, स्थितिज ऊर्जा \(U_n\) और कुल ऊर्जा \(E_n\) दोनों अधिक ऋणात्मक हो जाती हैं, जिसका अर्थ है कि \(U\) और \(E\) दोनों घटते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;गतिज ऊर्जा बढ़ती है, जबकि स्थितिज ऊर्जा और कुल ऊर्जा दोनों घटती हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Kinetic energy decreases, while both potential energy and total energy increase.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both kinetic energy and total energy increase, while potential energy decreases.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Kinetic energy, potential energy, and total energy all decrease.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Kinetic energy increases, while both potential energy and total energy decrease.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch019-unit-19-electronic-devices] JEEMAIN_PHYSICS_ELECTRONICDEVICES_MCQ_Q10 - Three statements on rectifiers and logic gates</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Read the following three statements regarding electronic devices carefully:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; A half-wave rectifier converts an alternating input voltage into a pulsating direct voltage whose fundamental ripple frequency equals the input AC frequency.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Connecting the output of a two-input NAND gate to the input of a NOT gate yields the Boolean operation of an AND gate.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; In a full-wave rectifier, the fundamental ripple frequency of the output is half of the input AC frequency.&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;इलेक्ट्रॉनिक युक्तियों के संबंध में निम्नलिखित तीन कथनों को ध्यानपूर्वक पढ़िए:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; एक अर्ध-तरंग दिष्टकारी (half-wave rectifier) प्रत्यावर्ती निवेश वोल्टता को एक स्पंदमान दिष्ट (pulsating DC) वोल्टता में परिवर्तित करता है जिसकी मूल ऊर्मिका आवृत्ति (ripple frequency) निवेश AC आवृत्ति के बराबर होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; दो-निवेश NAND गेट के निर्गत को NOT गेट के निवेश से जोड़ने पर AND गेट की बूलीय संक्रिया प्राप्त होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन III:&lt;/strong&gt; एक पूर्ण-तरंग दिष्टकारी (full-wave rectifier) में, निर्गत की मूल ऊर्मिका आवृत्ति निवेश AC आवृत्ति की आधी होती है।&lt;/p&gt;
+&lt;p&gt;उपरोक्त में से कौन-से कथन सही हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Rectifiers use \(p\text{-}n\) junction diodes to allow current in one direction, converting AC to pulsating DC. Logic gates perform Boolean operations on binary inputs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Claims&lt;/strong&gt;&lt;br/&gt;First, in a half-wave rectifier, only one half-cycle (either positive or negative) of each complete AC period is conducted to the load. Thus, one output pulse occurs per input cycle, so the output ripple frequency equals the input AC frequency. This claim is valid.&lt;br/&gt;Second, a two-input NAND gate produces \(\overline{A \cdot B}\). Passing this output through a NOT gate inverts it to \(\overline{\overline{A \cdot B}} = A \cdot B\), which is the exact Boolean expression for an AND gate. This claim is valid.&lt;br/&gt;Third, in a full-wave rectifier, both the positive and negative half-cycles of each input AC period are converted into unidirectional pulses. Thus, two output pulses occur per input cycle, making the fundamental ripple frequency twice the input AC frequency, not half. This claim is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the half-wave rectifier ripple frequency claim and the NAND-plus-NOT gate equivalence claim are correct, while the full-wave rectifier ripple frequency claim is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;दिष्टकारी (rectifiers) एक दिशा में धारा प्रवाहित करने के लिए \(p\text{-}n\) संधि डायोड का उपयोग करते हैं, जिससे AC को स्पंदमान DC में बदला जाता है। लॉजिक गेट बाइनरी निवेशों पर बूलीय संक्रियाएँ करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: दावों का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;प्रथम, अर्ध-तरंग दिष्टकारी में, प्रत्येक पूर्ण AC आवर्त का केवल एक अर्ध-चक्र ही लोड तक पहुँचता है। अतः प्रति निवेश चक्र एक निर्गत स्पंद प्राप्त होता है, जिससे निर्गत ऊर्मिका आवृत्ति निवेश AC आवृत्ति के बराबर होती है। यह दावा सही है।&lt;br/&gt;द्वितीय, दो-निवेश NAND गेट \(\overline{A \cdot B}\) उत्पन्न करता है। इस निर्गत को NOT गेट से गुजारने पर यह \(\overline{\overline{A \cdot B}} = A \cdot B\) में व्युत्क्रमित हो जाता है, जो AND गेट का सटीक बूलीय व्यंजक है। यह दावा सही है।&lt;br/&gt;तृतीय, पूर्ण-तरंग दिष्टकारी में, प्रत्येक निवेश AC आवर्त के धनात्मक और ऋणात्मक दोनों अर्ध-चक्र एकदिश स्पंदों में परिवर्तित हो जाते हैं। अतः प्रति निवेश चक्र दो निर्गत स्पंद प्राप्त होते हैं, जिससे मूल ऊर्मिका आवृत्ति निवेश AC आवृत्ति की दोगुनी होती है, आधी नहीं। यह दावा असत्य है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;केवल अर्ध-तरंग दिष्टकारी की ऊर्मिका आवृत्ति वाला दावा और NAND-तथा-NOT गेट की तुल्यता वाला दावा सही हैं, जबकि पूर्ण-तरंग दिष्टकारी वाला दावा गलत है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement II and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement I and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;All three statements I, II, and III are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-19-electronic-devices</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_EXPERIMENTALSKILLS_MCQ_Q11 - Match experimental methods with measured physical quantities</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the experimental method or apparatus in List I with the corresponding quantity it is used to determine in List II:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%; max-width:600px;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List I (Method / Apparatus)&lt;/th&gt;
+      &lt;th&gt;List II (Quantity Determined)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(A) Metre bridge&lt;/td&gt;
+      &lt;td&gt;(I) Coefficient of viscosity of a viscous liquid&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(B) Half-deflection method&lt;/td&gt;
+      &lt;td&gt;(II) Resistance and figure of merit of a galvanometer&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(C) Terminal velocity of a sphere&lt;/td&gt;
+      &lt;td&gt;(III) Unknown mass of a given object&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(D) Metre scale (principle of moments)&lt;/td&gt;
+      &lt;td&gt;(IV) Resistivity of the material of a given wire&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct match from the options given below.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;सूची I में दी गई प्रायोगिक विधि या उपकरण का सूची II में दी गई उस राशि से मिलान कीजिए जिसे ज्ञात करने के लिए उसका उपयोग किया जाता है:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%; max-width:600px;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;सूची I (विधि / उपकरण)&lt;/th&gt;
+      &lt;th&gt;सूची II (ज्ञात की जाने वाली राशि)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(A) मीटर सेतु (Metre bridge)&lt;/td&gt;
+      &lt;td&gt;(I) किसी श्यान द्रव का श्यानता गुणांक&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(B) अर्ध-विक्षेप विधि&lt;/td&gt;
+      &lt;td&gt;(II) धारामापी का प्रतिरोध तथा दक्षतांक (figure of merit)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(C) किसी गोले का सीमांत वेग&lt;/td&gt;
+      &lt;td&gt;(III) किसी दी गई वस्तु का अज्ञात द्रव्यमान&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(D) मीटर पैमाना (आघूर्णों का सिद्धांत)&lt;/td&gt;
+      &lt;td&gt;(IV) किसी दिए गए तार के पदार्थ की प्रतिरोधकता&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;नीचे दिए गए विकल्पों में से सही मिलान चुनिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Each laboratory experiment in physics uses a specific apparatus and governing law to measure a characteristic physical quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Pair&lt;/strong&gt;&lt;br/&gt;A metre bridge works on the balanced Wheatstone bridge principle to measure an unknown resistance \(X\) of a wire, from which the resistivity \(\rho = \frac{X \pi r^2}{L}\) of the wire's material is determined.&lt;br/&gt;The half-deflection method uses a high series resistance and a shunt resistance to determine both the internal resistance \(G\) and the figure of merit \(k\) of a moving-coil galvanometer.&lt;br/&gt;Measuring the terminal velocity \(v_t\) of a spherical body falling through a viscous liquid allows determination of the coefficient of viscosity \(\eta\) using Stokes' law.&lt;br/&gt;Balancing a metre scale on a knife-edge using the principle of moments (\(\tau_{\text{clockwise}} = \tau_{\text{anticlockwise}}\)) determines the unknown mass of a given object.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the metre bridge corresponds to resistivity of a wire, the half-deflection method corresponds to resistance and figure of merit of a galvanometer, terminal velocity corresponds to coefficient of viscosity, and the metre scale corresponds to unknown mass of an object.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;भौतिकी के प्रत्येक प्रयोगशाला प्रयोग में एक विशिष्ट भौतिक राशि को मापने के लिए एक निश्चित उपकरण और सिद्धांत का उपयोग किया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक युग्म का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;मीटर सेतु संतुलित व्हीटस्टोन सेतु के सिद्धांत पर कार्य करता है जिससे किसी तार का अज्ञात प्रतिरोध \(X\) मापा जाता है और फिर सूत्र \(\rho = \frac{X \pi r^2}{L}\) से तार के पदार्थ की प्रतिरोधकता ज्ञात की जाती है।&lt;br/&gt;अर्ध-विक्षेप विधि में चल-कुंडली धारामापी का आंतरिक प्रतिरोध \(G\) और दक्षतांक \(k\) ज्ञात करने के लिए उच्च श्रेणी प्रतिरोध और शंट प्रतिरोध का उपयोग किया जाता है।&lt;br/&gt;किसी श्यान द्रव में गिरते हुए गोलाकार पिंड के सीमांत वेग \(v_t\) को मापकर स्टोक के नियम से द्रव का श्यानता गुणांक \(\eta\) ज्ञात किया जाता है।&lt;br/&gt;आघूर्णों के सिद्धांत (\(\tau_{\text{दक्षिणावर्त}} = \tau_{\text{वामावर्त}}\)) का उपयोग करके मीटर पैमाने को संतुलित करके किसी दी गई वस्तु का अज्ञात द्रव्यमान ज्ञात किया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;अतः, मीटर सेतु का संबंध तार की प्रतिरोधकता से, अर्ध-विक्षेप विधि का संबंध धारामापी के प्रतिरोध एवं दक्षतांक से, सीमांत वेग का संबंध श्यानता गुणांक से, तथा मीटर पैमाने का संबंध किसी वस्तु के अज्ञात द्रव्यमान से है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(A)-(IV), (B)-(I), (C)-(II), (D)-(III)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(A)-(II), (B)-(IV), (C)-(I), (D)-(III)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;(A)-(IV), (B)-(II), (C)-(I), (D)-(III)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(A)-(III), (B)-(II), (C)-(IV), (D)-(I)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:unit-20-experimental-skills</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

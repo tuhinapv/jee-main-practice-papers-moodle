@@ -1,0 +1,554 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_Q01 - Current through bridge resistor in DC circuit</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In the DC circuit shown below, an ideal battery of emf \(24\text{ V}\) (with negligible internal resistance) is connected across terminals \(A\) and \(B\). Five resistors of resistances \(6\ \Omega\), \(3\ \Omega\), \(3\ \Omega\), \(6\ \Omega\), and \(4\ \Omega\) are connected between nodes \(A, B, C,\) and \(D\) as indicated.&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280"&gt;
+  &lt;rect x="0" y="0" width="460" height="280" fill="#ffffff"/&gt;
+  &lt;g stroke="#111827" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"&gt;
+    &lt;polyline points="70,120 70,50 230,50 390,50 390,120"/&gt;
+    &lt;polyline points="70,120 70,190 230,190 390,190 390,120"/&gt;
+    &lt;line x1="230" y1="50" x2="230" y2="190"/&gt;
+    &lt;polyline points="70,120 70,245 218,245"/&gt;
+    &lt;polyline points="242,245 390,245 390,120"/&gt;
+    &lt;line x1="218" y1="230" x2="218" y2="260" stroke-width="2.5"/&gt;
+    &lt;line x1="230" y1="237" x2="230" y2="253" stroke-width="4"/&gt;
+    &lt;line x1="230" y1="245" x2="242" y2="245"/&gt;
+  &lt;/g&gt;
+  &lt;g fill="#ffffff" stroke="#111827" stroke-width="2"&gt;
+    &lt;rect x="120" y="40" width="60" height="20" rx="2"/&gt;
+    &lt;rect x="280" y="40" width="60" height="20" rx="2"/&gt;
+    &lt;rect x="120" y="180" width="60" height="20" rx="2"/&gt;
+    &lt;rect x="280" y="180" width="60" height="20" rx="2"/&gt;
+    &lt;rect x="220" y="90" width="20" height="60" rx="2"/&gt;
+  &lt;/g&gt;
+  &lt;g fill="#111827"&gt;
+    &lt;circle cx="70" cy="120" r="4"/&gt;
+    &lt;circle cx="390" cy="120" r="4"/&gt;
+    &lt;circle cx="230" cy="50" r="4"/&gt;
+    &lt;circle cx="230" cy="190" r="4"/&gt;
+  &lt;/g&gt;
+  &lt;g font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle"&gt;
+    &lt;text x="54" y="125" font-weight="bold"&gt;A&lt;/text&gt;
+    &lt;text x="406" y="125" font-weight="bold"&gt;B&lt;/text&gt;
+    &lt;text x="230" y="38" font-weight="bold"&gt;C&lt;/text&gt;
+    &lt;text x="230" y="210" font-weight="bold"&gt;D&lt;/text&gt;
+    &lt;text x="150" y="30"&gt;6 &amp;#937;&lt;/text&gt;
+    &lt;text x="310" y="30"&gt;3 &amp;#937;&lt;/text&gt;
+    &lt;text x="150" y="170"&gt;3 &amp;#937;&lt;/text&gt;
+    &lt;text x="310" y="170"&gt;6 &amp;#937;&lt;/text&gt;
+    &lt;text x="260" y="125"&gt;4 &amp;#937;&lt;/text&gt;
+    &lt;text x="224" y="274" font-weight="bold"&gt;24 V&lt;/text&gt;
+    &lt;text x="206" y="232" font-size="12"&gt;+&lt;/text&gt;
+    &lt;text x="242" y="232" font-size="12"&gt;&amp;#8722;&lt;/text&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;What is the magnitude and direction of the steady current flowing through the \(4\ \Omega\) resistor connected between nodes \(C\) and \(D\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An ideal \(24\text{ V}\) battery has its positive terminal connected to node \(A\) and its negative terminal connected to node \(B\). The branch resistances are \(R_{AC} = 6\ \Omega\), \(R_{CB} = 3\ \Omega\), \(R_{AD} = 3\ \Omega\), \(R_{DB} = 6\ \Omega\), and the central bridge resistance is \(R_{CD} = 4\ \Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Choose node \(B\) as the zero-potential reference, so \(V_B = 0\text{ V}\) and \(V_A = 24\text{ V}\). Let \(V_C\) and \(V_D\) be the electric potentials at nodes \(C\) and \(D\), respectively. Current flows from higher potential to lower potential.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law (KCL), the algebraic sum of currents leaving any node is zero: \(\sum \frac{V_{\text{node}} - V_{\text{neighbor}}}{R} = 0\). Ohm's law gives \(I_{CD} = \frac{V_D - V_C}{R_{CD}}\) (from \(D\) to \(C\) if \(V_D &amp;gt; V_C\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying KCL at node \(C\):
+\[\frac{V_C - 24}{6} + \frac{V_C - 0}{3} + \frac{V_C - V_D}{4} = 0\]
+Multiplying through by \(12\):
+\[2(V_C - 24) + 4V_C + 3(V_C - V_D) = 0 \implies 9V_C - 3V_D = 48 \implies 3V_C - V_D = 16\]
+Applying KCL at node \(D\):
+\[\frac{V_D - 24}{3} + \frac{V_D - 0}{6} + \frac{V_D - V_C}{4} = 0\]
+Multiplying through by \(12\):
+\[4(V_D - 24) + 2V_D + 3(V_D - V_C) = 0 \implies 9V_D - 3V_C = 96 \implies 3V_D - V_C = 32\]
+Adding the two simplified equations:
+\[2V_C + 2V_D = 48 \implies V_C + V_D = 24\text{ V}\]
+Substituting \(V_D = 24 - V_C\) into \(3V_C - V_D = 16\):
+\[3V_C - (24 - V_C) = 16 \implies 4V_C = 40 \implies V_C = 10\text{ V}\]
+Thus, \(V_D = 24 - 10 = 14\text{ V}\). Since \(V_D &amp;gt; V_C\), the current through the \(4\ \Omega\) resistor flows from \(D\) to \(C\) with magnitude:
+\[I = \frac{V_D - V_C}{4} = \frac{14 - 10}{4} = 1.0\text{ A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking KCL at \(C\): \(\frac{10 - 24}{6} + \frac{10}{3} + \frac{10 - 14}{4} = -\frac{7}{3} + \frac{10}{3} - 1 = 0\text{ A}\). The potentials lie within \([0\text{ V}, 24\text{ V}]\) and symmetry holds (\(V_C + V_D = 24\text{ V}\)). Therefore, a steady current of \(1.0\text{ A}\) flows from \(D\) to \(C\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ A}\) from \(C\) to \(D\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.0\text{ A}\) from \(D\) to \(C\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.0\text{ A}\) from \(D\) to \(C\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0.5\text{ A}\) from \(C\) to \(D\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_Q02 - Unknown resistance using metre bridge balance shift</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a metre bridge experiment, an unknown resistance \(R\) is connected in the left gap and a standard resistance \(S\) is connected in the right gap. The null point is obtained at a distance of \(40\text{ cm}\) from the left end of the \(100\text{ cm}\) uniform bridge wire. When a \(12\ \Omega\) resistor is connected in parallel with \(S\), the null point shifts to \(60\text{ cm}\) from the left end. Find the value of \(R\) (in \(\Omega\)).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total length of the metre bridge wire \(L = 100\text{ cm}\). Initial balance length from the left end \(l_1 = 40\text{ cm}\). Shunt resistor connected in parallel with \(S\) is \(R_{\text{sh}} = 12\ \Omega\). New balance length from the left end \(l_2 = 60\text{ cm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The metre bridge wire has uniform cross-section and resistivity, so its resistance per unit length is constant. End resistances at the copper strips are assumed negligible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;At the null point of a balanced Wheatstone bridge formed by the metre bridge:
+\[\frac{R}{S} = \frac{l}{100 - l}\]
+When \(12\ \Omega\) is connected in parallel with \(S\), the effective resistance in the right gap is:
+\[S' = \frac{12 S}{12 + S}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the first balance condition (\(l_1 = 40\text{ cm}\)):
+\[\frac{R}{S} = \frac{40}{100 - 40} = \frac{40}{60} = \frac{2}{3} \implies S = \frac{3}{2} R\]
+From the second balance condition (\(l_2 = 60\text{ cm}\)):
+\[\frac{R}{S'} = \frac{60}{100 - 60} = \frac{60}{40} = \frac{3}{2} \implies S' = \frac{2}{3} R\]
+Taking the ratio \(\frac{S'}{S}\):
+\[\frac{S'}{S} = \frac{\frac{2}{3} R}{\frac{3}{2} R} = \frac{4}{9}\]
+Substituting \(S' = \frac{12 S}{12 + S}\) into this ratio:
+\[\frac{12}{12 + S} = \frac{4}{9} \implies 108 = 48 + 4S \implies 4S = 60 \implies S = 15\ \Omega\]
+Now substituting \(S = 15\ \Omega\) back into \(S = \frac{3}{2} R\):
+\[R = \frac{2}{3} \times 15 = 10\ \Omega\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking: With \(R = 10\ \Omega\) and \(S = 15\ \Omega\), \(\frac{R}{S} = \frac{10}{15} = \frac{2}{3} = \frac{40}{60}\). With \(12\ \Omega\) in parallel with \(15\ \Omega\), \(S' = \frac{12 \times 15}{27} = \frac{20}{3}\ \Omega\), so \(\frac{R}{S'} = \frac{10}{20/3} = \frac{3}{2} = \frac{60}{40}\). Both balance conditions are satisfied. The value of \(R\) is \(10\ \Omega\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_Q03 - Charged particle deflection in magnetic field strip</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A particle of mass \(m\) and positive charge \(q\) enters a region of uniform magnetic field \(\vec{B}\) (directed perpendicularly into the plane of the page) of width \(d\) with a velocity \(\vec{v}\) perpendicular to the left boundary, as shown in the figure. The particle emerges from the right boundary at an angle of \(30^\circ\) with respect to the normal to the boundary.&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260"&gt;
+  &lt;rect x="0" y="0" width="420" height="260" fill="#ffffff"/&gt;
+  &lt;rect x="130" y="30" width="140" height="200" fill="#f3f4f6" stroke="none"/&gt;
+  &lt;g stroke="#111827" stroke-width="2" stroke-dasharray="5,5"&gt;
+    &lt;line x1="130" y1="30" x2="130" y2="230"/&gt;
+    &lt;line x1="270" y1="30" x2="270" y2="230"/&gt;
+  &lt;/g&gt;
+  &lt;g font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle"&gt;
+    &lt;text x="165" y="65"&gt;&amp;#215;&lt;/text&gt;&lt;text x="200" y="65"&gt;&amp;#215;&lt;/text&gt;&lt;text x="235" y="65"&gt;&amp;#215;&lt;/text&gt;
+    &lt;text x="165" y="105"&gt;&amp;#215;&lt;/text&gt;&lt;text x="200" y="105"&gt;&amp;#215;&lt;/text&gt;&lt;text x="235" y="105"&gt;&amp;#215;&lt;/text&gt;
+    &lt;text x="165" y="145"&gt;&amp;#215;&lt;/text&gt;&lt;text x="200" y="145"&gt;&amp;#215;&lt;/text&gt;&lt;text x="235" y="145"&gt;&amp;#215;&lt;/text&gt;
+    &lt;text x="165" y="185"&gt;&amp;#215;&lt;/text&gt;&lt;text x="200" y="185"&gt;&amp;#215;&lt;/text&gt;&lt;text x="235" y="185"&gt;&amp;#215;&lt;/text&gt;
+    &lt;text x="165" y="215"&gt;&amp;#215;&lt;/text&gt;&lt;text x="200" y="215"&gt;&amp;#215;&lt;/text&gt;&lt;text x="235" y="215"&gt;&amp;#215;&lt;/text&gt;
+  &lt;/g&gt;
+  &lt;g stroke="#2563eb" stroke-width="2.5" fill="none"&gt;
+    &lt;line x1="50" y1="180" x2="130" y2="180"/&gt;
+    &lt;path d="M 130 180 A 280 280 0 0 0 270 142.5"/&gt;
+    &lt;line x1="270" y1="142.5" x2="365" y2="87.6"/&gt;
+  &lt;/g&gt;
+  &lt;polygon points="105,180 95,175 95,185" fill="#2563eb"/&gt;
+  &lt;polygon points="345,99.2 334,99.8 339,108.5" fill="#2563eb"/&gt;
+  &lt;line x1="270" y1="142.5" x2="360" y2="142.5" stroke="#111827" stroke-width="1.2" stroke-dasharray="3,3"/&gt;
+  &lt;path d="M 310 142.5 A 40 40 0 0 0 304.6 122.5" stroke="#111827" stroke-width="1.5" fill="none"/&gt;
+  &lt;g stroke="#111827" stroke-width="1.2"&gt;
+    &lt;line x1="130" y1="242" x2="270" y2="242"/&gt;
+    &lt;polygon points="130,242 138,239 138,245" fill="#111827"/&gt;
+    &lt;polygon points="270,242 262,239 262,245" fill="#111827"/&gt;
+  &lt;/g&gt;
+  &lt;g font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle"&gt;
+    &lt;text x="85" y="170" fill="#2563eb" font-weight="bold"&gt;v&lt;/text&gt;
+    &lt;text x="330" y="128"&gt;30&amp;#176;&lt;/text&gt;
+    &lt;text x="200" y="256" font-weight="bold"&gt;d&lt;/text&gt;
+    &lt;text x="200" y="45" font-weight="bold"&gt;B (into page)&lt;/text&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;What is the total time spent by the charged particle inside the magnetic field region?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A particle of mass \(m\) and charge \(+q\) enters a uniform magnetic field \(\vec{B}\) (into the page) of width \(d\) with initial speed \(v\) normal to the left boundary. It exits the right boundary at an angle \(\theta = 30^\circ\) relative to the normal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;No electric field or gravitational force acts on the particle. Since \(\vec{v} \perp \vec{B}\), the magnetic Lorentz force \(q(\vec{v} \times \vec{B})\) acts perpendicular to the velocity at every instant, keeping the speed \(v\) constant and curving the trajectory into a circular arc of radius \(R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The radius of the circular trajectory is:
+\[R = \frac{mv}{qB}\]
+From the geometry of the circular arc spanning a strip of width \(d\) with entry normal to the left boundary and exit at angle \(\theta\) to the normal:
+\[d = R \sin\theta\]
+The time spent in the magnetic field is the arc length divided by the constant speed:
+\[t = \frac{R\theta}{v}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(\theta = 30^\circ = \frac{\pi}{6}\text{ rad}\) in the geometric relation \(d = R\sin\theta\):
+\[d = R \sin 30^\circ = \frac{R}{2} \implies R = 2d\]
+Substituting \(R = 2d\) and \(\theta = \frac{\pi}{6}\) into the time expression:
+\[t = \frac{(2d) \cdot (\pi / 6)}{v} = \frac{\pi d}{3v}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Dimensionally, \(\frac{\pi d}{3v}\) has units of \(\frac{\text{m}}{\text{m s}^{-1}} = \text{s}\). Also, since the arc is slightly longer than the straight width \(d\), \(t &amp;gt; \frac{d}{v}\), and indeed \(\frac{\pi}{3} \approx 1.047 &amp;gt; 1\). Thus, the time spent inside the magnetic field region is \(\frac{\pi d}{3v}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi d}{6v}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{2\pi d}{3v}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi d}{3v}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\pi d}{2v}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_Q04 - Average power dissipated in rotating coil</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A circular coil of \(200\) turns and cross-sectional area \(0.05\text{ m}^2\) rotates with a constant angular speed of \(60\text{ rad s}^{-1}\) about a diameter perpendicular to a uniform magnetic field of magnitude \(0.2\text{ T}\). If the closed coil circuit has a total resistance of \(15\ \Omega\), what is the average power dissipated as heat in the circuit?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of turns \(N = 200\), area of the coil \(A = 0.05\text{ m}^2\), angular speed \(\omega = 60\text{ rad s}^{-1}\), uniform magnetic field \(B = 0.2\text{ T}\), and total circuit resistance \(R = 15\ \Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The coil's self-inductance is negligible compared to its resistance, so the induced current is purely resistive and sinusoidal in phase with the induced emf.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The peak induced emf in a coil rotating in a uniform magnetic field is:
+\[\varepsilon_0 = N B A \omega\]
+The root-mean-square (rms) emf is \(\varepsilon_{\text{rms}} = \frac{\varepsilon_0}{\sqrt{2}}\), and the average power dissipated in a resistive circuit is:
+\[P_{\text{avg}} = \frac{\varepsilon_{\text{rms}}^2}{R} = \frac{\varepsilon_0^2}{2R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculating the peak induced emf:
+\[\varepsilon_0 = 200 \times 0.2 \times 0.05 \times 60 = 120\text{ V}\]
+Calculating the average power dissipated:
+\[P_{\text{avg}} = \frac{(120)^2}{2 \times 15} = \frac{14400}{30} = 480\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking: \(\varepsilon_{\text{rms}} = \frac{120}{\sqrt{2}}\text{ V}\), so \(I_{\text{rms}} = \frac{120}{15\sqrt{2}} = \frac{8}{\sqrt{2}}\text{ A}\), and \(P_{\text{avg}} = I_{\text{rms}}^2 R = \frac{64}{2} \times 15 = 32 \times 15 = 480\text{ W}\). Thus, the average power dissipated is \(480\text{ W}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(480\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(960\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(240\text{ W}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(340\text{ W}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_Q05 - Distance travelled by sliding rod in magnetic field</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A conducting rod of mass \(m = 0.2\text{ kg}\) and length \(l = 0.5\text{ m}\) rests on two smooth, parallel, horizontal conducting rails connected at one end by a resistor \(R = 2\ \Omega\). A uniform magnetic field \(B = 2\text{ T}\) acts vertically downward perpendicular to the plane of the rails. If the rod is given an initial velocity \(v_0 = 6\text{ m s}^{-1}\) along the rails, find the total distance (in \(\text{m}\)) travelled by the rod before it comes to rest. (Neglect the resistance of the rails and the rod, as well as self-inductance.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of the rod \(m = 0.2\text{ kg}\), length \(l = 0.5\text{ m}\), circuit resistance \(R = 2\ \Omega\), uniform vertical magnetic field \(B = 2\text{ T}\), and initial velocity \(v_0 = 6\text{ m s}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the \(+x\) direction be along the initial velocity of the rod. Friction, rail resistance, and self-inductance are negligible. By Lenz's law, the induced current produces a magnetic braking force opposing the motion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;When the rod moves with instantaneous speed \(v\), the motional emf is \(\varepsilon = B l v\), the induced current is \(I = \frac{B l v}{R}\), and the retarding magnetic force is:
+\[F = -I l B = -\frac{B^2 l^2}{R} v\]
+By Newton's second law:
+\[m \frac{dv}{dt} = -\frac{B^2 l^2}{R} v\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(v = \frac{dx}{dt}\), the equation of motion becomes:
+\[m \, dv = -\frac{B^2 l^2}{R} dx\]
+Integrating from \(v = v_0\) at \(x = 0\) to \(v = 0\) at \(x = \Delta x\):
+\[\int_{v_0}^{0} m \, dv = -\int_{0}^{\Delta x} \frac{B^2 l^2}{R} dx \implies m v_0 = \frac{B^2 l^2}{R} \Delta x\]
+Solving for \(\Delta x\):
+\[\Delta x = \frac{m v_0 R}{B^2 l^2} = \frac{0.2 \times 6 \times 2}{2^2 \times (0.5)^2} = \frac{2.4}{4 \times 0.25} = \frac{2.4}{1.0} = 2.4\text{ m}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Dimensionally, \(\frac{\text{kg}\cdot (\text{m s}^{-1}) \cdot \Omega}{\text{T}^2 \cdot \text{m}^2} = \text{m}\). Note that \(\Delta x\) is finite even though \(v(t)\) decays exponentially, because the integral of \(v(t)\) from \(0\) to \(\infty\) converges. Thus, the total distance travelled is \(2.4\text{ m}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.4</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_Q06 - Displacement current and electromagnetic spectrum</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Given below are two statements:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; Displacement current arises due to a time-varying electric flux and produces a magnetic field in the same manner as a steady conduction current.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In the electromagnetic spectrum, microwaves have shorter wavelengths than infrared waves.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct answer from the options given below:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Ampere-Maxwell law, \(\oint \vec{B}\cdot d\vec{l} = \mu_0 \left(I_c + \varepsilon_0 \frac{d\Phi_E}{dt}\right)\), where \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\) is the displacement current. Furthermore, the electromagnetic spectrum is ordered by decreasing wavelength (and increasing frequency) as: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Assertion&lt;/strong&gt;&lt;br/&gt;A changing electric flux \(\frac{d\Phi_E}{dt}\) gives rise to a displacement current \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\), which acts as a source of magnetic field identically to a conduction current \(I_c\). Hence, the first assertion is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Assertion&lt;/strong&gt;&lt;br/&gt;In the electromagnetic spectrum, microwaves typically have wavelengths ranging from about \(1\text{ mm}\) to \(0.1\text{ m}\), whereas infrared waves have wavelengths from about \(700\text{ nm}\) to \(1\text{ mm}\). Therefore, microwaves have longer wavelengths than infrared waves, making the second assertion incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The assertion regarding displacement current is correct, whereas the assertion comparing the wavelengths of microwaves and infrared waves is incorrect.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_Q07 - Ray deviation through prism with grazing emergence</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A monochromatic ray of light is incident at an angle \(i = 45^\circ\) on face \(AB\) of a glass prism \(ABC\) of refracting angle \(A = 75^\circ\) and refractive index \(\mu = \sqrt{2}\), surrounded by air, as shown in the figure.&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260"&gt;
+  &lt;rect x="0" y="0" width="380" height="260" fill="#ffffff"/&gt;
+  &lt;polygon points="190,40 90,220 290,220" fill="#e5e7eb" stroke="#111827" stroke-width="2"/&gt;
+  &lt;line x1="80" y1="100" x2="185" y2="158" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,4"/&gt;
+  &lt;line x1="55" y1="175" x2="140" y2="130" stroke="#dc2626" stroke-width="2.2"/&gt;
+  &lt;polygon points="105,148.5 94,148.8 99,157.5" fill="#dc2626"/&gt;
+  &lt;path d="M 105 113.8 A 40 40 0 0 0 105 148.5" stroke="#111827" stroke-width="1.2" fill="none"/&gt;
+  &lt;path d="M 173 70 A 35 35 0 0 0 207 70" stroke="#111827" stroke-width="1.2" fill="none"/&gt;
+  &lt;g font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle"&gt;
+    &lt;text x="190" y="28" font-weight="bold"&gt;A&lt;/text&gt;
+    &lt;text x="76" y="228" font-weight="bold"&gt;B&lt;/text&gt;
+    &lt;text x="304" y="228" font-weight="bold"&gt;C&lt;/text&gt;
+    &lt;text x="190" y="92"&gt;75&amp;#176;&lt;/text&gt;
+    &lt;text x="86" y="132"&gt;45&amp;#176;&lt;/text&gt;
+    &lt;text x="190" y="185" font-weight="bold"&gt;&amp;#956; = &amp;#8730;2&lt;/text&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;What is the total angle of deviation suffered by the ray as it emerges from the prism?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Refracting angle of the prism \(A = 75^\circ\), refractive index of the prism material \(\mu = \sqrt{2}\), surrounding medium is air (\(\mu_{\text{air}} = 1\)), and angle of incidence on the first face \(i = 45^\circ\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Light travels from left to right. All angles of incidence, refraction, and emergence are measured with respect to the local surface normals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Snell's law at the first face: \(\sin i = \mu \sin r_1\).
+Prism angle relation: \(r_1 + r_2 = A\).
+Critical angle at the second face: \(\sin i_c = \frac{1}{\mu}\).
+Total angle of deviation (when the ray emerges into air): \(\delta = i + e - A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying Snell's law at face \(AB\):
+\[\sin 45^\circ = \sqrt{2} \sin r_1 \implies \frac{1}{\sqrt{2}} = \sqrt{2} \sin r_1 \implies \sin r_1 = \frac{1}{2} \implies r_1 = 30^\circ\]
+Finding the angle of incidence \(r_2\) at the second face \(AC\):
+\[r_2 = A - r_1 = 75^\circ - 30^\circ = 45^\circ\]
+Checking the critical angle for the glass-air interface:
+\[\sin i_c = \frac{1}{\mu} = \frac{1}{\sqrt{2}} \implies i_c = 45^\circ\]
+Since \(r_2 = i_c = 45^\circ\), the ray undergoes grazing emergence along face \(AC\), meaning the angle of emergence is \(e = 90^\circ\).
+Computing the total angle of deviation:
+\[\delta = i + e - A = 45^\circ + 90^\circ - 75^\circ = 60^\circ\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking: \(r_1 + r_2 = 30^\circ + 45^\circ = 75^\circ = A\), and at \(r_2 = 45^\circ\), \(\mu \sin 45^\circ = \sqrt{2} \cdot \frac{1}{\sqrt{2}} = 1 = \sin 90^\circ\). Therefore, the total angle of deviation is \(60^\circ\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(30^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(45^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(75^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(60^\circ\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_Q08 - Distance between minima in single-slit diffraction</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a single-slit Fraunhofer diffraction experiment, a slit of width \(0.25\text{ mm}\) is illuminated normally by monochromatic light of wavelength \(500\text{ nm}\). The diffraction pattern is observed on a screen placed \(1.5\text{ m}\) away from the slit. What is the linear distance between the first minimum on one side of the central maximum and the second minimum on the opposite side?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Slit width \(a = 0.25\text{ mm} = 2.5 \times 10^{-4}\text{ m}\), wavelength \(\lambda = 500\text{ nm} = 5.0 \times 10^{-7}\text{ m}\), and screen distance \(D = 1.5\text{ m}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\lambda \ll a\) and \(D \gg a\), the small-angle approximation \(\sin\theta \approx \tan\theta \approx \frac{y}{D}\) applies. Distances are measured from the center of the central maximum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In single-slit diffraction, the \(n\)-th minimum (\(n = 1, 2, 3, \dots\)) occurs at angular position \(\sin\theta_n = \frac{n\lambda}{a}\), which corresponds to a linear distance from the center:
+\[y_n = \frac{n\lambda D}{a}\]
+Since the two minima lie on opposite sides of the central maximum, the separation between them is \(y_1 + y_2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The total separation between the first minimum on one side and the second minimum on the other side is:
+\[\Delta y = y_1 + y_2 = \frac{\lambda D}{a} + \frac{2\lambda D}{a} = \frac{3\lambda D}{a}\]
+Substituting the given values:
+\[\Delta y = \frac{3 \times (5.0 \times 10^{-7}\text{ m}) \times 1.5\text{ m}}{2.5 \times 10^{-4}\text{ m}} = 3 \times 2.0 \times 10^{-3} \times 1.5\text{ m} = 9.0 \times 10^{-3}\text{ m} = 9.0\text{ mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking: \(\frac{\lambda D}{a} = \frac{7.5 \times 10^{-7}}{2.5 \times 10^{-4}} = 3.0\text{ mm}\). Thus \(y_1 = 3.0\text{ mm}\) and \(y_2 = 6.0\text{ mm}\), giving \(y_1 + y_2 = 9.0\text{ mm}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3.0\text{ mm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(9.0\text{ mm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6.0\text{ mm}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4.5\text{ mm}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_Q09 - Effect of intensity on photoelectric stopping potential and current</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Monochromatic light of frequency \(\nu\) greater than the threshold frequency \(\nu_0\) of a photosensitive metal plate is incident on it. If the intensity of the incident light is doubled while keeping its frequency \(\nu\) constant, how do the stopping potential \(V_0\) and the saturation photocurrent \(I_s\) change?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;According to Einstein's photoelectric equation, the maximum kinetic energy of emitted photoelectrons is \(K_{\max} = eV_0 = h\nu - \phi_0\), where \(\phi_0 = h\nu_0\) is the work function of the metal. In the photon picture, intensity is proportional to the number of photons incident per unit area per unit time.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Stopping Potential&lt;/strong&gt;&lt;br/&gt;Since the frequency \(\nu\) of the incident radiation is kept constant, the energy \(h\nu\) of each individual photon remains unchanged. Because \(\phi_0\) is a material constant, \(K_{\max}\) and hence the stopping potential \(V_0\) remain unchanged.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Saturation Photocurrent&lt;/strong&gt;&lt;br/&gt;Doubling the intensity at constant frequency doubles the number of photons striking the metal surface per unit time. With the same photoelectric quantum efficiency, twice as many photoelectrons are emitted per unit time, so the saturation photocurrent \(I_s\) doubles.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The stopping potential \(V_0\) remains unchanged, and the saturation photocurrent \(I_s\) doubles.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(V_0\) remains unchanged and \(I_s\) doubles.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both \(V_0\) and \(I_s\) double.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(V_0\) doubles and \(I_s\) remains unchanged.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both \(V_0\) and \(I_s\) remain unchanged.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_Q10 - Matching Bohr model quantities for hydrogen atom</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Match the physical quantities of an electron in the second Bohr orbit (\(n = 2\)) of a hydrogen atom in List-I with their corresponding values in List-II (where \(a_0\) is the first Bohr radius, \(v_1\) is the electron speed in the first orbit, and \(h\) is Planck's constant):&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I (Quantity for \(n = 2\))&lt;/th&gt;
+      &lt;th&gt;List-II (Value)&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(P) Orbital angular momentum&lt;/td&gt;
+      &lt;td&gt;(1) \(4a_0\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(Q) Total energy&lt;/td&gt;
+      &lt;td&gt;(2) \(\frac{v_1}{2}\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(R) Orbit radius&lt;/td&gt;
+      &lt;td&gt;(3) \(\frac{h}{\pi}\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;(S) Orbital speed&lt;/td&gt;
+      &lt;td&gt;(4) \(-3.4\text{ eV}\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Choose the correct match from the options given below:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We consider an electron in the \(n = 2\) stationary orbit of a hydrogen atom (\(Z = 1\)), with first Bohr radius \(a_0\), ground-state speed \(v_1\), and Planck's constant \(h\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;According to Bohr's atomic model, the electron moves in circular orbits under the Coulomb attraction of the nucleus, with zero potential energy at infinite separation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For the \(n\)-th orbit of a hydrogen atom (\(Z = 1\)):
+&lt;ul&gt;
+  &lt;li&gt;Angular momentum: \(L_n = \frac{nh}{2\pi}\)&lt;/li&gt;
+  &lt;li&gt;Total energy: \(E_n = -\frac{13.6}{n^2}\text{ eV}\)&lt;/li&gt;
+  &lt;li&gt;Orbit radius: \(r_n = n^2 a_0\)&lt;/li&gt;
+  &lt;li&gt;Orbital speed: \(v_n = \frac{v_1}{n}\)&lt;/li&gt;
+&lt;/ul&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(n = 2\) into each relation:
+&lt;ul&gt;
+  &lt;li&gt;Orbital angular momentum: \(L_2 = \frac{2h}{2\pi} = \frac{h}{\pi}\)&lt;/li&gt;
+  &lt;li&gt;Total energy: \(E_2 = -\frac{13.6}{2^2}\text{ eV} = -\frac{13.6}{4}\text{ eV} = -3.4\text{ eV}\)&lt;/li&gt;
+  &lt;li&gt;Orbit radius: \(r_2 = 2^2 a_0 = 4a_0\)&lt;/li&gt;
+  &lt;li&gt;Orbital speed: \(v_2 = \frac{v_1}{2}\)&lt;/li&gt;
+&lt;/ul&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, the orbital angular momentum is \(\frac{h}{\pi}\), the total energy is \(-3.4\text{ eV}\), the orbit radius is \(4a_0\), and the orbital speed is \(\frac{v_1}{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-2, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-1, Q-4, R-3, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-3, R-1, S-4&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-1, S-2&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:atoms-and-nuclei</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_Q11 - Evaluation of three statements on laboratory experiments</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the following three statements regarding standard physics laboratory experiments:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; For a screw gauge having a pitch of \(0.5\text{ mm}\) and \(50\) equal divisions on its circular scale, the least count is \(0.01\text{ mm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In the half-deflection method to determine the resistance of a galvanometer, the shunt resistance box \(S\) is connected in series with the galvanometer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; When determining the refractive index \(\mu\) of a glass slab of real thickness \(t\) using a travelling microscope, if the apparent vertical shift of the mark is \(\Delta t\), then \(\mu = \frac{t}{t - \Delta t}\).&lt;/p&gt;
+&lt;p&gt;Which of the above statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The least count of a screw gauge is the ratio of its pitch to the total number of circular scale divisions. In the half-deflection method, a shunt is connected in parallel with the galvanometer to divert half the current. For a glass slab viewed normally through a travelling microscope, the refractive index equals the ratio of real thickness to apparent thickness.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the Screw Gauge Assertion&lt;/strong&gt;&lt;br/&gt;The least count is \(\text{LC} = \frac{\text{Pitch}}{\text{Number of divisions}} = \frac{0.5\text{ mm}}{50} = 0.01\text{ mm}\). Thus, the assertion regarding the screw gauge least count is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Half-Deflection Assertion&lt;/strong&gt;&lt;br/&gt;In the half-deflection method, a high resistance \(R\) is connected in series with the galvanometer to limit the current, while the low shunt resistance \(S\) is connected in parallel across the galvanometer to reduce its deflection to half. Claiming that \(S\) is connected in series is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Evaluation of the Travelling Microscope Assertion&lt;/strong&gt;&lt;br/&gt;If the real thickness of the slab is \(t\) and the apparent upward shift of the bottom mark is \(\Delta t\), then the apparent thickness is \(t_{\text{app}} = t - \Delta t\). Since \(\mu = \frac{\text{real thickness}}{\text{apparent thickness}}\), we obtain \(\mu = \frac{t}{t - \Delta t}\). Thus, the assertion regarding the travelling microscope experiment is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the assertions regarding the screw gauge least count and the travelling microscope refractive index formula are correct.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I and II only&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statements I and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements II and III only&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I, II, and III&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:experimental-skills</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

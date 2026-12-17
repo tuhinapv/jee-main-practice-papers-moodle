@@ -1,0 +1,463 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q01 - Properties of bijective composite functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be two functions such that the composite function \(g \circ f: \mathbb{R} \to \mathbb{R}\) is bijective (both one-one and onto). Which of the following statements is necessarily true?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(f: \mathbb{R} \to \mathbb{R}\) এবং \(g: \mathbb{R} \to \mathbb{R}\) দুটি অপেক্ষক এমন যে যৌগিক অপেক্ষক \(g \circ f: \mathbb{R} \to \mathbb{R}\) একটি বাইজেক্টিভ (একৈক এবং উপরিচিত্রণ উভয়ই) অপেক্ষক। নিচের কোন বিবৃতিটি অবশ্যই সত্য?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: A \to C\) is bijective if it is both injective (one-one) and surjective (onto). For a composite function \(g \circ f: A \to C\) where \(f: A \to B\) and \(g: B \to C\), injectivity of \(g \circ f\) imposes a condition on the inner function \(f\), while surjectivity of \(g \circ f\) imposes a condition on the outer function \(g\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Injectivity (One-One)&lt;/strong&gt;&lt;br/&gt;Suppose \(f(x_1) = f(x_2)\) for some \(x_1, x_2 \in \mathbb{R}\). Applying \(g\) to both sides gives \(g(f(x_1)) = g(f(x_2))\), which means \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is one-one, it follows that \(x_1 = x_2\). Therefore, \(f\) must be one-one.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Surjectivity (Onto)&lt;/strong&gt;&lt;br/&gt;Since \(g \circ f\) is onto, for every \(z \in \mathbb{R}\) (the codomain), there exists at least one \(x \in \mathbb{R}\) such that \((g \circ f)(x) = z\), i.e., \(g(f(x)) = z\). Letting \(y = f(x) \in \mathbb{R}\), we have \(g(y) = z\). Therefore, every element in the codomain of \(g\) has a pre-image in the domain of \(g\), meaning \(g\) must be onto.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Counterexample for Other Possibilities &amp;amp; Final Conclusion&lt;/strong&gt;&lt;br/&gt;It is not necessary for \(f\) to be onto or for \(g\) to be one-one. For instance, if \(f(x) = e^x\) (which is not onto \(\mathbb{R}\)) and \(g(x) = \ln|x|\) for \(x \ne 0\) with \(g(0) = 0\) (which is not one-one), then \((g \circ f)(x) = x\), which is bijective. Thus, \(f\) is necessarily one-one and \(g\) is necessarily onto.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মূল ধারণা ও নীতি&lt;/strong&gt;&lt;br/&gt;একটি অপেক্ষক \(h: A \to C\) বাইজেক্টিভ হয় যদি তা একৈক (injective) এবং উপরিচিত্রণ (surjective) উভয়ই হয়। \(f: A \to B\) এবং \(g: B \to C\)-এর যৌগিক অপেক্ষক \(g \circ f: A \to C\)-এর ক্ষেত্রে, \(g \circ f\)-এর একৈক হওয়ার ধর্ম অভ্যন্তরীণ অপেক্ষক \(f\)-এর ওপর শর্ত আরোপ করে এবং উপরিচিত্রণ হওয়ার ধর্ম বাহ্যিক অপেক্ষক \(g\)-এর ওপর শর্ত আরোপ করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: একৈক (One-One) ধর্মের বিশ্লেষণ&lt;/strong&gt;&lt;br/&gt;ধরা যাক কোনো \(x_1, x_2 \in \mathbb{R}\)-এর জন্য \(f(x_1) = f(x_2)\)। উভয় পক্ষে \(g\) প্রয়োগ করলে পাওয়া যায় \(g(f(x_1)) = g(f(x_2))\), অর্থাৎ \((g \circ f)(x_1) = (g \circ f)(x_2)\)। যেহেতু \(g \circ f\) একৈক, তাই \(x_1 = x_2\) হবে। সুতরাং, \(f\) অবশ্যই একৈক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: উপরিচিত্রণ (Onto) ধর্মের বিশ্লেষণ&lt;/strong&gt;&lt;br/&gt;যেহেতু \(g \circ f\) একটি উপরিচিত্রণ, তাই সহ-ক্ষেত্র \(\mathbb{R}\)-এর প্রতিটি \(z\)-এর জন্য অন্তত একটি \(x \in \mathbb{R}\) বিদ্যমান যাতে \((g \circ f)(x) = z\), অর্থাৎ \(g(f(x)) = z\) হয়। \(y = f(x) \in \mathbb{R}\) ধরলে \(g(y) = z\) পাওয়া যায়। অর্থাৎ \(g\)-এর সহ-ক্ষেত্রের প্রতিটি উপাদানের প্রাক্‌-প্রতিবিম্ব বিদ্যমান। সুতরাং, \(g\) অবশ্যই উপরিচিত্রণ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: অন্যান্য সম্ভাবনার প্রতি-উদাহরণ ও চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;\(f\)-এর উপরিচিত্রণ হওয়া বা \(g\)-এর একৈক হওয়া আবশ্যক নয়। যেমন, \(f(x) = e^x\) (যা \(\mathbb{R}\)-এ উপরিচিত্রণ নয়) এবং \(g(x) = \ln|x|\) (\(x \ne 0\)), \(g(0) = 0\) (যা একৈক নয়) নিলে \((g \circ f)(x) = x\) হয়, যা বাইজেক্টিভ। অতএব, \(f\) অবশ্যই একৈক এবং \(g\) অবশ্যই উপরিচিত্রণ।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) is one-one and \(g\) is onto&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(f\) is onto and \(g\) is one-one&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both \(f\) and \(g\) are one-one&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both \(f\) and \(g\) are onto&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q02 - Number of restricted onto functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3\}\). The total number of onto functions \(f: A \to B\) such that \(f(1) \ne 1\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(A = \{1, 2, 3, 4, 5\}\) এবং \(B = \{1, 2, 3\}\)। \(f(1) \ne 1\) শর্ত সাপেক্ষে \(f: A \to B\) মোট কতগুলি উপরিচিত্রণ (onto) অপেক্ষক গঠন করা যায়?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Domain \(A = \{1, 2, 3, 4, 5\}\) with \(n(A) = 5\). Codomain \(B = \{1, 2, 3\}\) with \(n(B) = 3\). We need the number of surjective (onto) functions \(f: A \to B\) satisfying \(f(1) \ne 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Every element of \(B\) must have at least one pre-image in \(A\). By symmetry of the elements in \(B\), among all onto functions from \(A\) to \(B\), the element \(1 \in A\) maps to \(1\), \(2\), and \(3\) an equal number of times.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Inclusion-Exclusion Principle, the total number of onto functions from a set of size \(m\) to a set of size \(n\) (\(m \ge n\)) is:&lt;br/&gt;\[N_{\text{onto}} = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, calculate the total number of onto functions from \(A\) (\(m = 5\)) to \(B\) (\(n = 3\)):&lt;br/&gt;\[N_{\text{onto}} = \binom{3}{0}3^5 - \binom{3}{1}2^5 + \binom{3}{2}1^5 = 243 - 3(32) + 3(1) = 243 - 96 + 3 = 150\]&lt;br/&gt;Since \(B\) has \(3\) symmetric elements, the number of onto functions where \(f(1) = 1\) is:&lt;br/&gt;\[\frac{150}{3} = 50\]&lt;br/&gt;Therefore, the number of onto functions where \(f(1) \ne 1\) is:&lt;br/&gt;\[150 - 50 = 100\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, if \(f(1) \in \{2, 3\}\) (\(2\) choices), the remaining \(4\) elements map to \(B\) either onto all \(3\) elements (\(3^4 - 3 \cdot 2^4 + 3 \cdot 1^4 = 36\)) or onto the \(2\) elements not chosen for \(f(1)\) (no, specifically onto \(B \setminus \{f(1)\}\) gives \(2^4 - 2 = 14\)). Total \(= 2 \times (36 + 14) = 2 \times 50 = 100\). Both methods agree. The final answer is \(100\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;ক্ষেত্র \(A = \{1, 2, 3, 4, 5\}\), যেখানে \(n(A) = 5\)। সহ-ক্ষেত্র \(B = \{1, 2, 3\}\), যেখানে \(n(B) = 3\)। আমাদের \(f(1) \ne 1\) শর্ত সাপেক্ষে মোট উপরিচিত্রণ অপেক্ষক \(f: A \to B\)-এর সংখ্যা নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(B\)-এর প্রতিটি উপাদানের \(A\)-তে অন্তত একটি প্রাক্‌-প্রতিবিম্ব থাকতে হবে। \(B\)-এর উপাদানগুলির প্রতিসাম্যের কারণে, মোট উপরিচিত্রণ অপেক্ষকগুলির মধ্যে \(1 \in A\) সমান সংখ্যক বার \(1\), \(2\) এবং \(3\)-এ চিত্রিত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;অন্তর্ভুক্তি-বর্জন নীতি (Inclusion-Exclusion Principle) অনুসারে, \(m\) সংখ্যক উপাদানবিশিষ্ট সেট থেকে \(n\) সংখ্যক উপাদানবিশিষ্ট সেটে (\(m \ge n\)) মোট উপরিচিত্রণ অপেক্ষকের সংখ্যা:&lt;br/&gt;\[N_{\text{onto}} = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রথমে \(A\) (\(m = 5\)) থেকে \(B\) (\(n = 3\))-তে মোট উপরিচিত্রণ অপেক্ষকের সংখ্যা নির্ণয় করি:&lt;br/&gt;\[N_{\text{onto}} = \binom{3}{0}3^5 - \binom{3}{1}2^5 + \binom{3}{2}1^5 = 243 - 3(32) + 3(1) = 243 - 96 + 3 = 150\]&lt;br/&gt;যেহেতু \(B\)-তে \(3\)টি প্রতিসম উপাদান আছে, তাই \(f(1) = 1\) এমন উপরিচিত্রণ অপেক্ষকের সংখ্যা:&lt;br/&gt;\[\frac{150}{3} = 50\]&lt;br/&gt;সুতরাং, \(f(1) \ne 1\) এমন উপরিচিত্রণ অপেক্ষকের সংখ্যা:&lt;br/&gt;\[150 - 50 = 100\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;বিকল্পভাবে, \(f(1) \in \{2, 3\}\)-এর জন্য \(2\)টি উপায় আছে এবং বাকি \(4\)টি উপাদান থেকে \(36 + 14 = 50\) উপায়ে চিত্রণ সম্ভব। মোট সংখ্যা \(2 \times 50 = 100\)। উভয় পদ্ধতিতেই উত্তর সমান। চূড়ান্ত উত্তর হলো \(100\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(90\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(100\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(110\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(120\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q03 - Sum of squared moduli of complex numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If a complex number \(z\) satisfies \(\left|\frac{z - 2i}{z + 2i}\right| = 1\) and \(|z - 3 - 4i| = \sqrt{17}\), then the sum of the values of \(|z|^2\) for all such complex numbers \(z\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি একটি জটিল রাশি \(z\), \(\left|\frac{z - 2i}{z + 2i}\right| = 1\) এবং \(|z - 3 - 4i| = \sqrt{17}\) সমীকরণ দুটিকে সিদ্ধ করে, তবে এইরূপ সমস্ত জটিল রাশি \(z\)-এর জন্য \(|z|^2\)-এর মানগুলির সমষ্টি কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two equations in the complex variable \(z\):&lt;br/&gt;1) \(\left|\frac{z - 2i}{z + 2i}\right| = 1\) (with \(z \ne -2i\))&lt;br/&gt;2) \(|z - 3 - 4i| = \sqrt{17}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(z = x + iy\), where \(x, y \in \mathbb{R}\) are the real and imaginary parts of \(z\), and \(i = \sqrt{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The modulus of a complex number \(a + ib\) is \(|a + ib| = \sqrt{a^2 + b^2}\), and \(|z|^2 = x^2 + y^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the first equation, \(|z - 2i| = |z + 2i|\). Substituting \(z = x + iy\):&lt;br/&gt;\[|x + i(y - 2)| = |x + i(y + 2)|\]&lt;br/&gt;Squaring both sides:&lt;br/&gt;\[x^2 + (y - 2)^2 = x^2 + (y + 2)^2 \implies -4y = 4y \implies y = 0\]&lt;br/&gt;Thus, \(z = x\) is purely real.&lt;br/&gt;Substituting \(z = x\) into the second equation:&lt;br/&gt;\[|(x - 3) - 4i| = \sqrt{17}\]&lt;br/&gt;Squaring both sides:&lt;br/&gt;\[(x - 3)^2 + (-4)^2 = 17 \implies (x - 3)^2 + 16 = 17 \implies (x - 3)^2 = 1\]&lt;br/&gt;Taking the square root gives \(x - 3 = \pm 1\), so \(x = 4\) or \(x = 2\).&lt;br/&gt;Hence, the two solutions are \(z_1 = 4\) and \(z_2 = 2\).&lt;br/&gt;The sum of the values of \(|z|^2\) is:&lt;br/&gt;\[|z_1|^2 + |z_2|^2 = 4^2 + 2^2 = 16 + 4 = 20\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(z = 4\), \(\left|\frac{4-2i}{4+2i}\right| = 1\) and \(|1 - 4i| = \sqrt{17}\). For \(z = 2\), \(\left|\frac{2-2i}{2+2i}\right| = 1\) and \(|-1 - 4i| = \sqrt{17}\). Both satisfy the conditions. The final answer is \(20\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;জটিল চলরাশি \(z\)-এর দুটি সমীকরণ দেওয়া আছে:&lt;br/&gt;১) \(\left|\frac{z - 2i}{z + 2i}\right| = 1\) (যেখানে \(z \ne -2i\))&lt;br/&gt;২) \(|z - 3 - 4i| = \sqrt{17}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধরি \(z = x + iy\), যেখানে \(x, y \in \mathbb{R}\) হলো যথাক্রমে \(z\)-এর বাস্তব ও কাল্পনিক অংশ এবং \(i = \sqrt{-1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;একটি জটিল রাশি \(a + ib\)-এর মডিউলাস হলো \(|a + ib| = \sqrt{a^2 + b^2}\) এবং \(|z|^2 = x^2 + y^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রথম সমীকরণ থেকে পাই, \(|z - 2i| = |z + 2i|\)। \(z = x + iy\) বসিয়ে পাই:&lt;br/&gt;\[|x + i(y - 2)| = |x + i(y + 2)|\]&lt;br/&gt;উভয় পক্ষকে বর্গ করে পাই:&lt;br/&gt;\[x^2 + (y - 2)^2 = x^2 + (y + 2)^2 \implies -4y = 4y \implies y = 0\]&lt;br/&gt;সুতরাং, \(z = x\) একটি বিশুদ্ধ বাস্তব রাশি।&lt;br/&gt;দ্বিতীয় সমীকরণে \(z = x\) বসিয়ে পাই:&lt;br/&gt;\[|(x - 3) - 4i| = \sqrt{17}\]&lt;br/&gt;উভয় পক্ষকে বর্গ করে পাই:&lt;br/&gt;\[(x - 3)^2 + (-4)^2 = 17 \implies (x - 3)^2 + 16 = 17 \implies (x - 3)^2 = 1\]&lt;br/&gt;বর্গমূল করে পাই \(x - 3 = \pm 1\), অর্থাৎ \(x = 4\) অথবা \(x = 2\)।&lt;br/&gt;অতএব, সমাধান দুটি হলো \(z_1 = 4\) এবং \(z_2 = 2\)।&lt;br/&gt;\(|z|^2\)-এর মানগুলির সমষ্টি:&lt;br/&gt;\[|z_1|^2 + |z_2|^2 = 4^2 + 2^2 = 16 + 4 = 20\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(z = 4\) এবং \(z = 2\) উভয়ই প্রদত্ত সমীকরণ দুটিকে সিদ্ধ করে। চূড়ান্ত উত্তর হলো \(20\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(16\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(18\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(20\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(25\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q04 - Integral parameter for location of quadratic roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the number of integral values of \(k\) for which the quadratic equation \((k - 5)x^2 - 2kx + (k - 4) = 0\) has one root strictly smaller than \(1\) and the other root strictly greater than \(2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(k\)-এর কতগুলি অখণ্ড মানের জন্য \((k - 5)x^2 - 2kx + (k - 4) = 0\) দ্বিঘাত সমীকরণটির একটি বীজ \(1\) অপেক্ষা ক্ষুদ্রতর এবং অপর বীজটি \(2\) অপেক্ষা বৃহত্তর হবে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The given equation is \(f(x) = (k - 5)x^2 - 2kx + (k - 4) = 0\), where \(k \in \mathbb{Z}\). One root lies in \((-\infty, 1)\) and the other root lies in \((2, \infty)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the equation to have two distinct real roots, it must be a quadratic equation, so the leading coefficient \(a = k - 5 \ne 0\). The parabola \(y = f(x)\) opens upward if \(k - 5 &gt; 0\) and downward if \(k - 5 &lt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a quadratic \(f(x) = ax^2 + bx + c\) to have one root strictly less than \(p\) and the other strictly greater than \(q\) (where \(p &lt; q\)), both \(p\) and \(q\) must lie between the two roots. By the intermediate value property, this happens if and only if \(a \cdot f(p) &lt; 0\) and \(a \cdot f(q) &lt; 0\) simultaneously.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(a = k - 5\), \(p = 1\), and \(q = 2\).&lt;br/&gt;First, evaluate \(f(1)\):&lt;br/&gt;\[f(1) = (k - 5)(1)^2 - 2k(1) + (k - 4) = k - 5 - 2k + k - 4 = -9\]&lt;br/&gt;The condition \(a \cdot f(1) &lt; 0\) gives:&lt;br/&gt;\[(k - 5)(-9) &lt; 0 \implies k - 5 &gt; 0 \implies k &gt; 5\]&lt;br/&gt;Next, evaluate \(f(2)\):&lt;br/&gt;\[f(2) = (k - 5)(4) - 2k(2) + (k - 4) = 4k - 20 - 4k + k - 4 = k - 24\]&lt;br/&gt;The condition \(a \cdot f(2) &lt; 0\) gives:&lt;br/&gt;\[(k - 5)(k - 24) &lt; 0 \implies 5 &lt; k &lt; 24\]&lt;br/&gt;Taking the intersection of \(k &gt; 5\) and \(5 &lt; k &lt; 24\), we get \(5 &lt; k &lt; 24\).&lt;br/&gt;The integral values of \(k\) in this open interval are \(6, 7, 8, \dots, 23\).&lt;br/&gt;The total count of such integers is:&lt;br/&gt;\[23 - 6 + 1 = 18\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(k = 5\), the equation becomes linear (\(-10x + 1 = 0\)) with only one root. At \(k = 24\), \(f(2) = 0\), so \(2\) itself is a root rather than being strictly less than the larger root. For \(k = 6\), \(x^2 - 12x + 2 = 0\) has roots \(6 \pm \sqrt{34}\), where \(6 - \sqrt{34} &lt; 1\) and \(6 + \sqrt{34} &gt; 2\). Thus, the number of integral values of \(k\) is \(18\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত সমীকরণটি হলো \(f(x) = (k - 5)x^2 - 2kx + (k - 4) = 0\), যেখানে \(k \in \mathbb{Z}\)। একটি বীজ \((-\infty, 1)\) অন্তরালে এবং অপর বীজটি \((2, \infty)\) অন্তরালে অবস্থিত।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সমীকরণটির দুটি ভিন্ন বাস্তব বীজ থাকার জন্য এটি অবশ্যই একটি দ্বিঘাত সমীকরণ হতে হবে, অর্থাৎ \(a = k - 5 \ne 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;একটি দ্বিঘাত অপেক্ষক \(f(x) = ax^2 + bx + c\)-এর একটি বীজ \(p\) অপেক্ষা ছোট এবং অপর বীজটি \(q\) অপেক্ষা বড় হওয়ার (\(p &lt; q\)) প্রয়োজনীয় ও পর্যাপ্ত শর্ত হলো \(a \cdot f(p) &lt; 0\) এবং \(a \cdot f(q) &lt; 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;এখানে \(a = k - 5\), \(p = 1\) এবং \(q = 2\)।&lt;br/&gt;প্রথমে \(f(1)\) নির্ণয় করি:&lt;br/&gt;\[f(1) = (k - 5) - 2k + (k - 4) = -9\]&lt;br/&gt;\(a \cdot f(1) &lt; 0\) শর্ত থেকে পাই:&lt;br/&gt;\[(k - 5)(-9) &lt; 0 \implies k - 5 &gt; 0 \implies k &gt; 5\]&lt;br/&gt;এরপর \(f(2)\) নির্ণয় করি:&lt;br/&gt;\[f(2) = 4(k - 5) - 4k + (k - 4) = k - 24\]&lt;br/&gt;\(a \cdot f(2) &lt; 0\) শর্ত থেকে পাই:&lt;br/&gt;\[(k - 5)(k - 24) &lt; 0 \implies 5 &lt; k &lt; 24\]&lt;br/&gt;উভয় শর্তের সাধারণ অংশ হলো \(5 &lt; k &lt; 24\)।&lt;br/&gt;এই অন্তরালে \(k\)-এর অখণ্ড মানগুলি হলো \(6, 7, 8, \dots, 23\)।&lt;br/&gt;মোট অখণ্ড মানের সংখ্যা:&lt;br/&gt;\[23 - 6 + 1 = 18\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(k = 5\) হলে সমীকরণটি রৈখিক হয়ে যায় এবং \(k = 24\) হলে একটি বীজ \(2\) হয়। \(k = 6\)-এর জন্য \(x^2 - 12x + 2 = 0\)-এর বীজদ্বয় \(6 \pm \sqrt{34}\), যা শর্ত সিদ্ধ করে। সুতরাং, চূড়ান্ত উত্তর হলো \(18\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q05 - Skew-symmetric property of matrix combinations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) and \(B\) be two \(n \times n\) matrices (\(n \ge 2\)) such that \(A\) is symmetric and \(B\) is skew-symmetric. Which of the following matrices is necessarily skew-symmetric?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(A\) এবং \(B\) দুটি \(n \times n\) ক্রমের ম্যাট্রিক্স (\(n \ge 2\)) যেখানে \(A\) একটি প্রতিসম (symmetric) এবং \(B\) একটি বিপ্রতিসম (skew-symmetric) ম্যাট্রিক্স। নিচের কোন ম্যাট্রিক্সটি অবশ্যই বিপ্রতিসম?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A square matrix \(M\) is symmetric if \(M^T = M\), and skew-symmetric if \(M^T = -M\). The transpose of a sum, difference, and product of matrices satisfies \((X \pm Y)^T = X^T \pm Y^T\) and \((XY)^T = Y^T X^T\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Given Properties&lt;/strong&gt;&lt;br/&gt;Since \(A\) is symmetric, \(A^T = A\). Since \(B\) is skew-symmetric, \(B^T = -B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to Each Matrix Expression&lt;/strong&gt;&lt;br/&gt;1. For \(AB - BA\): \((AB - BA)^T = (AB)^T - (BA)^T = B^T A^T - A^T B^T = (-B)A - A(-B) = AB - BA\), which is symmetric.&lt;br/&gt;2. For \(A^2 + B^2\): \((A^2 + B^2)^T = (A^T)^2 + (B^T)^2 = A^2 + (-B)^2 = A^2 + B^2\), which is symmetric.&lt;br/&gt;3. For \(BAB\): \((BAB)^T = B^T A^T B^T = (-B)A(-B) = BAB\), which is symmetric.&lt;br/&gt;4. For \(AB + BA\): \((AB + BA)^T = (AB)^T + (BA)^T = B^T A^T + A^T B^T = (-B)A + A(-B) = -(AB + BA)\), which satisfies the definition of a skew-symmetric matrix.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(AB + BA\) is necessarily skew-symmetric.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মূল ধারণা ও নীতি&lt;/strong&gt;&lt;br/&gt;একটি বর্গ ম্যাট্রিক্স \(M\) প্রতিসম হয় যদি \(M^T = M\) হয় এবং বিপ্রতিসম হয় যদি \(M^T = -M\) হয়। ম্যাট্রিক্সের যোগফল, বিয়োগফল ও গুণফলের পরিবর্ত (transpose) নির্ণয়ের সূত্র হলো \((X \pm Y)^T = X^T \pm Y^T\) এবং \((XY)^T = Y^T X^T\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: প্রদত্ত ধর্মের বিশ্লেষণ&lt;/strong&gt;&lt;br/&gt;যেহেতু \(A\) প্রতিসম, তাই \(A^T = A\)। যেহেতু \(B\) বিপ্রতিসম, তাই \(B^T = -B\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রতিটি ম্যাট্রিক্স রাশির ওপর প্রয়োগ&lt;/strong&gt;&lt;br/&gt;১. \(AB - BA\)-এর জন্য: \((AB - BA)^T = B^T A^T - A^T B^T = (-B)A - A(-B) = AB - BA\), যা প্রতিসম।&lt;br/&gt;২. \(A^2 + B^2\)-এর জন্য: \((A^2 + B^2)^T = (A^T)^2 + (B^T)^2 = A^2 + (-B)^2 = A^2 + B^2\), যা প্রতিসম।&lt;br/&gt;৩. \(BAB\)-এর জন্য: \((BAB)^T = B^T A^T B^T = (-B)A(-B) = BAB\), যা প্রতিসম।&lt;br/&gt;৪. \(AB + BA\)-এর জন্য: \((AB + BA)^T = B^T A^T + A^T B^T = (-B)A + A(-B) = -(AB + BA)\), যা বিপ্রতিসম ম্যাট্রিক্সের সংজ্ঞাকে সিদ্ধ করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;অতএব, \(AB + BA\) অবশ্যই একটি বিপ্রতিসম ম্যাট্রিক্স।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(AB - BA\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(A^2 + B^2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(BAB\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(AB + BA\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q06 - Determinant of adjoint of scaled inverse matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix satisfying \(A^T A = 4I\), where \(I\) is the \(3 \times 3\) identity matrix, and \(\det(A) &gt; 0\). If \(B = 2\,\text{adj}(A^{-1})\), then \(\det(\text{adj}(B))\) is equal to:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(A\) একটি \(3 \times 3\) বাস্তব ম্যাট্রিক্স যা \(A^T A = 4I\) সমীকরণকে সিদ্ধ করে, যেখানে \(I\) হলো \(3 \times 3\) একক ম্যাট্রিক্স এবং \(\det(A) &gt; 0\)। যদি \(B = 2\,\text{adj}(A^{-1})\) হয়, তবে \(\det(\text{adj}(B))\)-এর মান কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) matrix (order \(n = 3\)), \(A^T A = 4I\), \(\det(A) &gt; 0\), and \(B = 2\,\text{adj}(A^{-1})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(A^T A = 4I\), \(\det(A) \ne 0\), so \(A\) is invertible and \(A^{-1}\) exists. Since \(\det(A) &gt; 0\), we take the positive root when solving for \(\det(A)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) invertible matrices \(M, N\) and scalar \(k\):&lt;br/&gt;1) \(\det(MN) = \det(M)\det(N)\)&lt;br/&gt;2) \(\det(M^T) = \det(M)\)&lt;br/&gt;3) \(\det(kM) = k^n \det(M)\)&lt;br/&gt;4) \(\det(M^{-1}) = \frac{1}{\det(M)}\)&lt;br/&gt;5) \(\det(\text{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the determinant of \(A^T A = 4I\) (with \(n = 3\)):&lt;br/&gt;\[\det(A^T)\det(A) = \det(4I) \implies (\det(A))^2 = 4^3 = 64\]&lt;br/&gt;Since \(\det(A) &gt; 0\), we have \(\det(A) = 8\).&lt;br/&gt;Therefore, \(\det(A^{-1}) = \frac{1}{8}\).&lt;br/&gt;Now, compute \(\det(\text{adj}(A^{-1}))\):&lt;br/&gt;\[\det(\text{adj}(A^{-1})) = \left(\det(A^{-1})\right)^{3-1} = \left(\frac{1}{8}\right)^2 = \frac{1}{64}\]&lt;br/&gt;Next, compute \(\det(B)\):&lt;br/&gt;\[\det(B) = \det(2\,\text{adj}(A^{-1})) = 2^3 \det(\text{adj}(A^{-1})) = 8 \times \frac{1}{64} = \frac{1}{8}\]&lt;br/&gt;Finally, compute \(\det(\text{adj}(B))\):&lt;br/&gt;\[\det(\text{adj}(B)) = (\det(B))^{3-1} = \left(\frac{1}{8}\right)^2 = \frac{1}{64}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Every determinant property for \(n = 3\) has been applied consistently. The final answer is \(\frac{1}{64}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(A\) একটি \(3 \times 3\) ম্যাট্রিক্স (ক্রম \(n = 3\)), \(A^T A = 4I\), \(\det(A) &gt; 0\) এবং \(B = 2\,\text{adj}(A^{-1})\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেহেতু \(A^T A = 4I\), তাই \(\det(A) \ne 0\) এবং \(A^{-1}\) বিদ্যমান। \(\det(A) &gt; 0\) হওয়ায় আমরা ধনাত্মক মানটি নেব।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(n \times n\) ক্রমের ব্যতিক্রমী নয় এমন ম্যাট্রিক্স \(M, N\) এবং স্কেলার \(k\)-এর জন্য:&lt;br/&gt;১) \(\det(MN) = \det(M)\det(N)\)&lt;br/&gt;২) \(\det(M^T) = \det(M)\)&lt;br/&gt;৩) \(\det(kM) = k^n \det(M)\)&lt;br/&gt;৪) \(\det(M^{-1}) = \frac{1}{\det(M)}\)&lt;br/&gt;৫) \(\det(\text{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(A^T A = 4I\) সমীকরণের উভয় পক্ষে নির্ণায়ক (determinant) নিয়ে পাই (\(n = 3\)):&lt;br/&gt;\[\det(A^T)\det(A) = \det(4I) \implies (\det(A))^2 = 4^3 = 64\]&lt;br/&gt;যেহেতু \(\det(A) &gt; 0\), তাই \(\det(A) = 8\)।&lt;br/&gt;সুতরাং, \(\det(A^{-1}) = \frac{1}{8}\)।&lt;br/&gt;এখন, \(\det(\text{adj}(A^{-1}))\) নির্ণয় করি:&lt;br/&gt;\[\det(\text{adj}(A^{-1})) = \left(\det(A^{-1})\right)^{3-1} = \left(\frac{1}{8}\right)^2 = \frac{1}{64}\]&lt;br/&gt;এরপর, \(\det(B)\) নির্ণয় করি:&lt;br/&gt;\[\det(B) = \det(2\,\text{adj}(A^{-1})) = 2^3 \det(\text{adj}(A^{-1})) = 8 \times \frac{1}{64} = \frac{1}{8}\]&lt;br/&gt;সবশেষে, \(\det(\text{adj}(B))\) নির্ণয় করি:&lt;br/&gt;\[\det(\text{adj}(B)) = (\det(B))^{3-1} = \left(\frac{1}{8}\right)^2 = \frac{1}{64}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(n = 3\)-এর জন্য নির্ণায়কের সমস্ত ধর্ম সঠিকভাবে প্রয়োগ করা হয়েছে। চূড়ান্ত উত্তর হলো \(\frac{1}{64}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{64}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{1}{512}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_Q07 - Five-digit numbers divisible by three</text></name>
+    <questiontext format="html"><text>&lt;p&gt;How many \(5\)-digit numbers divisible by \(3\) can be formed using the digits \(0, 1, 2, 3, 4, 5\) without repetition of digits?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;অঙ্কগুলির পুনরাবৃত্তি না ঘটিয়ে \(0, 1, 2, 3, 4, 5\) অঙ্কগুলি দ্বারা \(3\) দ্বারা বিভাজ্য কতগুলি \(5\)-অঙ্কের সংখ্যা গঠন করা যায়?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Available digits: \(\{0, 1, 2, 3, 4, 5\}\). We need to form \(5\)-digit numbers divisible by \(3\) without repeating any digit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a valid \(5\)-digit number, the leading (ten-thousands) digit cannot be \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;An integer is divisible by \(3\) if and only if the sum of its digits is divisible by \(3\). The number of permutations of \(n\) distinct objects is \(n!\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The sum of all \(6\) given digits is \(0 + 1 + 2 + 3 + 4 + 5 = 15\), which is divisible by \(3\).&lt;br/&gt;To choose \(5\) digits whose sum is divisible by \(3\), the single omitted digit must itself be divisible by \(3\). Thus, we can omit either \(0\) or \(3\).&lt;br/&gt;Case 1: Omitting \(0\). The remaining digits are \(\{1, 2, 3, 4, 5\}\). None of them is \(0\), so all \(5!\) arrangements form valid \(5\)-digit numbers:&lt;br/&gt;\[\text{Count}_1 = 5! = 120\]&lt;br/&gt;Case 2: Omitting \(3\). The remaining digits are \(\{0, 1, 2, 4, 5\}\). The first place can be filled in \(4\) ways (using \(1, 2, 4,\) or \(5\)), and the remaining \(4\) places can be filled in \(4!\) ways:&lt;br/&gt;\[\text{Count}_2 = 4 \times 4! = 4 \times 24 = 96\]&lt;br/&gt;Total number of such \(5\)-digit numbers:&lt;br/&gt;\[120 + 96 = 216\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The two cases are mutually exclusive and exhaustive. The final answer is \(216\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত অঙ্কগুলি হলো \(\{0, 1, 2, 3, 4, 5\}\)। অঙ্কগুলির পুনরাবৃত্তি না করে \(3\) দ্বারা বিভাজ্য \(5\)-অঙ্কের সংখ্যা গঠন করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;একটি বৈধ \(5\)-অঙ্কের সংখ্যার প্রথম (অযুত স্থানের) অঙ্কটি \(0\) হতে পারে না।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কোনো সংখ্যা \(3\) দ্বারা বিভাজ্য হবে যদি এবং কেবল যদি তার অঙ্কগুলির সমষ্টি \(3\) দ্বারা বিভাজ্য হয়। \(n\)টি ভিন্ন বস্তুর বিন্যাস সংখ্যা \(n!\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রদত্ত \(6\)টি অঙ্কের সমষ্টি \(0 + 1 + 2 + 3 + 4 + 5 = 15\), যা \(3\) দ্বারা বিভাজ্য।&lt;br/&gt;এমন \(5\)টি অঙ্ক বেছে নিতে যাদের সমষ্টি \(3\) দ্বারা বিভাজ্য, বাদ দেওয়া অঙ্কটি অবশ্যই \(3\) দ্বারা বিভাজ্য হতে হবে। অর্থাৎ, আমরা \(0\) অথবা \(3\) বাদ দিতে পারি।&lt;br/&gt;ক্ষেত্র ১: \(0\) বাদ দিলে বাকি অঙ্কগুলি হলো \(\{1, 2, 3, 4, 5\}\)। এখানে \(0\) না থাকায় সবকটি বিন্যাসই বৈধ \(5\)-অঙ্কের সংখ্যা:&lt;br/&gt;\[\text{সংখ্যা}_1 = 5! = 120\]&lt;br/&gt;ক্ষেত্র ২: \(3\) বাদ দিলে বাকি অঙ্কগুলি হলো \(\{0, 1, 2, 4, 5\}\)। প্রথম স্থানটি \(4\) উপায়ে (\(1, 2, 4,\) বা \(5\) দ্বারা) এবং বাকি \(4\)টি স্থান \(4!\) উপায়ে পূরণ করা যায়:&lt;br/&gt;\[\text{সংখ্যা}_2 = 4 \times 4! = 4 \times 24 = 96\]&lt;br/&gt;মোট \(5\)-অঙ্কের সংখ্যার সংখ্যা:&lt;br/&gt;\[120 + 96 = 216\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;উভয় ক্ষেত্র পরস্পর বিচ্ছিন্ন এবং সম্পূর্ণ। চূড়ান্ত উত্তর হলো \(216\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(192\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(216\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(240\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(144\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-4-permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_Q08 - Remainder of power using binomial theorem</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the remainder when \(5^{99}\) is divided by \(13\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(5^{99}\)-কে \(13\) দ্বারা ভাগ করলে ভাগশেষ কত হবে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the remainder when \(5^{99}\) is divided by \(13\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The remainder \(r\) when an integer is divided by \(13\) must satisfy \(0 \le r &lt; 13\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Binomial theorem for a positive integral index \(n\):&lt;br/&gt;\[(a - 1)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} (-1)^k = a \cdot M + (-1)^n\]&lt;br/&gt;where \(M\) is an integer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite \(5^{99}\) using \(5^2 = 25 = 26 - 1\):&lt;br/&gt;\[5^{99} = 5 \cdot (5^2)^{49} = 5 \cdot (25)^{49} = 5 \cdot (26 - 1)^{49}\]&lt;br/&gt;Expanding \((26 - 1)^{49}\) by the binomial theorem:&lt;br/&gt;\[(26 - 1)^{49} = 26k + (-1)^{49} = 26k - 1\]&lt;br/&gt;for some integer \(k\).&lt;br/&gt;Multiplying by \(5\):&lt;br/&gt;\[5^{99} = 5(26k - 1) = 130k - 5 = 13(10k) - 5\]&lt;br/&gt;To obtain a non-negative remainder, rewrite \(-5\) as \(-13 + 8\):&lt;br/&gt;\[5^{99} = 13(10k - 1) + 8\]&lt;br/&gt;Since \(0 \le 8 &lt; 13\), the remainder is \(8\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking powers of \(5 \pmod{13}\): \(5^1 \equiv 5\), \(5^2 \equiv -1\), \(5^4 \equiv 1\), so \(5^{99} = 5^{4 \times 24 + 3} \equiv 5^3 = 125 = 13 \times 9 + 8 \equiv 8 \pmod{13}\). The final answer is \(8\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(5^{99}\)-কে \(13\) দ্বারা ভাগ করলে প্রাপ্ত ভাগশেষ নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;কোনো পূর্ণসংখ্যাকে \(13\) দ্বারা ভাগ করলে ভাগশেষ \(r\) অবশ্যই \(0 \le r &lt; 13\) শর্তটি মেনে চলে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;ধনাত্মক অখণ্ড সূচক \(n\)-এর জন্য দ্বিপদ উপপাদ্য:&lt;br/&gt;\[(a - 1)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} (-1)^k = a \cdot M + (-1)^n\]&lt;br/&gt;যেখানে \(M\) একটি পূর্ণসংখ্যা।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(5^2 = 25 = 26 - 1\) ব্যবহার করে \(5^{99}\)-কে সাজিয়ে লিখি:&lt;br/&gt;\[5^{99} = 5 \cdot (5^2)^{49} = 5 \cdot (25)^{49} = 5 \cdot (26 - 1)^{49}\]&lt;br/&gt;দ্বিপদ উপপাদ্যের সাহায্যে \((26 - 1)^{49}\)-এর বিস্তৃতি করে পাই:&lt;br/&gt;\[(26 - 1)^{49} = 26k + (-1)^{49} = 26k - 1\]&lt;br/&gt;যেখানে \(k\) একটি পূর্ণসংখ্যা।&lt;br/&gt;\(5\) দ্বারা গুণ করে পাই:&lt;br/&gt;\[5^{99} = 5(26k - 1) = 130k - 5 = 13(10k) - 5\]&lt;br/&gt;অঋণাত্মক ভাগশেষ পাওয়ার জন্য \(-5\)-কে \(-13 + 8\) আকারে লিখি:&lt;br/&gt;\[5^{99} = 13(10k - 1) + 8\]&lt;br/&gt;যেহেতু \(0 \le 8 &lt; 13\), তাই নির্ণেয় ভাগশেষ হলো \(8\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(5^4 = 625 = 13 \times 48 + 1 \equiv 1 \pmod{13}\)। তাই \(5^{99} = (5^4)^{24} \cdot 5^3 \equiv 125 = 13 \times 9 + 8 \equiv 8 \pmod{13}\)। চূড়ান্ত উত্তর হলো \(8\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-5-binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q09 - Sum of squares of terms in geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(a, b, c\) are three positive real numbers in geometric progression (G.P.) such that \(a + c = 10\) and \(b = 4\), then the value of \(a^2 + b^2 + c^2\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি \(a, b, c\) তিনটি ধনাত্মক বাস্তব সংখ্যা গুণোত্তর প্রগতিতে (G.P.) থাকে এবং \(a + c = 10\) ও \(b = 4\) হয়, তবে \(a^2 + b^2 + c^2\)-এর মান কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(a, b, c &gt; 0\) are in G.P., \(a + c = 10\), and \(b = 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All terms are positive real numbers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(a, b, c\) are in G.P., then \(b^2 = ac\). Also, \(a^2 + c^2 = (a + c)^2 - 2ac\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the G.P. property:&lt;br/&gt;\[ac = b^2 = 4^2 = 16\]&lt;br/&gt;Now compute \(a^2 + c^2\):&lt;br/&gt;\[a^2 + c^2 = (a + c)^2 - 2ac = 10^2 - 2(16) = 100 - 32 = 68\]&lt;br/&gt;Adding \(b^2 = 16\):&lt;br/&gt;\[a^2 + b^2 + c^2 = 68 + 16 = 84\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(a + c = 10\) and \(ac = 16\) gives \(\{a, c\} = \{2, 8\}\). Indeed \(2, 4, 8\) form a G.P. and \(2^2 + 4^2 + 8^2 = 4 + 16 + 64 = 84\). The final answer is \(84\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(a, b, c &gt; 0\) গুণোত্তর প্রগতিতে আছে, \(a + c = 10\) এবং \(b = 4\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সবকটি পদই ধনাত্মক বাস্তব সংখ্যা।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(a, b, c\) গুণোত্তর প্রগতিতে থাকলে \(b^2 = ac\) হয়। এছাড়া, \(a^2 + c^2 = (a + c)^2 - 2ac\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;গুণোত্তর প্রগতির ধর্ম থেকে পাই:&lt;br/&gt;\[ac = b^2 = 4^2 = 16\]&lt;br/&gt;এখন \(a^2 + c^2\) নির্ণয় করি:&lt;br/&gt;\[a^2 + c^2 = (a + c)^2 - 2ac = 10^2 - 2(16) = 100 - 32 = 68\]&lt;br/&gt;এর সাথে \(b^2 = 16\) যোগ করে পাই:&lt;br/&gt;\[a^2 + b^2 + c^2 = 68 + 16 = 84\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(a + c = 10\) এবং \(ac = 16\) সমাধান করলে \(\{a, c\} = \{2, 8\}\) পাওয়া যায় এবং \(2^2 + 4^2 + 8^2 = 84\)। চূড়ান্ত উত্তর হলো \(84\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(68\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(72\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(100\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(84\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q10 - Sum of first thirty terms of AP</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S_n\) denote the sum of the first \(n\) terms of an arithmetic progression (A.P.). If \(S_{10} = 155\) and \(S_{20} = 610\), then \(S_{30}\) is equal to:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক একটি সমান্তর প্রগতির (A.P.) প্রথম \(n\)টি পদের সমষ্টি \(S_n\)। যদি \(S_{10} = 155\) এবং \(S_{20} = 610\) হয়, তবে \(S_{30}\)-এর মান কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(S_{10} = 155\) and \(S_{20} = 610\) for an A.P.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the first term of the A.P. be \(a\) and the common difference be \(d\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The sum of the first \(n\) terms of an A.P. is given by:&lt;br/&gt;\[S_n = \frac{n}{2}\left[2a + (n - 1)d\right]\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(S_{10} = 155\):&lt;br/&gt;\[\frac{10}{2}(2a + 9d) = 155 \implies 5(2a + 9d) = 155 \implies 2a + 9d = 31 \quad \text{--- (1)}\]&lt;br/&gt;Using \(S_{20} = 610\):&lt;br/&gt;\[\frac{20}{2}(2a + 19d) = 610 \implies 10(2a + 19d) = 610 \implies 2a + 19d = 61 \quad \text{--- (2)}\]&lt;br/&gt;Subtracting equation (1) from equation (2):&lt;br/&gt;\[10d = 30 \implies d = 3\]&lt;br/&gt;Substituting \(d = 3\) into equation (1):&lt;br/&gt;\[2a + 27 = 31 \implies 2a = 4 \implies a = 2\]&lt;br/&gt;Now, calculate \(S_{30}\):&lt;br/&gt;\[S_{30} = \frac{30}{2}(2a + 29d) = 15(4 + 29 \times 3) = 15(4 + 87) = 15 \times 91 = 1365\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(S_{10}, S_{20} - S_{10}, S_{30} - S_{20}\) form an A.P.: \(155, 455, 755\) (common difference \(300\)). Thus \(S_{30} = 610 + 755 = 1365\). The final answer is \(1365\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;একটি সমান্তর প্রগতির ক্ষেত্রে \(S_{10} = 155\) এবং \(S_{20} = 610\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধরি সমান্তর প্রগতিটির প্রথম পদ \(a\) এবং সাধারণ অন্তর \(d\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;সমান্তর প্রগতির প্রথম \(n\)টি পদের সমষ্টি:&lt;br/&gt;\[S_n = \frac{n}{2}\left[2a + (n - 1)d\right]\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(S_{10} = 155\) থেকে পাই:&lt;br/&gt;\[\frac{10}{2}(2a + 9d) = 155 \implies 2a + 9d = 31 \quad \text{--- (1)}\]&lt;br/&gt;\(S_{20} = 610\) থেকে পাই:&lt;br/&gt;\[\frac{20}{2}(2a + 19d) = 610 \implies 2a + 19d = 61 \quad \text{--- (2)}\]&lt;br/&gt;(2) নং সমীকরণ থেকে (1) নং সমীকরণ বিয়োগ করে পাই:&lt;br/&gt;\[10d = 30 \implies d = 3\]&lt;br/&gt;(1) নং সমীকরণে \(d = 3\) বসিয়ে পাই:&lt;br/&gt;\[2a + 27 = 31 \implies 2a = 4 \implies a = 2\]&lt;br/&gt;এখন, \(S_{30}\) নির্ণয় করি:&lt;br/&gt;\[S_{30} = \frac{30}{2}(2a + 29d) = 15(4 + 87) = 15 \times 91 = 1365\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(S_{10}, S_{20} - S_{10}, S_{30} - S_{20}\) সমান্তর প্রগতিতে থাকে: \(155, 455, 755\), যার ফলে \(S_{30} = 610 + 755 = 1365\)। চূড়ান্ত উত্তর হলো \(1365\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1365\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1265\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1350\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1415\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q11 - Evaluation of trigonometric indeterminate limit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of \(\lim_{x \to 0} \frac{1 - \cos(2x)\sqrt{\cos(4x)}}{x^2}\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\lim_{x \to 0} \frac{1 - \cos(2x)\sqrt{\cos(4x)}}{x^2}\)-এর মান হলো:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \frac{1 - \cos(2x)\sqrt{\cos(4x)}}{x^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both numerator and denominator approach \(0\), giving an indeterminate form of \(\frac{0}{0}\). Also, \(\cos(4x) &gt; 0\) near \(x = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Standard trigonometric limit: \(\lim_{\theta \to 0} \frac{1 - \cos \theta}{\theta^2} = \frac{1}{2}\), which implies \(\lim_{x \to 0} \frac{1 - \cos(kx)}{x^2} = \frac{k^2}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Add and subtract \(\cos(2x)\) in the numerator:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{1 - \cos(2x) + \cos(2x)\left(1 - \sqrt{\cos(4x)}\right)}{x^2}\]&lt;br/&gt;Split the limit into two parts:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{1 - \cos(2x)}{x^2} + \lim_{x \to 0} \cos(2x) \cdot \frac{1 - \sqrt{\cos(4x)}}{x^2}\]&lt;br/&gt;For the first term:&lt;br/&gt;\[\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2} = \frac{2^2}{2} = 2\]&lt;br/&gt;For the second term, rationalize the factor \(1 - \sqrt{\cos(4x)}\):&lt;br/&gt;\[\lim_{x \to 0} \cos(2x) \cdot \frac{1 - \cos(4x)}{x^2 \left(1 + \sqrt{\cos(4x)}\right)} = 1 \cdot \frac{\frac{4^2}{2}}{1 + 1} = \frac{8}{2} = 4\]&lt;br/&gt;Adding both parts:&lt;br/&gt;\[L = 2 + 4 = 6\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using Taylor series: \(\cos(2x) = 1 - 2x^2 + O(x^4)\) and \(\sqrt{\cos(4x)} = (1 - 8x^2 + O(x^4))^{1/2} = 1 - 4x^2 + O(x^4)\), so their product is \(1 - 6x^2 + O(x^4)\), giving \(L = 6\). The final answer is \(6\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(L = \lim_{x \to 0} \frac{1 - \cos(2x)\sqrt{\cos(4x)}}{x^2}\)-এর মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(x \to 0\) হলে লব এবং হর উভয়ই \(0\)-এর দিকে অগ্রসর হয়, যা \(\frac{0}{0}\) অনির্ণেয় আকার।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;প্রমাণ ত্রিকোণমিতিক সীমা: \(\lim_{\theta \to 0} \frac{1 - \cos \theta}{\theta^2} = \frac{1}{2}\), অর্থাৎ \(\lim_{x \to 0} \frac{1 - \cos(kx)}{x^2} = \frac{k^2}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;লবে \(\cos(2x)\) যোগ ও বিয়োগ করে পাই:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{1 - \cos(2x) + \cos(2x)\left(1 - \sqrt{\cos(4x)}\right)}{x^2}\]&lt;br/&gt;সীমাটিকে দুটি অংশে বিভক্ত করে পাই:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{1 - \cos(2x)}{x^2} + \lim_{x \to 0} \cos(2x) \cdot \frac{1 - \sqrt{\cos(4x)}}{x^2}\]&lt;br/&gt;প্রথম অংশের মান:&lt;br/&gt;\[\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2} = \frac{2^2}{2} = 2\]&lt;br/&gt;দ্বিতীয় অংশের করণী নিরসন করে পাই:&lt;br/&gt;\[\lim_{x \to 0} \cos(2x) \cdot \frac{1 - \cos(4x)}{x^2 \left(1 + \sqrt{\cos(4x)}\right)} = 1 \cdot \frac{\frac{4^2}{2}}{1 + 1} = \frac{8}{2} = 4\]&lt;br/&gt;উভয় অংশ যোগ করে পাই:&lt;br/&gt;\[L = 2 + 4 = 6\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;টেলর ধারা ব্যবহার করেও \(\cos(2x)\sqrt{\cos(4x)} = 1 - 6x^2 + O(x^4)\) থেকে \(L = 6\) পাওয়া যায়। চূড়ান্ত উত্তর হলো \(6\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q12 - Points of non-differentiability of modulus function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = (x - 1)|x^2 - 4x + 3| + \sin|x - 2|\). The number of points in \(\mathbb{R}\) where \(f(x)\) is NOT differentiable is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(f: \mathbb{R} \to \mathbb{R}\) অপেক্ষকটি \(f(x) = (x - 1)|x^2 - 4x + 3| + \sin|x - 2|\) দ্বারা সংজ্ঞায়িত। \(\mathbb{R}\)-তে যে বিন্দুগুলিতে \(f(x)\) অন্তরকলনযোগ্য (differentiable) নয়, তার সংখ্যা হলো:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f(x) = (x - 1)|x^2 - 4x + 3| + \sin|x - 2|\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(g(x) = (x - 1)|x^2 - 4x + 3|\) and \(h(x) = \sin|x - 2|\), so \(f(x) = g(x) + h(x)\). If one term is differentiable at a point \(c\) and the other is not, their sum \(f\) is not differentiable at \(c\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function is differentiable at \(x = c\) if and only if its left-hand derivative (LHD) and right-hand derivative (RHD) at \(x = c\) exist and are equal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factoring \(x^2 - 4x + 3 = (x - 1)(x - 3)\), we get \(g(x) = (x - 1)|x - 1||x - 3|\).&lt;br/&gt;The critical points where the expressions inside absolute values vanish are \(x = 1, 2, 3\). For \(x \notin \{1, 2, 3\}\), \(f(x)\) is clearly differentiable.&lt;br/&gt;1) At \(x = 1\): Near \(x = 1\), \(|x - 3| = 3 - x\), so \(g(x) = (x - 1)|x - 1|(3 - x)\).&lt;br/&gt;For \(x &gt; 1\): \(g(x) = (x - 1)^2(3 - x)\), so \(g'(1^+) = 0\).&lt;br/&gt;For \(x &lt; 1\): \(g(x) = -(x - 1)^2(3 - x)\), so \(g'(1^-) = 0\).&lt;br/&gt;Since \(h(x) = \sin(2 - x)\) is differentiable at \(x = 1\), \(f(x)\) is differentiable at \(x = 1\).&lt;br/&gt;2) At \(x = 2\): Near \(x = 2\), \(g(x) = (x - 1)^2(3 - x)\) is a polynomial and hence differentiable. For \(h(x) = \sin|x - 2|\):&lt;br/&gt;RHD of \(h\) at \(2\) is \(\lim_{x \to 2^+} \cos(x - 2) = 1\), while LHD of \(h\) at \(2\) is \(\lim_{x \to 2^-} -\cos(2 - x) = -1\).&lt;br/&gt;Thus \(h(x)\) is not differentiable at \(x = 2\), so \(f(x)\) is NOT differentiable at \(x = 2\).&lt;br/&gt;3) At \(x = 3\): Near \(x = 3\), \(h(x) = \sin(x - 2)\) is differentiable. For \(g(x) = (x - 1)^2|x - 3|\):&lt;br/&gt;RHD of \(g\) at \(3\) is \((3 - 1)^2(1) = 4\), while LHD of \(g\) at \(3\) is \((3 - 1)^2(-1) = -4\).&lt;br/&gt;Thus \(g(x)\) is not differentiable at \(x = 3\), so \(f(x)\) is NOT differentiable at \(x = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;\(f(x)\) is non-differentiable only at \(x = 2\) and \(x = 3\). Hence, the number of points of non-differentiability is \(2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;সকল \(x \in \mathbb{R}\)-এর জন্য \(f(x) = (x - 1)|x^2 - 4x + 3| + \sin|x - 2|\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধরি \(g(x) = (x - 1)|x^2 - 4x + 3|\) এবং \(h(x) = \sin|x - 2|\), যাতে \(f(x) = g(x) + h(x)\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কোনো বিন্দু \(x = c\)-তে একটি অপেক্ষক অন্তরকলনযোগ্য হবে যদি এবং কেবল যদি ওই বিন্দুতে বাম-পক্ষের অন্তরকলজ (LHD) এবং ডান-পক্ষের অন্তরকলজ (RHD) উভয়ই বিদ্যমান ও সমান হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(x^2 - 4x + 3 = (x - 1)(x - 3)\) উৎপাদকে বিশ্লেষণ করে পাই \(g(x) = (x - 1)|x - 1||x - 3|\)।&lt;br/&gt;সন্ধি বিন্দুগুলি হলো \(x = 1, 2, 3\)। \(x \notin \{1, 2, 3\}\)-এর জন্য \(f(x)\) সর্বদা অন্তরকলনযোগ্য।&lt;br/&gt;১) \(x = 1\) বিন্দুতে: \(x = 1\)-এর নিকটবর্তী অঞ্চলে \(g(x) = (x - 1)|x - 1|(3 - x)\)-এর ক্ষেত্রে \(g'(1^+) = 0\) এবং \(g'(1^-) = 0\)। যেহেতু \(h(x) = \sin(2 - x)\) এখানে অন্তরকলনযোগ্য, তাই \(x = 1\) বিন্দুতে \(f(x)\) অন্তরকলনযোগ্য।&lt;br/&gt;২) \(x = 2\) বিন্দুতে: \(g(x) = (x - 1)^2(3 - x)\) একটি বহুপদী রাশি হওয়ায় অন্তরকলনযোগ্য। কিন্তু \(h(x) = \sin|x - 2|\)-এর ক্ষেত্রে ডান-পক্ষের অন্তরকলজ \(1\) এবং বাম-পক্ষের অন্তরকলজ \(-1\)। সুতরাং, \(x = 2\) বিন্দুতে \(f(x)\) অন্তরকলনযোগ্য নয়।&lt;br/&gt;৩) \(x = 3\) বিন্দুতে: \(h(x) = \sin(x - 2)\) অন্তরকলনযোগ্য। কিন্তু \(g(x) = (x - 1)^2|x - 3|\)-এর ক্ষেত্রে ডান-পক্ষের অন্তরকলজ \(4\) এবং বাম-পক্ষের অন্তরকলজ \(-4\)। সুতরাং, \(x = 3\) বিন্দুতে \(f(x)\) অন্তরকলনযোগ্য নয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(f(x)\) কেবল \(x = 2\) এবং \(x = 3\) বিন্দুতে অন্তরকলনযোগ্য নয়। অতএব, নির্ণেয় বিন্দুর সংখ্যা হলো \(2\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q13 - Minimum distance between parabola and line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point on the parabola \(y = x^2\) and \(Q\) be a point on the straight line \(2x - y - 4 = 0\). If \(d\) is the minimum possible distance between \(P\) and \(Q\), find the value of \(5d^2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক \(y = x^2\) অধিবৃত্তের ওপর \(P\) একটি বিন্দু এবং \(2x - y - 4 = 0\) সরলরেখার ওপর \(Q\) একটি বিন্দু। যদি \(P\) ও \(Q\)-এর মধ্যবর্তী ন্যূনতম দূরত্ব \(d\) হয়, তবে \(5d^2\)-এর মান নির্ণয় করো।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Point \(P\) lies on \(y = x^2\) and point \(Q\) lies on \(2x - y - 4 = 0\). \(d\) is the minimum distance between \(P\) and \(Q\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the coordinates of \(P\) be \((t, t^2)\) where \(t \in \mathbb{R}\). Note that for any \(t\), \(2t - t^2 - 4 = -(t - 1)^2 - 3 &lt; 0\), so the parabola lies entirely on one side of the line.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The perpendicular distance from a point \((x_0, y_0)\) to the line \(ax + by + c = 0\) is \(\frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\). The minimum distance between a smooth curve and a non-intersecting line occurs at the point where the tangent to the curve is parallel to the line.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The distance \(D(t)\) from \(P(t, t^2)\) to the line \(2x - y - 4 = 0\) is:&lt;br/&gt;\[D(t) = \frac{|2t - t^2 - 4|}{\sqrt{2^2 + (-1)^2}} = \frac{t^2 - 2t + 4}{\sqrt{5}}\]&lt;br/&gt;Completing the square in the numerator:&lt;br/&gt;\[t^2 - 2t + 4 = (t - 1)^2 + 3\]&lt;br/&gt;Since \((t - 1)^2 \ge 0\) for all \(t \in \mathbb{R}\), the minimum value occurs at \(t = 1\) (where the tangent slope \(2t = 2\) equals the line's slope).&lt;br/&gt;Thus, the minimum distance \(d\) is:&lt;br/&gt;\[d = \frac{3}{\sqrt{5}}\]&lt;br/&gt;Squaring both sides and multiplying by \(5\):&lt;br/&gt;\[5d^2 = 5 \times \frac{9}{5} = 9\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(t = 1\), \(P = (1, 1)\). The tangent to \(y = x^2\) at \((1, 1)\) has slope \(\frac{dy}{dx}\big|_{x=1} = 2\), which matches the slope of \(2x - y - 4 = 0\). The distance from \((1, 1)\) to the line is \(\frac{|2 - 1 - 4|}{\sqrt{5}} = \frac{3}{\sqrt{5}}\), giving \(5d^2 = 9\). The final answer is \(9\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(P\) বিন্দুটি \(y = x^2\) অধিবৃত্তের ওপর এবং \(Q\) বিন্দুটি \(2x - y - 4 = 0\) সরলরেখার ওপর অবস্থিত। \(P\) ও \(Q\)-এর মধ্যবর্তী ন্যূনতম দূরত্ব \(d\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: ধারণা ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধরি \(P\) বিন্দুর স্থানাঙ্ক \((t, t^2)\), যেখানে \(t \in \mathbb{R}\)। যেকোনো বাস্তব \(t\)-এর জন্য \(2t - t^2 - 4 = -(t - 1)^2 - 3 &lt; 0\), অর্থাৎ অধিবৃত্তটি সরলরেখার একই পাশে অবস্থিত।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\((x_0, y_0)\) বিন্দু থেকে \(ax + by + c = 0\) সরলরেখার লম্ব দূরত্ব \(\frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\)। কোনো বক্ররেখার যে বিন্দুতে স্পর্শক প্রদত্ত সরলরেখার সমান্তরাল হয়, সেই বিন্দুতেই দূরত্ব ন্যূনতম হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(P(t, t^2)\) বিন্দু থেকে \(2x - y - 4 = 0\) সরলরেখার দূরত্ব \(D(t)\) হলো:&lt;br/&gt;\[D(t) = \frac{|2t - t^2 - 4|}{\sqrt{2^2 + (-1)^2}} = \frac{t^2 - 2t + 4}{\sqrt{5}}\]&lt;br/&gt;লবের রাশিটিকে পূর্ণবর্গ আকারে প্রকাশ করে পাই:&lt;br/&gt;\[t^2 - 2t + 4 = (t - 1)^2 + 3\]&lt;br/&gt;যেহেতু সকল \(t \in \mathbb{R}\)-এর জন্য \((t - 1)^2 \ge 0\), তাই \(t = 1\) হলে দূরত্ব ন্যূনতম হবে।&lt;br/&gt;সুতরাং, ন্যূনতম দূরত্ব \(d\):&lt;br/&gt;\[d = \frac{3}{\sqrt{5}}\]&lt;br/&gt;উভয় পক্ষকে বর্গ করে \(5\) দিয়ে গুণ করলে পাই:&lt;br/&gt;\[5d^2 = 5 \times \frac{9}{5} = 9\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(t = 1\) বিন্দুতে স্পর্শকের নতি \(\frac{dy}{dx}\big|_{x=1} = 2\), যা সরলরেখাটির নতির সমান। অতএব, চূড়ান্ত উত্তর হলো \(9\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

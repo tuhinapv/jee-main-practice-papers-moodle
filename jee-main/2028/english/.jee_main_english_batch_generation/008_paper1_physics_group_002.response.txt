@@ -1,0 +1,532 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_UNIT12_Q01 - Potential difference in two-loop resistor network</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In the direct-current circuit shown below, the two cells are ideal with EMFs \(E_1 = 10\,\text{V}\) and \(E_2 = 4\,\text{V}\), and the resistors have values \(R_1 = 2\,\Omega\), \(R_2 = 4\,\Omega\), and \(R_3 = 4\,\Omega\). What is the potential difference \(V_A - V_B\) between the nodes \(A\) and \(B\)?&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220"&gt;
+  &lt;rect x="0" y="0" width="420" height="220" fill="#ffffff"/&gt;
+  &lt;!-- Outer and middle wires --&gt;
+  &lt;line x1="70" y1="40" x2="350" y2="40" stroke="#111111" stroke-width="2"/&gt;
+  &lt;line x1="70" y1="180" x2="350" y2="180" stroke="#111111" stroke-width="2"/&gt;
+  &lt;!-- Left branch: R1 and E1 --&gt;
+  &lt;line x1="70" y1="40" x2="70" y2="60" stroke="#111111" stroke-width="2"/&gt;
+  &lt;rect x="60" y="60" width="20" height="36" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="26" y="83" font-family="Arial, sans-serif" font-size="13" fill="#111111"&gt;2 Ω&lt;/text&gt;
+  &lt;line x1="70" y1="96" x2="70" y2="125" stroke="#111111" stroke-width="2"/&gt;
+  &lt;!-- Cell E1 (positive up) --&gt;
+  &lt;line x1="54" y1="125" x2="86" y2="125" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;line x1="62" y1="135" x2="78" y2="135" stroke="#111111" stroke-width="4"/&gt;
+  &lt;text x="20" y="135" font-family="Arial, sans-serif" font-size="13" fill="#111111"&gt;10 V&lt;/text&gt;
+  &lt;line x1="70" y1="135" x2="70" y2="180" stroke="#111111" stroke-width="2"/&gt;
+  &lt;!-- Middle branch: A, R2, B --&gt;
+  &lt;circle cx="210" cy="40" r="4" fill="#111111"/&gt;
+  &lt;text x="205" y="26" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111111"&gt;A&lt;/text&gt;
+  &lt;line x1="210" y1="40" x2="210" y2="85" stroke="#111111" stroke-width="2"/&gt;
+  &lt;rect x="200" y="85" width="20" height="50" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="228" y="115" font-family="Arial, sans-serif" font-size="13" fill="#111111"&gt;4 Ω&lt;/text&gt;
+  &lt;line x1="210" y1="135" x2="210" y2="180" stroke="#111111" stroke-width="2"/&gt;
+  &lt;circle cx="210" cy="180" r="4" fill="#111111"/&gt;
+  &lt;text x="205" y="202" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111111"&gt;B&lt;/text&gt;
+  &lt;!-- Right branch: R3 and E2 --&gt;
+  &lt;line x1="350" y1="40" x2="350" y2="60" stroke="#111111" stroke-width="2"/&gt;
+  &lt;rect x="340" y="60" width="20" height="36" fill="#ffffff" stroke="#111111" stroke-width="2"/&gt;
+  &lt;text x="368" y="83" font-family="Arial, sans-serif" font-size="13" fill="#111111"&gt;4 Ω&lt;/text&gt;
+  &lt;line x1="350" y1="96" x2="350" y2="125" stroke="#111111" stroke-width="2"/&gt;
+  &lt;!-- Cell E2 (positive up) --&gt;
+  &lt;line x1="334" y1="125" x2="366" y2="125" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;line x1="342" y1="135" x2="358" y2="135" stroke="#111111" stroke-width="4"/&gt;
+  &lt;text x="372" y="135" font-family="Arial, sans-serif" font-size="13" fill="#111111"&gt;4 V&lt;/text&gt;
+  &lt;line x1="350" y1="135" x2="350" y2="180" stroke="#111111" stroke-width="2"/&gt;
+&lt;/svg&gt;&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circuit consists of three parallel branches connected between nodes \(A\) and \(B\). The left branch contains an ideal cell \(E_1 = 10\,\text{V}\) (positive terminal towards \(A\)) in series with \(R_1 = 2\,\Omega\). The middle branch contains \(R_2 = 4\,\Omega\). The right branch contains an ideal cell \(E_2 = 4\,\text{V}\) (positive terminal towards \(A\)) in series with \(R_3 = 4\,\Omega\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take node \(B\) as the reference node with potential \(V_B = 0\,\text{V}\), so that \(V_A - V_B = V_A\). Currents leaving node \(A\) through each branch are taken as positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kirchhoff's Current Law (KCL) at node \(A\), the algebraic sum of currents leaving node \(A\) is zero:
+\[\sum I_{\text{out}} = 0\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Writing the KCL equation at node \(A\):
+\[\frac{V_A - 10}{2} + \frac{V_A - 0}{4} + \frac{V_A - 4}{4} = 0\]
+Multiply the entire equation by \(4\):
+\[2(V_A - 10) + V_A + (V_A - 4) = 0\]
+\[2V_A - 20 + V_A + V_A - 4 = 0\]
+\[4V_A = 24 \implies V_A = 6\,\text{V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking branch currents leaving \(A\): \(\frac{6 - 10}{2} = -2\,\text{A}\), \(\frac{6}{4} = +1.5\,\text{A}\), and \(\frac{6 - 4}{4} = +0.5\,\text{A}\). Their sum is \(-2 + 1.5 + 0.5 = 0\,\text{A}\), confirming current conservation. Therefore, the potential difference \(V_A - V_B\) is \(6\,\text{V}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(5\,\text{V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(6\,\text{V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(7\,\text{V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\,\text{V}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch012-unit-12-current-electricity</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch013-unit-13-magnetic-effects-of-current-and-magnetism] JEEMAIN_PHYSICS_UNIT13_Q02 - Magnetic field due to hairpin wire</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A long thin wire carrying a steady current \(I\) consists of two very long straight parallel segments connected by a semicircular arc of radius \(R\) with center at \(O\), as shown in the figure. What is the magnitude of the net magnetic field at the center \(O\)?&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200"&gt;
+  &lt;rect x="0" y="0" width="380" height="200" fill="#ffffff"/&gt;
+  &lt;!-- Top straight wire from left to semicircle --&gt;
+  &lt;line x1="30" y1="50" x2="230" y2="50" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;!-- Semicircle centered at (230, 100) radius 50 --&gt;
+  &lt;path d="M 230 50 A 50 50 0 0 1 230 150" fill="none" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;!-- Bottom straight wire --&gt;
+  &lt;line x1="230" y1="150" x2="30" y2="150" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;!-- Arrows for current --&gt;
+  &lt;polygon points="130,45 142,50 130,55" fill="#111111"/&gt;
+  &lt;text x="128" y="38" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#111111"&gt;I&lt;/text&gt;
+  &lt;polygon points="142,145 130,150 142,155" fill="#111111"/&gt;
+  &lt;text x="128" y="172" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#111111"&gt;I&lt;/text&gt;
+  &lt;polygon points="275,95 280,107 285,95" fill="#111111"/&gt;
+  &lt;!-- Center O and radius R --&gt;
+  &lt;circle cx="230" cy="100" r="3.5" fill="#111111"/&gt;
+  &lt;text x="212" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111111"&gt;O&lt;/text&gt;
+  &lt;line x1="230" y1="100" x2="265" y2="65" stroke="#555555" stroke-width="1.5" stroke-dasharray="4,3"/&gt;
+  &lt;text x="248" y="76" font-family="Arial, sans-serif" font-size="13" font-style="italic" fill="#111111"&gt;R&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The conductor carries a steady current \(I\) and consists of two semi-infinite parallel straight segments separated by distance \(2R\), joined by a semicircular arc of radius \(R\) centered at \(O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take the direction into the plane of the page as positive for the magnetic field at \(O\). Each straight segment lies at a perpendicular distance \(R\) from \(O\) and extends from infinity to the point of tangency with the semicircle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Biot-Savart law, the magnetic field at perpendicular distance \(R\) from one end of a semi-infinite straight current-carrying wire is:
+\[B_{\text{semi-inf}} = \frac{\mu_0 I}{4\pi R}\]
+The magnetic field at the center of a semicircular current-carrying arc of radius \(R\) is:
+\[B_{\text{arc}} = \frac{1}{2} \left(\frac{\mu_0 I}{2R}\right) = \frac{\mu_0 I}{4R}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the right-hand thumb rule:
+The top straight wire (current to the right) produces a magnetic field into the page at \(O\): \(B_1 = \frac{\mu_0 I}{4\pi R}\).
+The semicircular arc (clockwise current) produces a magnetic field into the page at \(O\): \(B_2 = \frac{\mu_0 I}{4R}\).
+The bottom straight wire (current to the left) also produces a magnetic field into the page at \(O\): \(B_3 = \frac{\mu_0 I}{4\pi R}\).
+Since all three fields point in the same direction (into the page), their magnitudes add:
+\[B_{\text{net}} = B_1 + B_2 + B_3 = \frac{\mu_0 I}{4\pi R} + \frac{\mu_0 I}{4R} + \frac{\mu_0 I}{4\pi R}\]
+\[B_{\text{net}} = \frac{\mu_0 I}{4\pi R}(2 + \pi)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The dimensions of \(\frac{\mu_0 I}{R}\) match magnetic field (\(\text{T}\)), and the result is greater than that of a semicircle alone due to the constructive contributions of both straight segments. Thus, the magnitude of the net magnetic field at \(O\) is \(\frac{\mu_0 I}{4\pi R}(\pi + 2)\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{4\pi R}(\pi - 2)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{2\pi R}(\pi + 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{4\pi R}(\pi + 2)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\frac{\mu_0 I}{4\pi R}(\pi + 1)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch013-unit-13-magnetic-effects-of-current-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_UNIT14_Q03 - Induced current in V-shaped rails</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Two long straight conducting rails meet at a vertex \(O\) forming an angle of \(60^\circ\), as shown in the figure. A uniform magnetic field \(B = 0.5\,\text{T}\) is directed perpendicular to the plane of the rails into the page. A conducting rod of negligible resistance slides along the rails with a constant velocity \(v = 4\,\text{m s}^{-1}\) along the angle bisector, starting from \(O\) at \(t = 0\). If each rail has a resistance per unit length \(\lambda = 0.2\,\Omega\,\text{m}^{-1}\), what is the magnitude of the induced current in the triangular loop at \(t = 2\,\text{s}\)?&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220"&gt;
+  &lt;rect x="0" y="0" width="380" height="220" fill="#ffffff"/&gt;
+  &lt;!-- Magnetic field crosses --&gt;
+  &lt;text x="90" y="40" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="170" y="40" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="250" y="40" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="320" y="40" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="90" y="185" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="170" y="185" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="250" y="185" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="320" y="185" font-family="Arial, sans-serif" font-size="14" fill="#666666"&gt;×&lt;/text&gt;
+  &lt;text x="310" y="65" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#111111"&gt;B (into page)&lt;/text&gt;
+  &lt;!-- Vertex O at (60, 110), half angle 30 deg -&gt; tan(30)=0.577 --&gt;
+  &lt;line x1="60" y1="110" x2="320" y2="25" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;line x1="60" y1="110" x2="320" y2="195" stroke="#111111" stroke-width="2.5"/&gt;
+  &lt;!-- Bisector --&gt;
+  &lt;line x1="60" y1="110" x2="330" y2="110" stroke="#888888" stroke-width="1" stroke-dasharray="4,4"/&gt;
+  &lt;!-- Sliding rod at x=220 (dx=160, dy=160*0.577=92 -&gt; wait, 25 to 195 is dy=85 at dx=260, so slope is 85/260=0.327, let's make angle accurate: 30 deg is 0.577) --&gt;
+  &lt;line x1="210" y1="61" x2="210" y2="159" stroke="#0055aa" stroke-width="4"/&gt;
+  &lt;!-- Velocity arrow --&gt;
+  &lt;line x1="210" y1="110" x2="265" y2="110" stroke="#0055aa" stroke-width="2"/&gt;
+  &lt;polygon points="265,105 275,110 265,115" fill="#0055aa"/&gt;
+  &lt;text x="255" y="98" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#0055aa"&gt;v&lt;/text&gt;
+  &lt;!-- Labels --&gt;
+  &lt;circle cx="60" cy="110" r="3.5" fill="#111111"/&gt;
+  &lt;text x="42" y="115" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111111"&gt;O&lt;/text&gt;
+  &lt;text x="95" y="106" font-family="Arial, sans-serif" font-size="12" fill="#111111"&gt;30°&lt;/text&gt;
+  &lt;text x="95" y="124" font-family="Arial, sans-serif" font-size="12" fill="#111111"&gt;30°&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Vertex angle \(2\theta = 60^\circ\) so half-angle \(\theta = 30^\circ\). Uniform magnetic field \(B = 0.5\,\text{T}\) perpendicular to the plane, rod speed \(v = 4\,\text{m s}^{-1}\), resistance per unit length of each rail \(\lambda = 0.2\,\Omega\,\text{m}^{-1}\), and rod resistance is negligible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;At time \(t\), the rod is at a distance \(x = vt\) from vertex \(O\) along the angle bisector, perpendicular to the bisector.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The motional EMF induced across a straight conductor of active length \(l\) moving perpendicular to its length and to \(\vec{B}\) is:
+\[\mathcal{E} = B l v\]
+By Ohm's law, the induced current is \(I = \frac{\mathcal{E}}{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;At time \(t\), the distance from \(O\) along the bisector is \(x = vt\).
+The active length of the rod between the two rails is:
+\[l = 2 x \tan 30^\circ = \frac{2vt}{\sqrt{3}}\]
+Thus, the induced EMF is:
+\[\mathcal{E} = B \left(\frac{2vt}{\sqrt{3}}\right) v = \frac{2 B v^2 t}{\sqrt{3}}\]
+The length of each rail forming the closed triangular loop is:
+\[s = \frac{x}{\cos 30^\circ} = \frac{2vt}{\sqrt{3}}\]
+Since there are two rails and the rod has negligible resistance, the total resistance of the loop is:
+\[R = \lambda (2s) = \frac{4 \lambda v t}{\sqrt{3}}\]
+Therefore, the induced current is:
+\[I = \frac{\mathcal{E}}{R} = \frac{2 B v^2 t / \sqrt{3}}{4 \lambda v t / \sqrt{3}} = \frac{B v}{2\lambda}\]
+Substituting the given values:
+\[I = \frac{0.5 \times 4}{2 \times 0.2} = \frac{2.0}{0.4} = 5.0\,\text{A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(t\) cancels out, meaning the induced current remains constant over time as both EMF and loop resistance grow linearly with \(t\). The magnitude of the induced current at \(t = 2\,\text{s}\) is \(5.0\,\text{A}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5.0\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10.0\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(2.5\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4.0\,\text{A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch014-unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch014-unit-14-electromagnetic-induction-and-alternating-currents] JEEMAIN_PHYSICS_UNIT14_Q04 - Primary current in step-down transformer</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A step-down transformer with an efficiency of \(80\%\) operates on a \(200\,\text{V}\) RMS AC supply and delivers \(1.6\,\text{kW}\) of power to a purely resistive load at \(40\,\text{V}\) RMS. Assuming the primary voltage and primary current are in phase, what is the RMS current drawn from the primary AC supply?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Efficiency \(\eta = 80\% = 0.80\), primary RMS voltage \(V_p = 200\,\text{V}\), output power \(P_{\text{out}} = 1.6\,\text{kW} = 1600\,\text{W}\), secondary RMS voltage \(V_s = 40\,\text{V}\), and primary power factor \(\cos\phi_p = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All currents and voltages are root-mean-square (RMS) values.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Transformer efficiency is defined as:
+\[\eta = \frac{P_{\text{out}}}{P_{\text{in}}}\]
+The input electrical power at unity power factor is:
+\[P_{\text{in}} = V_p I_p\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the input power required:
+\[P_{\text{in}} = \frac{P_{\text{out}}}{\eta} = \frac{1600\,\text{W}}{0.80} = 2000\,\text{W}\]
+Now determine the primary RMS current:
+\[I_p = \frac{P_{\text{in}}}{V_p} = \frac{2000\,\text{W}}{200\,\text{V}} = 10.0\,\text{A}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(P_{\text{in}} &gt; P_{\text{out}}\) due to losses, \(I_p\) must be greater than the ideal value \(1600/200 = 8.0\,\text{A}\). Therefore, the RMS current drawn from the primary AC supply is \(10.0\,\text{A}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8.0\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6.4\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(40.0\,\text{A}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(10.0\,\text{A}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch014-unit-14-electromagnetic-induction-and-alternating-currents</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-unit-15-electromagnetic-waves] JEEMAIN_PHYSICS_UNIT15_Q05 - Displacement current in charging capacitor</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A parallel-plate air capacitor is being charged by a steady direct current \(I\) flowing through its connecting wires. Which of the following statements is correct regarding the currents in the circuit during the charging process?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Maxwell's modification of Ampere's circuital law introduces the displacement current \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\) to ensure continuity of current across regions where electric flux changes with time, such as the gap between the plates of a charging capacitor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;In the connecting metallic wires, charge carriers move physically, so a conduction current \(I_c = I\) flows and the electric field inside the wire is steady (so \(I_d = 0\)). Between the capacitor plates, there is air (no free charge flow, so \(I_c = 0\)), but the electric flux \(\Phi_E = \frac{q}{\varepsilon_0}\) increases at the rate \(\frac{d\Phi_E}{dt} = \frac{1}{\varepsilon_0}\frac{dq}{dt} = \frac{I}{\varepsilon_0}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Therefore, the displacement current between the plates is \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt} = I\), which has the exact same magnitude and direction as the conduction current \(I\) in the connecting wires.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The conduction current in the connecting wires is equal in magnitude to the displacement current between the capacitor plates.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both conduction current and displacement current exist in the connecting wires, while only conduction current exists between the capacitor plates.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The displacement current between the plates is zero because the charging current in the connecting wires is steady.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;The conduction current in the connecting wires is equal in magnitude to the displacement current between the capacitor plates.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;The displacement current between the plates is directed opposite to the conduction current in the connecting wires.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch015-unit-15-electromagnetic-waves</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_UNIT16_Q06 - Image formed by silvered equiconvex lens</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;An equiconvex glass lens of refractive index \(\mu = 1.5\) has a focal length of \(20\,\text{cm}\) in air. One of its convex faces is silvered so that the system behaves as a concave mirror. A point object is placed on the principal axis at a distance of \(15\,\text{cm}\) in front of the unsilvered face of the lens. Where is the final image formed?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For the equiconvex lens, \(\mu = 1.5\), focal length in air \(f_l = +20\,\text{cm}\), and radii of curvature \(R_1 = +R\), \(R_2 = -R\). One face is silvered, and a point object is placed at \(u = -15\,\text{cm}\) in front of the unsilvered face.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using the Cartesian sign convention with the pole at the lens-mirror system and incident light travelling from left to right (taken as positive).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Lens maker's formula: \(\frac{1}{f_l} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\)&lt;br/&gt;
+2. Equivalent focal length of a silvered lens (acting as a mirror): \(\frac{1}{F_{\text{eq}}} = -\left(\frac{2}{f_l} + \frac{1}{f_m}\right)\) when expressed in terms of magnitudes, or using power \(P_{\text{eq}} = 2P_l + P_m\), where \(f_m = -\frac{R}{2}\) for a concave reflecting surface.&lt;br/&gt;
+3. Mirror formula: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{F_{\text{eq}}}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the radius of curvature \(R\) from the lens maker's formula:
+\[\frac{1}{20} = (1.5 - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = 0.5 \times \frac{2}{R} = \frac{1}{R} \implies R = 20\,\text{cm}\]
+The silvered convex back face acts as a concave mirror of focal length:
+\[f_m = -\frac{R}{2} = -10\,\text{cm}\]
+Using the equivalent mirror power \(P_{\text{eq}} = 2P_l + P_m\) (with \(P_m = -\frac{1}{f_m} = +\frac{1}{10}\,\text{cm}^{-1}\)):
+\[-\frac{1}{F_{\text{eq}}} = \frac{2}{20} + \frac{1}{10} = \frac{2}{10} = \frac{1}{5}\,\text{cm}^{-1} \implies F_{\text{eq}} = -5\,\text{cm}\]
+Now apply the mirror formula for \(u = -15\,\text{cm}\):
+\[\frac{1}{v} + \frac{1}{-15} = \frac{1}{-5}\]
+\[\frac{1}{v} = -\frac{1}{5} + \frac{1}{15} = -\frac{3 - 1}{15} = -\frac{2}{15}\]
+\[v = -7.5\,\text{cm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The negative sign indicates that the final real image is formed on the same side as the object (in front of the unsilvered face). Since \(|u| = 15\,\text{cm} &gt; 2|F_{\text{eq}}| = 10\,\text{cm}\), the image must lie between \(|F_{\text{eq}}| = 5\,\text{cm}\) and \(2|F_{\text{eq}}| = 10\,\text{cm}\), which matches \(7.5\,\text{cm}\). Thus, the final image is formed at \(7.5\,\text{cm}\) in front of the lens.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(10.0\,\text{cm}\) in front of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(7.5\,\text{cm}\) in front of the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(15.0\,\text{cm}\) behind the lens&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(6.0\,\text{cm}\) in front of the lens&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch016-unit-16-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-unit-16-optics] JEEMAIN_PHYSICS_UNIT16_Q07 - Single-slit diffraction and wavefront refraction</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Given below are two statements regarding wave optics:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In a single-slit diffraction experiment with monochromatic light, if the width of the slit is halved, the angular width of the central maximum doubles.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; When a plane wavefront passes from air into glass, its frequency decreases while its wavelength remains unchanged.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct answer from the options given below:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In single-slit Fraunhofer diffraction, the first minima occur at \(\sin\theta \approx \theta = \pm\frac{\lambda}{a}\), where \(\lambda\) is the wavelength and \(a\) is the slit width. For refraction of a wave across a boundary, the frequency is determined solely by the source.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For single-slit diffraction, the angular width of the central maximum is \(\Delta\theta = \frac{2\lambda}{a}\). When the slit width \(a\) is halved to \(a/2\), the angular width becomes \(\frac{2\lambda}{a/2} = \frac{4\lambda}{a} = 2\Delta\theta\), so it doubles. Hence, the assertion about single-slit diffraction is true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;When a plane wavefront passes from air (refractive index \(\mu_1 \approx 1\)) into glass (refractive index \(\mu_2 &gt; 1\)), its frequency \(\nu\) remains unchanged because it depends only on the light source. Its speed decreases to \(v = \frac{c}{\mu_2}\) and consequently its wavelength decreases to \(\lambda' = \frac{v}{\nu} = \frac{\lambda}{\mu_2}\). Hence, the assertion that frequency decreases while wavelength remains unchanged is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first assertion regarding single-slit diffraction is true, while the second assertion regarding wavefront refraction is false.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are true.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are false.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is true, but Statement II is false.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statement I is false, but Statement II is true.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch016-unit-16-optics</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch017-unit-17-dual-nature-of-matter-and-radiation] JEEMAIN_PHYSICS_UNIT17_Q08 - Match photoelectric and de Broglie relations</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Match the physical quantities in &lt;strong&gt;List I&lt;/strong&gt; with their corresponding expressions in &lt;strong&gt;List II&lt;/strong&gt; (where \(h\) is Planck's constant, \(e\) is the magnitude of electronic charge, \(m\) is particle mass, \(K\) is kinetic energy, \(\nu\) is frequency, \(\nu_0\) is threshold frequency, and \(\lambda\) is wavelength):&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List I (Physical Quantity)&lt;/th&gt;&lt;th&gt;List II (Expression)&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) Slope of stopping potential \(V_s\) versus frequency \(\nu\) graph&lt;/td&gt;&lt;td&gt;(1) \(\frac{h}{\sqrt{2mK}}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) de Broglie wavelength of a particle with kinetic energy \(K\)&lt;/td&gt;&lt;td&gt;(2) \(\frac{h}{\lambda}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Maximum kinetic energy of emitted photoelectrons&lt;/td&gt;&lt;td&gt;(3) \(\frac{h}{e}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Momentum of a photon of wavelength \(\lambda\)&lt;/td&gt;&lt;td&gt;(4) \(h(\nu - \nu_0)\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The photoelectric effect is governed by Einstein's photoelectric equation \(eV_s = K_{\max} = h\nu - \phi_0 = h(\nu - \nu_0)\), and matter-wave duality is governed by the de Broglie relation \(\lambda = \frac{h}{p}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;1. Rearranging Einstein's equation gives \(V_s = \left(\frac{h}{e}\right)\nu - \frac{h\nu_0}{e}\). Comparing with \(y = mx + c\), the slope of the stopping potential versus frequency graph is \(\frac{h}{e}\).&lt;br/&gt;
+2. For a non-relativistic particle of mass \(m\) and kinetic energy \(K\), momentum is \(p = \sqrt{2mK}\), so its de Broglie wavelength is \(\frac{h}{\sqrt{2mK}}\).&lt;br/&gt;
+3. The maximum kinetic energy of emitted photoelectrons for incident frequency \(\nu &gt; \nu_0\) is \(h(\nu - \nu_0)\).&lt;br/&gt;
+4. A photon of wavelength \(\lambda\) carries momentum \(p = \frac{h}{\lambda}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Each physical quantity maps uniquely to its standard formula from quantum theory of radiation and matter waves.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correct pairings are: slope of stopping potential versus frequency graph matches \(\frac{h}{e}\); de Broglie wavelength matches \(\frac{h}{\sqrt{2mK}}\); maximum kinetic energy of photoelectrons matches \(h(\nu - \nu_0)\); and photon momentum matches \(\frac{h}{\lambda}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;(P)-(3), (Q)-(1), (R)-(4), (S)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(P)-(4), (Q)-(1), (R)-(3), (S)-(2)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(P)-(3), (Q)-(2), (R)-(4), (S)-(1)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;(P)-(2), (Q)-(4), (R)-(1), (S)-(3)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch017-unit-17-dual-nature-of-matter-and-radiation</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-unit-18-atoms-and-nuclei] JEEMAIN_PHYSICS_UNIT18_Q09 - Bohr model postulates for hydrogen atom</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the following three statements regarding Bohr's model of the hydrogen atom:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; The radius of the \(n\)-th stationary orbit of the hydrogen atom is directly proportional to \(n^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; The total energy of an electron in the \(n\)-th orbit of the hydrogen atom is negative, and its magnitude is inversely proportional to \(n^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; The angular momentum of the electron in the ground state (\(n = 1\)) of the hydrogen atom is \(\frac{h}{\pi}\).&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In Bohr's model of the hydrogen atom (\(Z = 1\)), electrostatic attraction provides the centripetal force, and the orbital angular momentum is quantized in integral multiples of \(\frac{h}{2\pi}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;1. The radius of the \(n\)-th orbit is \(r_n = n^2 a_0\) (where \(a_0 \approx 0.529\,\text{\AA}\)), so \(r_n \propto n^2\) is true.&lt;br/&gt;
+2. The total energy of the electron in the \(n\)-th orbit is \(E_n = -\frac{13.6}{n^2}\,\text{eV}\), which is negative (bound state) and has magnitude inversely proportional to \(n^2\), so this is true.&lt;br/&gt;
+3. According to Bohr's quantization condition, \(L = \frac{nh}{2\pi}\). For the ground state (\(n = 1\)), \(L = \frac{h}{2\pi}\), not \(\frac{h}{\pi}\). Thus, the angular momentum claim is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Only the first two physical assertions regarding orbital radius and total energy agree with Bohr's atomic theory.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The assertions regarding the \(n^2\) dependence of orbital radius and the negative \(1/n^2\) dependence of total energy are true, while the ground-state angular momentum value \(\frac{h}{\pi}\) is false.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I, II, and III are all true.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statements I and II are true, while Statement III is false.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Statements I and III are true, while Statement II is false.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;Only Statement I is true.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-a-mcq</text></tag>
+      <tag><text>chapter:ch018-unit-18-atoms-and-nuclei</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch012-unit-12-current-electricity] JEEMAIN_PHYSICS_UNIT12_Q10 - Null point shift in metre bridge</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a metre bridge experiment, a known resistor \(R = 12\,\Omega\) is connected in the left gap and an unknown resistor \(X\) is connected in the right gap. The null point is obtained at a distance of \(25\,\text{cm}\) from the left end. When an \(18\,\Omega\) resistor is connected in parallel with \(X\) in the right gap, the null point shifts to a distance \(l\) (in \(\text{cm}\)) from the left end. Find the value of \(l\) (in \(\text{cm}\)).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Left gap resistance \(R = 12\,\Omega\), initial null point from left end \(l_1 = 25\,\text{cm}\), total length of metre bridge wire \(L = 100\,\text{cm}\), and shunt resistance \(R_s = 18\,\Omega\) connected in parallel with \(X\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The metre bridge wire has uniform cross-section and resistivity, and end resistances are negligible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;At the null point \(l\) from the left end:
+\[\frac{R_{\text{left}}}{R_{\text{right}}} = \frac{l}{100 - l}\]
+For two resistors in parallel:
+\[R_{\text{eq}} = \frac{X R_s}{X + R_s}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the initial balance condition:
+\[\frac{12}{X} = \frac{25}{100 - 25} = \frac{25}{75} = \frac{1}{3} \implies X = 36\,\Omega\]
+When \(18\,\Omega\) is connected in parallel with \(X = 36\,\Omega\), the effective resistance in the right gap becomes:
+\[R_{\text{right}} = \frac{36 \times 18}{36 + 18} = \frac{648}{54} = 12\,\Omega\]
+Applying the new balance condition:
+\[\frac{12}{12} = \frac{l}{100 - l} \implies 1 = \frac{l}{100 - l} \implies 100 - l = l \implies l = 50\,\text{cm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the effective resistance in the right gap equals the left gap resistance (\(12\,\Omega\)), the bridge is balanced at the midpoint of the \(100\,\text{cm}\) wire. The value of \(l\) is \(50\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>50</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:ch012-unit-12-current-electricity</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch020-unit-20-experimental-skills] JEEMAIN_PHYSICS_UNIT20_Q11 - Vernier calipers measurement with negative zero error</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In a Vernier calipers, \(1\,\text{cm}\) on the main scale is divided into \(10\) equal divisions, and \(20\) divisions on the Vernier scale coincide with \(19\) divisions on the main scale. When the two jaws are brought into contact, the zero of the Vernier scale lies to the left of the zero of the main scale, and the \(16\text{th}\) division of the Vernier scale coincides with a main scale division. When a solid sphere is held between the jaws, the main scale reading is \(2.4\,\text{cm}\) and the \(12\text{th}\) division of the Vernier scale coincides with a main scale division. Calculate the true diameter of the sphere in \(\text{mm}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Main scale division \(1\,\text{MSD} = \frac{1\,\text{cm}}{10} = 1\,\text{mm}\). Total Vernier scale divisions \(N = 20\), with \(20\,\text{VSD} = 19\,\text{MSD}\). When jaws touch, Vernier zero is to the left of main scale zero (negative zero error) with \(16\text{th}\) VSD coinciding. For the sphere, \(\text{MSR} = 2.4\,\text{cm} = 24\,\text{mm}\) and \(12\text{th}\) VSD coincides.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A negative zero error must be subtracted algebraically from the observed reading (which increases the true reading).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Least count: \(\text{LC} = 1\,\text{MSD} - 1\,\text{VSD}\)&lt;br/&gt;
+2. Negative zero error: \(\text{ZE} = -(N - n_{\text{zero}}) \times \text{LC}\)&lt;br/&gt;
+3. True reading: \(d_{\text{true}} = \text{MSR} + (n_{\text{obs}} \times \text{LC}) - \text{ZE}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the least count:
+\[1\,\text{VSD} = \frac{19}{20}\,\text{MSD} = 0.95\,\text{mm}\]
+\[\text{LC} = 1\,\text{mm} - 0.95\,\text{mm} = 0.05\,\text{mm}\]
+Calculate the negative zero error:
+\[\text{ZE} = -(20 - 16) \times 0.05\,\text{mm} = -4 \times 0.05\,\text{mm} = -0.20\,\text{mm}\]
+Calculate the observed diameter:
+\[d_{\text{obs}} = 24\,\text{mm} + (12 \times 0.05\,\text{mm}) = 24\,\text{mm} + 0.60\,\text{mm} = 24.60\,\text{mm}\]
+Determine the true diameter:
+\[d_{\text{true}} = 24.60\,\text{mm} - (-0.20\,\text{mm}) = 24.80\,\text{mm}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the zero of the Vernier scale starts \(0.20\,\text{mm}\) behind the main scale zero, the instrument under-reads by \(0.20\,\text{mm}\), so adding \(0.20\,\text{mm}\) to \(24.60\,\text{mm}\) gives \(24.8\,\text{mm}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>24.8</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:physics-section-b-numerical-value</text></tag>
+      <tag><text>chapter:ch020-unit-20-experimental-skills</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,324 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q01 - Properties of a relation on real numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(R\) be a relation on the set of real numbers \(\mathbb{R}\) defined by \(a R b \iff 1 + ab &amp;gt; 0\). Which of the following statements is true regarding the relation \(R\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a set \(S\) is reflexive if \(a R a\) holds for all \(a \in S\), symmetric if \(a R b \implies b R a\) for all \(a, b \in S\), and transitive if \(a R b\) and \(b R c\) together imply \(a R c\) for all \(a, b, c \in S\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Reflexivity and Symmetry&lt;/strong&gt;&lt;br/&gt;For any \(a \in \mathbb{R}\), we have \(a^2 \ge 0\), so \(1 + a \cdot a = 1 + a^2 &amp;gt; 0\). Hence, \(a R a\) holds for all \(a \in \mathbb{R}\), which proves \(R\) is reflexive. Next, if \(a R b\), then \(1 + ab &amp;gt; 0\). Since multiplication of real numbers is commutative, \(1 + ba = 1 + ab &amp;gt; 0\), so \(b R a\). Hence, \(R\) is symmetric.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application to Transitivity&lt;/strong&gt;&lt;br/&gt;To test transitivity, consider the counterexample \(a = 1\), \(b = -\frac{1}{2}\), and \(c = -2\). Here, \(1 + ab = 1 + (1)\left(-\frac{1}{2}\right) = \frac{1}{2} &amp;gt; 0\), so \(1 R \left(-\frac{1}{2}\right)\). Also, \(1 + bc = 1 + \left(-\frac{1}{2}\right)(-2) = 2 &amp;gt; 0\), so \(\left(-\frac{1}{2}\right) R (-2)\). However, \(1 + ac = 1 + (1)(-2) = -1 &amp;lt; 0\), so \(1\) is not related to \(-2\) under \(R\). Thus, \(R\) is not transitive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The relation \(R\) is reflexive and symmetric, but not transitive.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is reflexive and transitive, but not symmetric.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(R\) is symmetric and transitive, but not reflexive.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-unit-1-sets-relations-and-functions] JEEMAIN_MATHEMATICS_Q02 - Number of onto functions between finite sets</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4\}\) and \(B = \{1, 2, 3\}\). What is the total number of onto (surjective) functions from \(A\) to \(B\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two finite sets \(A = \{1, 2, 3, 4\}\) with \(|A| = 4\) and \(B = \{1, 2, 3\}\) with \(|B| = 3\). We need to count all surjective functions \(f: A \to B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A function \(f: A \to B\) is onto if every element of the codomain \(B\) has at least one pre-image in the domain \(A\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Principle of Inclusion-Exclusion, the number of onto functions from a set of size \(m\) to a set of size \(n\) (\(m \ge n\)) is given by: \[N = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(m = 4\) and \(n = 3\): \[N = \binom{3}{0} 3^4 - \binom{3}{1} 2^4 + \binom{3}{2} 1^4 - \binom{3}{3} 0^4\] \[N = 1(81) - 3(16) + 3(1) - 0 = 81 - 48 + 3 = 36\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, partitioning \(4\) distinct elements into \(3\) non-empty subsets gives sizes \(2, 1, 1\), which can be formed in \(\binom{4}{2} = 6\) ways and assigned to \(3\) distinct images in \(3! = 6\) ways, yielding \(6 \times 6 = 36\). Thus, the total number of onto functions is \(36\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(24\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(36\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(48\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(81\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-1-sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q03 - Principal argument of a complex quotient</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(z_1 = 1 + i\sqrt{3}\) and \(z_2 = \sqrt{3} - i\), where \(i = \sqrt{-1}\), what is the principal argument of \(\dfrac{z_1^2}{z_2}\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two complex numbers \(z_1 = 1 + i\sqrt{3}\) and \(z_2 = \sqrt{3} - i\), and we need to find \(\operatorname{Arg}\left(\dfrac{z_1^2}{z_2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The principal argument \(\theta = \operatorname{Arg}(z)\) of a non-zero complex number \(z\) lies in the interval \((-\pi, \pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In polar form, \(z = r(\cos\theta + i\sin\theta) = r e^{i\theta}\). For complex numbers in exponential form, \(\arg\left(\dfrac{z_1^2}{z_2}\right) = 2\arg(z_1) - \arg(z_2) + 2k\pi\) for an integer \(k\) chosen so that the result lies in \((-\pi, \pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(z_1 = 1 + i\sqrt{3}\), which lies in the first quadrant: \[|z_1| = \sqrt{1^2 + (\sqrt{3})^2} = 2, \quad \operatorname{Arg}(z_1) = \tan^{-1}\left(\frac{\sqrt{3}}{1}\right) = \frac{\pi}{3}\] For \(z_2 = \sqrt{3} - i\), which lies in the fourth quadrant: \[|z_2| = \sqrt{(\sqrt{3})^2 + (-1)^2} = 2, \quad \operatorname{Arg}(z_2) = -\tan^{-1}\left(\frac{1}{\sqrt{3}}\right) = -\frac{\pi}{6}\] Therefore, \[\arg\left(\frac{z_1^2}{z_2}\right) = 2\left(\frac{\pi}{3}\right) - \left(-\frac{\pi}{6}\right) = \frac{2\pi}{3} + \frac{\pi}{6} = \frac{5\pi}{6}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\frac{5\pi}{6} \in (-\pi, \pi]\), it is already the principal argument. Thus, the principal argument of \(\dfrac{z_1^2}{z_2}\) is \(\dfrac{5\pi}{6}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\pi}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5\pi}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(-\dfrac{5\pi}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch002-unit-2-complex-numbers-and-quadratic-equations] JEEMAIN_MATHEMATICS_Q04 - Integral parameter for positive roots of quadratic</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the quadratic equation \(x^2 - 2mx + (2m^2 - 3m - 5) = 0\), where \(m \in \mathbb{Z}\). Find the sum of all integral values of \(m\) for which both roots of the equation are real and strictly greater than \(0\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The quadratic equation is \(x^2 - 2mx + (2m^2 - 3m - 5) = 0\) with \(m \in \mathbb{Z}\). Both roots \(\alpha\) and \(\beta\) must be real and satisfy \(\alpha &amp;gt; 0\) and \(\beta &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a monic quadratic equation \(x^2 + bx + c = 0\) to have two real (possibly equal) positive roots, the discriminant must be non-negative, the sum of roots must be positive, and the product of roots must be positive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The three necessary and sufficient conditions are: (1) \(D = b^2 - 4c \ge 0\), (2) \(\alpha + \beta = -b &amp;gt; 0\), and (3) \(\alpha\beta = c &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying condition (1): \[\frac{D}{4} = m^2 - (2m^2 - 3m - 5) = -m^2 + 3m + 5 \ge 0 \implies m^2 - 3m - 5 \le 0\] The roots of \(m^2 - 3m - 5 = 0\) are \(m = \frac{3 \pm \sqrt{29}}{2}\). Since \(\sqrt{29} \approx 5.385\), this gives \(-1.19 \lesssim m \lesssim 4.19\). Applying condition (2): \[\alpha + \beta = 2m &amp;gt; 0 \implies m &amp;gt; 0\] Applying condition (3): \[\alpha\beta = 2m^2 - 3m - 5 &amp;gt; 0 \implies (2m - 5)(m + 1) &amp;gt; 0 \implies m &amp;lt; -1 \text{ or } m &amp;gt; \frac{5}{2}\] Taking the intersection of all three conditions, we get \(2.5 &amp;lt; m \lesssim 4.19\). Since \(m \in \mathbb{Z}\), the only possible integral values are \(m = 3\) and \(m = 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(m = 3\) gives \(x^2 - 6x + 4 = 0\) with roots \(3 \pm \sqrt{5} &amp;gt; 0\), and \(m = 4\) gives \(x^2 - 8x + 15 = 0\) with roots \(3, 5 &amp;gt; 0\). The sum of all such integral values of \(m\) is \(3 + 4 = 7\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-2-complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q05 - Commutator of symmetric and skew-symmetric matrices</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) and \(B\) be two \(3 \times 3\) real matrices such that \(A\) is symmetric and \(B\) is skew-symmetric. Consider the matrix \(C = AB - BA\). Which of the following statements is always true about \(C\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A square matrix \(M\) is symmetric if \(M^T = M\), and skew-symmetric if \(M^T = -M\). The transpose of a sum or difference of matrices is the sum or difference of their transposes, and the transpose of a product reverses the order of multiplication: \((XY)^T = Y^T X^T\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Since \(A\) is symmetric, \(A^T = A\). Since \(B\) is skew-symmetric, \(B^T = -B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Taking the transpose of \(C = AB - BA\), we obtain: \[C^T = (AB - BA)^T = (AB)^T - (BA)^T = B^T A^T - A^T B^T\] Substituting \(A^T = A\) and \(B^T = -B\): \[C^T = (-B)A - A(-B) = -BA + AB = AB - BA = C\] Thus, \(C^T = C\) holds for all symmetric \(A\) and skew-symmetric \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The matrix \(C = AB - BA\) is always a symmetric matrix.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(C\) is always a symmetric matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(C\) is always a skew-symmetric matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(C\) is always a singular matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(C\) is always the zero matrix.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-unit-3-matrices-and-determinants] JEEMAIN_MATHEMATICS_Q06 - Determinant of adjoint of inverse matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) matrix with \(\det(A) &amp;gt; 0\) such that \(\det\left(2 \operatorname{adj}(A)\right) = 2^7\). What is the value of \(\det\left(3 \operatorname{adj}\left(A^{-1}\right)\right)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a \(3 \times 3\) matrix \(A\) with \(\det(A) &amp;gt; 0\) and \(\det(2 \operatorname{adj}(A)) = 2^7\). We need to find \(\det(3 \operatorname{adj}(A^{-1}))\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\det(A) &amp;gt; 0\), \(A\) is invertible and \(A^{-1}\) exists. The order of the matrix is \(n = 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) invertible matrix \(M\) and scalar \(k\): (1) \(\det(kM) = k^n \det(M)\), (2) \(\det(\operatorname{adj}(M)) = (\det M)^{n-1}\), and (3) \(\det(M^{-1}) = \dfrac{1}{\det(M)}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(n = 3\) in the given equation: \[\det\left(2 \operatorname{adj}(A)\right) = 2^3 \det(\operatorname{adj}(A)) = 2^3 (\det A)^{3-1} = 8(\det A)^2\] Equating this to \(2^7 = 128\): \[8(\det A)^2 = 128 \implies (\det A)^2 = 16\] Since \(\det(A) &amp;gt; 0\), we get \(\det(A) = 4\). Consequently, \(\det(A^{-1}) = \dfrac{1}{4}\). Now, we compute the required determinant: \[\det\left(3 \operatorname{adj}\left(A^{-1}\right)\right) = 3^3 \det\left(\operatorname{adj}\left(A^{-1}\right)\right) = 27 \left(\det(A^{-1})\right)^{3-1} = 27 \left(\frac{1}{4}\right)^2 = \frac{27}{16}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both scaling factors \(2^3\) and \(3^3\) match the \(3 \times 3\) dimension, and the exponent \(n - 1 = 2\) is applied to the determinants of the adjoints. The value of \(\det\left(3 \operatorname{adj}\left(A^{-1}\right)\right)\) is \(\dfrac{27}{16}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{9}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{27}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{81}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{27}{16}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-3-matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-unit-4-permutations-and-combinations] JEEMAIN_MATHEMATICS_Q07 - Linear seating arrangement with block and separation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In how many ways can \(5\) boys and \(4\) girls be seated in a row such that all the girls sit together, and two particular boys \(B_1\) and \(B_2\) never sit together?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;There are \(5\) boys (including two particular boys \(B_1\) and \(B_2\)) and \(4\) girls to be seated in a row. All \(4\) girls must sit together, while \(B_1\) and \(B_2\) must not sit adjacent to each other.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All \(9\) individuals are distinct, and arrangements are counted along a linear row.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the block method and complementary counting: \[\text{Required ways} = (\text{Ways with all girls together}) - (\text{Ways with all girls together and } B_1, B_2 \text{ together})\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, treat all \(4\) girls as a single block \(G\). Together with the \(5\) boys, there are \(6\) entities to arrange in \(6!\) ways, and the \(4\) girls can be arranged internally in \(4!\) ways. Thus, the number of arrangements with all girls together is \(6! \times 4!\). Next, treat \(B_1\) and \(B_2\) as a single block as well. Now there are \(3\) remaining boys, the block \(G\), and the block \((B_1, B_2)\), making \(5\) entities. These can be arranged in \(5!\) ways, the girls internally in \(4!\) ways, and \(B_1, B_2\) internally in \(2!\) ways, giving \(5! \times 4! \times 2!\) ways. Subtracting the two counts: \[\text{Required ways} = 6! \times 4! - 5! \times 4! \times 2! = 5! \times 4! \times (6 - 2) = 120 \times 24 \times 4 = 11520\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(120 \times 24 = 2880\) and \(2880 \times 4 = 11520\), the total number of valid seating arrangements is \(11520\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(8640\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(11520\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(14400\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(17280\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-4-permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-unit-5-binomial-theorem-and-its-simple-applications] JEEMAIN_MATHEMATICS_Q08 - Coefficient of a power in binomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the coefficient of \(x^7\) in the binomial expansion of \(\left(x^2 + \dfrac{1}{x}\right)^{11}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the binomial expression \(\left(x^2 + \dfrac{1}{x}\right)^{11}\) and asked to find the coefficient of \(x^7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Here \(x \neq 0\) and the index \(n = 11\) is a positive integer.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The general \((r+1)\)-th term in the expansion of \((a + b)^n\) is \(T_{r+1} = \binom{n}{r} a^{n-r} b^r\), where \(0 \le r \le n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Writing the general term for \(\left(x^2 + \dfrac{1}{x}\right)^{11}\): \[T_{r+1} = \binom{11}{r} (x^2)^{11-r} \left(\frac{1}{x}\right)^r = \binom{11}{r} x^{22 - 2r - r} = \binom{11}{r} x^{22 - 3r}\] To obtain the term containing \(x^7\), set the exponent of \(x\) equal to \(7\): \[22 - 3r = 7 \implies 3r = 15 \implies r = 5\] Thus, the coefficient of \(x^7\) is: \[\binom{11}{5} = \frac{11 \times 10 \times 9 \times 8 \times 7}{5 \times 4 \times 3 \times 2 \times 1} = 11 \times 2 \times 3 \times 7 = 462\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(r = 5\) is an integer satisfying \(0 \le r \le 11\), the term exists and its coefficient is \(462\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(330\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(560\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(462\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(792\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-5-binomial-theorem-and-its-simple-applications</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q09 - Fifth term of an increasing geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The sum of the first three terms of an increasing geometric progression (G.P.) is \(21\) and the sum of their squares is \(189\). What is the \(5\)-th term of this G.P.?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Let the first three terms of the increasing G.P. be \(a, ar, ar^2\). We are given \(a + ar + ar^2 = 21\) and \(a^2 + a^2 r^2 + a^2 r^4 = 189\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the G.P. is increasing and the sum of three terms is positive, the first term \(a &amp;gt; 0\) and the common ratio \(r &amp;gt; 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the algebraic identity \(1 + r^2 + r^4 = (1 + r + r^2)(1 - r + r^2)\) and the \(n\)-th term formula \(T_n = a r^{n-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given equations: \[a(1 + r + r^2) = 21 \quad \text{and} \quad a^2(1 + r^2 + r^4) = 189\] Dividing the second equation by the first gives: \[a(1 - r + r^2) = \frac{189}{21} = 9\] Subtracting \(a(1 - r + r^2) = 9\) from \(a(1 + r + r^2) = 21\): \[2ar = 12 \implies ar = 6 \implies a = \frac{6}{r}\] Substituting \(a = \frac{6}{r}\) into \(a(1 + r + r^2) = 21\): \[\frac{6}{r}(1 + r + r^2) = 21 \implies 2(1 + r + r^2) = 7r \implies 2r^2 - 5r + 2 = 0\] Factoring gives \((2r - 1)(r - 2) = 0\), so \(r = 2\) or \(r = \frac{1}{2}\). Since the G.P. is increasing, \(r = 2\), which gives \(a = \frac{6}{2} = 3\). Thus, the \(5\)-th term is: \[T_5 = ar^4 = 3 \times 2^4 = 3 \times 16 = 48\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The first three terms are \(3, 6, 12\), whose sum is \(21\) and sum of squares is \(9 + 36 + 144 = 189\). Therefore, the \(5\)-th term is \(48\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(24\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(36\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(96\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(48\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch006-unit-6-sequence-and-series] JEEMAIN_MATHEMATICS_Q10 - Maximum value using AM-GM inequality</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(a, b, c\) are positive real numbers such that \(a + b + c = 6\), find the maximum possible value of \(a^2 b^3 c\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(a &amp;gt; 0, b &amp;gt; 0, c &amp;gt; 0\) with the constraint \(a + b + c = 6\), and we want to maximize \(a^2 b^3 c\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Because \(a, b, c\) are strictly positive real numbers, weighted or split terms \(\frac{a}{2}, \frac{b}{3}, c\) are also strictly positive, allowing direct application of the AM-GM inequality.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n\) positive real numbers \(x_1, x_2, \dots, x_n\), the Arithmetic Mean–Geometric Mean (AM-GM) inequality states: \[\frac{x_1 + x_2 + \dots + x_n}{n} \ge \left(x_1 x_2 \cdots x_n\right)^{1/n}\] with equality holding if and only if \(x_1 = x_2 = \dots = x_n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite \(a + b + c = 6\) as the sum of \(6\) positive terms matching the exponents in \(a^2 b^3 c\): \[\frac{a}{2} + \frac{a}{2} + \frac{b}{3} + \frac{b}{3} + \frac{b}{3} + c = 6\] Applying the AM-GM inequality to these \(6\) numbers: \[\frac{\frac{a}{2} + \frac{a}{2} + \frac{b}{3} + \frac{b}{3} + \frac{b}{3} + c}{6} \ge \left[\left(\frac{a}{2}\right)^2 \left(\frac{b}{3}\right)^3 c\right]^{1/6}\] Substituting the sum equal to \(6\): \[\frac{6}{6} \ge \left(\frac{a^2 b^3 c}{4 \times 27}\right)^{1/6} \implies 1 \ge \left(\frac{a^2 b^3 c}{108}\right)^{1/6}\] Raising both sides to the \(6\)-th power yields: \[a^2 b^3 c \le 108\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equality is achieved when \(\frac{a}{2} = \frac{b}{3} = c = 1\), i.e., \(a = 2, b = 3, c = 1\), which satisfies \(2 + 3 + 1 = 6\) and gives \(2^2 \cdot 3^3 \cdot 1 = 108\). Hence, the maximum possible value of \(a^2 b^3 c\) is \(108\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>108</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-6-sequence-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q11 - Limit of exponential and trigonometric ratio</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the limit: \[\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{\sin^2(2x)}\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \dfrac{e^{3x} - 1 - 3x}{\sin^2(2x)}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), the numerator \(e^0 - 1 - 0 = 0\) and the denominator \(\sin^2(0) = 0\), giving a \(\frac{0}{0}\) indeterminate form.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We can use the standard Maclaurin series expansions for \(e^u\) and \(\sin u\) around \(u = 0\), or apply L'Hôpital's rule together with the standard limit \(\lim_{u \to 0} \dfrac{\sin u}{u} = 1\) and \(\lim_{u \to 0} \dfrac{e^u - 1}{u} = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the denominator using \(\lim_{x \to 0} \left(\dfrac{\sin(2x)}{2x}\right)^2 = 1\): \[L = \lim_{x \to 0} \left[\frac{e^{3x} - 1 - 3x}{4x^2} \cdot \left(\frac{2x}{\sin(2x)}\right)^2\right] = \frac{1}{4} \lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2}\] Applying L'Hôpital's rule to the remaining \(\frac{0}{0}\) limit: \[\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2} = \lim_{x \to 0} \frac{3e^{3x} - 3}{2x} = \frac{3}{2} \lim_{x \to 0} \frac{e^{3x} - 1}{x} = \frac{3}{2} \times 3 = \frac{9}{2}\] Multiplying by \(\frac{1}{4}\): \[L = \frac{1}{4} \times \frac{9}{2} = \frac{9}{8}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using series expansions, \(e^{3x} - 1 - 3x = \frac{9}{2}x^2 + O(x^3)\) and \(\sin^2(2x) = 4x^2 + O(x^4)\), confirming the ratio approaches \(\frac{9/2}{4} = \dfrac{9}{8}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{3}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{9}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{9}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{3}{8}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q12 - Differentiability of a piecewise function at boundary</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let the function \(f: \mathbb{R} \to \mathbb{R}\) be defined by \[f(x) = \begin{cases} ax^2 + b, &amp;amp; x \le 1 \\ x^3 + 2x, &amp;amp; x &amp;gt; 1 \end{cases}\] If \(f(x)\) is differentiable at \(x = 1\), what is the value of \(a + 2b\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The piecewise function \(f(x)\) is defined as \(ax^2 + b\) for \(x \le 1\) and \(x^3 + 2x\) for \(x &amp;gt; 1\), and it is differentiable at \(x = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Differentiability at \(x = 1\) implies continuity at \(x = 1\), as well as equality of the left-hand derivative and right-hand derivative at \(x = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Continuity at \(x = 1\): \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\).&lt;br/&gt;2. Differentiability at \(x = 1\): \(f'(1^-) = f'(1^+)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying continuity at \(x = 1\): \[\lim_{x \to 1^-} (ax^2 + b) = \lim_{x \to 1^+} (x^3 + 2x) \implies a(1)^2 + b = 1^3 + 2(1) \implies a + b = 3\] Next, differentiating each piece on its respective open interval: \[f'(x) = \begin{cases} 2ax, &amp;amp; x &amp;lt; 1 \\ 3x^2 + 2, &amp;amp; x &amp;gt; 1 \end{cases}\] Equating the left-hand and right-hand derivatives at \(x = 1\): \[2a(1) = 3(1)^2 + 2 \implies 2a = 5 \implies a = \frac{5}{2}\] Substituting \(a = \frac{5}{2}\) into \(a + b = 3\): \[b = 3 - \frac{5}{2} = \frac{1}{2}\] Therefore: \[a + 2b = \frac{5}{2} + 2\left(\frac{1}{2}\right) = \frac{5}{2} + 1 = \frac{7}{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(a = \frac{5}{2}\) and \(b = \frac{1}{2}\), \(f(1^-) = \frac{5}{2} + \frac{1}{2} = 3 = f(1^+)\) and \(f'(1^-) = 5 = f'(1^+)\). Thus, \(a + 2b = \dfrac{7}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(\dfrac{9}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{7}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-a</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsnegativenum">
+    <name><text>[ch007-unit-7-limit-continuity-and-differentiability] JEEMAIN_MATHEMATICS_Q13 - Integral values for local maximum of piecewise function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x)\) be a real-valued function defined by \[f(x) = \begin{cases} x^3 - x^2 + 10x - 5, &amp;amp; x \le 1 \\ -2x + \log_2(b^2 - 2), &amp;amp; x &amp;gt; 1 \end{cases}\] Find the total number of integral values of \(b\) for which \(f(x)\) has a local maximum at \(x = 1\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a piecewise function \(f(x)\) defined for \(x \le 1\) and \(x &amp;gt; 1\), and we require \(x = 1\) to be a point of local maximum for \(f(x)\), where \(b \in \mathbb{Z}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(\log_2(b^2 - 2)\) to be defined as a real number, its argument must be strictly positive: \(b^2 - 2 &amp;gt; 0\). A point \(x = 1\) is a local maximum if \(f(x) \le f(1)\) for all \(x\) in some open neighbourhood \((1 - \delta, 1 + \delta)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Monotonicity on each side of \(x = 1\) is determined by the sign of \(f'(x)\): if \(f'(x) &amp;gt; 0\) for \(x &amp;lt; 1\) and \(f'(x) &amp;lt; 0\) for \(x &amp;gt; 1\), then \(f(1)\) is a local maximum if and only if \(f(1) \ge \lim_{x \to 1^+} f(x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x &amp;lt; 1\), the derivative is: \[f'(x) = 3x^2 - 2x + 10 = 3\left(x - \frac{1}{3}\right)^2 + \frac{29}{3} &amp;gt; 0\] Thus, \(f(x)\) is strictly increasing for \(x \le 1\), which ensures \(f(x) &amp;lt; f(1)\) for all \(x &amp;lt; 1\). Evaluating \(f(1)\): \[f(1) = 1^3 - 1^2 + 10(1) - 5 = 5\] For \(x &amp;gt; 1\), \(f'(x) = -2 &amp;lt; 0\), so \(f(x)\) is strictly decreasing for \(x &amp;gt; 1\). Therefore, for \(x = 1\) to be a local maximum, we need: \[f(1) \ge \lim_{x \to 1^+} f(x) \implies 5 \ge -2(1) + \log_2(b^2 - 2)\] \[\implies \log_2(b^2 - 2) \le 7 \implies b^2 - 2 \le 2^7 = 128\] Combining with the domain condition \(b^2 - 2 &amp;gt; 0\): \[2 &amp;lt; b^2 \le 130\] Since \(b \in \mathbb{Z}\), \(|b|\) can take the values \(2, 3, 4, 5, 6, 7, 8, 9, 10, 11\). Each of these \(10\) values of \(|b|\) gives two integers (\(+|b|\) and \(-|b|\)), yielding \(2 \times 10 = 20\) integral values of \(b\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(b = \pm 1\), \(b^2 - 2 = -1 &amp;lt; 0\) (undefined); for \(b = \pm 12\), \(b^2 - 2 = 142 &amp;gt; 128\) (violates \(f(1) \ge f(1^+)\)). Thus, there are exactly \(20\) integral values of \(b\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="-25.0000000"><text>*</text><tolerance>0</tolerance></answer><unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-main</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-b</text></tag>
+      <tag><text>chapter:unit-7-limit-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  </question></quiz>
